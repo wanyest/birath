@@ -4,6 +4,7 @@ views:
     filters:
       and:
         - file.folder == "personer"
+        - file.basename != "index"
     order:
       - file.name
       - generation

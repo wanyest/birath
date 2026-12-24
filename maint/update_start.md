@@ -1,1 +1,9 @@
-Every run walk through the files in /notes, /Personer and /journal and based on what you find update the start.md file. start.md has the latest and most relevant content. Primarily use this as a file to link to important topics, people, subjects, organisations, tasks, meetings, notes, etc. Do your own judgement based on what seemse to be relevant at the moment. It's fine to add a lot of notes for all the topics and for you to add additional topics. Remember, mainly links to notes/tags, not so much content!
+---
+type: Playbook
+title: "Uppdatera dashboarden"
+description: "Instruction for updating start.md."
+---
+
+Every run, walk through the files in /notes, /personer and /journal and update [start.md](../start.md) based on what you find. Follow [the OKF rules](okf.md).
+
+start.md has the latest and most relevant content. Primarily use it to link to important topics, people, subjects, organisations, tasks, meetings, notes and so on. Use your own judgement about what seems relevant at the moment. It is fine to add many links for all the topics and to add additional topics. Remember, mainly links, not so much content.

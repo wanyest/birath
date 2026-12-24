@@ -1,0 +1,3 @@
+# Journal
+
+Inga anteckningar ännu.

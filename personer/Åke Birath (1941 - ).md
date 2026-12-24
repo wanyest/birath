@@ -1,4 +1,10 @@
 ---
+type: Person
+title: "Åke Birath (1941 - )"
+description: "Åke Birath tillhör Generation XI i släkten Birath."
+sources:
+  - resource: "../Sl%C3%A4kten%20Birath.md"
+    title: "Släkten Birath, sid 34"
 generation: "XI"
 fodd: "1941"
 dod: ""
@@ -9,7 +15,7 @@ dod: ""
 - **Generation:** XI
 - **Född:** 1941
 - **Död:** —
-- **Föräldrar:** [[Sven-Erik Birath]]
+- **Föräldrar:** [Sven-Erik Birath](Sven-Erik%20Birath.md)
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
@@ -17,7 +23,3 @@ dod: ""
 ## Beskrivning
 
 Åke Birath tillhör Generation XI i släkten Birath.
-
-## Källor
-
-- [[Släkten Birath]], sid 34

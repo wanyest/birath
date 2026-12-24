@@ -1,11 +1,14 @@
 ---
+type: Reference
+title: "Släkten Birath — bokens inledning"
+description: "Inledande text ur Johan Biraths bok Släkten Birath (1988)."
 Written by: Johan Birath
 Year: 1988
 Alias: 
 Tags: 
 ---
 
-_kriven av_: [[Johan Birath]]
+_kriven av_: [Johan Birath](../personer/Johan%20Birath.md)
 _År_: 1988
 _Titel_: Släkten Birath
 _Undertitel_: En preliminär sammanställning grundad på egen och andras efterforskningar
@@ -20,10 +23,10 @@ Min förhoppning är att alla som ser det minsta fel, eller har något ytterliga
 Jag saknar främst data om nutida Birath:are (även nyfödda bör ju vara med).
 
 - Sidorna 1-44: bildar en sammanhängande släkt.
-- Sidorna 45-48: innehåller den mystiske [[Carl Johan Ludwig Birath (1855 - 1925)]] och hans efterkommande.
+- Sidorna 45-48: innehåller den mystiske [Carl Johan Ludwig Birath (1855 - 1925)](../personer/Carl%20Johan%20Ludwig%20Birath%20%281855%20-%201925%29.md) och hans efterkommande.
 - Sidan 49: innehåller en Upplands-gren av släkten som nog inte ska vara så svår att "koppla på" så småningom.
 - Sidan 50: är även det en lös gren som borde kunna kopplas på granska lätt.
-- Sidan 51: behandlar den mystiske [[Joseph Birath]]. Frågan är om han ens är en "äkta" Birath?
+- Sidan 51: behandlar den mystiske [Joseph Birath](../personer/Joseph%20Birath.md). Frågan är om han ens är en "äkta" Birath?
 
 Om ni hör av er inom någon månad efter att ni fått den här sammanställningen, kanske jag kan komplettera ytterligare, beroende på vad jag fått in.
 

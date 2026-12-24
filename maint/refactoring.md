@@ -1,3 +1,9 @@
-Read every file in /journal, /Personer and /notes. Find: contradictions between pages, orphan pages with no inbound links, concepts/meetings/people/etc mentioned repeatedly but with no dedicated page, and claims that seem outdated based on newer files. 
+---
+type: Playbook
+title: "Lint och refaktorering"
+description: "Instruction for lint and refactoring runs."
+---
 
-Write a lint report to /lint-report.md with specific fixes and improvements of files and structure you find. Append the new report to the top of the file and give it a 6 number serial number starting at 000001 followed by todays date in the format [[yyyy-mm-dd]]
+Read every file in /journal, /personer and /notes. Find contradictions between pages, orphan pages with no inbound links, concepts, meetings, people and so on that are mentioned repeatedly but have no dedicated page, and claims that seem outdated based on newer files. Also check that every file follows [the OKF rules](okf.md).
+
+Write a lint report to /lint-report.md with specific fixes and improvements of the files and structure you find. Give the report `type: Report` frontmatter. Add each new report at the top of the body with a six-digit serial number starting at 000001, followed by today's date as yyyy-mm-dd.

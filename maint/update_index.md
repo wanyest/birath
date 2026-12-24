@@ -1,1 +1,13 @@
-Every run walk through all the files in the project and based on what you find update index.md. index.md has everything, all notes, journals, files, etc, in the vault — each page/file/note listed with a [[link]], a one-line summary, and optionally metadata like date, meta data, etc. Important, for each link mention all people you know exist and have a connection to a file/note. Organized into sections such as Organization, Subject, People, Relationshps, Teams, Groups, Reference, Definitions, Meta, Navigation, Todo, and Journal. This so you can I quickly can locate content. For the pdf files where it's possible use the pdf-mcp connector, but for the pdf files where that dosent work use the standard pdf-viewer connector
+---
+type: Playbook
+title: "Uppdatera index"
+description: "Instruction for regenerating the index files."
+---
+
+Every run, walk through all the files in the project and update the index files based on what you find. Follow [the OKF rules](okf.md).
+
+- The root `index.md` lists the root pages and the directories. Keep its frontmatter.
+- Each directory has its own `index.md` that lists every file in it: `* [Title](path) - one-line description`. In the description, mention the people you know have a connection to the file.
+- Overviews of relationships, places, definitions and todos belong in [Valvöversikt](../notes/Valv%C3%B6versikt.md), not in the index files, so that they can be located quickly.
+
+For the PDF files, use the pdf-mcp connector where possible. Where that does not work, use the standard pdf-viewer connector.

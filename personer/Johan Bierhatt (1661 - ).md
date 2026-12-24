@@ -1,4 +1,14 @@
 ---
+type: Person
+title: "Johan Bierhatt (1661 - )"
+description: "Johan Bierhatt var son till Johan Byraat (1620 - 1690) och verksam i Godegård."
+sources:
+  - id: "1"
+    resource: "../Sl%C3%A4kten%20Birath.md"
+    title: "Släkten Birath, sid 1"
+  - id: "2"
+    resource: "../Sl%C3%A4kten%20Birath.md"
+    title: "Släkten Birath, sid 1"
 generation: ""
 fodd: "1661, Godegård, Östra Götland"
 dod: ""
@@ -9,14 +19,14 @@ dod: ""
 - **Generation:** —
 - **Född:** 1661, Godegård, Östra Götland
 - **Död:** —
-- **Föräldrar:** [[Johan Byraat (1620 - 1690)]]
+- **Föräldrar:** [Johan Byraat (1620 - 1690)](Johan%20Byraat%20%281620%20-%201690%29.md)
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** Godegård, Östra Götland
 
 ## Beskrivning
 
-Johan Bierhatt var son till [[Johan Byraat (1620 - 1690)]] och verksam i Godegård. Hans sex barn har inte kunnat spåras vidare — sönerna kan ha emigrerat enligt uppgift. [^2]
+Johan Bierhatt var son till [Johan Byraat (1620 - 1690)](Johan%20Byraat%20%281620%20-%201690%29.md) och verksam i Godegård. Hans sex barn har inte kunnat spåras vidare — sönerna kan ha emigrerat enligt uppgift. [^2]
 
 ## Barn
 
@@ -35,5 +45,5 @@ Ingen av barnen har återfunnits. Sönerna kan ha emigrerat.
 
 ## Källor
 
-[^1]: [[Släkten Birath]], sid 1
-[^2]: [[Släkten Birath]], sid 1
+[^1]: [Släkten Birath](../Sl%C3%A4kten%20Birath.md), sid 1
+[^2]: [Släkten Birath](../Sl%C3%A4kten%20Birath.md), sid 1
