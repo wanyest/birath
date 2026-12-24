@@ -1,0 +1,3 @@
+Read every file in /journal, /Personer and /notes. Find: contradictions between pages, orphan pages with no inbound links, concepts/meetings/people/etc mentioned repeatedly but with no dedicated page, and claims that seem outdated based on newer files. 
+
+Write a lint report to /lint-report.md with specific fixes and improvements of files and structure you find. Append the new report to the top of the file and give it a 6 number serial number starting at 000001 followed by todays date in the format [[yyyy-mm-dd]]

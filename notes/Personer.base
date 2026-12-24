@@ -1,0 +1,14 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.folder == "personer"
+    order:
+      - file.name
+      - generation
+      - fodd
+      - dod
+    sort:
+      - property: fodd
+        direction: DESC
