@@ -34,8 +34,7 @@ h1 small{display:block;font:600 13px var(--bread);color:var(--svag);margin-top:2
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav button{border:0;background:none;border-radius:0;border-bottom:3px solid transparent;padding:6px 10px;font-weight:600;color:var(--svag)}
 nav button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--accent)}
-.saknas{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px}
-.sok{position:relative;flex:1 1 170px;max-width:340px}
+.sok{position:relative;flex:1 1 170px;max-width:340px;margin-left:auto}
 .sok input{width:100%;padding:8px 12px;border:1px solid var(--linje);border-radius:6px;background:var(--yta)}
 #traffar{position:absolute;z-index:30;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--yta);border:1px solid var(--linje);border-radius:8px;box-shadow:var(--skugga);max-height:60vh;overflow:auto}
 #traffar:empty{display:none}
@@ -206,7 +205,9 @@ dialog#visare{width:min(1200px,calc(100vw - 16px));max-width:none;padding:12px}
 .kedja{list-style:none;padding:0!important}
 .kedja li{display:flex;gap:8px;align-items:baseline;margin:3px 0}
 .kedja em{color:var(--svag);font-size:13px;min-width:64px;text-align:right}
-#stang{display:block;float:right;margin:0 0 6px 8px}
+.kortknappar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
+.kommentera{float:right;margin:0 0 8px 12px}
+.zoomyta,#familj{clear:right}
 /* granskning: streckad = osäker, prickad = möjlig, dubbel linje = från nätkälla */
 .kort.osaker,.bricka.osaker,.kort.mojlig,.bricka.mojlig{border-top:2px dashed var(--varning);border-right:2px dashed var(--varning);border-bottom:2px dashed var(--varning)}
 .kort.mojlig,.bricka.mojlig{border-top-style:dotted;border-right-style:dotted;border-bottom-style:dotted;background:repeating-linear-gradient(135deg,var(--yta) 0 6px,color-mix(in srgb,var(--varning) 10%,var(--yta)) 6px 12px)}
@@ -226,6 +227,8 @@ dialog#visare{width:min(1200px,calc(100vw - 16px));max-width:none;padding:12px}
 .varsel.mojlig{border-style:dotted}
 .granskrad{border-bottom:1px solid var(--linje);padding:10px 0;max-width:80ch}
 .granskrad ul{margin:6px 0 0;padding-left:20px}
+.granskrad.hit{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:6px}
+.arendelank{margin:6px 0 0;font-size:14px}
 .filter button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
 dialog{width:min(520px,calc(100vw - 24px));max-height:92vh;overflow:auto;border:1px solid var(--linje);border-radius:12px;background:var(--yta);color:var(--text);padding:20px 22px;box-shadow:var(--skugga)}
 dialog::backdrop{background:rgba(10,18,20,.55)}
@@ -250,6 +253,8 @@ dialog [hidden]{display:none}
   main{padding:10px 16px 80px}
   #fjader{height:70vh}
   .forklaring{font-size:13px;gap:2px 8px}
+  /* på smal skärm får knappen en egen rad, annars trycks förklaringen ihop */
+  .kommentera{float:none;display:block;margin:0 0 8px auto}
 }
 </style>
 </head>
@@ -257,7 +262,6 @@ dialog [hidden]{display:none}
 <header>
   <h1>Släkten Birath<small id="under"></small></h1>
   <nav role="tablist" id="flikar"></nav>
-  <span class="saknas"><button data-forslag="sida">Kommentera</button> <button data-forslag="ny">Saknas någon?</button></span>
   <div class="sok">
     <input id="sok" type="search" placeholder="Sök person eller ort" autocomplete="off" aria-label="Sök person eller ort">
     <ul id="traffar"></ul>
@@ -277,7 +281,7 @@ dialog [hidden]{display:none}
 </dialog>
 <dialog id="forslag" aria-labelledby="forslag-rubrik">
   <form id="forslag-form">
-    <h2 id="forslag-rubrik">Rätta eller lägg till</h2>
+    <h2 id="forslag-rubrik">Kommentera</h2>
     <p class="hjalp" id="forslag-om"></p>
     <label>Vad vill du göra?
       <select id="f-typ" name="typ"><option>Rätta ett fel</option><option>Lägga till uppgifter</option><option>Berätta om en person som saknas</option><option>Ta bort uppgifter om mig själv</option><option>Annan synpunkt</option></select></label>
@@ -348,6 +352,12 @@ const MARKNING = {osaker: ["Osäker", "Finns i släktens dokument, men något ä
 const tecken = m => m === "webb" ? "◇" : m ? "?" : "";
 const forst = p => p.gransk ? tecken(p.gransk) + " " : "";
 const flagga = p => p.gransk ? `<span class="flagga ${p.gransk}">${tecken(p.gransk)} ${MARKNING[p.gransk][0]}</span>` : "";
+// länken till ärendet där uppgiften diskuteras
+const arendelank = p => p.arende ? `<p class="arendelank"><a href="${esc(DATA.arenden.replace(/\/new$/, "") + "/" + p.arende)}" target="_blank" rel="noopener">Diskutera i ärende #${p.arende} på GitHub</a></p>` : "";
+// personen vars rad ska visas när sidan öppnas från en länk
+let granskRad = "";
+// en enda knapp uppe till höger i den vy som visas
+const KNAPP = '<button class="kommentera" data-forslag="sida">Kommentera</button>';
 const attGranska = ALLA.filter(p => p.gransk || p.granska.length).sort((a, b) => (a.fy || 9999) - (b.fy || 9999) || a.namn.localeCompare(b.namn, "sv"));
 let granskFilter = "";
 const partners = id => [...new Set([...P[id].make, ...P[id].barn.flatMap(b => P[b].foraldrar)])].filter(i => i !== id && !P[id].foraldrar.includes(i));
@@ -441,7 +451,7 @@ function ritaFjader(el) {
   const vag = id => vikt[id] ||= (tradbarn[id] || []).reduce((s, b) => s + vag(b), 0) || 1;
   const nivaer = Math.max(1, djup(mitt) - 1), R = 560, r0 = nivaer > 6 ? 78 : 105, w = Math.min(150, (R - r0) / nivaer);
   const linje = new Set(harstamning(vald));
-  el.innerHTML = `${forklaring(false)}<div class="rad zoom"><button data-fz="in" aria-label="Zooma in">+</button><button data-fz="ut" aria-label="Zooma ut">−</button><button data-fz="hela">Startläge</button>${lysKnapp()}</div>`;
+  el.innerHTML = `${KNAPP}${forklaring(false)}<div class="rad zoom"><button data-fz="in" aria-label="Zooma in">+</button><button data-fz="ut" aria-label="Zooma ut">−</button><button data-fz="hela">Startläge</button>${lysKnapp()}</div>`;
   if (fjaderRot !== mitt) fjaderLada = null, fjaderRot = mitt;
   fjaderLada ||= [...HELA];
   const bagar = [], direkt = direkta();
@@ -631,7 +641,7 @@ function ritaFamilj(el) {
   if (familjLage !== "nara") return ritaTrad(el);
   const p = P[vald], far = p.foraldrar, ff = [...new Set(far.flatMap(f => P[f].foraldrar))], gifta = partners(vald), sys = syskon(vald);
   const led = (rubrik, inneh) => `<div class="led"><h3>${rubrik}</h3>${inneh}</div>`;
-  el.innerHTML = `${familjVal()}<div id="familj">
+  el.innerHTML = `${KNAPP}${familjVal()}<div id="familj">
     ${ff.length ? led("Far- och morföräldrar", ff.map(i => kort(i)).join("")) : ""}
     ${led("Föräldrar", far.length ? far.map(i => kort(i)).join("") : `<div class="kort tom">Inga föräldrar är kända. Det är så långt materialet når.</div>`)}
     <div class="led"><div class="par">${kort(vald, "fokus")}</div>${gifta.map(i => kort(i, "gift")).join("")}</div>
@@ -664,16 +674,16 @@ function dragLinjer() {
 let amne = "";
 function ritaFordjupning(el) {
   const a = DATA.amnen.find(x => x.id === amne);
-  el.innerHTML = a
+  el.innerHTML = KNAPP + (a
     ? `<div class="logg"><button class="knapplank" data-amne="">← Alla ämnen</button><h2>${esc(a.titel)}</h2>${a.html}</div>`
-    : `<div class="logg"><h2>Fördjupning</h2><div class="amnen">${DATA.amnen.map(x => `<button data-amne="${esc(x.id)}"><b>${esc(x.titel)}</b>${x.kort ? `<span>${esc(x.kort)}</span>` : ""}</button>`).join("")}</div></div>`;
+    : `<div class="logg"><h2>Fördjupning</h2><div class="amnen">${DATA.amnen.map(x => `<button data-amne="${esc(x.id)}"><b>${esc(x.titel)}</b>${x.kort ? `<span>${esc(x.kort)}</span>` : ""}</button>`).join("")}</div></div>`);
   fyllBilder(el);
   lankaDokument(el);
 }
 
 /* ---------- forskningsloggen ---------- */
 function ritaLogg(el) {
-  el.innerHTML = `<div class="logg">${DATA.logg}</div>`;
+  el.innerHTML = `${KNAPP}<div class="logg">${DATA.logg}</div>`;
   fyllBilder(el);
   lankaDokument(el);
 }
@@ -756,7 +766,7 @@ function ritaTrad(el) {
   const info = linje
     ? `<li class="info">Linjen för ${esc(P[linjeRot].namn)}: ${antal("foraldrar")} ${antal("foraldrar") === 1 ? "ana" : "anor"} och ${antal("barn")} ${antal("barn") === 1 ? "ättling" : "ättlingar"}. Klicka två gånger på en person för att följa den personens linje.</li>`
     : `<li class="info">Varje person är ritad under en förälder. ”Hela släktlinjen” visar båda föräldrarnas led.</li>`;
-  el.innerHTML = `${familjVal()}${forklaring(false, info)}
+  el.innerHTML = `${KNAPP}${familjVal()}${forklaring(false, info)}
     <div class="rad zoom"><button data-hz="in" aria-label="Zooma in">+</button><button data-hz="ut" aria-label="Zooma ut">−</button><button data-hz="hela">Visa hela</button><button data-hz="vald">Gå till vald person</button>${linje ? "" : lysKnapp()}</div>`;
   const s = svg("svg", {id: "trad", role: "img", "aria-label": "Hela släktträdet"});
   el.append(s);
@@ -840,7 +850,7 @@ const tidlage = {z: 1, x: 0, y: 0};
 function ritaTid(el) {
   const folk = ALLA.filter(p => p.fy && !dolda.has(gren[p.id])).sort((a, b) => a.fy - b.fy || a.namn.localeCompare(b.namn, "sv"));
   const min = Math.floor(Math.min(1600, ...folk.map(p => p.fy)) / 50) * 50, max = 2050, AXEL = 24;
-  el.innerHTML = `${forklaring(true, '<li class="info"><i class="tonar"></i>Tonar bort: dödsåret saknas</li>')}<div class="rad zoom"><button data-tz="in" aria-label="Zooma in">+</button><button data-tz="ut" aria-label="Zooma ut">−</button><button data-tz="hela">Visa hela</button><button data-tz="start">Startläge</button>${lysKnapp()}</div>
+  el.innerHTML = `${KNAPP}${forklaring(true, '<li class="info"><i class="tonar"></i>Tonar bort: dödsåret saknas</li>')}<div class="rad zoom"><button data-tz="in" aria-label="Zooma in">+</button><button data-tz="ut" aria-label="Zooma ut">−</button><button data-tz="hela">Visa hela</button><button data-tz="start">Startläge</button>${lysKnapp()}</div>
     <div class="tidruta" id="tidruta"></div>`;
   const ruta = el.querySelector("#tidruta");
   knapparIYtan(el, ruta, "tidyta");
@@ -945,7 +955,7 @@ const personerPa = o => ALLA.filter(p => p.orter.includes(o)).sort((a, b) => (a.
 function ritaKarta(el) {
   const antal = {}; for (const p of ALLA) for (const o of p.orter) antal[o] = (antal[o] || 0) + 1;
   lada ||= tillLada(UTSNITT.alla);
-  el.innerHTML = `<ul class="forklaring"><li class="info">Cirkelns storlek visar hur många personer som har orten noterad. Lägena är ungefärliga.</li></ul><div class="rad zoom"><button data-utsnitt="alla">Mellansverige</button><button data-utsnitt="trakten">Trakten kring Kvistbro</button><button data-zoom="0.7">Zooma in</button><button data-zoom="1.4">Zooma ut</button></div>`;
+  el.innerHTML = `${KNAPP}<ul class="forklaring"><li class="info">Cirkelns storlek visar hur många personer som har orten noterad. Lägena är ungefärliga.</li></ul><div class="rad zoom"><button data-utsnitt="alla">Mellansverige</button><button data-utsnitt="trakten">Trakten kring Kvistbro</button><button data-zoom="0.7">Zooma in</button><button data-zoom="1.4">Zooma ut</button></div>`;
   const s = svg("svg", {id: "karta", role: "img", "aria-label": "Karta över orter i släkten"});
   for (const [land, ringar] of Object.entries(DATA.karta))
     s.append(svg("path", {class: land === "Sweden" ? "se" : land === "Sjoar" ? "sjo" : "", d: ringar.map(r => "M" + r.map(([a, b]) => px(a).toFixed(1) + " " + py(b).toFixed(1)).join("L") + "Z").join("")}));
@@ -994,11 +1004,14 @@ function ritaKarta(el) {
 function ritaGranska(el) {
   const val = [["", "Alla"], ["osaker", "Osäkra"], ["mojlig", "Möjliga"], ["webb", "Från nätet"]];
   const antal = m => attGranska.filter(p => !m || p.gransk === m).length;
-  el.innerHTML = `<div class="rad filter">${val.map(([m, n]) => `<button data-gransk="${m}" aria-pressed="${granskFilter === m}">${n} (${antal(m)})</button>`).join("")}</div>
+  el.innerHTML = `${KNAPP}<div class="rad filter">${val.map(([m, n]) => `<button data-gransk="${m}" aria-pressed="${granskFilter === m}">${n} (${antal(m)})</button>`).join("")}</div>
     <p class="hjalp">Uppgifter som behöver gås igenom.</p>
     ${Object.entries(MARKNING).map(([m, [n, t]]) => `<p class="hjalp"><span class="flagga ${m}">${tecken(m)} ${n}</span> ${t}</p>`).join("")}` +
     (attGranska.filter(p => !granskFilter || p.gransk === granskFilter).map(p =>
-      `<div class="granskrad">${bricka(p.id)} ${flagga(p)}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>`).join("") || `<p>Inga sådana just nu.</p>`);
+      `<div class="granskrad" data-rad="${p.id}">${bricka(p.id)} ${flagga(p)}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}${arendelank(p)}</div>`).join("") || `<p>Inga sådana just nu.</p>`);
+  const rad = granskRad && el.querySelector(`[data-rad="${granskRad}"]`);
+  granskRad = "";
+  if (rad) rad.classList.add("hit"), requestAnimationFrame(() => rad.scrollIntoView({block: "center"}));
 }
 
 /* ---------- personkortet ---------- */
@@ -1022,14 +1035,14 @@ function ritaKort() {
   let slaktskap = "";
   const mal = ALLA.find(x => x.titel === jamfor);
   if (mal && mal.id !== vald) { const v = vagMellan(vald, mal.id); slaktskap = v ? kedja(v) : "<p>Materialet visar ingen koppling mellan de två.</p>"; }
-  $("#kortet").innerHTML = `<button id="stang" aria-label="Stäng personkortet">Stäng</button>
+  $("#kortet").innerHTML = `<div class="kortknappar"><button data-forslag="person">Kommentera</button><button id="stang" aria-label="Stäng personkortet">Stäng</button></div>
     <span class="marke" style="--c:var(--${g[1]})"><i class="prick"></i>${g[0]}</span> ${p.gen ? `<span class="marke">Generation ${ROM[p.gen - 1]}</span>` : ""}
     <h2>${esc(p.namn)}</h2><div class="ar">${ar(p) || "Årtal saknas"}</div>
-    ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>` : ""}
+    ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}${arendelank(p)}</div>` : ""}
     <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}${p.fort ? not("fodd", "fort") + saknas("fodd", "fort") : not("fodd") + saknas("fodd")}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}${not("fort")}${saknas("fort")}</dd>` : ""}
     ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}${not("dod")}${saknas("dod")}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
     ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>${p.utanOrt?.includes(o) ? ' <span class="utankalla">källa saknas</span>' : ""}`).join(", ")}</dd>` : ""}</dl>
-    <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button><button data-forslag="person">Rätta eller lägg till</button></div>
+    <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button></div>
     ${p.bilder.length ? `<h3>Bilder</h3><div class="bilder">${p.bilder.map(b => `<figure><img data-bild="${esc(b.b)}" alt="${esc(b.t)}" data-original="${esc(b.u)}"><figcaption>${esc(b.t)}${b.u ? ` <a href="${esc(b.u)}" target="_blank" rel="noopener">Originalet</a>` : ""}</figcaption></figure>`).join("")}</div>` : ""}
     ${rel("Föräldrar", p.foraldrar, [], "foraldrar")}${rel("Make eller maka", partners(vald), p.makeFri, "make")}${rel("Barn", p.barn, p.barnFri, "barn")}${rel("Syskon", syskon(vald))}
     ${p.texter.map(([r, t]) => `<h3>${esc(r)}</h3>${t}`).join("")}
@@ -1087,22 +1100,29 @@ document.addEventListener("selectionchange", () => {
 document.addEventListener("scroll", () => $("#om-markering").hidden = true, true);
 // annars försvinner markeringen när man trycker på knappen
 $("#om-markering").addEventListener("pointerdown", e => e.preventDefault());
+const NY_PERSON = "Berätta om en person som saknas";
+// raden som säger vad förslaget gäller, och vilka fält som behövs
+function visaOm() {
+  const ny = $("#f-typ").value === NY_PERSON;
+  const vad = ny ? `Skriv vem som saknas och hur personen hör ihop med ${om.person ? om.personnamn : "släkten"}.` :
+    "Gäller " + [om.person ? om.personnamn : om.artikel ? "artikeln " + om.artikelnamn : "sidan " + VYER.find(x => x[0] === om.vy)[1].replace(/ \(.*/, ""), om.avsnitt && om.avsnitt !== om.personnamn ? "avsnittet " + om.avsnitt : ""].filter(Boolean).join(", ");
+  $("#forslag-om").innerHTML = esc(vad) + (om.markerat ? `<blockquote>${esc(om.markerat)}</blockquote>` : "");
+  $("#f-falt-rad").hidden = ny || !om.person;
+}
+$("#f-typ").addEventListener("change", visaOm);
 function oppnaForslag(typ) {
   const m = typ === "markering" ? markering : null;
   const person = typ === "person" || m?.iKortet ? vald : "";
-  const artikel = !person && typ !== "ny" && vy === "fordjupning" ? amne : "";
+  const artikel = !person && vy === "fordjupning" ? amne : "";
   const nytt = {vy, person, artikel, avsnitt: m?.avsnitt || "", markerat: m?.text || "",
     personnamn: person ? [P[person].namn, ar(P[person])].filter(Boolean).join(", ") : "", artikelnamn: artikel ? DATA.amnen.find(a => a.id === artikel)?.titel || "" : ""};
   // en påbörjad text hör till det den skrevs om
   if (om && JSON.stringify(om) !== JSON.stringify(nytt)) $("#f-text").value = $("#f-kalla").value = "";
   om = nytt;
-  const vad = typ === "ny" ? "Skriv vem det gäller och hur personen hör ihop med släkten." :
-    "Gäller " + [person ? om.personnamn : artikel ? "artikeln " + om.artikelnamn : "sidan " + VYER.find(x => x[0] === vy)[1].replace(/ \(.*/, ""), om.avsnitt && om.avsnitt !== om.personnamn ? "avsnittet " + om.avsnitt : ""].filter(Boolean).join(", ");
-  $("#forslag-om").innerHTML = esc(vad) + (om.markerat ? `<blockquote>${esc(om.markerat)}</blockquote>` : "");
-  $("#f-typ").value = typ === "ny" ? "Berätta om en person som saknas" : typ === "sida" ? "Annan synpunkt" : "Rätta ett fel";
-  $("#f-falt-rad").hidden = !person;
+  $("#f-typ").value = typ === "sida" ? "Annan synpunkt" : "Rätta ett fel";
   const falten = [...$("#f-falt").options].map(o => o.value);
   $("#f-falt").value = falten.includes(om.avsnitt) ? om.avsnitt : m ? "Annat" : "Namn";
+  visaOm();
   $("#f-status").textContent = ""; $("#f-kopia").hidden = true; $("#om-markering").hidden = true;
   sattSatt(); visaKoll();
   $("#forslag").showModal();
@@ -1110,10 +1130,11 @@ function oppnaForslag(typ) {
 $("#f-stang").onclick = () => $("#forslag").close();
 // förslaget som förifyllt ärende, för den som har ett GitHub-konto
 function forArende(d) {
-  const titel = `${d.typ}: ${om.personnamn || om.artikelnamn || "sidan"}` + (om.person ? ` (${d.falt.toLowerCase()})` : "");
+  const ny = d.typ === NY_PERSON, falt = om.person && !ny ? d.falt : "";
+  const titel = `${d.typ}: ${om.personnamn || om.artikelnamn || (ny ? "ny person" : "sidan")}` + (falt ? ` (${falt.toLowerCase()})` : "");
   const lank = DATA.sida ? `${DATA.sida}#${om.vy}${om.person ? "/" + om.person : om.artikel ? "/" + om.artikel : ""}` : "";
   const text = [["Sida", VYER.find(x => x[0] === om.vy)?.[1]], ["Länk", lank], ["Person", om.personnamn], ["Artikel", om.artikelnamn], ["Avsnitt", om.avsnitt], ["Markerad text", om.markerat],
-    ["Typ", d.typ], ["Gäller", om.person ? d.falt : ""], ["Förslag", d.text], ["Källa", d.kalla], ["Från", d.namn]]
+    ["Typ", d.typ], ["Gäller", falt], ["Förslag", d.text], ["Källa", d.kalla], ["Från", d.namn]]
     .filter(([, v]) => v).map(([k, v]) => `**${k}:** ${v}`).join("\n\n");
   const adress = brod => DATA.arenden + "?" + new URLSearchParams({title: titel, body: brod});
   const url = adress(text), lang = url.length > 7000;
@@ -1129,7 +1150,7 @@ async function skicka(d) {
   if (!token) return void (status.textContent = "Vänta tills kontrollen ovanför är klar och försök igen.");
   knapp.disabled = true; status.textContent = "Skickar …";
   try {
-    const r = await fetch(DATA.mottagare, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({...om, ...d, token})});
+    const r = await fetch(DATA.mottagare, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({...om, ...d, falt: d.typ === NY_PERSON ? "" : d.falt, token})});
     const svaret = await r.json();
     if (!r.ok || !svaret.ok) throw new Error(svaret.fel);
     $("#f-text").value = $("#f-kalla").value = "";
@@ -1272,7 +1293,7 @@ new ResizeObserver(() => {
 function fraAdress() {
   const [v, id] = location.hash.slice(1).split("/"), finns = VYER.some(x => x[0] === v);
   if (id && v === "fordjupning" && DATA.amnen.some(a => a.id === id)) amne = id;
-  else if (finns && P[id]) { vy = v; valjTraff(id); }
+  else if (finns && P[id]) { vy = v; valjTraff(id); if (v === "granska") granskFilter = "", granskRad = id; }
   return finns ? v : "";
 }
 addEventListener("hashchange", () => { const annan = location.hash.includes("/"), v = fraAdress(); if (v && (v !== vy || annan)) visa(v); });
