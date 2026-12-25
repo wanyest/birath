@@ -17,7 +17,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Johan Byraat (1620 - 1690)](johan-byraat-1620-1690.md), [Anna (1623 - 1697)](anna-1623-1697.md)
 - **Make/Maka:** —
-- **Barn:** [Erik Ersson Birat (1683 - 1757)](erik-ersson-birat-1683-1757.md), [Swen Ersson Birat](swen-ersson-birat.md), [Johan Ersson Birat](johan-ersson-birat.md), [Petter Ersson Birat](petter-ersson-birat.md)
+- **Barn:** [Erik Ersson Birat (1683 - 1757)](erik-ersson-birat-1683-1757.md), [Swen Ersson Birat](swen-ersson-birath-1685-1766.md), [Johan Ersson Birat](johan-ersson-birat.md), [Petter Ersson Birat](petter-birath-1684-1751.md)
 - **Födelseort:** Godegård, Östra Götland
 
 ## Beskrivning
@@ -27,9 +27,9 @@ Erik Birat var en av stamfadern [Johan Byraat (1620 - 1690)](johan-byraat-1620-1
 ## Barn
 
 1. [Erik Ersson Birat (1683 - 1757)](erik-ersson-birat-1683-1757.md) (1683/84 – 1757)
-2. [Swen Ersson Birat](swen-ersson-birat.md) (ca 1685 – 1766)
+2. [Swen Ersson Birat](swen-ersson-birath-1685-1766.md) (ca 1685 – 1766)
 3. [Johan Ersson Birat](johan-ersson-birat.md) (gift 1705)
-4. [Petter Ersson Birat](petter-ersson-birat.md) (febr 1684 – 1751)
+4. [Petter Ersson Birat](petter-birath-1684-1751.md) (febr 1684 – 1751)
 
 ## Platser
 
