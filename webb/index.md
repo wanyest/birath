@@ -22,3 +22,10 @@ med i bygget för webben.
 
 En fil per ämne i mappen `fordjupning/`, med `title` och `description` i
 frontmatter, visas under fliken Fördjupning.
+
+# Källhänvisningar
+
+Skriv `[^id]` efter en uppgift, där `id` är samma som en post i `sources`.
+Sidan numrerar hänvisningarna och visar källorna längst ner på profilen. I
+loggen och fördjupningarna skrivs förklaringen längst ner i filen som
+`[^id]: text`.

@@ -56,6 +56,9 @@ BILD = re.compile(r"!\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
 BILDTYPER = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
 # punkter som slutar så här utelämnas ur bygget för webben
 FAMILJEN = re.compile(r"^[ \t]*(?:[-*]|\d+\.) .*\(endast familjen\)[ \t\r]*$\n?", re.M | re.I)
+# källhänvisning som fotnot, [^id], och raden som förklarar den, [^id]: text
+NOT = re.compile(r"\[\^([A-Za-z0-9_.-]+)\](?![(:])")
+NOTRAD = re.compile(r"^\[\^([A-Za-z0-9_.-]+)\]:[ \t]*(.*?)[ \t\r]*$\n?", re.M)
 LANK = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
 
 
@@ -139,6 +142,8 @@ class Valv:
         self.brutna = []
         self.bilder = {}  # sökväg -> data-URI
         self.saknade_bilder = []
+        self.nummer = lambda ident: None  # fotnotens nummer i filen som byggs
+        self.saknade_noter = []
         # sökväg -> nyckel för varje ämnesfil, så att länkar dit kan följas
         self.amnen = {f.relative_to(rot).as_posix(): f.stem for f in sorted((rot / AMNESMAPP).glob("*.md"))
                       if f.name != "index.md"}
@@ -182,6 +187,7 @@ class Valv:
     def lankar(self, fran, text):
         """(personer som länkas, övriga namn i en kommaseparerad relationsrad)."""
         ids, fritext = [], []
+        text = NOT.sub("", text)
         for namn, url in LANK.findall(text):
             mal = malet(fran, url)
             if mal in self.id:
@@ -221,8 +227,16 @@ class Valv:
                           else self.enkel(m.group(1)))
             return f"\x00{len(lankar) - 1}\x00"
 
+        def fotnot(m):
+            n = self.nummer(m.group(1))
+            if not n:
+                self.saknade_noter.append((fran, m.group(1)))
+                return ""
+            lankar.append(f'<sup class="ref"><button data-ref="{n}">{n}</button></sup>')
+            return f"\x00{len(lankar) - 1}\x00"
+
         # länkarna lyfts ut först så att fetstil och kursiv kan omsluta dem
-        rest = self.enkel(LANK.sub(lank, BILD.sub(bild, text)))
+        rest = self.enkel(NOT.sub(fotnot, LANK.sub(lank, BILD.sub(bild, text))))
         return re.sub("\x00(\\d+)\x00", lambda m: lankar[int(m.group(1))], rest)
 
     @staticmethod
@@ -265,6 +279,18 @@ class Valv:
         """Löptext i markdown som HTML. I loggen är varje "##" en dag och varje "###" en anteckning."""
         ut, lista, stycke, tabell, citat = [], [], [], [], []
         oppen = False  # en anteckning som ska stängas
+        noter = dict(NOTRAD.findall(text))
+        text = NOTRAD.sub("", text)
+        ordning = []  # fotnoterna numreras i den ordning de används
+
+        def nummer(ident):
+            if ident not in noter:
+                return None
+            if ident not in ordning:
+                ordning.append(ident)
+            return ordning.index(ident) + 1
+
+        self.nummer = nummer
 
         def rad_html(t):
             return re.sub(r"`([^`]+)`", r"<code>\1</code>", self.inline(fran, t))
@@ -351,13 +377,31 @@ class Valv:
                     toms()
                 stycke.append(r)
         stang()
+        if ordning:
+            ut.append('<h3>Källor</h3><ol class="kallor">')
+            for n, ident in enumerate(ordning, 1):
+                ut.append(f'<li data-not="{n}">{rad_html(noter[ident])}</li>')
+            ut.append("</ol>")
+        self.nummer = lambda ident: None
         return "".join(ut)
 
     def bygg(self):
         ut = {}
         for rel, (meta, body, sources) in self.personer.items():
+            noter = dict(NOTRAD.findall(body))
+            body = NOTRAD.sub("", body)
             sek, pid = sektioner(body), self.id[rel]
-            gd = grunddata(sek)
+            # fotnoterna numreras efter platsen i källistan
+            idn = [k.get("id") for k in sources]
+            idn += [i for i in noter if i not in idn]
+            self.nummer = lambda ident: idn.index(ident) + 1 if ident in idn else None
+            med_noter = grunddata(sek)
+            gd = {k: NOT.sub("", v).strip() for k, v in med_noter.items()}
+            ref = {}
+            for falt, rubrik in (("fodd", "Född"), ("fort", "Födelseort"), ("dod", "Död"),
+                                 ("foraldrar", "Föräldrar"), ("make", "Make/Maka"), ("barn", "Barn")):
+                nr = [self.nummer(i) for i in NOT.findall(med_noter.get(rubrik, ""))]
+                ref[falt] = unika([n for n in nr if n])
             titel = meta.get("title") or Path(rel).stem
             namn = re.sub(r"\s*\((?:\d{4})?\s*-\s*(?:\d{4})?\)\s*$", "", titel)
             fodd = meta.get("fodd") or rensa(gd.get("Född", ""))
@@ -365,7 +409,7 @@ class Valv:
             orter = []
             fo = rensa(gd.get("Födelseort", ""))
             for o in [fo] + re.findall(r"^- (.+)$", sek.get("Platser", ""), re.M):
-                o = LANK.sub(r"\1", o).strip()
+                o = LANK.sub(r"\1", NOT.sub("", o)).strip()
                 o = re.sub(r"\s*\(.*\)$", "", o)
                 o = ALIAS.get(o, o)
                 # "Mark, Kvistbro" räknas till Kvistbro
@@ -380,7 +424,7 @@ class Valv:
                 for rad in re.findall(r"^(?:-|\d+\.) (.+)$", sek.get(rubrik, ""), re.M):
                     make += self.lankar(rel, rad.split("—")[0])[0]
             barn, barn_fri = self.lankar(rel, gd.get("Barn", ""))
-            yrke = re.search(r"^Yrke:\s*\**([^*\n.]+)", body, re.M)
+            yrke = re.search(r"^Yrke:\s*\**([^*\n.]+)", NOT.sub("", body), re.M)
             texter = []
             for rubrik, inneh in sek.items():
                 if rubrik == "Grunddata" or (rubrik in RELATIONSRUBRIKER and rubrik != "Beskrivning"):
@@ -391,7 +435,7 @@ class Valv:
             # Rader i Barn/Make-sektioner med egna uppgifter (inte bara ett namn) tas med.
             for rubrik in ("Maka/Make", "Make", "Maka", "Makor", "Barn"):
                 inneh = sek.get(rubrik, "")
-                extra = LANK.sub("", inneh)
+                extra = LANK.sub("", NOT.sub("", inneh))
                 if len(re.sub(r"[\s\d.\-—–*]|f\.|d\.", "", extra)) > 25:
                     texter.append([rubrik, self.block(rel, inneh)])
             kallor = []
@@ -409,6 +453,7 @@ class Valv:
                     if nyckel:
                         k["b"] = nyckel
                 kallor.append(k)
+            kallor += [{"t": "", "h": self.inline(rel, noter[i])} for i in idn[len(sources):]]
             romersk = (meta.get("generation") or "").strip()
             ut[pid] = {
                 "id": pid, "namn": namn, "titel": titel, "fodd": fodd, "dod": dod,
@@ -419,10 +464,12 @@ class Valv:
                 "makeFri": make_fri, "barnFri": barn_fri, "texter": texter, "kallor": kallor,
                 "kort": meta.get("description", ""),
                 "bilder": self.bildrader(rel, sek.get("Bilder", "")),
+                "ref": ref,
                 # tomt = belagd, annars "osaker", "mojlig" eller "webb" (se underhall/okf.md)
                 "gransk": meta.get("granskning") if meta.get("granskning") in ("osaker", "mojlig", "webb") else "",
                 "granska": [self.inline(rel, x) for x in re.findall(r"^[-*] (.+)$", sek.get("Att granska", ""), re.M)],
             }
+            self.nummer = lambda ident: None
         # Gör relationerna ömsesidiga, oavsett vilken sida uppgiften står på.
         for pid, p in ut.items():
             for f in p["foraldrar"]:
@@ -497,7 +544,7 @@ def utan_levande(personer):
         for k in ("foraldrar", "make", "barn"):
             p[k] = [x for x in p[k] if x not in dolda]
         # Fri text och namn utan egen sida kan nämna levande och tas därför inte med.
-        p.update(texter=[], granska=[], makeFri=[], barnFri=[], kort="", yrke="", bilder=[])
+        p.update(texter=[], granska=[], makeFri=[], barnFri=[], kort="", yrke="", bilder=[], ref={})
         p["kallor"] = [s for s in p["kallor"] if not any(n in s["t"].lower() for n in dolda_namn)]
         kvar[i] = p
     return kvar, len(dolda)
@@ -561,6 +608,8 @@ def main():
     if bilder:
         storlek = sum(len(v) for v in bilder.values()) // 1024
         print(f"{len(bilder)} bilder inbäddade ({storlek} kB).")
+    for fran, ident in unika(valv.saknade_noter):
+        print(f"Fotnoten [^{ident}] saknar källa (i {fran})")
     for fran, url in unika(valv.saknade_bilder):
         print(f"Bilden går inte att visa: {url} (i {fran})")
     if valv.brutna:

@@ -183,6 +183,11 @@ aside a[data-p]{cursor:pointer}
 dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:10px 0}
 dt{color:var(--svag)} dd{margin:0}
 .kallor{font-size:14px;color:var(--svag)}
+ol.kallor{padding-left:24px}
+ol.kallor li{margin:4px 0;overflow-wrap:break-word}
+.kallor li.hit{background:color-mix(in srgb,var(--accent) 18%,transparent);border-radius:4px}
+sup.ref{line-height:0;margin-left:1px}
+sup.ref button{border:0;background:none;padding:0 2px;color:var(--accent);font-size:11px;font-weight:700;text-decoration:underline;line-height:16px;min-width:14px}
 .bilder{display:grid;gap:12px}
 .bilder figure{margin:0}
 .bilder figcaption{font-size:13px;color:var(--svag);margin-top:3px}
@@ -960,7 +965,8 @@ function vagMellan(a, b) {
 const kedja = v => `<ul class="kedja">${v.map(([t, i]) => `<li><em>${t}</em>${bricka(i)}</li>`).join("")}</ul>`;
 function ritaKort() {
   const p = P[vald], g = GRENAR[gren[vald]], h = harstamning(vald);
-  const rel = (rubrik, ids, fri = []) => ids.length || fri.length ? `<h3>${rubrik}</h3><div class="lista">${ids.map(bricka).join("")}${fri.map(n => `<span class="bricka" style="--c:var(--stam)">${esc(n)}</span>`).join("")}</div>` : "";
+  const not = (...falt) => [...new Set(falt.flatMap(f => p.ref?.[f] || []))].map(n => `<sup class="ref"><button data-ref="${n}">${n}</button></sup>`).join("");
+  const rel = (rubrik, ids, fri = [], falt = "") => ids.length || fri.length ? `<h3>${rubrik}${not(falt)}</h3><div class="lista">${ids.map(bricka).join("")}${fri.map(n => `<span class="bricka" style="--c:var(--stam)">${esc(n)}</span>`).join("")}</div>` : "";
   let slaktskap = "";
   const mal = ALLA.find(x => x.titel === jamfor);
   if (mal && mal.id !== vald) { const v = vagMellan(vald, mal.id); slaktskap = v ? kedja(v) : "<p>Materialet visar ingen koppling mellan de två.</p>"; }
@@ -968,12 +974,12 @@ function ritaKort() {
     <span class="marke" style="--c:var(--${g[1]})"><i class="prick"></i>${g[0]}</span> ${p.gen ? `<span class="marke">Generation ${ROM[p.gen - 1]}</span>` : ""}
     <h2>${esc(p.namn)}</h2><div class="ar">${ar(p) || "Årtal saknas"}</div>
     ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>` : ""}
-    <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}</dd>` : ""}
-    ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
+    <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}${p.fort ? not("fodd", "fort") : not("fodd")}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}${not("fort")}</dd>` : ""}
+    ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}${not("dod")}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
     ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>`).join(", ")}</dd>` : ""}</dl>
     <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button><button data-forslag="person">Rätta eller lägg till</button></div>
     ${p.bilder.length ? `<h3>Bilder</h3><div class="bilder">${p.bilder.map(b => `<figure><img data-bild="${esc(b.b)}" alt="${esc(b.t)}" data-original="${esc(b.u)}"><figcaption>${esc(b.t)}${b.u ? ` <a href="${esc(b.u)}" target="_blank" rel="noopener">Originalet</a>` : ""}</figcaption></figure>`).join("")}</div>` : ""}
-    ${rel("Föräldrar", p.foraldrar)}${rel("Make eller maka", partners(vald), p.makeFri)}${rel("Barn", p.barn, p.barnFri)}${rel("Syskon", syskon(vald))}
+    ${rel("Föräldrar", p.foraldrar, [], "foraldrar")}${rel("Make eller maka", partners(vald), p.makeFri, "make")}${rel("Barn", p.barn, p.barnFri, "barn")}${rel("Syskon", syskon(vald))}
     ${p.texter.map(([r, t]) => `<h3>${esc(r)}</h3>${t}`).join("")}
     <h3>Linjen bakåt</h3>
     ${h.length > 1 ? kedja(h.map((i, n) => [n === 0 ? "äldst" : "", i])) : ""}
@@ -982,7 +988,7 @@ function ritaKort() {
     <input id="slakt" list="namnlista" placeholder="Välj en annan person" aria-label="Jämför med person" value="${esc(jamfor)}">
     <datalist id="namnlista">${ALLA.map(x => `<option value="${esc(x.titel)}">`).join("")}</datalist>${slaktskap}
     <h3>Källor</h3>
-    ${p.kallor.length ? `<ul class="kallor">${p.kallor.map(k => `<li>${k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ul>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
+    ${p.kallor.length ? `<ol class="kallor">${p.kallor.map((k, i) => `<li data-not="${i + 1}">${k.h ? k.h : k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ol>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
   fyllBilder($("#kortet"));
   if (location.protocol === "file:") $("#kortet").querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
 }
@@ -1052,13 +1058,19 @@ $("#sok").addEventListener("keydown", e => {
 
 /* ---------- klick ---------- */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-ref],#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!t) return;
   const d = t.dataset;
   if (t.tagName === "A") e.preventDefault();
   if (t.id === "stang") return panel(false);
   if (d.amne !== undefined) { amne = d.amne; if (vy !== "fordjupning") return visa("fordjupning"); ritaVy(); return void ($("#vy").scrollTop = 0); }
+  if (d.ref !== undefined) {
+    // hoppa till källan i samma ruta som siffran står i
+    const li = t.closest("#kortet,#vy").querySelector(`[data-not="${d.ref}"]`);
+    if (li) { li.scrollIntoView({block: "center"}); li.classList.add("hit"); setTimeout(() => li.classList.remove("hit"), 1800); }
+    return;
+  }
   if (d.bild !== undefined) return visaBild(d.bild, d.text || t.alt, d.original);
   if (t.id === "oppna-kort") return panel(true);
   if (d.fl) { familjLage = d.fl; return visa("familj"); }
