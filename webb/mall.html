@@ -69,7 +69,6 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 #fjader path{vector-effect:non-scaling-stroke}
 .zoom button{min-width:40px}
 .zoom button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
-.zoom .lyser{font-size:14px;color:var(--svag)}
 /* knapparna ligger inne i den zoombara ytan, uppe till höger */
 .zoomyta{position:relative}
 .val+.zoomyta{margin-top:8px}
@@ -78,8 +77,9 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 .zoomyta>.rad.zoom>*{pointer-events:auto}
 .zoomyta>.rad.zoom button{background:var(--yta);box-shadow:var(--skugga);padding:4px 10px;font-size:14px;min-height:32px}
 .zoomyta>.rad.zoom button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
-/* texten ligger på en egen rad under knapparna, utanför deras flöde, så att de inte flyttas */
-.zoomyta>.rad.zoom .lyser{position:absolute;top:calc(100% + 6px);right:0;width:max-content;max-width:min(560px,calc(100vw - 60px));background:color-mix(in srgb,var(--yta) 92%,transparent);border-radius:6px;padding:3px 8px;text-align:right}
+/* texten om direkt släkt ligger nere till höger, så bred som ytan medger och utan ensamma ord på sista raden */
+.zoomyta>.lyser{position:absolute;z-index:3;right:10px;bottom:10px;width:max-content;max-width:calc(100% - 20px);text-wrap:balance;text-align:right;font-size:14px;color:var(--svag);background:color-mix(in srgb,var(--yta) 92%,transparent);border-radius:6px;padding:3px 8px;pointer-events:none}
+.tidyta>.lyser{right:24px;bottom:16px;max-width:calc(100% - 34px)}
 .tidyta>.rad.zoom{top:32px;right:24px;max-width:calc(100% - 34px)}
 #fjader path.ljus{fill:color-mix(in srgb,var(--c) 72%,var(--yta))}
 #fjader .dov{opacity:.13}
@@ -417,6 +417,10 @@ function knapparIYtan(el, yta, extra = "") {
   omslag.className = "zoomyta " + extra;
   yta.before(omslag);
   omslag.append(yta, el.querySelector(".rad.zoom"));
+  const text = omslag.querySelector(".lyser");
+  if (text) omslag.append(text);
+  // solfjäderns underkant ska synas också när raderna ovanför tar mer plats, annars hamnar texten utanför fönstret
+  if (yta.id === "fjader") yta.style.height = `calc(100vh - ${Math.round(yta.getBoundingClientRect().top + scrollY + $("#vy").scrollTop) + 31}px)`;
 }
 const svg = (tag, attr = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attr) e.setAttribute(k, attr[k]); if (text != null) e.textContent = text; return e; };
 
