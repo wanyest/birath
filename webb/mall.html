@@ -54,11 +54,11 @@ aside{overflow:auto;min-height:0;border-left:1px solid var(--linje);background:v
 .stig{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;font-size:14px;color:var(--svag)}
 .stig button{border:0;background:none;padding:1px 3px;text-decoration:underline;text-underline-offset:3px}
 /* solfjädern */
-#fjader{display:block;width:100%;height:calc(100vh - 285px);min-height:420px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#fjader{display:block;width:100%;height:calc(100vh - 285px);min-height:420px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;box-shadow:inset 0 2px 14px color-mix(in srgb,var(--text) 9%,transparent)}
 #fjader.drar,#fjader.drar path{cursor:grabbing}
 #fjader path{vector-effect:non-scaling-stroke}
 .zoom button{min-width:40px}
-#fjader path{fill:color-mix(in srgb,var(--c) 34%,var(--yta));stroke:var(--bg);stroke-width:1.5;cursor:pointer}
+#fjader path{fill:color-mix(in srgb,var(--c) 34%,var(--yta));stroke:var(--ruta);stroke-width:1.5;cursor:pointer}
 #fjader path:hover{fill:color-mix(in srgb,var(--c) 70%,var(--yta))}
 #fjader path.linjen{fill:color-mix(in srgb,var(--c) 66%,var(--yta))}
 #fjader path.vald{stroke:var(--text);stroke-width:2.5}
@@ -91,7 +91,9 @@ span.bricka{border-style:dashed}
 #tid line{stroke:var(--linje)}
 #tid g.liv{cursor:pointer}
 #tid g.liv:hover text,#tid g.liv.vald text{font-weight:700;fill:var(--accent)}
-.axel{position:sticky;top:-14px;background:var(--bg);z-index:2;min-width:820px}
+.axel{display:block;min-width:820px}
+.tidhuvud{position:sticky;top:-14px;z-index:2;background:var(--bg);margin-top:-14px;padding-top:14px;border-bottom:1px solid var(--linje);min-width:820px}
+.tidtext{position:sticky;left:0;width:fit-content;max-width:100%}
 #karta{display:block;width:100%;height:min(68vh,640px);min-height:320px;background:color-mix(in srgb,var(--swen) 9%,var(--bg));border:1px solid var(--linje);border-radius:10px;touch-action:none;cursor:grab}
 #karta path{fill:var(--yta);stroke:var(--linje);vector-effect:non-scaling-stroke}
 #karta path.se{stroke:var(--svag)}
@@ -154,6 +156,10 @@ dialog [hidden]{display:none}
   #stang{display:block;float:right}
   main{padding:10px 16px 80px}
   #fjader{height:70vh}
+  .tidhuvud{top:-10px;margin-top:-10px;padding-top:10px}
+  .tidtext{max-width:calc(100vw - 32px)}
+  .tidtext .forklaring{margin:0 0 2px;font-size:13px}
+  .tidtext .hjalp{font-size:12px;margin:0}
 }
 </style>
 </head>
@@ -490,7 +496,7 @@ function ritaTid(el) {
   const folk = ALLA.filter(p => p.fy && !dolda.has(gren[p.id])).sort((a, b) => a.fy - b.fy || a.namn.localeCompare(b.namn, "sv"));
   const utan = ALLA.filter(p => !p.fy).length;
   const B = 1100, min = 1600, max = 2050, x = y => (y - min) / (max - min) * B, h = 19;
-  el.innerHTML = `${forklaring(true)}<p class="hjalp">${folk.length} personer med känt födelseår. ${utan} saknar årtal och visas inte. Ett streck som tonar bort betyder att dödsåret saknas.</p>`;
+  el.innerHTML = `<div class="tidhuvud"><div class="tidtext">${forklaring(true)}<p class="hjalp">${folk.length} personer med känt födelseår. ${utan} saknar årtal och visas inte. Ett streck som tonar bort betyder att dödsåret saknas.</p></div></div>`;
   const axel = svg("svg", {viewBox: `0 0 ${B} 22`, class: "axel", width: "100%"});
   const s = svg("svg", {id: "tid", viewBox: `0 0 ${B} ${folk.length * h + 10}`});
   for (let y = 1600; y <= 2000; y += 50) {
@@ -512,7 +518,7 @@ function ritaTid(el) {
     g.append(svg("text", {x: langst ? x(p.fy) - 6 : x(slut) + 6, y: y + 11, "text-anchor": langst ? "end" : "start"}, forst(p) + p.namn));
     s.append(g);
   });
-  const r = document.createElement("div"); r.className = "rulla"; r.style.overflow = "visible"; r.append(axel, s); el.append(r);
+  el.firstChild.append(axel); el.append(s);
 }
 
 /* ---------- kartan ---------- */
