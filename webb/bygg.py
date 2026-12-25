@@ -213,7 +213,7 @@ class Valv:
             for rubrik, inneh in sek.items():
                 if rubrik == "Grunddata" or (rubrik in RELATIONSRUBRIKER and rubrik != "Beskrivning"):
                     continue
-                if rubrik == "Källor" and "Inga källor registrerade" in inneh:
+                if rubrik == "Att granska" or rubrik == "Källor" and "Inga källor registrerade" in inneh:
                     continue
                 texter.append([rubrik, self.block(rel, inneh)])
             # Rader i Barn/Make-sektioner med egna uppgifter (inte bara ett namn) tas med.
@@ -227,6 +227,8 @@ class Valv:
                 res = s.get("resource", "")
                 mal = malet(rel, res) if re.search(r"\.(pdf|md)$", res, re.I) else ""
                 k = {"t": s.get("title") or res}
+                if re.match(r"https?://", res):
+                    k["u"] = res
                 if mal.lower().endswith(".pdf"):
                     k["f"] = quote(mal)
                 kallor.append(k)
@@ -239,6 +241,9 @@ class Valv:
                 "foraldrar": unika(foraldrar), "make": unika(make), "barn": unika(barn),
                 "makeFri": make_fri, "barnFri": barn_fri, "texter": texter, "kallor": kallor,
                 "kort": meta.get("description", ""),
+                # tomt = belagd, "osaker" eller "mojlig" (se underhall/okf.md)
+                "gransk": meta.get("granskning") if meta.get("granskning") in ("osaker", "mojlig") else "",
+                "granska": [self.inline(rel, x) for x in re.findall(r"^[-*] (.+)$", sek.get("Att granska", ""), re.M)],
             }
         # Gör relationerna ömsesidiga, oavsett vilken sida uppgiften står på.
         for pid, p in ut.items():

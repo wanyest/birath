@@ -10,16 +10,16 @@
 /* layout: rubrikrad med flikar och sök, vyn till vänster, personkortet till höger */
 :root{
   --bg:#f7f8f6; --yta:#ffffff; --text:#16272c; --svag:#586a6f; --linje:#d5ddda; --accent:#8e2f24; --skugga:0 8px 30px rgba(22,39,44,.10);
-  --erik:#f47230; --swen:#257de0; --petter:#00b894; --johan:#f2a600; --mstad:#ee7fac; --stam:#8a979c;
+  --varning:#9a5b00; --erik:#f47230; --swen:#257de0; --petter:#00b894; --johan:#f2a600; --mstad:#ee7fac; --stam:#8a979c;
   --rubrik:"Libre Caslon Display","Libre Caslon Text",Georgia,serif; --namn:"Libre Caslon Text",Georgia,serif; --bread:"Source Sans 3",system-ui,sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0f1517; --yta:#171f22; --text:#e8eeec; --svag:#9aaaae; --linje:#2c383c; --accent:#e08374; --skugga:0 8px 30px rgba(0,0,0,.45);
-  --erik:#e76624; --swen:#338ced; --petter:#00a888; --johan:#d28e05; --mstad:#e24d8b; --stam:#6f7d82; color-scheme:dark;}}
+  --varning:#f0b43c; --erik:#e76624; --swen:#338ced; --petter:#00a888; --johan:#d28e05; --mstad:#e24d8b; --stam:#6f7d82; color-scheme:dark;}}
 :root[data-theme="dark"]{
   --bg:#0f1517; --yta:#171f22; --text:#e8eeec; --svag:#9aaaae; --linje:#2c383c; --accent:#e08374; --skugga:0 8px 30px rgba(0,0,0,.45);
-  --erik:#e76624; --swen:#338ced; --petter:#00a888; --johan:#d28e05; --mstad:#e24d8b; --stam:#6f7d82; color-scheme:dark;}
+  --varning:#f0b43c; --erik:#e76624; --swen:#338ced; --petter:#00a888; --johan:#d28e05; --mstad:#e24d8b; --stam:#6f7d82; color-scheme:dark;}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
 body{background:var(--bg);color:var(--text);font:16px/1.5 var(--bread);display:flex;flex-direction:column}
@@ -113,6 +113,21 @@ dt{color:var(--svag)} dd{margin:0}
 .kedja li{display:flex;gap:8px;align-items:baseline;margin:3px 0}
 .kedja em{color:var(--svag);font-size:13px;min-width:64px;text-align:right}
 #stang{display:none}
+/* granskning: streckad = osäker, prickad = möjlig */
+.kort.osaker,.bricka.osaker,.kort.mojlig,.bricka.mojlig{border-top:2px dashed var(--varning);border-right:2px dashed var(--varning);border-bottom:2px dashed var(--varning)}
+.kort.mojlig,.bricka.mojlig{border-top-style:dotted;border-right-style:dotted;border-bottom-style:dotted;background:repeating-linear-gradient(135deg,var(--yta) 0 6px,color-mix(in srgb,var(--varning) 10%,var(--yta)) 6px 12px)}
+.flagga{display:inline-block;font:700 12px/1.5 var(--bread);color:var(--varning);border:1.5px dashed var(--varning);border-radius:99px;padding:0 8px;white-space:nowrap}
+.flagga.mojlig{border-style:dotted}
+.kort .flagga{display:inline-block;margin-top:3px}
+#fjader path.flaggad{fill:none;stroke:var(--varning);stroke-width:2.5;stroke-dasharray:7 4;pointer-events:none}
+#fjader path.flaggad.mojlig{stroke-dasharray:2 4;stroke-linecap:round}
+#tid rect.flaggad{stroke:var(--varning);stroke-width:1.5;stroke-dasharray:4 2}
+#tid rect.flaggad.mojlig{stroke-dasharray:1.5 2.5}
+.varsel{border:1.5px dashed var(--varning);border-radius:8px;padding:8px 12px;margin:10px 0}
+.varsel.mojlig{border-style:dotted}
+.granskrad{border-bottom:1px solid var(--linje);padding:10px 0;max-width:80ch}
+.granskrad ul{margin:6px 0 0;padding-left:20px}
+.filter button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
 #tips{position:fixed;z-index:40;pointer-events:none;background:var(--text);color:var(--bg);font-size:13px;padding:4px 9px;border-radius:5px;max-width:260px}
 #tips[hidden]{display:none}
 @media (max-width:900px){
@@ -186,12 +201,17 @@ const gren = {};
   for (const p of ALLA) gren[p.id] ||= "ovrig";
 }
 const farg = id => `var(--${GRENAR[gren[id]][1]})`;
+const MARKNING = {osaker: ["Osäker", "Finns i släktens dokument, men något är osäkert."], mojlig: ["Möjlig", "Möjlig person eller koppling som inte är bekräftad."]};
+const flagga = p => p.gransk ? `<span class="flagga ${p.gransk}">? ${MARKNING[p.gransk][0]}</span>` : "";
+const attGranska = ALLA.filter(p => p.gransk || p.granska.length).sort((a, b) => (a.fy || 9999) - (b.fy || 9999) || a.namn.localeCompare(b.namn, "sv"));
+let granskFilter = "";
 const partners = id => [...new Set([...P[id].make, ...P[id].barn.flatMap(b => P[b].foraldrar)])].filter(i => i !== id && !P[id].foraldrar.includes(i));
 const syskon = id => [...new Set(P[id].foraldrar.flatMap(f => P[f].barn))].filter(i => i !== id);
 const harstamning = id => { const k = [id]; while (huvud[k[0]] && !k.includes(huvud[k[0]])) k.unshift(huvud[k[0]]); return k; };
 
 /* ---------- tillstånd ---------- */
 const VYER = [["solfjadern","Solfjädern"],["familj","Familjen"],["tidslinje","Tidslinjen"],["kartan","Kartan"]];
+if (attGranska.length) VYER.push(["granska", `Att granska (${attGranska.length})`]);
 let vy = "solfjadern", vald = stamfar, mitt = stamfar, ort = null, jamfor = "";
 const dolda = new Set();
 
@@ -210,11 +230,12 @@ function visa(v) {
 }
 function ritaVy() {
   $("#tips").hidden = true;
-  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta})[vy]($("#vy"));
+  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, granska: ritaGranska})[vy]($("#vy"));
 }
 function forklaring(filter) {
   return `<ul class="forklaring">` + Object.entries(GRENAR).filter(([g]) => ALLA.some(p => gren[p.id] === g)).map(([g, [n, c]]) =>
-    `<li><button ${filter ? `data-filter="${g}" aria-pressed="${!dolda.has(g)}"` : `data-gren="${g}"`} style="--c:var(--${c})"><i class="prick"></i>${n}</button></li>`).join("") + `</ul>`;
+    `<li><button ${filter ? `data-filter="${g}" aria-pressed="${!dolda.has(g)}"` : `data-gren="${g}"`} style="--c:var(--${c})"><i class="prick"></i>${n}</button></li>`).join("") +
+    Object.keys(MARKNING).filter(m => ALLA.some(p => p.gransk === m)).map(m => `<li><span class="flagga ${m}">? ${MARKNING[m][0]}</span></li>`).join("") + `</ul>`;
 }
 const svg = (tag, attr = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attr) e.setAttribute(k, attr[k]); if (text != null) e.textContent = text; return e; };
 
@@ -247,7 +268,7 @@ function ritaFjader(el) {
         const grader = am * 180 / Math.PI, [x, y] = pt(rm - 2, am), tang = (a2 - a1) * rm > w * 1.7;
         const vrid = tang ? (grader > 90 && grader < 270 ? grader + 180 : grader) : (grader < 180 ? grader - 90 : grader + 90);
         const plats = (tang ? (a2 - a1) * rm : w) - 10, fs = Math.max(9, Math.min(15, bredd * .8, w / 4.2));
-        let namn = tang && p.namn.length * fs * .52 < plats ? p.namn : fornamn(p);
+        let namn = (p.gransk ? "? " : "") + (tang && p.namn.length * fs * .52 < plats ? p.namn : fornamn(p));
         const max = Math.max(3, Math.floor(plats / (fs * .52)));
         if (namn.length > max) namn = namn.slice(0, max - 1) + "…";
         const g = svg("g", {transform: `translate(${x} ${y}) rotate(${vrid})`});
@@ -260,6 +281,11 @@ function ritaFjader(el) {
     for (const b of tradbarn[id] || []) { const n = a + (a2 - a1) * vag(b) / vag(id); rita(b, d + 1, a, n); a = n; }
   };
   rita(mitt, 0, 0, Math.PI * 2);
+  // konturerna läggs sist så att grannarna inte målar över dem
+  for (const b of [...s.querySelectorAll("path[data-id]")]) {
+    const m = P[b.dataset.id].gransk;
+    if (m) s.append(svg("path", {d: b.getAttribute("d"), class: "flaggad " + m}));
+  }
   const c = svg("g", {class: "mitt", "data-upp": huvud[mitt] || "", "data-id": mitt});
   c.append(svg("circle", {r: r0 - 4}));
   const delar = P[mitt].namn.replace(/\s*\(.*\)/, "").split(" "), rader = delar.length > 1 ? [delar.slice(0, -1).join(" "), delar.at(-1)] : delar;
@@ -274,10 +300,10 @@ function ritaFjader(el) {
 }
 
 /* ---------- familjen ---------- */
-const bricka = id => `<button class="bricka" data-p="${id}" style="--c:${farg(id)}">${esc(P[id].namn)}${ar(P[id]) ? " · " + ar(P[id]) : ""}</button>`;
+const bricka = id => `<button class="bricka ${P[id].gransk}" data-p="${id}" style="--c:${farg(id)}"${P[id].gransk ? ` title="${MARKNING[P[id].gransk][1]}"` : ""}>${P[id].gransk ? "? " : ""}${esc(P[id].namn)}${ar(P[id]) ? " · " + ar(P[id]) : ""}</button>`;
 function kort(id, extra = "") {
   const p = P[id], n = p.barn.length;
-  return `<button class="kort ${extra}" data-p="${id}" data-k="${id}" style="--c:${farg(id)}"><b>${esc(p.namn)}</b><span>${ar(p) || "årtal saknas"}</span>${n && !extra.includes("fokus") ? `<span>${n} barn</span>` : p.fort && extra.includes("fokus") ? `<span>född i ${esc(p.fort)}</span>` : ""}</button>`;
+  return `<button class="kort ${extra} ${p.gransk}" data-p="${id}" data-k="${id}" style="--c:${farg(id)}"><b>${esc(p.namn)}</b><span>${ar(p) || "årtal saknas"}</span>${n && !extra.includes("fokus") ? `<span>${n} barn</span>` : p.fort && extra.includes("fokus") ? `<span>född i ${esc(p.fort)}</span>` : ""}${flagga(p)}</button>`;
 }
 function barnled(p) {
   const grupper = new Map();
@@ -344,9 +370,9 @@ function ritaTid(el) {
     const slut = p.dy || Math.min(NU, p.fy + 55), y = i * h + 6;
     const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : ""), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
     g.append(svg("rect", {x: x(p.fy), y: y - 3, width: B - x(p.fy), height: h, fill: "transparent"}));
-    g.append(svg("rect", {x: x(p.fy), y: y + 2, width: Math.max(4, x(slut) - x(p.fy)), height: 9, rx: 4, style: p.dy ? `fill:${farg(p.id)}` : `fill:url(#ton-${gren[p.id]})`}));
+    g.append(svg("rect", {x: x(p.fy), y: y + 2, width: Math.max(4, x(slut) - x(p.fy)), height: 9, rx: 4, class: p.gransk ? "flaggad " + p.gransk : "", style: p.dy ? `fill:${farg(p.id)}` : `fill:url(#ton-${gren[p.id]})`}));
     const langst = x(slut) + 180 > B;
-    g.append(svg("text", {x: langst ? x(p.fy) - 6 : x(slut) + 6, y: y + 11, "text-anchor": langst ? "end" : "start"}, p.namn));
+    g.append(svg("text", {x: langst ? x(p.fy) - 6 : x(slut) + 6, y: y + 11, "text-anchor": langst ? "end" : "start"}, (p.gransk ? "? " : "") + p.namn));
     s.append(g);
   });
   const r = document.createElement("div"); r.className = "rulla"; r.style.overflow = "visible"; r.append(axel, s); el.append(r);
@@ -405,6 +431,16 @@ function ritaKarta(el) {
     `<p class="hjalp">Utan punkt på kartan:</p><div class="lista">${ovriga.map(o => `<button data-ort="${esc(o)}">${esc(o)} (${antal[o]})</button>`).join("")}</div>`);
 }
 
+/* ---------- att granska ---------- */
+function ritaGranska(el) {
+  const val = [["", "Alla"], ["osaker", "Osäkra"], ["mojlig", "Möjliga"]];
+  const antal = m => attGranska.filter(p => !m || p.gransk === m).length;
+  el.innerHTML = `<div class="rad filter">${val.map(([m, n]) => `<button data-gransk="${m}" aria-pressed="${granskFilter === m}">${n} (${antal(m)})</button>`).join("")}</div>
+    <p class="hjalp">Uppgifter som behöver gås igenom. ${MARKNING.osaker[0]}: ${MARKNING.osaker[1].toLowerCase()} ${MARKNING.mojlig[0]}: ${MARKNING.mojlig[1].toLowerCase()}</p>` +
+    (attGranska.filter(p => !granskFilter || p.gransk === granskFilter).map(p =>
+      `<div class="granskrad">${bricka(p.id)} ${flagga(p)}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>`).join("") || `<p>Inga sådana just nu.</p>`);
+}
+
 /* ---------- personkortet ---------- */
 function vagMellan(a, b) {
   const fore = {[a]: null}, ko = [a];
@@ -427,6 +463,7 @@ function ritaKort() {
   $("#kortet").innerHTML = `<button id="stang" aria-label="Stäng personkortet">Stäng</button>
     <span class="marke" style="--c:var(--${g[1]})"><i class="prick"></i>${g[0]}</span> ${p.gen ? `<span class="marke">Generation ${ROM[p.gen - 1]}</span>` : ""}
     <h2>${esc(p.namn)}</h2><div class="ar">${ar(p) || "Årtal saknas"}</div>
+    ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>` : ""}
     <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}</dd>` : ""}
     ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
     ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>`).join(", ")}</dd>` : ""}</dl>
@@ -440,7 +477,7 @@ function ritaKort() {
     <input id="slakt" list="namnlista" placeholder="Välj en annan person" aria-label="Jämför med person" value="${esc(jamfor)}">
     <datalist id="namnlista">${ALLA.map(x => `<option value="${esc(x.titel)}">`).join("")}</datalist>${slaktskap}
     <h3>Källor</h3>
-    ${p.kallor.length ? `<ul class="kallor">${p.kallor.map(k => `<li>${k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ul>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
+    ${p.kallor.length ? `<ul class="kallor">${p.kallor.map(k => `<li>${k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ul>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
   if (location.protocol === "file:") $("#kortet").querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
 }
 
@@ -471,7 +508,7 @@ $("#sok").addEventListener("keydown", e => {
 
 /* ---------- klick ---------- */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-id],#stang");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-id],#stang");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!t) return;
   const d = t.dataset;
@@ -489,6 +526,7 @@ document.addEventListener("click", e => {
     return visa(d.ga);
   }
   if (d.ort) { ort = d.ort; const k = DATA.platser[ort]; if (vy !== "kartan") { if (k) lada = tillLada([k[1] - 2, k[1] + 2, k[0] - 1, k[0] + 1]); $("#kortet").classList.remove("oppen"); return visa("kartan"); } return ritaVy(); }
+  if (d.gransk !== undefined) { granskFilter = d.gransk; return ritaVy(); }
   if (d.filter) { dolda.has(d.filter) ? dolda.delete(d.filter) : dolda.add(d.filter); return ritaVy(); }
   if (d.gren) {
     const forsta = ALLA.filter(p => gren[p.id] === d.gren && tradbarn[p.id]).sort((a, b) => antalAttlingar(b.id) - antalAttlingar(a.id))[0];
