@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000023 Forskningslogg**: Ny sida, [forskningsloggen](oversikter/forskningslogg.md), med läsbara anteckningar om efterforskningen.
 * **000022 Inloggad läsning hos Riksarkivet**: Mariestads födelsebok och församlingsböcker samt Hovas vigsel- och dödböcker lästes i original. Sven-Erik Biraths föräldrar är Erik Ivar Birath och Märta Eugenia Johansson. Syskonen har fått födelsedatum, och vigseln 1915 och dödsfallen 1920 och 1924 är bekräftade.
 * **000021 Kent Birath**: Anders Westman uppger att Sven-Erik Birath är Kents far men att Irene Birath inte är hans mor. Kopplingen mellan [Kent](personer/kent-birath.md) och [Irene](personer/irene-birath.md) är borttagen. Kents mor är okänd.
 * **000020 Sven-Erik Birath**: Anders Westman bekräftade att han är den Sven Erik Birath som föddes 23/9 1924 i Mariestad. Datum och ort är införda på [personsidan](personer/sven-erik-birath.md). Kopplingen till föräldrarna är fortfarande en slutsats.

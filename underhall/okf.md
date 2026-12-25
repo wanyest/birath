@@ -43,6 +43,10 @@ A finding from a church book or a state register ends with how it was checked, i
 
 A finding without any of these rests on what others say.
 
+## Research log
+
+`oversikter/forskningslogg.md` is written for the family to read, in Swedish. Whenever research adds or changes something about a person or a relationship, add an entry there: what was searched, what was found, what changed and what is still open. It has one `## YYYY-MM-DD` heading per day, newest first, and one `###` heading per entry. Link persons with relative links to their files. Changes to files or the website belong in `log.md`, not here.
+
 ## Rules
 
 - Every `.md` file except `index.md` and `log.md` has `type`, `title` and `description`.

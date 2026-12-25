@@ -1,5 +1,6 @@
 # Översikter
 
+* [Forskningslogg](forskningslogg.md) - Anteckningar om efterforskningen: vad som hittats och vad som ändrats om personerna.
 * [Släkten Birath](slakten.md) - Stamlinjen, generationerna, grenarna och de ingifta familjerna.
 * [På Birath-fronten](pa-birath-fronten.md) - Översikt över släkttidningen På Birath-fronten (1993–1995), nummer för nummer.
 * [Platser](platser.md) - Orter, bruk och miljöer i släktens historia.
