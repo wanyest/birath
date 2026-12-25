@@ -19,7 +19,7 @@ sources:
 
 # Kontraktet i Liège 1626
 
-Den 3 maj 1626 satt plåtsmedsmästaren [Jean Pira](../personer/jean-pira-1593-1679.md) hos en notarie i Liège, i det som nu är Belgien, och skrev på för ett år i Sverige.[^pbf3] Han är sannolikt far till vår stamfader [Johan Byraat](../personer/johan-byraat-1620-1690.md). Hur säkert det är står i [Pira, Byraat och Birath](namnet-birath.md).
+Den 3 maj 1626 satt plåtsmedsmästaren [Jean Pira](../personer/jean-pira-1593-1679.md) hos en notarie i Liège, i det som nu är Belgien, och skrev på för ett år i Sverige.[^pbf3] Han är sannolikt far till vår stamfader [Johan Byraat](../personer/johan-byraat-1620-1690.md). Hur säkert det är står i [Namnet Birath genom tiden](namnet-birath.md).
 
 ## Vad han lovade
 

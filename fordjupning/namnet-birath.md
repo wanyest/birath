@@ -1,7 +1,7 @@
 ---
 type: Overview
-title: "Pira, Byraat och Birath"
-description: "Hur namnet har stavats, och om stamfadern Johan Byraat var son till vallonsmeden Jean Pira."
+title: "Namnet Birath genom tiden"
+description: "Från Pira och Bierhatt till Birath: stavningarna i kyrkböckerna, med tidslinje och utklipp."
 sources:
   - id: godegard
     resource: "https://sok.riksarkivet.se/bildvisning/C0015737_00114"
@@ -60,40 +60,194 @@ sources:
   - id: osterlovsta
     resource: "https://sok.riksarkivet.se/bildvisning/C0004803_00009"
     title: "Österlövsta C:1, bild 9"
+  - id: ballefors
+    resource: "https://sok.riksarkivet.se/bildvisning/C0049790_00027"
+    title: "Bällefors C:4, bild 27"
+  - id: kyrk81
+    resource: "https://sok.riksarkivet.se/bildvisning/C0052884_00093"
+    title: "Kyrkefalla C:3, bild 93"
+  - id: kyrk85
+    resource: "https://sok.riksarkivet.se/bildvisning/C0052885_00024"
+    title: "Kyrkefalla C:4, bild 24"
+  - id: kvist02
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000826_00022"
+    title: "Kvistbro C:6, bild 22"
+  - id: kvist27
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00134"
+    title: "Kvistbro C:7, bild 134"
+  - id: kvist42
+    resource: "https://sok.riksarkivet.se/bildvisning/C0001550_00009"
+    title: "Kvistbro C:8, bild 9"
+  - id: grev42
+    resource: "https://sok.riksarkivet.se/bildvisning/C0050400_00010"
+    title: "Grevbäck C:3, bild 10"
+  - id: trast43
+    resource: "https://sok.riksarkivet.se/bildvisning/C0050361_00025"
+    title: "Fägre och Trästena C:5, bild 25"
+  - id: kvist61
+    resource: "https://sok.riksarkivet.se/bildvisning/C0001550_00144"
+    title: "Kvistbro C:8, bild 144"
+  - id: hova65
+    resource: "https://sok.riksarkivet.se/bildvisning/C0050766_00075"
+    title: "Hova E I:4, bild 75"
+  - id: kolb69
+    resource: "https://sok.riksarkivet.se/bildvisning/A0012329_00160"
+    title: "Kolbäck C:6, bild 160"
+  - id: asker79
+    resource: "https://sok.riksarkivet.se/bildvisning/F0001033_00137"
+    title: "Asker C:8, bild 137"
+  - id: hova87
+    resource: "https://sok.riksarkivet.se/bildvisning/A0017851_00110"
+    title: "Hova C:8, bild 110"
+  - id: hova15
+    resource: "https://sok.riksarkivet.se/bildvisning/00101992_00063"
+    title: "Hova E I:6, bild 63"
+  - id: mar24
+    resource: "https://sok.riksarkivet.se/bildvisning/00074719_00134"
+    title: "Mariestad C:14, bild 134"
+  - id: pbf4
+    resource: "../dokument/pa-birath-fronten-nr4.pdf"
+    title: "På Birath-fronten nr 4, juni 1994"
+  - id: forum
+    resource: "https://forum.rotter.se/index.php?topic=39615.0"
+    title: "Anbytarforum: tråd om Birath"
+  - id: folk1890
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birat&Folk1890=true&AvanceradSok=False&postid=Folk_101393519&tab=post#tab"
+    title: "Folkräkningen 1890, Dörarp"
+  - id: wikinamn
+    resource: "https://sv.wikipedia.org/wiki/Birath"
+    title: "Wikipedia: Birath"
 ---
 
-# Pira, Byraat och Birath
+# Namnet Birath genom tiden
 
 ## Kort svar
 
-- **Belagt:** Vallonsmeden Jean Pira skrev kontrakt om arbete i Sverige 1626.[^pbf3] Hammarsmeden Johan begravdes i Godegård 1690, 70 år gammal, och kyrkboken kallar honom **Johan Bierhatt**.[^godegard]
-- **Sannolikt:** Johan var son till Jean Pira. Det är slutsatsen i Svenskt biografiskt lexikon.[^sbl]
-- **Inte belagt:** Jag har inte sett någon handling från 1600-talet som kallar Johan för Pira eller säger vem som var hans far.
-- **Går inte ihop:** Att Prisette Douhan var Johans mor.
+- **I kyrkböckerna jag läst** står det Bierhatt 1690, Birath 1765, Birat 1781 till 1828 och Birath från 1842.
+- **I vår direkta linje** får namnet sitt h mellan 1828 och 1842. Samma man skrivs Birat som ung dräng och Birath som smed.[^kvistbro][^kvist42]
+- **Det fanns inget enskilt byte.** Bällefors skrev Birath redan 1765, sexton år före de poster i Kyrkefalla som har Birat.[^ballefors][^kyrk81]
+- **Byraat och Pira** har jag inte sett i någon kyrkbok.
 
-## Kyrkboken 1690
+## Tidslinjen
 
-![Begravningen i Godegård 1690: ”hammarsmeden Johan Bierhatt, aetat 70”. Godegård C:1 b, bild 114.](../bilder/godegard-1690-johan-bierhatt.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0015737_00114)
+![Namnets stavningar 1626 till 1930. Fyllda märken är lästa i kyrkbokens original, öppna kommer från avskrifter, register eller tryck.](../bilder/namn-tidslinje.png)
 
-Raden längst ner lyder, som jag läser den: ”Noch begroffz hammarsmeden Johan Bierhatt, aetat: 70.” Den står efter en begravning den 11 maj. Ordet ”noch” betyder att han begravdes samma dag. Datumet 11/5 1690 är alltså begravningsdagen, inte dödsdagen.[^godegard]
+En stapel går från första till sista kända belägg för formen. Mellan 1690 och 1765 har jag inget belägg ur originalen.
 
-## Stavningarna
+## Namnet i prästens handstil
 
-| År | Stavning | Var | Hur jag vet det |
+Här är namnet utklippt ur böckerna. Sidorna säger sällan vem som höll pennan. Bara posten 1842 i Kvistbro namnger den som döpte, komminister Pihlberg.[^kvist42]
+
+### Stamfadern
+
+**1690, Godegård: Bierhatt** (hammarsmeden Johan, 70 år)[^godegard]
+
+![1690 i Godegård: namnet skrivet Bierhatt. Godegård C:1 b, bild 114.](../bilder/namn-1690-godegard.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0015737_00114)
+
+Raden lyder, som jag läser den: ”Noch begroffz hammarsmeden Johan Bierhatt, aetat: 70.” Begravningen står efter en den 11 maj, och ”noch” betyder samma dag.[^godegard]
+
+### 1765 till 1828: oftast utan h
+
+**1765, Bällefors: Birath** (smeden Anders)[^ballefors]
+
+![1765 i Bällefors: namnet skrivet Birath. Bällefors C:4, bild 27.](../bilder/namn-1765-ballefors.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0049790_00027)
+
+**1781, Kyrkefalla: Birat** (mästersven Petter)[^kyrk81]
+
+![1781 i Kyrkefalla: namnet skrivet Birat. Kyrkefalla C:3, bild 93.](../bilder/namn-1781-kyrkefalla.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0052884_00093)
+
+**1785, Kyrkefalla: Birat** (mästersven Petter)[^kyrk85]
+
+![1785 i Kyrkefalla: namnet skrivet Birat. Kyrkefalla C:4, bild 24.](../bilder/namn-1785-kyrkefalla.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0052885_00024)
+
+**1827, Kvistbro: Birat** (mästersven Erik, död)[^kvist27]
+
+![1827 i Kvistbro: namnet skrivet Birat. Kvistbro C:7, bild 134.](../bilder/namn-1827-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00134)
+
+**1828, Kvistbro: Birat** (drängen Erik, född 1802)[^kvistbro]
+
+![1828 i Kvistbro: namnet skrivet Birat. Kvistbro C:7, bild 159.](../bilder/namn-1828-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00159)
+
+I Bällefors står det redan med h. De andra har Birat.
+
+### 1842 till 1887: Birath
+
+**1842, Kvistbro: Birath** (smeden Eric, samma Erik)[^kvist42]
+
+![1842 i Kvistbro: namnet skrivet Birath. Kvistbro C:8, bild 9.](../bilder/namn-1842-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001550_00009)
+
+**1861, Kvistbro: Birath** (inhyses Er. Ad.)[^kvist61]
+
+![1861 i Kvistbro: namnet skrivet Birath. Kvistbro C:8, bild 144.](../bilder/namn-1861-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001550_00144)
+
+**1865, Hova: Birath** (drängen Carl Gustaf)[^hova65]
+
+![1865 i Hova: namnet skrivet Birath. Hova E I:4, bild 75.](../bilder/namn-1865-hova.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050766_00075)
+
+**1869, Kolbäck: Birath** (drängen Lars)[^kolb69]
+
+![1869 i Kolbäck: namnet skrivet Birath. Kolbäck C:6, bild 160.](../bilder/namn-1869-kolback.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0012329_00160)
+
+**1879, Asker: Birath** (hammarsmeden Anders Peter)[^asker79]
+
+![1879 i Asker: namnet skrivet Birath. Asker C:8, bild 137.](../bilder/namn-1879-asker.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/F0001033_00137)
+
+**1887, Hova: Birath** (smeden Karl Gustaf)[^hova87]
+
+![1887 i Hova: namnet skrivet Birath. Hova C:8, bild 110.](../bilder/namn-1887-hova.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017851_00110)
+
+Från 1842 har alla poster jag läst Birath, i Kvistbro, Grevbäck, Trästena, Hova, Kolbäck, Asker och Mariestad.
+
+## Alla belägg ur originalen
+
+| År | Skrivet | Församling | Vem |
 |---|---|---|---|
-| 1626 | Jean Pira | Kontrakt i Liège | Översättning i På Birath-fronten[^pbf3] |
-| 1645 | Pedher Bijrhath | Ryttmästare i Kumla | Återgivet i På Birath-fronten[^pbf2] |
-| 1690 | Johan Bierhatt | Godegårds begravningsbok | Läst i original[^godegard] |
-| 1702 | Birhats änka | Mantalslängd i Hova | Återgivet i På Birath-fronten[^pbf7] |
-| 1721–1728 | Birat | Svennevads födelsebok | Avskrift[^slaktdata] |
-| 1738 | Jeansson Birath | Vigsel i Ingatorp | Avskrift[^slaktdata] |
-| 1788–1799 | Birat | Kvistbro födelsebok | Avskrift[^slaktdata] |
-| 1807 och senare | Bijratt, Biradt, Biratt | Smeden Adam | Återgivet i På Birath-fronten[^pbf2] |
-| 1829 | Birat | Kvistbro vigselbok | Läst i original[^kvistbro] |
+| 1690 | Bierhatt | Godegård | hammarsmeden Johan, 70 år[^godegard] |
+| 1765 | Birath | Bällefors | smeden Anders[^ballefors] |
+| 1781 | Birat | Kyrkefalla | mästersven Petter[^kyrk81] |
+| 1785 | Birat | Kyrkefalla | mästersven Petter[^kyrk85] |
+| 1802 | Birat | Kvistbro | mästersven Eric[^kvist02] |
+| 1827 | Birat | Kvistbro | mästersven Erik, död[^kvist27] |
+| 1828 | Birat | Kvistbro | drängen Erik, född 1802[^kvistbro] |
+| 1842 | Birath | Kvistbro | smeden Eric, samma Erik[^kvist42] |
+| 1842 | Birath | Grevbäck | trädgårdsdrängen Jacob[^grev42] |
+| 1843 | Birath | Trästena | pigan Gustafva[^trast43] |
+| 1861 | Birath | Kvistbro | inhyses Er. Ad.[^kvist61] |
+| 1865 | Birath | Hova | drängen Carl Gustaf[^hova65] |
+| 1869 | Birath | Kolbäck | drängen Lars[^kolb69] |
+| 1879 | Birath | Asker | hammarsmeden Anders Peter[^asker79] |
+| 1887 | Birath | Hova | smeden Karl Gustaf[^hova87] |
+| 1915 | Birath | Hova | åkeriägaren Erik Ivar[^hova15] |
+| 1924 | Birath | Mariestad | vaktmästaren Erik Ivar[^mar24] |
 
-Släktens dokument från 1988 skriver stamfaderns namn **Byraat**.[^boken] Den stavningen har jag inte sett i någon kyrkbok. Den kan komma från en handling som jag inte har läst.
+Posterna 1842 i Grevbäck, 1843 i Trästena och 1802 i Kvistbro har inget utklipp här, eftersom namnet är svårläst eller trångt i bilden. Sidorna från 1915 och 1924 kräver inloggning och visas inte.
 
-Det fanns ingen fast stavning på 1600-talet. Prästen skrev namnet som han hörde det. Bierhatt, Birat och Birath ligger nära varandra i uttal.
+## Former ur avskrifter, register och tryck
+
+De här har jag inte sett i original. En avskrivare eller utgivare kan ha ändrat stavningen.
+
+| År | Form | Var | Källtyp |
+|---|---|---|---|
+| 1626 | Jean Pira | kontrakt i Liège | översättning i tryck[^pbf3] |
+| 1645 | Pedher Bijrhath | ryttmästare i Kumla | släkttidningen[^pbf2] |
+| 1690 | Abraham Biraath | dop i Finnerödja | inlägg i ett forum[^forum] |
+| 1702 | Birhats änka | mantalslängd i Hova | släkttidningen[^pbf7] |
+| 1721–1728 | Birat | födelseboken i Svennevad | avskrift[^slaktdata] |
+| 1738 | Jeansson Birath | vigsel i Ingatorp | avskrift[^slaktdata] |
+| 1788–1799 | Birat | födelseboken i Kvistbro | avskrift[^slaktdata] |
+| 1807 och senare | Bijratt, Biradt, Biratt | smeden Adam | släkttidningen[^pbf2] |
+| 1874–1923 | Birath, Birot, Biroth | emigranter till USA | register återgivet i släkttidningen[^pbf4] |
+| 1890 | Birat | folkräkningen, Dörarp | register[^folk1890] |
+
+Släktens dokument från 1988 skriver stamfaderns namn **Byraat**.[^boken] Den formen kan komma från en handling som jag inte har läst.
+
+I slutet av 2022 hette 512 personer i Sverige Birath.[^wikinamn]
+
+## Vad som saknas
+
+- Originalen mellan 1690 och 1765. Dopet i Finnerödja 1690 och böckerna i Nysund och Undenäs står först.
+- Kvistbro mellan 1828 och 1842, för att se vilket år h:et kommer.
+- Mantalslängder och bruksräkenskaper, som jag inte har läst alls.
 
 ## Från Pira till Birath?
 
@@ -135,7 +289,7 @@ Ett släktträd anger att Jean Pira var son till en äldre [Jean Pira](../person
 
 **Vem var Jeans föräldrar?** Bara ett träd på nätet har ett svar, och det hänvisar i andra hand till andra sammanställningar, inte till någon handling.[^westin] Uppslagsverket *Svenska män och kvinnor* börjar släkten med Jean själv, vallonsmed från Liège, anställd 1626 av Louis De Geer vid Österby bruk.[^smok] Det säger inget om hans föräldrar.
 
-## Nästa steg
+## Nästa steg om stamfadern
 
 - Mantalslängder för Åkerby, Åmmekvarn och Långstorp på 1640- och 1650-talen.
 - Bruksräkenskaperna för Leufsta, som ett släktregister på nätet hänvisar till.[^anarkiv]
@@ -145,14 +299,34 @@ Ett släktträd anger att Jean Pira var son till en äldre [Jean Pira](../person
 
 ## Källor
 
-[^godegard]: [Godegårds död- och begravningsbok 1690, C:1 b, bild 114](https://sok.riksarkivet.se/bildvisning/C0015737_00114), läst i original.
-[^sbl]: [Svenskt biografiskt lexikon: Pira, släkt](https://sok.riksarkivet.se/sbl/artikel/7297).
+[^godegard]: [Godegård C:1 b, bild 114](https://sok.riksarkivet.se/bildvisning/C0015737_00114), läst i original.
+[^ballefors]: [Bällefors C:4, bild 27](https://sok.riksarkivet.se/bildvisning/C0049790_00027), läst i original.
+[^kyrk81]: [Kyrkefalla C:3, bild 93](https://sok.riksarkivet.se/bildvisning/C0052884_00093), läst i original.
+[^kyrk85]: [Kyrkefalla C:4, bild 24](https://sok.riksarkivet.se/bildvisning/C0052885_00024), läst i original.
+[^kvist02]: [Kvistbro C:6, bild 22](https://sok.riksarkivet.se/bildvisning/C0000826_00022), läst i original.
+[^kvist27]: [Kvistbro C:7, bild 134](https://sok.riksarkivet.se/bildvisning/C0000827_00134), läst i original.
+[^kvistbro]: [Kvistbro C:7, bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159), läst i original.
+[^kvist42]: [Kvistbro C:8, bild 9](https://sok.riksarkivet.se/bildvisning/C0001550_00009), läst i original.
+[^grev42]: [Grevbäck C:3, bild 10](https://sok.riksarkivet.se/bildvisning/C0050400_00010), läst i original.
+[^trast43]: [Fägre och Trästena C:5, bild 25](https://sok.riksarkivet.se/bildvisning/C0050361_00025), läst i original.
+[^kvist61]: [Kvistbro C:8, bild 144](https://sok.riksarkivet.se/bildvisning/C0001550_00144), läst i original.
+[^hova65]: [Hova E I:4, bild 75](https://sok.riksarkivet.se/bildvisning/C0050766_00075), läst i original.
+[^kolb69]: [Kolbäck C:6, bild 160](https://sok.riksarkivet.se/bildvisning/A0012329_00160), läst i original.
+[^asker79]: [Asker C:8, bild 137](https://sok.riksarkivet.se/bildvisning/F0001033_00137), läst i original.
+[^hova87]: [Hova C:8, bild 110](https://sok.riksarkivet.se/bildvisning/A0017851_00110), läst i original.
+[^hova15]: [Hova E I:6, bild 63](https://sok.riksarkivet.se/bildvisning/00101992_00063), läst i original.
+[^mar24]: [Mariestad C:14, bild 134](https://sok.riksarkivet.se/bildvisning/00074719_00134), läst i original.
 [^pbf2]: [På Birath-fronten nr 2, december 1993](../dokument/pa-birath-fronten-nr2.pdf).
 [^pbf3]: [På Birath-fronten nr 3, mars 1994](../dokument/pa-birath-fronten-nr3.pdf#page=7), med kontraktet översatt av Bertil Kjelldorff.
+[^pbf4]: [På Birath-fronten nr 4, juni 1994](../dokument/pa-birath-fronten-nr4.pdf).
 [^pbf7]: [På Birath-fronten nr 7](../dokument/pa-birath-fronten-nr7.pdf#page=2), tillägg till släktsammanställning nr 5.
 [^boken]: [Släkten Birath (1988), blad 1](../dokument/slakten-birath-boken-1988.pdf#page=4).
 [^slaktdata]: [Släktdata](https://slaktdata.org/sokfri.php), avskrivna kyrkböcker, sökning på namnet.
-[^kvistbro]: [Kvistbro C:7, bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159), läst i original.
+[^forum]: [Anbytarforum, tråd om Birath](https://forum.rotter.se/index.php?topic=39615.0), inlägg av Björn Spångberg 2001.
+[^folk1890]: [Folkräkningen 1890](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birat&Folk1890=true&AvanceradSok=False&postid=Folk_101393519&tab=post#tab).
+[^wikinamn]: [Wikipedia: Birath](https://sv.wikipedia.org/wiki/Birath), som hänvisar till SCB.
+
+[^sbl]: [Svenskt biografiskt lexikon: Pira, släkt](https://sok.riksarkivet.se/sbl/artikel/7297).
 [^vallon]: [Sällskapet Vallonättlingar: släktlistan](https://vallon.se/slaktlista/), nr 44.
 [^svensson]: [Hans Ivar Svensson: Min morfars släkt och anor](https://hishistory.se/Morfars%20sl%C3%A4kt%20version%203%202%20kort.pdf).
 [^mia]: [Geneanet: Mia Larssons träd](https://gw.geneanet.org/miavbg?lang=en&n=pira+birath&p=johan+johann+jean).
