@@ -12,6 +12,12 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Johan Birats dop 1726 är hittat
+
+[Johan Birat](../personer/johan-birat-1726-1800.md), i din direkta linje, står i Nysunds **dopbok**, läst i original: född 16 juli 1726 vid Lidefors, far Eric Biratz, mor Maria Larsdotter.[^dop1726] Födelsedatumet och föräldrarna i släktboken stämmer alltså. Han är inte längre markerad som osäker.
+
+[^dop1726]: [Nysund C:2, bild 127](https://sok.riksarkivet.se/bildvisning/C0001093_00127), Riksarkivet.
+
 ### Lars Petter flyttade till Västmanland
 
 En änka Anna Lovisa Lundin, född Birath 31/7 1869, finns i riksdagens handlingar från 1928.[^lundin] Folkräkningen gav hennes födelseförsamling, Kolbäck i Västmanland.[^l30] I **födelseboken**, läst i original, står flickan född det datumet som **Anna Sofia**, dotter till drängen Lars Birath och Gustafva Christina Persdotter.[^lf]
