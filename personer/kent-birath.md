@@ -15,7 +15,7 @@ dod: ""
 - **Generation:** X
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Sven-Erik Birath](sven-erik-birath.md), [Irene Birath](irene-birath.md)
+- **Föräldrar:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md), [Irene Birath](irene-birath.md)
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —

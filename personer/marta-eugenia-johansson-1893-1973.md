@@ -22,7 +22,7 @@ granskning: "webb"
 - **Död:** 1973-04-08
 - **Föräldrar:** [Johan August Johansson (1859 - 1896)](johan-august-johansson-1859-1896.md), [Selma Maria Gustafsdotter (1863 - 1938)](selma-maria-gustafsdotter-1863-1938.md)
 - **Make/Maka:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)
-- **Barn:** [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md), [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md), [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md), [Anders Birath (1922 - 1975)](anders-birath-1922.md), [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md), [Sven-Erik Birath](sven-erik-birath.md), [Arne Birath](arne-birath.md), [Ingrid Birath](ingrid-birath.md), [Marie Birath](marie-birath.md)
+- **Barn:** [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md), [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md), [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md), [Anders Birath (1922 - 1975)](anders-birath-1922.md), [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md), [Sven-Erik Birath (1924 - )](sven-erik-birath.md), [Arne Birath](arne-birath.md), [Ingrid Birath](ingrid-birath.md), [Marie Birath](marie-birath.md)
 - **Födelseort:** Amnehärad
 
 ## Beskrivning
@@ -40,7 +40,7 @@ Dotter till Johan August Johansson och Selma Maria Gustafsdotter. Gift med Erik 
 3. [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)
 4. [Anders Birath (1922 - 1975)](anders-birath-1922.md)
 5. [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md)
-6. [Sven-Erik Birath](sven-erik-birath.md)
+6. [Sven-Erik Birath (1924 - )](sven-erik-birath.md)
 7. [Arne Birath](arne-birath.md)
 8. [Ingrid Birath](ingrid-birath.md)
 9. [Marie Birath](marie-birath.md)

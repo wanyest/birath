@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000020 Sven-Erik Birath**: Anders Westman bekräftade att han är den Sven Erik Birath som föddes 23/9 1924 i Mariestad. Datum och ort är införda på [personsidan](personer/sven-erik-birath.md). Kopplingen till föräldrarna är fortfarande en slutsats.
 * **000019 Kyrkböcker och arkiv**: Originalsidor lästes hos Riksarkivet (Kvistbro, Hova, Amnehärad), och Släktdatas avskrifter och Sveriges dödbok söktes igenom. Den direkta linjen stämmer med originalen på de punkter som lästes. Tre dödsdatum från original är införda (Carl, Ulrica och Beata Maria), Cherstin Larsdotters födelsedag är avgjord, och åtta nya personer har lagts till (Anders Olsson och familjen Forsberg). Sättet att kontrollera anges på varje fynd, se [OKF-reglerna](underhall/okf.md). Det öppna står i [granskningslistan](oversikter/granskning.md).
 * **000018 Kontroll och utökning på nätet**: Uppgifterna jämfördes med cashol.se, Geneanet, SWERIK och en släktskrift. Bekräftelser och obekräftade uppgifter står på personsidorna under ”Uppgifter från nätet”. Nya personer är märkta `webb` eller `mojlig`. Se [granskningslistan](oversikter/granskning.md).
 * **000017 Genomgång av originaldokumenten**: Alla 106 sidor i `dokument/` lästes i original och personsidorna byggdes om därifrån (597 personer). Uppgifter utan stöd i dokumenten togs bort, och osäkra uppgifter är märkta med `granskning`. Se [dokumentgenomgången](oversikter/dokumentgenomgang.md) och [granskningslistan](oversikter/granskning.md).

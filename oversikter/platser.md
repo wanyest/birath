@@ -19,7 +19,7 @@ Listan byggs på orterna i personsidorna och visar var släkten rört sig. Den �
 
 ## Mariestad
 
-[Otto Wilhelm Birath (1839 - )](../personer/otto-wilhelm-birath-1839.md), [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md), [Märta Eugenia Johansson (1893 - 1973)](../personer/marta-eugenia-johansson-1893-1973.md), [Sven-Erik Birath](../personer/sven-erik-birath.md), [Maria Birath Westman (1956 - )](../personer/maria-birath-westman.md), [Anders Westman (1984 - )](../personer/anders-westman-1984.md).
+[Otto Wilhelm Birath (1839 - )](../personer/otto-wilhelm-birath-1839.md), [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md), [Märta Eugenia Johansson (1893 - 1973)](../personer/marta-eugenia-johansson-1893-1973.md), [Sven-Erik Birath (1924 - )](../personer/sven-erik-birath.md), [Maria Birath Westman (1956 - )](../personer/maria-birath-westman.md), [Anders Westman (1984 - )](../personer/anders-westman-1984.md).
 
 ## Undenäs
 

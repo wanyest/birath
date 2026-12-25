@@ -21,7 +21,7 @@ dod: ""
 - **Generation:** X
 - **Född:** 1956-06-19
 - **Död:** —
-- **Föräldrar:** [Sven-Erik Birath](sven-erik-birath.md), [Irene Birath](irene-birath.md)
+- **Föräldrar:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md), [Irene Birath](irene-birath.md)
 - **Make/Maka:** [Jan Westman](jan-westman.md)
 - **Barn:** [Anders Westman (1984 - )](anders-westman-1984.md), [Olof Westman (1987 - )](olof-westman-1987.md)
 - **Födelseort:** —

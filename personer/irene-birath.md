@@ -16,7 +16,7 @@ dod: ""
 - **Född:** —
 - **Död:** —
 - **Föräldrar:** —
-- **Make/Maka:** [Sven-Erik Birath](sven-erik-birath.md)
+- **Make/Maka:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md)
 - **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md), [Kent Birath](kent-birath.md)
 - **Födelseort:** —
 
@@ -26,7 +26,7 @@ Gift med Sven-Erik Birath. 2 kända barn.
 
 ## Maka/Make
 
-- [Sven-Erik Birath](sven-erik-birath.md)
+- [Sven-Erik Birath (1924 - )](sven-erik-birath.md)
 
 ## Barn
 

@@ -12,7 +12,7 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 ## Viktigaste rättelserna
 
 - Linjen till familjen Westman går nu hela vägen till [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md), se [översikten](slakten.md).
-- [Sven-Erik Birath](../personer/sven-erik-birath.md) hade tidigare felaktiga söner. Enligt bokens blad 29 är hans barn Mia och Kent.
+- [Sven-Erik Birath (1924 - )](../personer/sven-erik-birath.md) hade tidigare felaktiga söner. Enligt bokens blad 29 är hans barn Mia och Kent.
 - [Karl Gustaf Birath (1842 - )](../personer/karl-gustaf-birath-1842.md) ersätter den tidigare ”Karl Gustaf (Kvistbro) 1844–1935”. Sönerna som stod under honom är söner till andra personer.
 - Grenarna kring Kyrkefalla, Göteborg och Uppland är omgjorda efter bokens blad. Flera personer i den gamla versionen finns inte i något dokument.
 

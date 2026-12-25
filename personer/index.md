@@ -495,7 +495,7 @@
 * [Sven Birath (1890 - 1980)](sven-birath-1890-1980.md) - Son till Bror Erland Birath och Nanna Qvarnström. Gift med Hildur Eriksson. 2 kända barn.
 * [Sven Birath (1890 - )](sven-birath-1890-marielund.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson. 2 kända barn.
 * [Sven Birath](sven-birath-kumla.md) - Son till Johan Albin Birath.
-* [Sven-Erik Birath](sven-erik-birath.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2 kända barn.
+* [Sven-Erik Birath (1924 - )](sven-erik-birath.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2 kända barn.
 * [Ulla Kristina Margareta Holmström (1931 - 2022)](ulla-kristina-margareta-holmstrom-1931-2022.md) - Gift med Anders Birath. 5 kända barn.
 * [Wega Käck (1906 - )](wega-kack-1906.md) - Gift med Gunnar Birath. 2 kända barn.
 * [Wilhelm Gideon Birath (1889 - 1904)](wilhelm-gideon-birath-1889-1904.md) - Son till Gustaf Wilhelm Birath.

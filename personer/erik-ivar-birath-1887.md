@@ -26,7 +26,7 @@ granskning: "osaker"
 - **Död:** 1965-11-29
 - **Föräldrar:** [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md), [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)
 - **Make/Maka:** [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)
-- **Barn:** [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md), [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md), [Anders Birath (1922 - 1975)](anders-birath-1922.md), [Sven-Erik Birath](sven-erik-birath.md), [Arne Birath](arne-birath.md), [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md), [Ingrid Birath](ingrid-birath.md), [Marie Birath](marie-birath.md)
+- **Barn:** [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md), [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md), [Anders Birath (1922 - 1975)](anders-birath-1922.md), [Sven-Erik Birath (1924 - )](sven-erik-birath.md), [Arne Birath](arne-birath.md), [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md), [Ingrid Birath](ingrid-birath.md), [Marie Birath](marie-birath.md)
 - **Födelseort:** Hova
 
 ## Beskrivning
@@ -42,7 +42,7 @@ Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Jo
 1. [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)
 2. [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)
 3. [Anders Birath (1922 - 1975)](anders-birath-1922.md)
-4. [Sven-Erik Birath](sven-erik-birath.md)
+4. [Sven-Erik Birath (1924 - )](sven-erik-birath.md)
 5. [Arne Birath](arne-birath.md)
 6. [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md)
 7. [Ingrid Birath](ingrid-birath.md)

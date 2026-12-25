@@ -28,12 +28,12 @@ Stamfader är [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md
 | VI | [Erik Ersson Birath (1802 - 1885)](../personer/erik-ersson-birath-1802.md) | [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](../personer/maria-olsdotter-1806.md) |
 | VII | [Karl Gustaf Birath (1842 - 1924)](../personer/karl-gustaf-birath-1842.md) | [Johanna Johansdotter (1843 - 1920)](../personer/johanna-johansdotter-1843.md) |
 | VIII | [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md) | [Märta Eugenia Johansson (1893 - 1973)](../personer/marta-eugenia-johansson-1893-1973.md) |
-| IX | [Sven-Erik Birath](../personer/sven-erik-birath.md) | [Irene Birath](../personer/irene-birath.md) |
+| IX | [Sven-Erik Birath (1924 - )](../personer/sven-erik-birath.md) | [Irene Birath](../personer/irene-birath.md) |
 | X | [Maria Birath Westman (1956 - )](../personer/maria-birath-westman.md) | [Jan Westman](../personer/jan-westman.md) |
 | XI | [Anders Westman (1984 - )](../personer/anders-westman-1984.md) | — |
 | XII | [Philip Westman](../personer/philip-westman.md) | — |
 
-Kopplingen mellan generation VIII och IX vilar på bokens blad 29 och behöver bekräftas, se [Sven-Erik Birath](../personer/sven-erik-birath.md).
+Kopplingen mellan generation VIII och IX vilar på bokens blad 29 och behöver bekräftas, se [Sven-Erik Birath (1924 - )](../personer/sven-erik-birath.md).
 
 ## Författarens linje
 
@@ -119,7 +119,7 @@ Räknat bakåt från Anders, en rad per led. Fars sida är inte utforskad. ”(n
 
 **1 led bakåt:** [Jan Westman](../personer/jan-westman.md), [Maria Birath Westman (1956 - )](../personer/maria-birath-westman.md).
 
-**2 led bakåt:** [Sven-Erik Birath](../personer/sven-erik-birath.md), [Irene Birath](../personer/irene-birath.md).
+**2 led bakåt:** [Sven-Erik Birath (1924 - )](../personer/sven-erik-birath.md), [Irene Birath](../personer/irene-birath.md).
 
 **3 led bakåt:** [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md), [Märta Eugenia Johansson (1893 - 1973)](../personer/marta-eugenia-johansson-1893-1973.md) (nätet).
 
