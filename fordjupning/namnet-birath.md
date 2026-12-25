@@ -138,15 +138,21 @@ sources:
   - id: kvist39
     resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00109"
     title: "Kvistbro C:7, bild 109"
+  - id: finner90
+    resource: "https://sok.riksarkivet.se/bildvisning/C0050102_00015"
+    title: "Finnerödja C:1, bild 15"
+  - id: nysund26
+    resource: "https://sok.riksarkivet.se/bildvisning/C0001093_00127"
+    title: "Nysund C:2, bild 127"
 ---
 
 # Namnet Birath genom tiden
 
 ## Kort svar
 
-- **I kyrkböckerna jag läst** står det Bierhatt 1690, Birath 1765, Birat 1781 till 1837 och Birath från 1838.
+- **I kyrkböckerna jag läst** står det Biraat och Bierhatt 1690, Birat 1726, Birath 1765, Birat 1781 till 1837 och Birath från 1838.
 - **I Kvistbro kommer h:et mellan juni 1837 och juni 1838**, när en ny handstil tar över i boken. Samma fadder skrivs Conrad Birat det ena året och Conrad Birath det andra.[^kvist37][^kvist38]
-- **I vår direkta linje** skrivs Erik Birat 1829, 1831, 1835 och 1836, och Birath när en son döps 1842.[^kvist36][^kvist42]
+- **I vår direkta linje** står det Birat när Johan döps 1726.[^nysund26] Erik skrivs Birat 1829, 1831, 1835 och 1836, och Birath när en son döps 1842.[^kvist36][^kvist42]
 - **Det fanns inget enskilt byte.** Bällefors skrev Birath redan 1765, sexton år före de poster i Kyrkefalla som har Birat.[^ballefors][^kyrk81]
 - **Byraat och Pira** har jag inte sett i någon kyrkbok.
 
@@ -154,19 +160,37 @@ sources:
 
 ![Namnets stavningar 1626 till 1930. Fyllda märken är lästa i kyrkbokens original, öppna kommer från avskrifter, register eller tryck.](../bilder/namn-tidslinje.png)
 
-En stapel går från första till sista kända belägg för formen. Mellan 1690 och 1765 har jag inget belägg ur originalen.
+En stapel går från första till sista kända belägg för formen. Mellan 1726 och 1765 har jag inget belägg ur originalen.
 
 ## Namnet i prästens handstil
 
 Här är namnet utklippt ur böckerna. Sidorna säger sällan vem som höll pennan. Bara posten 1842 i Kvistbro namnger den som döpte, komminister Pihlberg.[^kvist42]
 
-### Stamfadern
+### 1690: två stavningar samma år
 
 **1690, Godegård: Bierhatt** (hammarsmeden Johan, 70 år)[^godegard]
 
 ![1690 i Godegård: namnet skrivet Bierhatt. Godegård C:1 b, bild 114.](../bilder/namn-1690-godegard.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0015737_00114)
 
 Raden lyder, som jag läser den: ”Noch begroffz hammarsmeden Johan Bierhatt, aetat: 70.” Begravningen står efter en den 11 maj, och ”noch” betyder samma dag.[^godegard]
+
+**1690, Finnerödja: Biraat** (Abraham, döpt 18 februari)[^finner90]
+
+![1690 i Finnerödja: namnet skrivet Biraat. Finnerödja C:1, bild 15.](../bilder/namn-1690-finnerodja.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050102_00015)
+
+Hela dopnotisen börjar ”d. 18 Feb: döptes Abraham Biraat”. Under raden står faddrarna. Jag har inte sett att föräldrarna namnges, så jag vet inte hur Abraham hör ihop med stamfadern. Sista bokstaven är slängd, och en släktforskare läser namnet Biraath.[^forum]
+
+![Dopet av Abraham Biraat den 18 februari 1690. Finnerödja C:1, bild 15.](../bilder/finnerodja-1690-abraham-biraat-dop.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050102_00015)
+
+### 1726: ett dop i din egen linje
+
+**1726, Nysund: Birat** (Erik Birat, far till Johan)[^nysund26]
+
+![1726 i Nysund: namnet skrivet Biratz, genitiv av Birat. Nysund C:2, bild 127.](../bilder/namn-1726-nysund.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001093_00127)
+
+Det här är dopet av din anfader [Johan Birat (1726–1800)](../personer/johan-birat-1726-1800.md). Raden börjar, som jag läser den: ”Erics Biratz h[ustru] Maria Larsd[otter]s b[arn] wid Lydefors d. 16 Julii”. ”Biratz” är genitiv, alltså Erik Birats. Datumet stämmer med det födelsedatum som släkten har för Johan.
+
+![Dopet av Johan, född vid Lidefors 16 juli 1726. Nysund C:2, bild 127.](../bilder/nysund-1726-johan-birat-dop.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001093_00127)
 
 ### 1765 till 1837: oftast utan h
 
@@ -260,7 +284,9 @@ Det tyder på att stavningen följde den som skrev, inte att familjen bytte namn
 
 | År | Skrivet | Församling | Vem |
 |---|---|---|---|
+| 1690 | Biraat | Finnerödja | Abraham, döpt[^finner90] |
 | 1690 | Bierhatt | Godegård | hammarsmeden Johan, 70 år[^godegard] |
+| 1726 | Birat | Nysund | Erik Birat, far till Johan[^nysund26] |
 | 1765 | Birath | Bällefors | smeden Anders[^ballefors] |
 | 1781 | Birat | Kyrkefalla | mästersven Petter[^kyrk81] |
 | 1785 | Birat | Kyrkefalla | mästersven Petter[^kyrk85] |
@@ -295,7 +321,6 @@ De här har jag inte sett i original. En avskrivare eller utgivare kan ha ändra
 |---|---|---|---|
 | 1626 | Jean Pira | kontrakt i Liège | översättning i tryck[^pbf3] |
 | 1645 | Pedher Bijrhath | ryttmästare i Kumla | släkttidningen[^pbf2] |
-| 1690 | Abraham Biraath | dop i Finnerödja | inlägg i ett forum[^forum] |
 | 1702 | Birhats änka | mantalslängd i Hova | släkttidningen[^pbf7] |
 | 1721–1728 | Birat | födelseboken i Svennevad | avskrift[^slaktdata] |
 | 1738 | Jeansson Birath | vigsel i Ingatorp | avskrift[^slaktdata] |
@@ -310,7 +335,7 @@ I slutet av 2022 hette 512 personer i Sverige Birath.[^wikinamn]
 
 ## Vad som saknas
 
-- Originalen mellan 1690 och 1765. Dopet i Finnerödja 1690 och böckerna i Nysund och Undenäs står först.
+- Originalen mellan 1726 och 1765, och det mesta före dess. Av 1690-talet har jag läst dopet i Finnerödja och begravningen i Godegård, inte övriga sidor. Undenäs har jag inte öppnat.
 - Vem som förde Kvistbros födelsebok före och efter maj 1838, och om de andra socknarna fick sitt h samtidigt.
 - Mantalslängder och bruksräkenskaper, som jag inte har läst alls.
 
@@ -364,6 +389,8 @@ Ett släktträd anger att Jean Pira var son till en äldre [Jean Pira](../person
 
 ## Källor
 
+[^finner90]: [Finnerödja C:1, bild 15](https://sok.riksarkivet.se/bildvisning/C0050102_00015), läst i original.
+[^nysund26]: [Nysund C:2, bild 127](https://sok.riksarkivet.se/bildvisning/C0001093_00127), läst i original.
 [^godegard]: [Godegård C:1 b, bild 114](https://sok.riksarkivet.se/bildvisning/C0015737_00114), läst i original.
 [^ballefors]: [Bällefors C:4, bild 27](https://sok.riksarkivet.se/bildvisning/C0049790_00027), läst i original.
 [^kyrk81]: [Kyrkefalla C:3, bild 93](https://sok.riksarkivet.se/bildvisning/C0052884_00093), läst i original.
