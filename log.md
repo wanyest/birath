@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000045 Abrahams far**: Finnerödjas dopkladd 1690 (räkenskapsboken, bild 34) har ”Erik Birats barn Abraham”. [Namnartikeln](fordjupning/namnet-birath.md) är kompletterad.
 * **000044 Johan Birats dop 1726**: [Johan Birat](personer/johan-birat-1726-1800.md) är belagd i Nysunds dopbok och inte längre markerad som osäker.
 * **000043 Äldre original**: [Namnartikeln](fordjupning/namnet-birath.md) har fått två belägg till ur originalen: Abraham Biraat döpt i Finnerödja 1690 och Johan Birats dop i Nysund 1726 (Nysund C:2, bild 127).
 * **000042 Ärenden för granskningen**: alla 137 personer som behöver gås igenom finns nu i [20 ärenden på GitHub](https://github.com/wanyest/birath/issues?q=label%3Agranskning). Personfilerna anger ärendets nummer i fältet `arende`.

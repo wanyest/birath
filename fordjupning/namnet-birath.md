@@ -144,6 +144,9 @@ sources:
   - id: nysund26
     resource: "https://sok.riksarkivet.se/bildvisning/C0001093_00127"
     title: "Nysund C:2, bild 127"
+  - id: kladd90
+    resource: "https://sok.riksarkivet.se/bildvisning/C0050111_00034"
+    title: "Finnerödja L I a:1, bild 34"
 ---
 
 # Namnet Birath genom tiden
@@ -178,9 +181,17 @@ Raden lyder, som jag läser den: ”Noch begroffz hammarsmeden Johan Bierhatt, a
 
 ![1690 i Finnerödja: namnet skrivet Biraat. Finnerödja C:1, bild 15.](../bilder/namn-1690-finnerodja.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050102_00015)
 
-Hela dopnotisen börjar ”d. 18 Feb: döptes Abraham Biraat”. Under raden står faddrarna. Jag har inte sett att föräldrarna namnges, så jag vet inte hur Abraham hör ihop med stamfadern. Sista bokstaven är slängd, och en släktforskare läser namnet Biraath.[^forum]
+Hela dopnotisen börjar ”d. 18 Feb: döptes Abraham Biraat”. Under raden står faddrarna. Föräldrarna namnges inte här. Sista bokstaven är slängd, och en släktforskare läser namnet Biraath.[^forum]
 
 ![Dopet av Abraham Biraat den 18 februari 1690. Finnerödja C:1, bild 15.](../bilder/finnerodja-1690-abraham-biraat-dop.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050102_00015)
+
+#### Abrahams far
+
+Församlingens dopkladd ligger i kyrkans räkenskapsbok. Där står samma barn med fadern. Jag läser raden som ”16 Feb Erik Birats barn Abraham”.[^kladd90] Efternamnet är delvis utnött, men faddrarna under raden är desamma som i dopboken.
+
+![Dopkladden 1690: Erik Birats barn Abraham och faddrarna. Finnerödja L I a:1, bild 34.](../bilder/finnerodja-1690-abraham-dopkladd.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050111_00034)
+
+Det är troligen Johan Byraats son [Erik Birat](../personer/erik-birat-1661.md), som enligt släktboken är din anfader. I så fall var Abraham bror till [Erik Ersson Birat](../personer/erik-ersson-birat-1683-1757.md). Jag har inte hittat honom bland Eriks barn i släktens register.
 
 ### 1726: ett dop i din egen linje
 
@@ -285,6 +296,7 @@ Det tyder på att stavningen följde den som skrev, inte att familjen bytte namn
 | År | Skrivet | Församling | Vem |
 |---|---|---|---|
 | 1690 | Biraat | Finnerödja | Abraham, döpt[^finner90] |
+| 1690 | Birat (osäker läsning) | Finnerödja, dopkladd | Erik, far till Abraham[^kladd90] |
 | 1690 | Bierhatt | Godegård | hammarsmeden Johan, 70 år[^godegard] |
 | 1726 | Birat | Nysund | Erik Birat, far till Johan[^nysund26] |
 | 1765 | Birath | Bällefors | smeden Anders[^ballefors] |
@@ -335,7 +347,7 @@ I slutet av 2022 hette 512 personer i Sverige Birath.[^wikinamn]
 
 ## Vad som saknas
 
-- Originalen mellan 1726 och 1765, och det mesta före dess. Av 1690-talet har jag läst dopet i Finnerödja och begravningen i Godegård, inte övriga sidor. Undenäs har jag inte öppnat.
+- Originalen mellan 1726 och 1765, och det mesta före dess. Av 1690-talet har jag läst Abrahams dop i Finnerödja och begravningen i Godegård. I Nysunds bok 1687–1698 har jag tagit stickprov utan att se namnet, och dopen där skriver sällan ut efternamn. Undenäs har jag inte öppnat.
 - Vem som förde Kvistbros födelsebok före och efter maj 1838, och om de andra socknarna fick sitt h samtidigt.
 - Mantalslängder och bruksräkenskaper, som jag inte har läst alls.
 
@@ -390,6 +402,7 @@ Ett släktträd anger att Jean Pira var son till en äldre [Jean Pira](../person
 ## Källor
 
 [^finner90]: [Finnerödja C:1, bild 15](https://sok.riksarkivet.se/bildvisning/C0050102_00015), läst i original.
+[^kladd90]: [Finnerödja L I a:1, bild 34](https://sok.riksarkivet.se/bildvisning/C0050111_00034), dopkladden i räkenskapsboken, läst i original.
 [^nysund26]: [Nysund C:2, bild 127](https://sok.riksarkivet.se/bildvisning/C0001093_00127), läst i original.
 [^godegard]: [Godegård C:1 b, bild 114](https://sok.riksarkivet.se/bildvisning/C0015737_00114), läst i original.
 [^ballefors]: [Bällefors C:4, bild 27](https://sok.riksarkivet.se/bildvisning/C0049790_00027), läst i original.
