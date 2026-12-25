@@ -155,7 +155,7 @@ span.bricka{border-style:dashed}
 #trad g.nod.dov:hover{opacity:.6}
 #trad g.nod:not(.dov) text.gift.dov{opacity:.35}
 /* tidslinje och karta */
-.tidruta{--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));overflow:auto;scrollbar-gutter:stable;background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.tidruta{--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .tidruta.drar,.tidruta.drar g.liv{cursor:grabbing}
 #tid{display:block}
 #tid text{font:12px var(--bread);fill:var(--text)}
@@ -434,7 +434,7 @@ function ritaFjader(el) {
   const vag = id => vikt[id] ||= (tradbarn[id] || []).reduce((s, b) => s + vag(b), 0) || 1;
   const nivaer = Math.max(1, djup(mitt) - 1), R = 560, r0 = nivaer > 6 ? 78 : 105, w = Math.min(150, (R - r0) / nivaer);
   const linje = new Set(harstamning(vald));
-  el.innerHTML = `${forklaring(false)}<div class="rad zoom"><button data-fz="in" aria-label="Zooma in">+</button><button data-fz="ut" aria-label="Zooma ut">−</button><button data-fz="hela">Visa hela</button>${lysKnapp()}</div>`;
+  el.innerHTML = `${forklaring(false)}<div class="rad zoom"><button data-fz="in" aria-label="Zooma in">+</button><button data-fz="ut" aria-label="Zooma ut">−</button><button data-fz="hela">Startläge</button>${lysKnapp()}</div>`;
   if (fjaderRot !== mitt) fjaderLada = null, fjaderRot = mitt;
   fjaderLada ||= [...HELA];
   const bagar = [], direkt = direkta();
@@ -522,15 +522,24 @@ function ritaFjader(el) {
 
 /* hjul, drag och nyp, gemensamt för solfjädern och tidslinjen.
    hjul(f, x, y) får f > 1 när man zoomar ut, flytta(från, till) får punkter på skärmen. */
-function dragbar(el, {hjul, flytta, ejHar = () => false}) {
+function dragbar(el, {hjul, flytta, ejHar = () => false, scrolla = false}) {
   el.addEventListener("wheel", e => {
+    // där ytan går att rulla får två fingrar och mushjul rulla, bara nypning (eller Ctrl) zoomar
+    if (scrolla && !e.ctrlKey && !e.metaKey) return;
     e.preventDefault();
     // ctrlKey betyder nypning på styrplatta, där stegen är små
     const steg = e.deltaY * (e.deltaMode === 1 ? 30 : 1);
     hjul(Math.exp(Math.max(-.5, Math.min(.5, steg * (e.ctrlKey ? .01 : .0022)))), e.clientX, e.clientY);
   }, {passive: false});
   const fingrar = new Map();
-  let start = null, dragit = false;
+  let start = null, dragit = false, skala = 1;
+  // Safari på Mac skickar nypningen på styrplattan som egna händelser. På pekskärm följs fingrarna nedan.
+  el.addEventListener("gesturestart", e => { e.preventDefault(); skala = 1; });
+  el.addEventListener("gesturechange", e => {
+    e.preventDefault();
+    if (!fingrar.size) hjul(skala / e.scale, e.clientX, e.clientY);
+    skala = e.scale;
+  });
   el.addEventListener("pointerdown", e => {
     if (ejHar(e)) return;
     fingrar.set(e.pointerId, [e.clientX, e.clientY]);
@@ -821,7 +830,7 @@ const tidlage = {z: 1, x: 0, y: 0};
 function ritaTid(el) {
   const folk = ALLA.filter(p => p.fy && !dolda.has(gren[p.id])).sort((a, b) => a.fy - b.fy || a.namn.localeCompare(b.namn, "sv"));
   const min = Math.floor(Math.min(1600, ...folk.map(p => p.fy)) / 50) * 50, max = 2050, AXEL = 24;
-  el.innerHTML = `${forklaring(true, '<li class="info"><i class="tonar"></i>Tonar bort: dödsåret saknas</li>')}<div class="rad zoom"><button data-tz="in" aria-label="Zooma in">+</button><button data-tz="ut" aria-label="Zooma ut">−</button><button data-tz="hela">Visa hela</button>${lysKnapp()}</div>
+  el.innerHTML = `${forklaring(true, '<li class="info"><i class="tonar"></i>Tonar bort: dödsåret saknas</li>')}<div class="rad zoom"><button data-tz="in" aria-label="Zooma in">+</button><button data-tz="ut" aria-label="Zooma ut">−</button><button data-tz="hela">Visa hela</button><button data-tz="start">Startläge</button>${lysKnapp()}</div>
     <div class="tidruta" id="tidruta"></div>`;
   const ruta = el.querySelector("#tidruta");
   knapparIYtan(el, ruta, "tidyta");
@@ -882,13 +891,14 @@ function ritaTid(el) {
   }
   ruta.addEventListener("scroll", () => { tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop; });
   dragbar(ruta, {
+    scrolla: true,
     hjul: (f, cx, cy) => zooma(1 / f, ...i(cx, cy)),
     flytta: (fran, till) => { ruta.scrollLeft += fran[0] - till[0]; ruta.scrollTop += fran[1] - till[1]; },
     // rullningslisten ska gå att dra i som vanligt
     ejHar: e => { const [x, y] = i(e.clientX, e.clientY); return x > ruta.clientWidth || y > ruta.clientHeight; }
   });
   el.querySelectorAll("[data-tz]").forEach(b => b.onclick = () => {
-    if (b.dataset.tz === "hela") tidlage.z = zmin, rita(), ruta.scrollTo(0, 0);
+    if (b.dataset.tz === "hela" || b.dataset.tz === "start") tidlage.z = b.dataset.tz === "hela" ? zmin : 1, rita(), ruta.scrollTo(0, 0);
     else zooma(b.dataset.tz === "in" ? 1 / .65 : .65);
   });
 }
