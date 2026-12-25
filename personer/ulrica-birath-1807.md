@@ -9,6 +9,8 @@ sources:
     title: "Släktregister 1988"
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - resource: "https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3"
+    title: "cashol.se (Stefan Holmström): Anna Beata Birath, med hänvisning till kyrkböcker"
 generation: "VI"
 fodd: "1807-01-01"
 dod: ""
@@ -27,3 +29,7 @@ dod: ""
 ## Beskrivning
 
 Dotter till Eric Birath och Cherstin Larsdotter.
+
+## Uppgifter från nätet
+
+- Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3) anger född 1/1 1807, med hänvisning till kyrkböcker.

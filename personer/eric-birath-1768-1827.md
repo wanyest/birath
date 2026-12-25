@@ -11,6 +11,8 @@ sources:
     title: "Brev från Johan Birath 1987-04-26"
   - resource: "../dokument/pa-birath-fronten-nr7.pdf"
     title: "På Birath-fronten nr 7, mars 1995"
+  - resource: "https://www.cashol.se/tng/getperson.php?personID=I1971&tree=3"
+    title: "cashol.se (Stefan Holmström): Eric Birath, med hänvisning till kyrkböcker"
 generation: "V"
 fodd: "1768-01-12"
 dod: "1827-07-04"
@@ -23,7 +25,7 @@ dod: "1827-07-04"
 - **Död:** 1827-07-04
 - **Föräldrar:** [Johan Birat (1726 - 1800)](johan-birat-1726-1800.md), [Ingegärd Larsdotter Kindbom (1734 - 1826)](ingegard-larsdotter-kindbom-1734-1826.md)
 - **Make/Maka:** [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md)
-- **Barn:** [Christina Lisa Birath (1800 - )](christina-lisa-birath-1800.md), [Erik Ersson Birath (1802 - )](erik-ersson-birath-1802.md), [Olof Birath (1804 - 1867)](olof-birath-1804-1867.md), [Ulrica Birath (1807 - )](ulrica-birath-1807.md), [Catharina Birath (1809 - )](catharina-birath-1809.md), [Inga Maria Birath (1811 - )](inga-maria-birath-1811.md), [Anna Beata Birath (1813 - )](anna-beata-birath-1813.md)
+- **Barn:** [Christina Lisa Birath (1800 - 1884)](christina-lisa-birath-1800.md), [Erik Ersson Birath (1802 - 1885)](erik-ersson-birath-1802.md), [Olof Birath (1804 - 1867)](olof-birath-1804-1867.md), [Ulrica Birath (1807 - )](ulrica-birath-1807.md), [Catharina Birath (1809 - 1890)](catharina-birath-1809.md), [Inga Maria Birath (1811 - 1884)](inga-maria-birath-1811.md), [Anna Beata Birath (1813 - 1872)](anna-beata-birath-1813.md)
 - **Födelseort:** Kråkfors hammare, Kvistbro
 
 ## Beskrivning
@@ -40,15 +42,19 @@ Gift 6/10 1799 i Kvistbro. Dog vid Svartå bruk av bröstplågor.
 
 ## Barn
 
-1. [Christina Lisa Birath (1800 - )](christina-lisa-birath-1800.md)
-2. [Erik Ersson Birath (1802 - )](erik-ersson-birath-1802.md)
+1. [Christina Lisa Birath (1800 - 1884)](christina-lisa-birath-1800.md)
+2. [Erik Ersson Birath (1802 - 1885)](erik-ersson-birath-1802.md)
 3. [Olof Birath (1804 - 1867)](olof-birath-1804-1867.md)
 4. [Ulrica Birath (1807 - )](ulrica-birath-1807.md)
-5. [Catharina Birath (1809 - )](catharina-birath-1809.md)
-6. [Inga Maria Birath (1811 - )](inga-maria-birath-1811.md)
-7. [Anna Beata Birath (1813 - )](anna-beata-birath-1813.md)
+5. [Catharina Birath (1809 - 1890)](catharina-birath-1809.md)
+6. [Inga Maria Birath (1811 - 1884)](inga-maria-birath-1811.md)
+7. [Anna Beata Birath (1813 - 1872)](anna-beata-birath-1813.md)
 
 ## Platser
 
 - Kvistbro
 - Svartå bruk
+
+## Uppgifter från nätet
+
+- Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1971&tree=3) anger född 12/1 1768, död 4/7 1827, med hänvisning till kyrkböcker.

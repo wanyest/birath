@@ -9,6 +9,8 @@ sources:
     title: "Släktregister 1988"
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - resource: "https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3"
+    title: "cashol.se (Stefan Holmström): Anna Beata Birath, med hänvisning till kyrkböcker"
 generation: "VI"
 fodd: "1804-09-11"
 dod: "1867-01-12"
@@ -49,6 +51,10 @@ Yrke: Brukare.
 9. [Clara Lovisa Birath (1854 - )](clara-lovisa-birath-1854.md)
 10. [Ulrika Christina Birath (1859 - )](ulrika-christina-birath-1859.md)
 11. [Eric Johan Birath (1864 - )](eric-johan-birath-1864.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3) anger född 11/9 1804, död 12/1 1867, med hänvisning till kyrkböcker.
 
 ## Att granska
 

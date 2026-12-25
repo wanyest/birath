@@ -9,6 +9,8 @@ sources:
     title: "Släktregister 1988"
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 1"
 generation: "IV"
 fodd: "1732-12-01"
 dod: ""
@@ -27,3 +29,7 @@ dod: ""
 ## Beskrivning
 
 Dotter till Erik Ersson Birat och Maria Larsdotter.
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet bozzecj](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 16/1 1818, gift med Jonas Larsson Mörk.

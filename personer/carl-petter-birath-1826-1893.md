@@ -5,6 +5,8 @@ description: "Son till Johan Gustaf Birath och Ingrid Eriksdotter."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 13 (PDF-sida 16)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50"
+    title: "Geneanet, sökning BIRATH i Stockholm"
 generation: "VII"
 fodd: "1826-11-02"
 dod: "1893-09-28"
@@ -27,3 +29,7 @@ Son till Johan Gustaf Birath och Ingrid Eriksdotter.
 Yrke: Poliskonstapel i Stockholm.
 
 Gift med Anna Maria Andersdotter (f. 9/8 1832).
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50) har samma datum (född 2/11 1826).

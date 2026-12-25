@@ -29,6 +29,7 @@ Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`,
 
 - `granskning: "osaker"`: the person is in the family documents, but a fact or a link is uncertain, contradicted or inferred.
 - `granskning: "mojlig"`: a possible new person or link found outside the family documents and not confirmed.
+- `granskning: "webb"`: a person added from an online source that cites parish records. The originals have not been checked.
 
 `Att granska` lists, as bullets, what needs review. `Uppgifter från nätet` lists web findings as bullets that start with `Bekräftar:`, `Tillägg:` or `Obekräftat:` and link to the page. Add the page to `sources` as well. A web finding never overwrites a fact from the documents. `oversikter/granskning.md` collects everything that is open.
 

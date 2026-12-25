@@ -5,6 +5,8 @@ description: "Son till Carl Birath och Inga Maja Högberg. Gift med Sara Maria B
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 16 (PDF-sida 19)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 2"
 generation: "VII"
 fodd: "1819-07-07"
 dod: "1873-11-10"
@@ -43,3 +45,7 @@ Till Karlskoga 1843 och Asker 1845.
 7. [Oskar Birath (1861 - 1881)](oskar-birath-1861-1881.md)
 8. [Maria Viktoria Birath (1864 - )](maria-viktoria-birath-1864.md)
 9. [Axel Birath (1868 - 1890)](axel-birath-1868-1890.md)
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger född 7/6 1819.

@@ -5,6 +5,8 @@ description: "Dotter till Carl Birath och Inga Maja Högberg."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 16 (PDF-sida 19)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=4&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 4"
 generation: "VII"
 fodd: "1829-12-15"
 dod: ""
@@ -23,3 +25,7 @@ dod: ""
 ## Beskrivning
 
 Dotter till Carl Birath och Inga Maja Högberg.
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=4&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 15/12 1829).

@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000018 Kontroll och utökning på nätet**: Uppgifterna jämfördes med cashol.se, Geneanet, SWERIK och en släktskrift. Bekräftelser och obekräftade uppgifter står på personsidorna under ”Uppgifter från nätet”. Nya personer är märkta `webb` eller `mojlig`. Se [granskningslistan](oversikter/granskning.md).
 * **000017 Genomgång av originaldokumenten**: Alla 106 sidor i `dokument/` lästes i original och personsidorna byggdes om därifrån (597 personer). Uppgifter utan stöd i dokumenten togs bort, och osäkra uppgifter är märkta med `granskning`. Se [dokumentgenomgången](oversikter/dokumentgenomgang.md) och [granskningslistan](oversikter/granskning.md).
 * **000015 Födelsedatum för Maria Birath Westman**: Född 1956-06-19, uppgift från Anders Westman. Infört på [personsidan](personer/maria-birath-westman.md).
 

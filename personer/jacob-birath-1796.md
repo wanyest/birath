@@ -5,6 +5,8 @@ description: "Son till Johan Gustaf Birath och Christina Hernberg."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 13 (PDF-sida 16)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50"
+    title: "Geneanet, sökning BIRATH i Kyrkefalla"
 generation: "VI"
 fodd: "1796-01-04"
 dod: ""
@@ -23,3 +25,7 @@ dod: ""
 ## Beskrivning
 
 Son till Johan Gustaf Birath och Christina Hernberg.
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 31/1 1855, gift med Brita Larsdotter (gifta 9/11 1828).

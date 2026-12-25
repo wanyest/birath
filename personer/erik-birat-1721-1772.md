@@ -11,6 +11,8 @@ sources:
     title: "Släktregister 1988"
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 1"
 generation: "IV"
 fodd: "1721-11-29"
 dod: "1772-07-21"
@@ -52,3 +54,7 @@ Mästersmed i Ölsboda, Degerfors, vid Kråkfors hammare och Svartå bruk, där 
 - Ölsboda
 - Degerfors
 - Svartå bruk
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet bozzecj](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 29/11 1721).

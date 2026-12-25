@@ -9,6 +9,8 @@ sources:
     title: "Släktregister 1988"
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - resource: "https://www.cashol.se/tng/getperson.php?personID=I2571&tree=3"
+    title: "cashol.se (Stefan Holmström): Carl Jansson Birath, med hänvisning till kyrkböcker"
 generation: "V"
 fodd: "1776-10-07"
 dod: "1858-07-12"
@@ -29,3 +31,7 @@ dod: "1858-07-12"
 Son till Johan Birat och Ingegärd Larsdotter Kindbom.
 
 Ogift och barnlös.
+
+## Uppgifter från nätet
+
+- Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2571&tree=3) anger född 7/10 1776, död 12/7 1858, med hänvisning till kyrkböcker.

@@ -1,11 +1,13 @@
 # Generation I
 
-* [Anna (1623 - 1697)](anna-1623-1697.md) - Gift med Johan Byraat. 2 kända barn.
-* [Johan Byraat (1620 - 1690)](johan-byraat-1620-1690.md) - Gift med Anna. 2 kända barn.
+* [Anna (1623 - 1697)](anna-1623-1697.md) - Gift med Johan Byraat. 3 kända barn.
+* [Johan Byraat (1620 - 1690)](johan-byraat-1620-1690.md) - Son till Jean Pira och Prisette Françoise Douhan. Gift med Anna. 3 kända barn.
 
 # Generation II
 
-* [Erik Birat (1650 - )](erik-birat-1661.md) - Son till Johan Byraat och Anna. 4 kända barn.
+* [Anna Birath (1646 - 1696)](anna-birath-1646-1696.md) - Dotter till Johan Byraat och Anna.
+* [Catharina Taberman](catharina-taberman.md) - Gift med Erik Birat.
+* [Erik Birat (1650 - )](erik-birat-1661.md) - Son till Johan Byraat och Anna. Gift med Catharina Taberman. 4 kända barn.
 * [Johan Bierhatt (1661 - )](johan-bierhatt-1661.md) - Son till Johan Byraat och Anna. 6 kända barn.
 
 # Generation III
@@ -20,6 +22,8 @@
 * [Isaac Bierhatt (1701 - )](isaac-bierhatt-1701.md) - Son till Johan Bierhatt.
 * [Johan Ersson Birat](johan-ersson-birat.md) - Son till Erik Birat. Gift med Britta Nilsdotter. 2 kända barn.
 * [Juliana Bierhatt (1699 - )](juliana-bierhatt-1699.md) - Dotter till Johan Bierhatt.
+* [Lars Larsson (1715 - 1767)](lars-larsson-1715-1767.md) - Gift med Lena Andersdotter. Ett känt barn.
+* [Lena Andersdotter (1721 - 1804)](lena-andersdotter-1721-1804.md) - Gift med Lars Larsson. Ett känt barn.
 * [Maria Larsdotter (1689 - 1775)](maria-larsdotter-1689-1775.md) - Gift med Erik Ersson Birat. 7 kända barn.
 * [Petter Birath (1684 - 1751)](petter-birath-1684-1751.md) - Son till Erik Birat. Gift med Annika Andersdotter. 6 kända barn.
 * [Sara Bierhatt (1705 - )](sara-bierhatt-1705.md) - Dotter till Johan Bierhatt.
@@ -29,11 +33,14 @@
 # Generation IV
 
 * [Abraham Birat (Petters son)](abraham-birat-petters-son.md) - Son till Petter Birath och Annika Andersdotter.
+* [Anders Andersson](anders-andersson.md) - Gift med Margareta. Ett känt barn.
 * [Anna Birat (1724 - )](anna-birat-1724.md) - Dotter till Swen Ersson Birath och Sigrid Nilsdotter.
 * [Anneka Birat (1732 - )](annika-birat-1732.md) - Dotter till Erik Ersson Birat och Maria Larsdotter.
 * [Brita Birat (1723 - )](brita-birat-1723.md) - Dotter till Erik Ersson Birat och Maria Larsdotter.
 * [Catharina Birat (1706 - )](catharina-birat-1706.md) - Dotter till Johan Ersson Birat och Britta Nilsdotter.
 * [Catharina Birat (1714 - )](catharina-birat-1714.md) - Dotter till Swen Ersson Birath och Sigrid Nilsdotter.
+* [Catharina Gustafsdotter (1749 - 1802)](catharina-gustafsdotter-1749-1802.md) - Gift med Lars Persson. Ett känt barn.
+* [Ellika Jönsdotter](ellika-jonsdotter.md) - Gift med Lars Jönsson. Ett känt barn.
 * [Erik Birat (1721 - 1772)](erik-birat-1721-1772.md) - Son till Erik Ersson Birat och Maria Larsdotter. Gift med Maria Jönsdotter Långström. 5 kända barn.
 * [Erik Birat (1727 - 1800)](erik-birat-1727-1800.md) - Son till Swen Ersson Birath och Sigrid Nilsdotter. Gift med Stina Jansdotter. 7 kända barn.
 * [Eva Prondelia](eva-prundelia.md) - Gift med Johan Birat.
@@ -47,7 +54,11 @@
 * [Johanna Birat (1715 - )](johanna-birat-1715.md) - Dotter till Swen Ersson Birath och Sigrid Nilsdotter.
 * [Joseph Birat (Petters son)](joseph-birat-petters-son.md) - Son till Petter Birath och Annika Andersdotter.
 * [Katarina Birat (1716 - )](katarina-birat-1716.md) - Dotter till Erik Ersson Birat och Maria Larsdotter.
+* [Kerstin Nilsdotter (1749 - 1802)](kerstin-nilsdotter-1749-1802.md) - Gift med Per Larsson. Ett känt barn.
+* [Lars Jönsson](lars-jonsson.md) - Gift med Ellika Jönsdotter. Ett känt barn.
+* [Lars Persson (1747 - 1814)](lars-persson-1747-1814.md) - Gift med Catharina Gustafsdotter. Ett känt barn.
 * [Lena Birat (1721 - )](lena-birat-1721.md) - Dotter till Petter Birath och Annika Andersdotter.
+* [Margareta](margareta.md) - Gift med Anders Andersson. Ett känt barn.
 * [Margareta Birat (1719 - )](margareta-birat-1719.md) - Dotter till Erik Ersson Birat och Maria Larsdotter.
 * [Margareta Birat (Petters dotter)](margareta-birat-petters-dotter.md) - Dotter till Petter Birath och Annika Andersdotter.
 * [Maria Birat (1729 - )](maria-birat-1729.md) - Dotter till Erik Ersson Birat och Maria Larsdotter.
@@ -55,12 +66,14 @@
 * [Maria Jönsdotter Långström](maria-jonsdotter-langstrom.md) - Gift med Erik Birat. 5 kända barn.
 * [Maria Nilsdotter](maria-nilsdotter.md) - Gift med Johan Birat.
 * [Nils Birat (1721 - )](nils-birat-1721.md) - Son till Swen Ersson Birath och Sigrid Nilsdotter.
+* [Per Larsson (1745 - 1826)](per-larsson-1745-1826.md) - Son till Lars Larsson och Lena Andersdotter. Gift med Kerstin Nilsdotter. Ett känt barn.
 * [Stina Jansdotter (1734 - )](stina-jansdotter-1734.md) - Gift med Erik Birat. 7 kända barn.
 * [Sven Birat (1717 - )](sven-birat-1717.md) - Son till Johan Ersson Birat och Britta Nilsdotter.
 
 # Generation V
 
 * [Abraham Birat (1760 - )](abraham-birat-1760.md) - Son till Johan Birat.
+* [Anders Andersson (1782 - 1856)](anders-andersson-1782-1856.md) - Son till Anders Andersson och Margareta. Gift med Maria Jansdotter. Ett känt barn.
 * [Anders Birath (1759 - )](anders-birath-1759.md) - Son till Johan Birat och Ingegärd Larsdotter Kindbom.
 * [Anders Spongberg (1763 - )](anders-spongberg-1763.md) - Gift med Beata Stina Birath.
 * [Anna Maria Birat (1766 - )](anna-maria-birat-1766.md) - Dotter till Johan Birat.
@@ -76,27 +89,40 @@
 * [Carl Birat (1763 - )](carl-birat-1763.md) - Son till Johan Birat.
 * [Carl Jansson Birath (1776 - 1858)](carl-jansson-birath-1776-1858.md) - Son till Johan Birat och Ingegärd Larsdotter Kindbom.
 * [Catharina (Cajsa) Birath (1767 - 1839)](catharina-cajsa-birath-1767-1839.md) - Dotter till Jacob Birat och Helena (Lena) Ersdotter Dahlström. Gift med Carl (Johan) Tiderman. 4 kända barn.
-* [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md) - Gift med Eric Birath. 7 kända barn.
+* [Catharina Larsdotter (1770 - 1834)](catharina-larsdotter-1770-1834.md) - Dotter till Lars Jönsson och Ellika Jönsdotter. Gift med Ola Andersson. Ett känt barn.
+* [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md) - Dotter till Lars Persson och Catharina Gustafsdotter. Gift med Eric Birath. 7 kända barn.
 * [Christina Hernberg (1766 - )](christina-hernberg-1766.md) - Gift med Johan Gustaf Birath. 5 kända barn.
-* [Christina Lisa Birath (1761 - )](christina-lisa-birath-1761.md) - Dotter till Johan Birat och Ingegärd Larsdotter Kindbom.
+* [Christina Lisa Birath (1761 - 1814)](christina-lisa-birath-1761.md) - Dotter till Johan Birat och Ingegärd Larsdotter Kindbom.
 * [Eric Birat (1759 - 1845)](eric-birat-1759-1845.md) - Son till Erik Birat och Maria Jönsdotter Långström. Gift med Anna Maria Fagent och Lisa Andersdotter. 10 kända barn.
 * [Eric Birath (1768 - 1827)](eric-birath-1768-1827.md) - Son till Johan Birat och Ingegärd Larsdotter Kindbom. Gift med Cherstin Larsdotter. 7 kända barn.
+* [Eva Stina Nilsdotter (1817 - 1886)](eva-stina-nilsdotter-1817-1886.md) - Gift med Sven Isacsson. Ett känt barn.
 * [Johan Birath (1760 - )](johan-birath-1760.md) - Son till Jacob Birat och Helena (Lena) Ersdotter Dahlström. Gift med Stina Lisa Tiderman. 3 kända barn.
 * [Johan Birath (1771 - )](johan-birath-1771.md) - Son till Johan Birat och Ingegärd Larsdotter Kindbom.
 * [Johan Erland Birat (1756 - 1759)](johan-erland-birat-1756-1759.md) - Son till Erik Birat och Maria Jönsdotter Långström.
 * [Johan Gustaf Birath (1763 - 1763)](johan-gustaf-birath-1763-1763.md) - Son till Johan Birat och Ingegärd Larsdotter Kindbom.
 * [Johan Gustaf Birath (1764 - 1798)](johan-gustaf-birath-1764-1798.md) - Son till Erik Birat och Stina Jansdotter. Gift med Christina Hernberg. 5 kända barn.
+* [Lars Andersson (1808 - 1889)](lars-andersson-1808-1889.md) - Gift med Maria Johansdotter. Ett känt barn.
 * [Lisa Andersdotter (1787 - )](lisa-andersdotter-1787.md) - Gift med Eric Birat.
 * [Magdalena Tiderman (1763 - )](magdalena-tiderman-1763.md) - Gift med Petter Birath. 4 kända barn.
-* [Maria Birath (1765 - )](maria-birath-1765.md) - Dotter till Johan Birat och Ingegärd Larsdotter Kindbom.
+* [Maria Birath (1765 - 1846)](maria-birath-1765.md) - Dotter till Johan Birat och Ingegärd Larsdotter Kindbom.
 * [Maria Elisabeth Birath (1766 - )](maria-elisabeth-birath-1766.md) - Dotter till Erik Birat och Stina Jansdotter.
+* [Maria Jansdotter (1789 - 1847)](maria-jansdotter-1789-1847.md) - Gift med Anders Andersson. Ett känt barn.
+* [Maria Johansdotter (1809 - 1893)](maria-johansdotter-1809-1893.md) - Gift med Lars Andersson. Ett känt barn.
+* [Nils Nilsson (1787 - 1863)](nils-nilsson-1787-1863.md) - Gift med Stina Andersdotter. Ett känt barn.
+* [Nils Persson (1782 - 1838)](nils-persson-1782-1838.md) - Son till Per Larsson och Kerstin Nilsdotter. Gift med Stina Larsdotter. Ett känt barn.
+* [Ola Andersson (1777 - 1812)](ola-andersson-1777-1812.md) - Gift med Catharina Larsdotter. Ett känt barn.
+* [Olof Johansson (1807 - 1869)](olof-johansson-1807-1869.md) - Gift med Stina Johansdotter. Ett känt barn.
 * [Pehr (Petter) Birath (1774 - )](pehr-petter-birath-1774.md) - Son till Erik Birat och Stina Jansdotter.
 * [Petter Birat (1749 - )](petter-birat-1749.md) - Son till Johan Birat. Gift med Beata L. Eliaedotter.
 * [Petter Birath (1757 - )](petter-birath-1757.md) - Son till Jacob Birat och Helena (Lena) Ersdotter Dahlström. Gift med Magdalena Tiderman. 4 kända barn.
 * [Sara Catharina Birath (1769 - 1769)](sara-catharina-birath-1769-1769.md) - Dotter till Erik Birat och Stina Jansdotter.
+* [Stina Andersdotter (1789 - 1851)](stina-andersdotter-1789-1851.md) - Gift med Nils Nilsson. Ett känt barn.
+* [Stina Johansdotter (1807 - 1845)](stina-johansdotter-1807-1845.md) - Gift med Olof Johansson. Ett känt barn.
+* [Stina Larsdotter (1777 - )](stina-larsdotter-1777.md) - Gift med Nils Persson. Ett känt barn.
 * [Stina Larsdotter (eller Persdotter)](stina-swens-hustru.md) - Gift med Swen Birath. 4 kända barn.
 * [Stina Lisa Tiderman (1771 - )](stina-lisa-tidermann.md) - Gift med Johan Birath. 3 kända barn.
 * [Sven Birath (1755 - )](sven-birath-1755.md) - Son till Jacob Birat och Helena (Lena) Ersdotter Dahlström. Gift med Anna Stina Birath. 8 kända barn.
+* [Sven Isacsson (1814 - 1897)](sven-isacsson-1814-1897.md) - Gift med Eva Stina Nilsdotter. Ett känt barn.
 * [Swen Birath (1761 - )](swen-birath-1761.md) - Son till Erik Birat och Stina Jansdotter. Gift med Stina Larsdotter (eller Persdotter). 4 kända barn.
 * [Ulrica Birat (1761 - )](ulrica-birat-1761.md) - Dotter till Erik Birat och Maria Jönsdotter Långström.
 
@@ -104,26 +130,29 @@
 
 * [Adam Birath (1787 - )](adam-birath-1787.md) - Son till Sven Birath och Anna Stina Birath. Gift med Lisa Andersdotter (Adams hustru). 2 kända barn.
 * [Adam Tiderman](adam-tiderman.md) - Son till Carl (Johan) Tiderman och Catharina (Cajsa) Birath. Ett känt barn.
-* [Anna Beata Birath (1813 - )](anna-beata-birath-1813.md) - Dotter till Eric Birath och Cherstin Larsdotter.
+* [Anders Gustaf Larsson (1834 - 1907)](anders-gustaf-larsson-1834-1907.md) - Son till Lars Andersson och Maria Johansdotter. Gift med Anna Stina Svensdotter. Ett känt barn.
+* [Anna Beata Birath (1813 - 1872)](anna-beata-birath-1813.md) - Dotter till Eric Birath och Cherstin Larsdotter.
 * [Anna Maja Olsdotter (1810 - 1844)](anna-maja-olsdotter-1810-1844.md) - Gift med Olof Birath. 5 kända barn.
 * [Anna Stina Birath (1790 - )](anna-stina-birath-1790.md) - Dotter till Swen Birath och Stina Larsdotter (eller Persdotter).
 * [Anna Stina Persdotter (1822 - 1900)](anna-stina-persdotter-1822-1900.md) - Gift med Olof Birath. 6 kända barn.
+* [Anna Stina Svensdotter (1842 - 1919)](anna-stina-svensdotter-1842-1919.md) - Dotter till Sven Isacsson och Eva Stina Nilsdotter. Gift med Anders Gustaf Larsson. Ett känt barn.
 * [Beata Christina Birath (1792 - )](beata-christina-birath-1792.md) - Dotter till Sven Birath och Anna Stina Birath.
 * [Caisa Persdotter (1790 - )](caisa-persdotter-1790.md) - Gift med Jacob Birath. 7 kända barn.
 * [Carl August Tiderman (1800 - )](carl-august-tiderman-1800.md) - Son till Carl (Johan) Tiderman och Catharina (Cajsa) Birath.
-* [Carl Birath (1782 - 1830)](carl-birath-1782-1830.md) - Son till Eric Birat. Gift med Inga Maja Högberg. 7 kända barn.
+* [Carl Birath (1782 - 1830)](carl-birath-1782-1830.md) - Son till Eric Birat. Gift med Inga Maja Högberg. 9 kända barn.
 * [Carl Fredrik Birath (1792 - )](carl-fredrik-birath-1792.md) - Son till Johan Gustaf Birath och Christina Hernberg.
 * [Carl Johan Birath (1792 - )](carl-johan-birath-1792.md) - Son till Johan Birath och Stina Lisa Tiderman.
 * [Carolina Birath (1796 - )](carolina-birath-1796-2.md) - Dotter till Johan Birath och Stina Lisa Tiderman.
 * [Carolina Birath (1796 - )](carolina-birath-1796.md) - Dotter till Eric Birat.
-* [Catharina Birath (1809 - )](catharina-birath-1809.md) - Dotter till Eric Birath och Cherstin Larsdotter.
+* [Catharina Birath (1809 - 1890)](catharina-birath-1809.md) - Dotter till Eric Birath och Cherstin Larsdotter.
 * [Catharina Elisabeth Österberg (1811 - 1856)](catharina-elisabeth-osterberg-1811-1856.md) - Gift med Eric Adolph Birath. 7 kända barn.
+* [Charlotta Olofsdotter (1834 - 1907)](charlotta-olofsdotter-1834-1907.md) - Dotter till Olof Johansson och Stina Johansdotter. Gift med Johannes Nilsson. Ett känt barn.
 * [Christina Birath (1784 - )](christina-birath-1784.md) - Dotter till Petter Birath och Magdalena Tiderman.
-* [Christina Lisa Birath (1800 - )](christina-lisa-birath-1800.md) - Dotter till Eric Birath och Cherstin Larsdotter.
+* [Christina Lisa Birath (1800 - 1884)](christina-lisa-birath-1800.md) - Dotter till Eric Birath och Cherstin Larsdotter.
 * [Eric Adolph Birath (1799 - 1858)](eric-adolph-birath-1799-1858.md) - Son till Eric Birat. Gift med Catharina Elisabeth Österberg. 7 kända barn.
 * [Eric Birath (1795 - 1795)](eric-birath-1795-1795.md) - Son till Eric Birat.
 * [Eric Birath (1799 - )](eric-birath-1799.md) - Son till Johan Birath och Stina Lisa Tiderman. Gift med Stina Lotta Bark. 5 kända barn.
-* [Erik Ersson Birath (1802 - )](erik-ersson-birath-1802.md) - Son till Eric Birath och Cherstin Larsdotter. Gift med Maria (Maja, ”Finn-Maja”) Olsdotter. 11 kända barn.
+* [Erik Ersson Birath (1802 - 1885)](erik-ersson-birath-1802.md) - Son till Eric Birath och Cherstin Larsdotter. Gift med Maria (Maja, ”Finn-Maja”) Olsdotter. 11 kända barn.
 * [Eva Sabina Birath (1801 - )](eva-sabina-birath-1801.md) - Dotter till Sven Birath och Anna Stina Birath.
 * [Fredrika Birath-Tiderman (1804 - )](fredrika-birath-tiderman-1804.md) - Dotter till Carl (Johan) Tiderman och Catharina (Cajsa) Birath.
 * [Gustava Birath (1798 - )](gustava-birath-1798.md) - Dotter till Swen Birath och Stina Larsdotter (eller Persdotter).
@@ -133,7 +162,7 @@
 * [Helena Katrin Birath (1794 - )](helena-katrin-birath-1794.md) - Dotter till Sven Birath och Anna Stina Birath.
 * [Inga Beata Birath (1796 - )](inga-beata-birath-1796.md) - Dotter till Swen Birath och Stina Larsdotter (eller Persdotter).
 * [Inga Maja Högberg (1788 - 1846)](inga-maja-hogberg-1788-1846.md) - Gift med Carl Birath. 7 kända barn.
-* [Inga Maria Birath (1811 - )](inga-maria-birath-1811.md) - Dotter till Eric Birath och Cherstin Larsdotter.
+* [Inga Maria Birath (1811 - 1884)](inga-maria-birath-1811.md) - Dotter till Eric Birath och Cherstin Larsdotter.
 * [Ingrid Eriksdotter (1786 - )](ingrid-erdsdotter.md) - Gift med Johan Gustaf Birath. 8 kända barn.
 * [Jacob Birath (1792 - )](jacob-birath-1792.md) - Son till Swen Birath och Stina Larsdotter (eller Persdotter). Gift med Caisa Persdotter. 7 kända barn.
 * [Jacob Birath (1796 - )](jacob-birath-1796.md) - Son till Johan Gustaf Birath och Christina Hernberg.
@@ -143,14 +172,17 @@
 * [Johan Gustaf Birath (1790 - 1849)](johan-gustaf-birath-1790-1849.md) - Son till Johan Gustaf Birath och Christina Hernberg. Gift med Ingrid Eriksdotter. 8 kända barn.
 * [Johan Gustav Birath (1784 - )](johan-gustav-birath-1784.md) - Son till Sven Birath och Anna Stina Birath.
 * [Johanna Birath (1806 - )](johanna-birath-1806.md) - Dotter till Sven Birath och Anna Stina Birath.
+* [Johannes Nilsson (1809 - 1890)](johannes-nilsson-1809-1890.md) - Son till Nils Persson och Stina Larsdotter. Gift med Maria Stina Andersdotter. Ett känt barn.
+* [Johannes Nilsson (1823 - 1891)](johannes-nilsson-1823-1891.md) - Son till Nils Nilsson och Stina Andersdotter. Gift med Charlotta Olofsdotter. Ett känt barn.
 * [Lars Fredrik Birath (1818 - )](lars-fredrik-birath-1818.md) - Son till Eric Birat.
 * [Lena Cajsa Birath (1790 - )](lena-cajsa-birath-1790.md) - Dotter till Petter Birath och Magdalena Tiderman.
 * [Lena Greta Tiderman (1789 - )](lena-greta-tiderman-1789.md) - Dotter till Carl (Johan) Tiderman och Catharina (Cajsa) Birath.
 * [Lisa Andersdotter (Adams hustru) (1781 - )](lisa-andersdotter-adams-hustru-1781.md) - Gift med Adam Birath. 2 kända barn.
 * [Lisa Fredrica Birath (1809 - )](lisa-fredrica-birath-1809.md) - Dotter till Eric Birat.
 * [Lovisa Birath (1787 - )](lovisa-birath-1787.md) - Dotter till Petter Birath och Magdalena Tiderman.
-* [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - )](maria-olsdotter-1806.md) - Gift med Erik Ersson Birath. 11 kända barn.
+* [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](maria-olsdotter-1806.md) - Dotter till Ola Andersson och Catharina Larsdotter. Gift med Erik Ersson Birath. 11 kända barn.
 * [Maria Birath (1789 - )](maria-birath-1789.md) - Dotter till Eric Birat.
+* [Maria Stina Andersdotter (1811 - 1885)](maria-stina-andersdotter-1811-1885.md) - Dotter till Anders Andersson och Maria Jansdotter. Gift med Johannes Nilsson. Ett känt barn.
 * [Olof Birath (1804 - 1867)](olof-birath-1804-1867.md) - Son till Eric Birath och Cherstin Larsdotter. Gift med Anna Maja Olsdotter och Anna Stina Persdotter. 11 kända barn.
 * [Sara Lisa Birath (1803 - )](sara-lisa-birath-1803.md) - Dotter till Sven Birath och Anna Stina Birath.
 * [Stina Lotta Bark (1803 - )](stina-lotta-bark-1803.md) - Gift med Eric Birath. 5 kända barn.
@@ -168,7 +200,7 @@
 * [Anna Sophia Birath (1822 - )](anna-sophia-birath-1822.md) - Dotter till Carl Birath och Inga Maja Högberg.
 * [Anna Sophia Birath (1828 - )](anna-sophia-birath-1828.md) - Dotter till Jacob Birath och Caisa Persdotter.
 * [August Birath (1824 - )](august-birath-1824.md) - Son till Johan Gustaf Birath och Ingrid Eriksdotter. Gift med Maja Stina Tiberg. 6 kända barn.
-* [Augusta Charlotta Birath (1839 - )](augusta-charlotta-birath-1839.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
+* [Augusta Charlotta Birath (1839 - 1880)](augusta-charlotta-birath-1839.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
 * [Augusta Matilda Birath (1841 - )](augusta-matilda-birath-1841.md) - Dotter till Eric Adolph Birath och Catharina Elisabeth Österberg.
 * [Beata Ulrika Eliaedotter (1835 - )](beata-ulrika-eliaedotter-1835.md) - Gift med Carl Gustaf Birath. 7 kända barn.
 * [Carl Erik Birath (1835 - )](carl-erik-birath-1835.md) - Son till Eric Adolph Birath och Catharina Elisabeth Österberg.
@@ -179,15 +211,15 @@
 * [Carl Wilhelm Birath (1812 - )](carl-wilhelm-birath-1812.md) - Son till Carl Birath och Inga Maja Högberg.
 * [Carolina Birath (1828 - )](carolina-birath-1828.md) - Dotter till Johan Gustaf Birath och Ingrid Eriksdotter.
 * [Carolina Birath (1831 - )](carolina-birath-1831.md) - Dotter till Eric Adolph Birath och Catharina Elisabeth Österberg.
-* [Carolina Eleonora Birath (1845 - )](carolina-eleonora-birath-1845.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
+* [Carolina Eleonora Birath (1845 - 1847)](carolina-eleonora-birath-1845.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
 * [Carolina Maria Birath (1814 - )](carolina-maria-birath-1814.md) - Dotter till Adam Birath och Lisa Andersdotter (Adams hustru).
-* [Christina Beata Birath (1848 - )](christina-beata-birath-1848.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
+* [Christina Beata Birath (1848 - 1930)](christina-beata-birath-1848.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
 * [Clara Charlotta Birath (1817 - )](clara-charlotta-birath-1817.md) - Dotter till Johan Gustaf Birath och Ingrid Eriksdotter.
 * [Clara Lovisa Birath (1854 - )](clara-lovisa-birath-1854.md) - Dotter till Olof Birath och Anna Stina Persdotter.
-* [Conrad Birath (1817 - 1902)](conrad-birath-1817-1902.md) - Son till Carl Birath och Inga Maja Högberg. Gift med Johanna Blom och Anna Katarina Eriksson. 12 kända barn.
-* [Conrad Birath (1836 - )](conrad-birath-1836.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
+* [Conrad Birath (1817 - 1902)](conrad-birath-1817-1902.md) - Son till Carl Birath och Inga Maja Högberg. Gift med Johanna Blom och Anna Katarina Eriksson. 14 kända barn.
+* [Conrad Birath (1836 - 1897)](conrad-birath-1836.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
 * [Elin Charlotta Birath (1849 - )](elin-charlotta-birath-1849.md) - Dotter till Olof Birath och Anna Stina Persdotter.
-* [Eric Adolph Birath (1829 - )](eric-adolph-birath-1829.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
+* [Eric Adolph Birath (1829 - 1886)](eric-adolph-birath-1829.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
 * [Eric Johan Birath (1833 - 1850)](eric-johan-birath-1833-1850.md) - Son till Olof Birath och Anna Maja Olsdotter.
 * [Eric Johan Birath (1864 - )](eric-johan-birath-1864.md) - Son till Olof Birath och Anna Stina Persdotter. Gift med Johanna Matilda Ersdotter. 8 kända barn.
 * [Erik Johan Birath (1832 - )](erik-johan-birath-1832.md) - Son till Eric Birath och Stina Lotta Bark. Gift med Anna Lovisa Bergius. 3 kända barn.
@@ -203,30 +235,34 @@
 * [Jacob Joakim Birath (1815 - )](jacob-joakim-birath-1815.md) - Son till Johan Gustaf Birath och Ingrid Eriksdotter.
 * [Jan Erland Birath (1817 - 1901)](jan-erland-birath-1817-1901.md) - Son till Adam Birath och Lisa Andersdotter (Adams hustru). Gift med Gustava Seljat (Sejlatt). 2 kända barn.
 * [Jan Gustaf Birath (1817 - )](jan-gustaf-birath-1817.md) - Son till Jacob Birath och Caisa Persdotter.
+* [Johan August Birath (1811 - 1811)](johan-august-birath-1811-1811.md) - Son till Carl Birath.
 * [Johan August Birath (1852 - 1946)](johan-august-birath-1852-1946.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter. Gift med Johanna Andersdotter. 8 kända barn.
+* [Johan August Johansson (1859 - 1896)](johan-august-johansson-1859-1896.md) - Son till Johannes Nilsson och Charlotta Olofsdotter. Gift med Selma Maria Gustafsdotter. Ett känt barn.
 * [Johan Fredrik Birath (1849 - 1856)](johan-fredrik-birath-1849-1856.md) - Son till Eric Adolph Birath och Catharina Elisabeth Österberg.
 * [Johanna Andersdotter (1851 - 1929)](johanna-andersdotter-1851-1929.md) - Gift med Johan August Birath. 8 kända barn.
 * [Johanna Blom](johanna-blom.md) - Gift med Conrad Birath.
-* [Johanna Johansdotter (1843 - )](johanna-johansdotter-1843.md) - Gift med Karl Gustaf Birath. Ett känt barn.
+* [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md) - Dotter till Johannes Nilsson och Maria Stina Andersdotter. Gift med Karl Gustaf Birath. 7 kända barn.
 * [Johanna Matilda Ersdotter (1865 - )](johanna-matilda-ersdotter-1865.md) - Gift med Eric Johan Birath. 8 kända barn.
 * [Johanna Olsdotter (1846 - 1923)](johanna-olsdotter-1846-1923.md) - Gift med Carl Gustaf Birath. 7 kända barn.
 * [Johannes Birath (1822 - 1853)](johannes-birath-1822-1853.md) - Son till Johan Gustaf Birath och Ingrid Eriksdotter.
 * [Justina Sophia Birath (1835 - )](justina-sophia-birath-1835.md) - Dotter till Olof Birath och Anna Maja Olsdotter.
-* [Justus Birath (1814 - )](justus-birath-1814.md) - Son till Carl Birath och Inga Maja Högberg. 3 kända barn.
-* [Karl Gustaf Birath (1842 - )](karl-gustaf-birath-1842.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter. Gift med Johanna Johansdotter. Ett känt barn.
+* [Justus Birath (1814 - )](justus-birath-1814.md) - Son till Carl Birath och Inga Maja Högberg. 7 kända barn.
+* [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter. Gift med Johanna Johansdotter. 7 kända barn.
 * [Knut Ulrik Birath (1846 - 1913)](knut-ulrik-birath-1846-1913.md) - Son till Eric Adolph Birath och Catharina Elisabeth Österberg. Gift med Sophia Albertina Andersson. 3 kända barn.
 * [Lars Peter Birath (1839 - )](lars-peter-birath-1839.md) - Son till Olof Birath och Anna Maja Olsdotter.
 * [Lovisa Carolina Hagberg](lovisa-carolina-hagberg.md) - Gift med Jacob August Birath. 7 kända barn.
 * [Ludwig Birath (1819 - 1873)](ludwig-birath-1819-1873.md) - Son till Carl Birath och Inga Maja Högberg. Gift med Sara Maria Björndahl. 9 kända barn.
-* [Maria Mathilda Birath (1831 - )](maria-mathilda-birath-1831.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
+* [Maria Mathilda Birath (1831 - 1909)](maria-mathilda-birath-1831.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
 * [Maria Matilda Birath (1842 - )](maria-matilda-birath-1842.md) - Dotter till Olof Birath och Anna Maja Olsdotter.
 * [Maria Sofia Birath (1829 - )](maria-sofia-birath-1829.md) - Dotter till Eric Adolph Birath och Catharina Elisabeth Österberg.
+* [Maria Sophia Birath (1812 - 1812)](maria-sophia-birath-1812-1812.md) - Dotter till Carl Birath.
 * [Mathilda Birath (1824 - )](mathilda-birath-1824.md) - Dotter till Carl Birath och Inga Maja Högberg.
 * [Matilda Jonsson (1847 - 1889)](matilda-jonsson-1847-1889.md) - Gift med Otto Wilhelm Birath.
 * [Olof Birath (1837 - )](olof-birath-1837.md) - Son till Olof Birath och Anna Maja Olsdotter.
 * [Otto Wilhelm Birath (1839 - )](otto-wilhelm-birath-1839.md) - Son till Eric Birath och Stina Lotta Bark. Gift med Stina Lisa Limberg och Matilda Jonsson. 9 kända barn.
 * [Pehr Ludvig Birath (1835 - )](pehr-ludvig-birath-1835.md) - Son till Eric Birath och Stina Lotta Bark.
 * [Sara Maria Björndahl (1822 - 1871)](sara-maria-bjorndahl-1822-1871.md) - Gift med Ludwig Birath. 9 kända barn.
+* [Selma Maria Gustafsdotter (1863 - 1938)](selma-maria-gustafsdotter-1863-1938.md) - Dotter till Anders Gustaf Larsson och Anna Stina Svensdotter. Gift med Johan August Johansson. Ett känt barn.
 * [Sophia Albertina Andersson (1846 - 1920)](sophia-albertina-andersson-1846-1920.md) - Gift med Knut Ulrik Birath. 3 kända barn.
 * [Stina Lisa Limberg (1844 - 1879)](stina-lisa-limberg-1844-1879.md) - Gift med Otto Wilhelm Birath.
 * [Stina Lotta Birath (1828 - )](stina-lotta-birath-1828.md) - Dotter till Eric Birath och Stina Lotta Bark.
@@ -236,11 +272,13 @@
 
 * [Adolf Birath](adolf-birath.md) - Son till Jacob August Birath och Lovisa Carolina Hagberg.
 * [Adolf Fredrik Birath (1855 - )](adolf-fredrik-birath-1855.md) - Son till Conrad Birath. Gift med Beda Sofia Carlsson.
+* [Adolph Birath (1848 - 1855)](adolph-birath-1848-1855.md) - Son till Justus Birath.
 * [Agnes Cecilia Birath (1899 - )](agnes-cecilia-birath-1899.md) - Dotter till Eric Johan Birath och Johanna Matilda Ersdotter.
 * [Agneta Lovisa Hårdh (1890 - )](agneta-lovisa-hardh-1890.md) - Gift med Carl Gustaf Birath. 4 kända barn.
 * [Albert Karl Erik Birath (1882 - 1942)](albert-karl-erik-birath-1882-1942.md) - Son till Knut Ulrik Birath och Sophia Albertina Andersson. Gift med Anna (från Rättvik). 4 kända barn.
 * [Alfred Birath](alfred-birath.md) - Son till Justus Birath.
 * [Alma Maria Birath (1866 - )](alma-maria-birath-1866.md) - Dotter till Conrad Birath.
+* [Anders Gustaf Birath (1869 - 1938)](anders-gustaf-birath-1869-1938.md) - Son till Karl Gustaf Birath och Johanna Johansdotter.
 * [Anna (Karl Ottos hustru)](anna-karl-ottos-hustru.md) - Gift med Karl Otto Birath. Ett känt barn.
 * [Anna (från Rättvik)](anna-fran-rattvik.md) - Gift med Albert Karl Erik Birath. 4 kända barn.
 * [Anna Amalia Birath (1871 - )](anna-amalia-birath-1871.md) - Dotter till Conrad Birath.
@@ -259,6 +297,7 @@
 * [Carl August Birath (1870 - )](carl-august-birath-1870.md) - Son till Carl Gustaf Birath och Beata Ulrika Eliaedotter.
 * [Carl Birath (1875 - 1879)](carl-birath-1875-1879.md) - Son till Erik Johan Birath och Anna Lovisa Bergius.
 * [Carl Edvin Birath (1862 - )](carl-edvin-birath-1862.md) - Son till Carl Gustaf Birath och Beata Ulrika Eliaedotter.
+* [Carl Fredrik Birath (1841 - 1863)](carl-fredrik-birath-1841-1863.md) - Son till Justus Birath.
 * [Carl Fredrik Birath (1858 - 1861)](carl-fredrik-birath-1858-1861.md) - Son till August Birath och Maja Stina Tiberg.
 * [Carl Gustaf Birath (1879 - )](carl-gustaf-birath-1879.md) - Son till Carl Gustaf Birath och Johanna Olsdotter. Gift med Agneta Lovisa Hårdh. 4 kända barn.
 * [Carl Johan Birath (1875 - 1877)](carl-johan-birath-1875-1877.md) - Son till Carl Gustaf Birath och Johanna Olsdotter.
@@ -279,11 +318,13 @@
 * [Emilia Maria Birath (1871 - )](emilia-maria-birath-1871.md) - Dotter till Otto Wilhelm Birath.
 * [Emma Birath](emma-birath.md) - Dotter till Jacob August Birath och Lovisa Carolina Hagberg.
 * [Emma Kristina Birath (1852 - )](emma-kristina-birath-1852.md) - Dotter till Ludwig Birath och Sara Maria Björndahl.
+* [Eric Johan Birath (1839 - 1893)](eric-johan-birath-1839-1893.md) - Son till Justus Birath.
 * [Erik Benjamin Birath (1866 - 1883)](erik-benjamin-birath-1866-1883.md) - Son till Otto Wilhelm Birath.
 * [Erik Hjalmar Birath (1886 - )](erik-hjalmar-birath-1886.md) - Son till Carl Gustaf Birath och Johanna Olsdotter.
-* [Erik Ivar Birath (1887 - )](erik-ivar-birath-1887.md) - Son till Karl Gustaf Birath och Johanna Johansdotter. 8 kända barn.
+* [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md) - Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Johansson. 8 kända barn.
 * [Erland Gerhard Birath (1861 - 1892)](erland-gerhard-birath-1861-1892.md) - Son till Conrad Birath. Gift med Clara Mathilda Carlsson.
 * [Ernst Alvar Birath (1897 - )](ernst-alvar-birath-1897.md) - Son till Eric Johan Birath och Johanna Matilda Ersdotter.
+* [Ester Maria Birath (1883 - 1965)](ester-maria-birath-1883-1965.md) - Dotter till Karl Gustaf Birath och Johanna Johansdotter.
 * [Frans Gustaf Birath (1847 - 1884)](frans-gustaf-birath-1847-1884.md) - Son till Justus Birath. Gift med Johanna Kristina Sjögren. Ett känt barn.
 * [Frans Oskar Birath (1877 - 1938)](frans-oskar-birath-1877-1938.md) - Son till Carl Gustaf Birath och Johanna Olsdotter. Gift med Johanna Espman. 6 kända barn.
 * [Frans Pasilius Birath (1870 - )](frans-pasilius-birath-1870.md) - Son till Otto Wilhelm Birath.
@@ -292,7 +333,7 @@
 * [Gustaf Adolf Birath (1845 - 1931)](gustaf-adolf-birath-1845-1931.md) - Son till Ludwig Birath och Sara Maria Björndahl. Gift med Lovisa Edgren. 6 kända barn.
 * [Gustaf Adolf Birath (1880 - )](gustaf-adolf-birath-1880.md) - Son till Johan August Birath och Johanna Andersdotter. Gift med Hulda Eugenia Edström. 2 kända barn.
 * [Gustaf Werner Birath (1865 - )](gustaf-werner-birath-1865.md) - Son till Carl Gustaf Birath och Beata Ulrika Eliaedotter.
-* [Gustaf Wilhelm Birath (1846 - 1921)](gustaf-wilhelm-birath-1846-1921.md) - Son till Conrad Birath. Gift med Johanna Lovisa Karlsson. Ett känt barn.
+* [Gustaf Wilhelm Birath (1846 - 1921)](gustaf-wilhelm-birath-1846-1921.md) - Son till Conrad Birath. Gift med Johanna Lovisa Karlsson. 7 kända barn.
 * [Hanna Birath (1853 - )](hanna-birath-1853.md) - Dotter till Conrad Birath.
 * [Hanna Konstantia Birath (1884 - )](hanna-konstantia-birath-1884.md) - Dotter till Johan August Birath och Johanna Andersdotter.
 * [Hedvig Christina Birath (1878 - )](hedvig-christina-birath-1878.md) - Dotter till Otto Wilhelm Birath.
@@ -320,32 +361,41 @@
 * [Johanna Kristina Sjögren (1856 - )](johanna-kristina-sjogren-1856.md) - Gift med Frans Gustaf Birath. Ett känt barn.
 * [Johanna Lovisa Karlsson (1848 - 1930)](johanna-louise-karlsson.md) - Gift med Gustaf Wilhelm Birath. Ett känt barn.
 * [Johanna Sofia Birath (1847 - )](johanna-sofia-birath-1847.md) - Dotter till August Birath och Maja Stina Tiberg.
+* [Johanna Sofia Birath (1853 - 1881)](johanna-sofia-birath-1853-1881.md) - Dotter till Conrad Birath.
 * [Johanna Vilhelmina Birath (1854 - )](johanna-vilhelmina-birath-1854.md) - Dotter till Ludwig Birath och Sara Maria Björndahl.
 * [Johanna Vilhelmina Birath (1884 - )](johanna-vilhelmina-birath-1884.md) - Dotter till Carl Gustaf Birath och Johanna Olsdotter.
-* [Karl Arvid Birath (1864 - )](karl-arvid-birath-1864.md) - Son till Jacob August Birath och Lovisa Carolina Hagberg. 8 kända barn.
+* [Justus Alfred Birath (1843 - )](justus-alfred-birath-1843.md) - Son till Justus Birath.
+* [Karl Arvid Birath (1864 - )](karl-arvid-birath-1864.md) - Son till Jacob August Birath och Lovisa Carolina Hagberg. 9 kända barn.
 * [Karl August Birath (1852 - )](karl-august-birath-1852.md) - Son till August Birath och Maja Stina Tiberg.
+* [Karl Henning Birath (1872 - 1951)](karl-henning-birath-1872-1951.md) - Son till Karl Gustaf Birath och Johanna Johansdotter.
 * [Karl Konrad Birath (1851 - 1919)](karl-konrad-birath-1851-1919.md) - Son till Conrad Birath. Gift med Charlotta Jacobina.
 * [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md) - Son till Eric Johan Birath och Johanna Matilda Ersdotter. Gift med Anna (Karl Ottos hustru). Ett känt barn.
 * [Knut Fredrik Birath (1869 - 1948)](knut-fredrik-birath-1869-1948.md) - Son till Knut Ulrik Birath och Sophia Albertina Andersson. Gift med Inga Augusta Svensson. Ett känt barn.
+* [Lars Johan Birath (1866 - 1934)](lars-johan-birath-1866-1934.md) - Son till Karl Gustaf Birath och Johanna Johansdotter.
 * [Lisa Birath (Eric Johans dotter)](lisa-birath-eric-johans-dotter.md) - Dotter till Eric Johan Birath och Johanna Matilda Ersdotter.
 * [Lovisa Edgren (1849 - 1936)](lovisa-edgren-1849-1936.md) - Gift med Gustaf Adolf Birath. 6 kända barn.
 * [Lovisa Matilda Birath (1859 - )](lovisa-matilda-birath-1859.md) - Dotter till Conrad Birath.
 * [Maja Stina Tiberg (1817 - )](maja-stina-tiberg-1817.md) - Gift med August Birath. 6 kända barn.
+* [Manfrid Leonard Birath (1857 - 1858)](manfrid-leonard-birath-1857-1858.md) - Son till Conrad Birath.
 * [Maria Adolfina Birath (1874 - 1957)](maria-adolfina-birath-1874-1957.md) - Dotter till Knut Ulrik Birath och Sophia Albertina Andersson.
 * [Maria Lovisa Birath (1860 - )](maria-lovisa-birath-1860.md) - Dotter till August Birath och Maja Stina Tiberg.
 * [Maria Viktoria Birath (1864 - )](maria-viktoria-birath-1864.md) - Dotter till Ludwig Birath och Sara Maria Björndahl.
 * [Mathilda Birath (Jacob Augusts dotter)](mathilda-birath-jacob-augusts-dotter.md) - Dotter till Jacob August Birath och Lovisa Carolina Hagberg.
+* [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md) - Dotter till Johan August Johansson och Selma Maria Gustafsdotter. Gift med Erik Ivar Birath. 9 kända barn.
 * [Nanna Qvarnström (1864 - 1907)](nanna-qvarnstrom-1864-1907.md) - Gift med Bror Erland Birath. 6 kända barn.
 * [Oskar Birath (1861 - 1881)](oskar-birath-1861-1881.md) - Son till Ludwig Birath och Sara Maria Björndahl.
+* [Oskar Herman Birath (1875 - 1951)](oskar-herman-birath-1875-1951.md) - Son till Karl Gustaf Birath och Johanna Johansdotter.
+* [Per Adolf Birath (1878 - 1956)](per-adolf-birath-1878-1956.md) - Son till Karl Gustaf Birath och Johanna Johansdotter.
 * [Per August Johansson (1851 - )](per-august-johansson-1851.md) - Son till Jan Erland Birath och Gustava Seljat (Sejlatt). Gift med Johanna Jönsson. 4 kända barn.
 
 # Generation IX
 
 * [Amanda Augusta Bellström](amanda-augusta-bellstrom.md) - Gift med Johan Alfred Birath.
-* [Anders Birath (1922 - )](anders-birath-1922.md) - Son till Erik Ivar Birath. 4 kända barn.
+* [Anders Birath (1922 - 1975)](anders-birath-1922.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Ulla Kristina Margareta Holmström. 5 kända barn.
+* [Anna Hildegard Birath (1883 - )](anna-hildegard-birath-1883.md) - Dotter till Gustaf Wilhelm Birath.
 * [Anna Jäderlund (1880 - 1958)](anna-jaderlund-1880-1958.md) - Gift med Gustaf Adolf Birath. 7 kända barn.
 * [Anna Lovisa Birath (Gustaf Adolfs dotter)](anna-lovisa-birath-gustaf-adolfs-dotter.md) - Dotter till Gustaf Adolf Birath och Lovisa Edgren.
-* [Arne Birath](arne-birath.md) - Son till Erik Ivar Birath. 2 kända barn.
+* [Arne Birath](arne-birath.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson. 2 kända barn.
 * [Artur Birath (1877 - )](artur-birath-1877.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson. Gift med Ragnhild Maria Molin. 2 kända barn.
 * [Axel Birath (1883 - )](axel-birath-1883.md) - Son till Frans Gustaf Birath och Johanna Kristina Sjögren.
 * [Axel Hjalmar Birath (1919 - )](axel-hjalmar-birath-1919.md) - Son till Frans Oskar Birath och Johanna Espman. Gift med Märta Fredriksson.
@@ -355,6 +405,7 @@
 * [Bengt Birath (1919 - )](bengt-birath-1919.md) - Son till David Henrik Birath och Anna Mathilda Öhrman.
 * [Bengt Birath](bengt-birath-norrahammar.md) - Son till Karl Otto Birath och Anna (Karl Ottos hustru). Ett känt barn.
 * [Bertil Birath](bertil-birath-boxholm.md) - Son till Johan Otto Birath.
+* [Birgit Elisabet Åkerstedt (1924 - 2005)](birgit-elisabet-akerstedt-1924-2005.md) - Gift med Herbert Birath (Erik Ivars son). 2 kända barn.
 * [Bror Birath (1907 - 1945)](bror-birath-1907-1945.md) - Son till Bror Erland Birath och Nanna Qvarnström. Gift med Inga Wallin. 2 kända barn.
 * [Carl Evert Birath (1904 - )](carl-evert-birath-1904.md) - Son till Frans Oskar Birath och Johanna Espman. Gift med Edla Andersdotter. 2 kända barn.
 * [Carl Johan Birath (1872 - 1957)](carl-johan-birath-1872-1957.md) - Son till Gustaf Adolf Birath och Lovisa Edgren. Gift med Kristina Vilhelmina Eriksson. 3 kända barn.
@@ -364,11 +415,12 @@
 * [Elin Maria Birath (1886 - )](elin-maria-birath-1886.md) - Dotter till Gustaf Adolf Birath och Lovisa Edgren.
 * [Elis Börje Birath (1926 - )](elis-borje-birath-1926.md) - Son till Elis Gottfrid Birath och Gunhild Palmqvist. Gift med Doris Forsberg. 2 kända barn.
 * [Elis Jörgen Birath (1922 - )](elis-jorgen-birath-1922.md) - Son till Elis Gottfrid Birath och Gunhild Palmqvist. Gift med Margit Gren. Ett känt barn.
+* [Elly Sofia Birath (1898 - 1964)](elly-sofia-birath-1898-1964.md) - Dotter till Karl Arvid Birath.
 * [Elsa Elisabeth Härsén (1912 - )](elsa-elisabeth-harsen-1912.md) - Gift med Karl Edvard Birath. 2 kända barn.
 * [Elsa Margareta Birath (1912 - )](elsa-margareta-birath-1912.md) - Dotter till Carl Gustaf Birath och Agneta Lovisa Hårdh.
 * [Else Birath](else-birath.md) - Dotter till Karl Arvid Birath.
 * [Elsie Birath (Karl Arvids dotter)](elsie-birath-karl-arvids-dotter.md) - Dotter till Karl Arvid Birath.
-* [Erik Gilbert Birath](erik-gilbert-birath.md) - Son till Erik Ivar Birath.
+* [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Erik Martin Birath (1909 - 1928)](erik-martin-birath-1909-1928.md) - Son till Frans Oskar Birath och Johanna Espman.
 * [Erik Vilhelm Birath (1921 - )](erik-vilhelm-birath-1921.md) - Son till Carl Gustaf Birath och Agneta Lovisa Hårdh.
 * [Ernst Birath (1895 - )](ernst-birath-1895.md) - Son till Bror Erland Birath och Nanna Qvarnström. Gift med Hilda Björn.
@@ -380,36 +432,40 @@
 * [Gunnar Birath (1906 - )](gunnar-birath-1906.md) - Son till Gustaf Adolf Birath och Hulda Eugenia Edström. Gift med Wega Käck. 2 kända barn.
 * [Gustaf Adolf Birath (1876 - 1944)](gustaf-adolf-birath-1876-1944.md) - Son till Gustaf Wilhelm Birath och Johanna Lovisa Karlsson. Gift med Anna Jäderlund. 7 kända barn.
 * [Gustaf Albert Birath (1916 - )](gustaf-albert-birath-1916.md) - Son till Carl Gustaf Birath och Agneta Lovisa Hårdh. Gift med Sally Lindberg.
+* [Gustaf Wilhelm Birath (1874 - 1875)](gustaf-wilhelm-birath-1874-1875.md) - Son till Gustaf Wilhelm Birath.
 * [Gustav Adolf Birath (1882 - 1970)](gustav-adolf-birath-1882-1970.md) - Son till Gustaf Adolf Birath och Lovisa Edgren. Gift med Johanna Katarina Schytt. 2 kända barn.
 * [Gösta Birath (1897 - )](gosta-birath-1897.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson.
 * [Harald Birath](harald-birath.md) - Son till Karl Arvid Birath.
 * [Helge Birath](helge-birath.md) - Son till Karl Arvid Birath.
 * [Helmer Birath](helmer-birath.md) - Son till Karl Arvid Birath.
 * [Herbert Birath](herbert-birath.md) - Son till Karl Arvid Birath.
-* [Herbert Birath (Erik Ivars son)](herbert-birath-erik-ivars-son.md) - Son till Erik Ivar Birath. 2 kända barn.
+* [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Birgit Elisabet Åkerstedt. 2 kända barn.
 * [Hilda Björn (1900 - )](hilda-bjorn-1900.md) - Gift med Ernst Birath.
+* [Hilda Charlotta Birath (1886 - )](hilda-charlotta-birath-1886.md) - Dotter till Gustaf Wilhelm Birath.
 * [Hilding Birath (1900 - )](hilding-birath-1900.md) - Son till Karl Arvid Birath.
 * [Hildur Eriksson (1897 - 1978)](hildur-eriksson-1897-1978.md) - Gift med Sven Birath. 2 kända barn.
 * [Hugo Birath (1893 - )](hugo-birath-1893.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson.
 * [Inga Birath](inga-birath.md) - Dotter till Albert Karl Erik Birath och Anna (från Rättvik).
-* [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md) - Dotter till Erik Ivar Birath.
+* [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Inga Wallin](inga-wallin.md) - Gift med Bror Birath. 2 kända barn.
-* [Ingrid Birath](ingrid-birath.md) - Dotter till Erik Ivar Birath.
+* [Ingrid Birath](ingrid-birath.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Ingrid Johanna Birath (1912 - )](ingrid-johanna-birath-1912.md) - Dotter till Frans Oskar Birath och Johanna Espman.
 * [Irene Birath](irene-birath.md) - Gift med Sven-Erik Birath. 2 kända barn.
+* [Johanna Emilia Birath (1879 - 1919)](johanna-emilia-birath-1879-1919.md) - Dotter till Gustaf Wilhelm Birath.
 * [Johanna Katarina Schytt (1886 - 1968)](johanna-katarina-schytt-1886-1968.md) - Gift med Gustav Adolf Birath. 2 kända barn.
 * [John Birath (1912 - )](john-birath-1912.md) - Son till David Henrik Birath och Anna Mathilda Öhrman.
 * [John Birath](john-birath-kumla.md) - Son till Johan Albin Birath.
 * [Julinda Vilhelmina Birath (1869 - )](julinda-vilhelmina-birath-1869.md) - Dotter till Gustaf Adolf Birath och Lovisa Edgren.
 * [Karl Edvard Birath (1910 - )](karl-edvard-birath-1910.md) - Son till Carl Gustaf Birath och Agneta Lovisa Hårdh. Gift med Elsa Elisabeth Härsén. 2 kända barn.
 * [Karl Erik Birath (1908 - )](karl-erik-birath-1908.md) - Son till Albert Karl Erik Birath och Anna (från Rättvik).
+* [Karl Hjalmar Birath (1881 - 1945)](karl-hjalmar-birath-1881-1945.md) - Son till Gustaf Wilhelm Birath. 2 kända barn.
 * [Karl Valdemar Birath (1882 - 1982)](karl-valdemar-birath-1882-1982.md) - Son till Per August Johansson och Johanna Jönsson. Ett känt barn.
 * [Knut Birath (1919 - )](knut-birath-1919.md) - Son till Albert Karl Erik Birath och Anna (från Rättvik).
 * [Kristina Vilhelmina Eriksson (1870 - 1950)](kristina-vilhelmina-eriksson-1870-1950.md) - Gift med Carl Johan Birath. 3 kända barn.
 * [Lisa Birath (1898 - )](lisa-birath-1898.md) - Dotter till Johan Fritjof Birath och Jenny Matilda Edlund.
 * [Margareta Eliasson](margareta-eliasson.md) - Gift med Nils Elis Birath. 4 kända barn.
 * [Margit Gren (1921 - )](margit-gren-1921.md) - Gift med Elis Jörgen Birath. Ett känt barn.
-* [Marie Birath](marie-birath.md) - Dotter till Erik Ivar Birath.
+* [Marie Birath](marie-birath.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Märta Birath (1910 - )](marta-birath-1910.md) - Dotter till Albert Karl Erik Birath och Anna (från Rättvik).
 * [Märta Fredriksson (1920 - )](marta-fredriksson-1920.md) - Gift med Axel Hjalmar Birath.
 * [Märta Maria Birath (1922 - )](marta-maria-birath-1922.md) - Dotter till Frans Oskar Birath och Johanna Espman.
@@ -420,6 +476,7 @@
 * [Ragnar Birath (1887 - 1965)](ragnar-birath-1887-1965.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson. Gift med Signe Nilsson.
 * [Ragnhild Maria Molin (1884 - )](ragnhild-maria-molin-1884.md) - Gift med Artur Birath. 2 kända barn.
 * [Rickard Birath (1913 - )](rickard-birath-1913.md) - Son till Knut Fredrik Birath och Inga Augusta Svensson. 2 kända barn.
+* [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md) - Dotter till Märta Eugenia Johansson.
 * [Rut Gunvor Karlsson (1913 - )](rut-gunvor-karlsson-1913.md) - Gift med Oscar Gerhard Birath.
 * [Ruth Birath (1894 - )](ruth-birath-1894.md) - Dotter till Bror Erland Birath och Nanna Qvarnström.
 * [Ruth Inger Birath (1931 - )](ruth-inger-birath-1931.md) - Dotter till Elis Gottfrid Birath och Gunhild Palmqvist.
@@ -430,15 +487,19 @@
 * [Sven Birath (1890 - 1980)](sven-birath-1890-1980.md) - Son till Bror Erland Birath och Nanna Qvarnström. Gift med Hildur Eriksson. 2 kända barn.
 * [Sven Birath (1890 - )](sven-birath-1890-marielund.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson. 2 kända barn.
 * [Sven Birath](sven-birath-kumla.md) - Son till Johan Albin Birath.
-* [Sven-Erik Birath](sven-erik-birath.md) - Son till Erik Ivar Birath. Gift med Irene Birath. 2 kända barn.
+* [Sven-Erik Birath](sven-erik-birath.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2 kända barn.
+* [Ulla Kristina Margareta Holmström (1931 - 2022)](ulla-kristina-margareta-holmstrom-1931-2022.md) - Gift med Anders Birath. 5 kända barn.
 * [Wega Käck (1906 - )](wega-kack-1906.md) - Gift med Gunnar Birath. 2 kända barn.
+* [Wilhelm Gideon Birath (1889 - 1904)](wilhelm-gideon-birath-1889-1904.md) - Son till Gustaf Wilhelm Birath.
 
 # Generation X
 
 * [Allan Sigfrid Birath (1906 - )](allan-sigfrid-birath-1906.md) - Son till Gustaf Adolf Birath och Anna Jäderlund. Gift med Margit Lundgren. 2 kända barn.
 * [Anders Börje Birath (1954 - )](anders-borje-birath-1954.md) - Son till Elis Börje Birath och Doris Forsberg. Gift med Inger Öhman. 2 kända barn.
+* [Ann Marie Lisbet Birath (1956 - 1963)](ann-marie-lisbet-birath-1956-1963.md) - Dotter till Anders Birath och Ulla Kristina Margareta Holmström.
+* [Anna-Britta Birath (1909 - 1957)](anna-britta-birath-1909-1957.md) - Dotter till Karl Hjalmar Birath.
 * [Anna-Stina Eriksson (1916 - )](anna-stina-eriksson-1916.md) - Gift med Per Wilhelm Birath. Ett känt barn.
-* [Annika Birath](annika-birath.md) - Dotter till Anders Birath.
+* [Annika Birath](annika-birath.md) - Dotter till Anders Birath och Ulla Kristina Margareta Holmström.
 * [Astrid Elisabeth Marianne Birath (1939 - )](astrid-elisabeth-marianne-birath-1939.md) - Dotter till Karl Edvard Birath och Elsa Elisabeth Härsén.
 * [Axel Birath (1915 - )](axel-birath-1915.md) - Son till Axel Vilhelm Birath. Ett känt barn.
 * [Axel Erland Birath (1912 - )](axel-erland-birath-1912.md) - Son till Axel Vilhelm Birath och Elin Kristina Eriksson. 2 kända barn.
@@ -457,9 +518,9 @@
 * [Gunnar Birath (1954 - )](gunnar-birath-1954.md) - Son till Nils Elis Birath och Margareta Eliasson. Gift med Doris (Gunnars hustru). 3 kända barn.
 * [Gustaf Olof Birath (1903 - 1963)](gustaf-olof-birath-1903-1963.md) - Son till Gustaf Adolf Birath och Anna Jäderlund. Gift med Ruth Pettersson. 2 kända barn.
 * [Hans Birath](hans-birath.md) - Son till Sven Birath.
-* [Helen Birath](helen-birath.md) - Dotter till Anders Birath.
+* [Helen Birath](helen-birath.md) - Dotter till Anders Birath och Ulla Kristina Margareta Holmström.
 * [Helena Zwirner (1942 - )](helena-zwirner-1942.md) - Gift med Jan Erik Oskar Birath. 2 kända barn.
-* [Håkan Birath](hakan-birath.md) - Son till Herbert Birath (Erik Ivars son).
+* [Håkan Birath (1951 - 1996)](hakan-birath.md) - Son till Herbert Birath (Erik Ivars son) och Birgit Elisabet Åkerstedt.
 * [Inger Birath (1909 - )](inger-birath-1909.md) - Dotter till Artur Birath och Ragnhild Maria Molin.
 * [Inger Birath (1935 - )](inger-birath-1935.md) - Dotter till Bror Birath och Inga Wallin.
 * [Inger Öhman (1954 - )](inger-ohman-1954.md) - Gift med Anders Börje Birath. 2 kända barn.
@@ -473,8 +534,9 @@
 * [Karin Birath (1909 - )](karin-birath-1909.md) - Dotter till Axel Vilhelm Birath och Elin Kristina Eriksson.
 * [Karl Birath (1907 - )](karl-birath-1907.md) - Son till Carl Johan Birath och Kristina Vilhelmina Eriksson.
 * [Karl E. Birath (1908 - )](karl-e-birath-1908.md) - Son till Karl Valdemar Birath.
+* [Karl Tomas Birath (1908 - 1960)](karl-tomas-birath-1908-1960.md) - Son till Karl Hjalmar Birath.
 * [Kent Birath](kent-birath.md) - Son till Sven-Erik Birath och Irene Birath.
-* [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md) - Dotter till Herbert Birath (Erik Ivars son).
+* [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md) - Dotter till Herbert Birath (Erik Ivars son) och Birgit Elisabet Åkerstedt.
 * [Linnea Bergström (1960 - )](linnea-bergstrom-1960.md) - Gift med Johan Birath. Ett känt barn.
 * [Margareta Birath (1932 - )](margareta-birath-1932.md) - Dotter till Sven Birath och Hildur Eriksson.
 * [Margaretha Birath (1909 - )](margaretha-birath-1909.md) - Dotter till Gustaf Adolf Birath och Anna Jäderlund.
@@ -492,9 +554,9 @@
 * [Ruth Pettersson (1906 - )](ruth-pettersson-1906.md) - Gift med Gustaf Olof Birath. 2 kända barn.
 * [Siv (Rolands hustru)](siv-rolands-hustru.md) - Gift med Roland Birath. 3 kända barn.
 * [Sven Olof Birath (1926 - )](sven-olof-birath-1926.md) - Son till Sven Birath.
-* [Thomas Birath (Anders son)](thomas-birath-anders-son.md) - Son till Anders Birath.
+* [Thomas Birath (Anders son)](thomas-birath-anders-son.md) - Son till Anders Birath och Ulla Kristina Margareta Holmström.
 * [Tora Larsson (1901 - 1979)](tora-larsson-1901-1979.md) - Gift med Nils Adolf Birath. Ett känt barn.
-* [Ulf Birath (Anders son)](ulf-birath-anders-son.md) - Son till Anders Birath.
+* [Ulf Birath (Anders son)](ulf-birath-anders-son.md) - Son till Anders Birath och Ulla Kristina Margareta Holmström.
 * [Åke Birath (1912 - )](ake-birath-1912.md) - Son till Artur Birath och Ragnhild Maria Molin.
 
 # Generation XI
@@ -541,12 +603,14 @@
 
 # Utan angiven generation
 
+* [Abraham Birath (1731 - 1780)](abraham-birath-1731-1780.md) - Nämns i släktens dokument.
 * [Ada Johansson (1892 - 1986)](ada-johansson-1892-1986.md) - Gift med John Birath. 2 kända barn.
 * [Adam Birath (1775 - 1834)](adam-birath-1775.md) - Nämns i släktens dokument.
 * [Aina Lindén (1919 - )](aina-linden-1919.md) - Gift med Erland Birath. 3 kända barn.
 * [Anders Birath (1795 - )](anders-birath-1795.md) - Son till Joseph Birath och Brita Stina Carlsdotter.
 * [Ann Birath](ann-birath.md) - Dotter till Sigvard Birath och Ingrid (Sigvards hustru).
 * [Anna Cathrina Birath (1797 - )](anna-cathrina-birath-1797.md) - Dotter till Joseph Birath och Brita Stina Carlsdotter.
+* [Anna Maria Birath (1785 - 1877)](anna-maria-birath-1785-1877.md) - Nämns i släktens dokument.
 * [Anna-Karin Birath (1980 - )](anna-karin-birath-1980.md) - Dotter till Ulf Birath.
 * [Anneli Svernås](anneli-svernas.md) - Gift med Ola Birath. Ett känt barn.
 * [Annie Birath (1908 - )](annie-birath-1908.md) - Dotter till Erik Sakeus Birath och Ester Eriksson.
@@ -561,6 +625,7 @@
 * [Carl Elmer Birath (1890 - 1991)](carl-elmer-birath-1890-1991.md) - Gift med Gertrud Lindberg.
 * [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md) - Son till Carl Ludwig Birath och Catharina Maria Björkner. Gift med Johanna Matilda Westerberg. 6 kända barn.
 * [Carl Ludwig Birath (1830 - )](carl-ludwig-birath-1830.md) - Gift med Catharina Maria Björkner. Ett känt barn.
+* [Carl Ragnar Birath (1898 - 1987)](carl-ragnar-birath-1898-1987.md) - Nämns i släktens dokument.
 * [Catharina Maria Björkner (1836 - 1896)](catharina-maria-bjorkner-1836-1896.md) - Gift med Carl Ludwig Birath. Ett känt barn.
 * [Christina Birath (1961 - )](christina-birath-1961.md) - Dotter till Gert Birath och Britta (Gerts hustru).
 * [Christina Birath (Jacobs dotter)](christina-birath-jacobs-dotter.md) - Dotter till Jacob Birath (trädgårdsmästare).
@@ -584,6 +649,7 @@
 * [Gustaf Birath (Gustafs son)](gustaf-birath-gustafs-son.md) - Son till Gustaf Birath (Jacobs son).
 * [Gustaf Birath (Jacobs son)](gustaf-birath-jacobs-son.md) - Son till Jacob Birath (trädgårdsmästare). 2 kända barn.
 * [Gustaf Magnus Schwartz (1783 - 1858)](gustaf-magnus-schwartz-1783-1858.md) - Gift med Maria Sophia Birath.
+* [Gösta Natanael Birath (1907 - 1998)](gosta-natanael-birath-1907-1998.md) - Nämns i släktens dokument.
 * [Göta Birath (1927 - )](gota-birath-1927.md) - Dotter till Bror Karl Birath och Julia Karlsson.
 * [Hanna Birath (1982 - )](hanna-birath-1982.md) - Dotter till Björn Birath.
 * [Hanna Sofia Birath (1882 - )](hanna-sofia-birath-1882.md) - Dotter till N.N. Birath (Brevens bruk).
@@ -597,6 +663,7 @@
 * [Ingrid (Sigvards hustru)](ingrid-sigvards-hustru.md) - Gift med Sigvard Birath. 3 kända barn.
 * [Jacob Birath (trädgårdsmästare)](jacob-birath-tradgardsmastare.md) - 5 kända barn.
 * [Jan Birath (1945 - )](jan-birath-1945.md) - Son till Erland Birath och Aina Lindén. Gift med Eva Ekberg. 3 kända barn.
+* [Jean Pira (1593 - 1679)](jean-pira-1593-1679.md) - Gift med Prisette Françoise Douhan. Ett känt barn.
 * [Jennie Birath (1903 - 1992)](jennie-birath-1903-1992.md) - Nämns i släktens dokument.
 * [Johan Birath (1977 - )](johan-birath-1977.md) - Son till Jan Birath och Eva Ekberg.
 * [Johan Birath (Olas son)](johan-birath-olas-son.md) - Son till Ola Birath och Anneli Svernås.
@@ -606,6 +673,7 @@
 * [Joseph Birath (1765 - )](joseph-birath-1765.md) - Gift med Brita Stina Carlsdotter. 3 kända barn.
 * [Julia Karlsson (1888 - 1974)](julia-karlsson-1888-1974.md) - Gift med Bror Karl Birath. 4 kända barn.
 * [Karin Birath (Lennarts dotter)](karin-birath-lennarts-dotter.md) - Dotter till Lennart Birath och Brita (Lennarts hustru).
+* [Katarina Elisabet Birath (1781 - 1870)](katarina-elisabet-birath-1781-1870.md) - Nämns i släktens dokument.
 * [Lena Birath](lena-birath.md) - Dotter till Lennart Birath och Brita (Lennarts hustru).
 * [Lennart Birath (1928 - )](lennart-birath-1928.md) - Son till Sixten Birath och Berta Andersson. Gift med Brita (Lennarts hustru). 6 kända barn.
 * [Lisbeth Birath (1963 - )](lisbeth-birath-1963.md) - Dotter till Gert Birath och Britta (Gerts hustru).
@@ -621,6 +689,7 @@
 * [Oscar Birath](oscar-birath.md) - Son till Gustaf Birath (Jacobs son).
 * [Pedher Bijrhath](pedher-bijrhath.md) - Nämns i släktens dokument.
 * [Pia Birath](pia-birath.md) - Dotter till Sigvard Birath och Ingrid (Sigvards hustru).
+* [Prisette Françoise Douhan (1607 - 1691)](prisette-francoise-douhan-1607-1691.md) - Gift med Jean Pira. Ett känt barn.
 * [Pär Birath](par-birath.md) - Son till Lennart Birath och Brita (Lennarts hustru).
 * [Rut Birath (1912 - )](rut-birath-1912.md) - Dotter till Erik Sakeus Birath och Ester Eriksson.
 * [Sigvard Birath (1931 - )](sigvard-birath-1931.md) - Son till Sixten Birath och Berta Andersson. Gift med Ingrid (Sigvards hustru). 3 kända barn.

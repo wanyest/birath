@@ -5,6 +5,8 @@ description: "Dotter till Eric Birat."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 10 (PDF-sida 13)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 2"
 generation: "VI"
 fodd: "1786-12-18"
 dod: ""
@@ -23,3 +25,7 @@ dod: ""
 ## Beskrivning
 
 Dotter till Eric Birat.
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 21/3 1828.

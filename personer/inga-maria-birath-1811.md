@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Inga Maria Birath (1811 - )"
+title: "Inga Maria Birath (1811 - 1884)"
 description: "Dotter till Eric Birath och Cherstin Larsdotter."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
@@ -9,16 +9,18 @@ sources:
     title: "Släktregister 1988"
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - resource: "https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3"
+    title: "cashol.se (Stefan Holmström): Anna Beata Birath, med hänvisning till kyrkböcker"
 generation: "VI"
 fodd: "1811-03-04"
-dod: ""
+dod: "1884-09-27"
 ---
 
 ## Grunddata
 
 - **Generation:** VI
 - **Född:** 1811-03-04
-- **Död:** —
+- **Död:** 1884-09-27
 - **Föräldrar:** [Eric Birath (1768 - 1827)](eric-birath-1768-1827.md), [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md)
 - **Make/Maka:** —
 - **Barn:** —
@@ -27,3 +29,7 @@ dod: ""
 ## Beskrivning
 
 Dotter till Eric Birath och Cherstin Larsdotter.
+
+## Uppgifter från nätet
+
+- Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3) anger född 4/3 1811, död 27/9 1884, med hänvisning till kyrkböcker.

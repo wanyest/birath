@@ -5,6 +5,8 @@ description: "Son till Justus Birath. Gift med Johanna Kristina Sjögren. Ett k�
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 16 (PDF-sida 19)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 3"
 generation: "VIII"
 fodd: "1847-03-28"
 dod: "1884-06-03"
@@ -32,6 +34,10 @@ Son till Justus Birath. Gift med Johanna Kristina Sjögren. Ett känt barn.
 ## Barn
 
 1. [Axel Birath (1883 - )](axel-birath-1883.md)
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger född 28/2 1846.
 
 ## Att granska
 

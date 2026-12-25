@@ -5,6 +5,8 @@ description: "Son till Eric Birat. Gift med Catharina Elisabeth Österberg. 7 k�
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 10 (PDF-sida 13)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 1"
 generation: "VI"
 fodd: "1799-05-06"
 dod: "1858-02-06"
@@ -45,3 +47,7 @@ Yrke: Torpare och brukare.
 - Kvistbro
 - Edsberg
 - Örebro
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 6/5 1799).

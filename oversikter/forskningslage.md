@@ -11,10 +11,16 @@ Osäkra uppgifter och motsägelser mellan källorna finns samlade i [gransknings
 
 ## Öppna frågor
 
-- **Din egen linje:** kopplingen mellan [Erik Ivar Birath (1887 - )](../personer/erik-ivar-birath-1887.md) och [Sven-Erik Birath](../personer/sven-erik-birath.md) behöver bekräftas.
+- **Din egen linje:** kopplingen mellan [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md) och [Sven-Erik Birath](../personer/sven-erik-birath.md) vilar bara på bokens blad 29. Allt ovanför Erik Ivar stämmer med kyrkboksuppgifter på cashol.se.
 - **Före Johan Byraat:** [Pedher Bijrhath](../personer/pedher-bijrhath.md) och teorin om Jean eller Johan Pira diskuteras i *[På Birath-fronten](pa-birath-fronten.md)*. Ingen av dem är bevisad.
 - **Generation II och III:** nyare forskning räknar med en Erich Birath född ca 1655, se [Erik Birat (1650 - )](../personer/erik-birat-1661.md).
 - **Lösa grenar:** Upplandsgrenen, Gösta Biraths gren och Joseph Biraths gren är inte kopplade till stamträdet, se [översikten](slakten.md).
+
+## Att kontrollera i arkiven
+
+- Riksarkivets kyrkböcker för Hova och Mariestad, för Sven-Erik Biraths födelse.
+- Släktsajten adolfssons.se har personakter för Kvistbro och Svartå bruk, men gick inte att läsa vid sökningen 2026-12-25.
+- Vallonforumets tråd om Birath (forum.vallon.se) gick inte heller att läsa.
 
 ## Saknat material
 

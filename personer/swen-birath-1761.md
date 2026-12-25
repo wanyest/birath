@@ -5,6 +5,8 @@ description: "Son till Erik Birat och Stina Jansdotter. Gift med Stina Larsdotte
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 8 (PDF-sida 11)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50"
+    title: "Geneanet, sökning BIRATH i Kyrkefalla"
 generation: "V"
 fodd: "1761-07-19"
 dod: ""
@@ -36,3 +38,7 @@ Yrke: Mäster vid Årebergs bruk.
 2. [Jacob Birath (1792 - )](jacob-birath-1792.md)
 3. [Inga Beata Birath (1796 - )](inga-beata-birath-1796.md)
 4. [Gustava Birath (1798 - )](gustava-birath-1798.md)
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 11/5 1830, gift med Kristina Persdotter (gifta 11/10 1789).

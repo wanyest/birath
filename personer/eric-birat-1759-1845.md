@@ -9,6 +9,8 @@ sources:
     title: "Släkten Birath (1988), blad 10 (PDF-sida 13)"
   - resource: "../dokument/slaktregister-1988.pdf"
     title: "Släktregister 1988"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 2"
 generation: "V"
 fodd: "1759-03-08"
 dod: "1845-02-20"
@@ -56,3 +58,7 @@ Boken anger inte vilken av de två hustrurna som är mor till vart och ett av ba
 
 - Kvistbro
 - Svartå bruk
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet bozzecj](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 8/3 1759).

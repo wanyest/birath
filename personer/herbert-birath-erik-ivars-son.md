@@ -1,30 +1,40 @@
 ---
 type: Person
-title: "Herbert Birath (Erik Ivars son)"
-description: "Son till Erik Ivar Birath. 2 kända barn."
+title: "Herbert Birath (Erik Ivars son) (1921 - 1953)"
+description: "Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Birgit Elisabet Åkerstedt. 2 kända barn."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 29 (PDF-sida 32)"
+  - resource: "https://www.cashol.se/tng/getperson.php?personID=I1810&tree=3"
+    title: "cashol.se (Stefan Holmström): Håkan Birath, med hänvisning till kyrkböcker"
 generation: "IX"
-fodd: ""
-dod: ""
+fodd: "1921-02-12"
+dod: "1953-09-28"
 ---
 
 ## Grunddata
 
 - **Generation:** IX
-- **Född:** —
-- **Död:** —
-- **Föräldrar:** [Erik Ivar Birath (1887 - )](erik-ivar-birath-1887.md)
-- **Make/Maka:** —
-- **Barn:** [Håkan Birath](hakan-birath.md), [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md)
-- **Födelseort:** —
+- **Född:** 1921-02-12
+- **Död:** 1953-09-28
+- **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md), [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)
+- **Make/Maka:** [Birgit Elisabet Åkerstedt (1924 - 2005)](birgit-elisabet-akerstedt-1924-2005.md)
+- **Barn:** [Håkan Birath (1951 - 1996)](hakan-birath.md), [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md)
+- **Födelseort:** Hova
 
 ## Beskrivning
 
-Son till Erik Ivar Birath. 2 kända barn.
+Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Birgit Elisabet Åkerstedt. 2 kända barn.
+
+## Maka/Make
+
+- [Birgit Elisabet Åkerstedt (1924 - 2005)](birgit-elisabet-akerstedt-1924-2005.md)
 
 ## Barn
 
-1. [Håkan Birath](hakan-birath.md)
+1. [Håkan Birath (1951 - 1996)](hakan-birath.md)
 2. [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1810&tree=3) anger född 12/2 1921, död 28/9 1953, med hänvisning till kyrkböcker. Sidan heter Yngve Herbert. Han gifte sig 24/5 1947 och hade sonen Håkan, vilket stämmer med bokens ”Herbert, 2 barn Kristina, Håkan”.

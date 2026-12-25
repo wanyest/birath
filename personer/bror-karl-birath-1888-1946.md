@@ -5,6 +5,8 @@ description: "Son till Carl Johan Ludwig Birath och Johanna Matilda Westerberg. 
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 45 (PDF-sida 48)"
+  - resource: "https://swerik-project.github.io/person-catalog/i-NQX3X3edpeqDbQG4eYhZLk"
+    title: "SWERIK Person Catalog: Bror Birath"
 generation: ""
 fodd: "1888-05-07"
 dod: "1946-11-25"
@@ -38,3 +40,7 @@ Karlsborg och Stockholm.
 2. [Erland Birath (1916 - )](erland-birath-1916.md)
 3. [Margit Birath (Bror Karls dotter) (1922 - )](margit-birath-bror-karls-dotter-1922.md)
 4. [Göta Birath (1927 - )](gota-birath-1927.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: [SWERIK](https://swerik-project.github.io/person-catalog/i-NQX3X3edpeqDbQG4eYhZLk), en katalog över riksdagsledamöter, anger född 7/5 1888 i Dörarp och död 25/11 1946 i Hedvig Eleonora församling, Stockholm. Han satt i första kammaren 1943.

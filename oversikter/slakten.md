@@ -14,20 +14,20 @@ sources:
 
 # Släkten Birath
 
-Stamfader är [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md), kolbärare och senare hammarsmed, som enligt boken kom till Sverige på 1650-talet. Namnet stavas olika över tid: *Byraat, Bierhatt, Birat, Birath.* Registret har 597 personer. Alla finns i [personlistan](../personer/index.md). Osäkra uppgifter är samlade i [granskningslistan](granskning.md).
+Stamfader är [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md), kolbärare och senare hammarsmed, som enligt boken kom till Sverige på 1650-talet. Namnet stavas olika över tid: *Byraat, Bierhatt, Birat, Birath.* Registret har 666 personer. Alla finns i [personlistan](../personer/index.md). Osäkra uppgifter är samlade i [granskningslistan](granskning.md).
 
 ## Linjen till familjen Westman
 
 | Generation | Person | Gift med |
 |---|---|---|
 | I | [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md) | [Anna (1623 - 1697)](../personer/anna-1623-1697.md) |
-| II | [Erik Birat (1650 - )](../personer/erik-birat-1661.md) | — |
+| II | [Erik Birat (1650 - )](../personer/erik-birat-1661.md) | [Catharina Taberman](../personer/catharina-taberman.md) |
 | III | [Erik Ersson Birat (1683 - 1757)](../personer/erik-ersson-birat-1683-1757.md) | [Maria Larsdotter (1689 - 1775)](../personer/maria-larsdotter-1689-1775.md) |
 | IV | [Johan Birat (1726 - 1800)](../personer/johan-birat-1726-1800.md) | [Ingegärd Larsdotter Kindbom (1734 - 1826)](../personer/ingegard-larsdotter-kindbom-1734-1826.md) |
 | V | [Eric Birath (1768 - 1827)](../personer/eric-birath-1768-1827.md) | [Cherstin Larsdotter (1774 - 1818)](../personer/cherstin-larsdotter-1774-1818.md) |
-| VI | [Erik Ersson Birath (1802 - )](../personer/erik-ersson-birath-1802.md) | [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - )](../personer/maria-olsdotter-1806.md) |
-| VII | [Karl Gustaf Birath (1842 - )](../personer/karl-gustaf-birath-1842.md) | [Johanna Johansdotter (1843 - )](../personer/johanna-johansdotter-1843.md) |
-| VIII | [Erik Ivar Birath (1887 - )](../personer/erik-ivar-birath-1887.md) | — |
+| VI | [Erik Ersson Birath (1802 - 1885)](../personer/erik-ersson-birath-1802.md) | [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](../personer/maria-olsdotter-1806.md) |
+| VII | [Karl Gustaf Birath (1842 - 1924)](../personer/karl-gustaf-birath-1842.md) | [Johanna Johansdotter (1843 - 1920)](../personer/johanna-johansdotter-1843.md) |
+| VIII | [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md) | [Märta Eugenia Johansson (1893 - 1973)](../personer/marta-eugenia-johansson-1893-1973.md) |
 | IX | [Sven-Erik Birath](../personer/sven-erik-birath.md) | [Irene Birath](../personer/irene-birath.md) |
 | X | [Maria Birath Westman (1956 - )](../personer/maria-birath-westman.md) | [Jan Westman](../personer/jan-westman.md) |
 | XI | [Anders Westman (1984 - )](../personer/anders-westman-1984.md) | — |
@@ -37,7 +37,7 @@ Kopplingen mellan generation VIII och IX vilar på bokens blad 29 och behöver b
 
 ## Författarens linje
 
-Johan Birath, som skrev boken och gav ut *På Birath-fronten*, har samma linje till och med [Erik Ersson Birath (1802 - )](../personer/erik-ersson-birath-1802.md).
+Johan Birath, som skrev boken och gav ut *På Birath-fronten*, har samma linje till och med [Erik Ersson Birath (1802 - 1885)](../personer/erik-ersson-birath-1802.md).
 
 | Generation | Person | Gift med |
 |---|---|---|
@@ -98,7 +98,7 @@ Boken ifrågasätter om Joseph är en ”äkta” Birath (blad 51). Börjar med 
 
 ### Utan känd koppling
 
-Personer som nämns i *På Birath-fronten* utan att kunna placeras. 7 personer.
+Personer som nämns i *På Birath-fronten* utan att kunna placeras. 12 personer.
 
 - [Pedher Bijrhath](../personer/pedher-bijrhath.md)
 - [Adam Birath (1775 - 1834)](../personer/adam-birath-1775.md)
@@ -107,3 +107,34 @@ Personer som nämns i *På Birath-fronten* utan att kunna placeras. 7 personer.
 - [Maria Sophia Birath](../personer/maria-sophia-birath.md)
 - [Edith Birath (1922 - 1992)](../personer/edith-birath-1922-1992.md)
 - [Jennie Birath (1903 - 1992)](../personer/jennie-birath-1903-1992.md)
+- [Abraham Birath (1731 - 1780)](../personer/abraham-birath-1731-1780.md)
+- [Katarina Elisabet Birath (1781 - 1870)](../personer/katarina-elisabet-birath-1781-1870.md)
+- [Anna Maria Birath (1785 - 1877)](../personer/anna-maria-birath-1785-1877.md)
+- [Carl Ragnar Birath (1898 - 1987)](../personer/carl-ragnar-birath-1898-1987.md)
+- [Gösta Natanael Birath (1907 - 1998)](../personer/gosta-natanael-birath-1907-1998.md)
+
+## Anders Westmans kända anor
+
+Räknat bakåt från Anders, en rad per led. Fars sida är inte utforskad. ”(nätet)” betyder att personen kommer från en källa utanför släktens dokument, ”(obekräftad)” att uppgiften inte är styrkt.
+
+**1 led bakåt:** [Jan Westman](../personer/jan-westman.md), [Maria Birath Westman (1956 - )](../personer/maria-birath-westman.md).
+
+**2 led bakåt:** [Sven-Erik Birath](../personer/sven-erik-birath.md), [Irene Birath](../personer/irene-birath.md).
+
+**3 led bakåt:** [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md), [Märta Eugenia Johansson (1893 - 1973)](../personer/marta-eugenia-johansson-1893-1973.md) (nätet).
+
+**4 led bakåt:** [Karl Gustaf Birath (1842 - 1924)](../personer/karl-gustaf-birath-1842.md), [Johanna Johansdotter (1843 - 1920)](../personer/johanna-johansdotter-1843.md), [Johan August Johansson (1859 - 1896)](../personer/johan-august-johansson-1859-1896.md) (nätet), [Selma Maria Gustafsdotter (1863 - 1938)](../personer/selma-maria-gustafsdotter-1863-1938.md) (nätet).
+
+**5 led bakåt:** [Erik Ersson Birath (1802 - 1885)](../personer/erik-ersson-birath-1802.md), [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](../personer/maria-olsdotter-1806.md), [Johannes Nilsson (1809 - 1890)](../personer/johannes-nilsson-1809-1890.md) (nätet), [Maria Stina Andersdotter (1811 - 1885)](../personer/maria-stina-andersdotter-1811-1885.md) (nätet), [Johannes Nilsson (1823 - 1891)](../personer/johannes-nilsson-1823-1891.md) (nätet), [Charlotta Olofsdotter (1834 - 1907)](../personer/charlotta-olofsdotter-1834-1907.md) (nätet), [Anders Gustaf Larsson (1834 - 1907)](../personer/anders-gustaf-larsson-1834-1907.md) (nätet), [Anna Stina Svensdotter (1842 - 1919)](../personer/anna-stina-svensdotter-1842-1919.md) (nätet).
+
+**6 led bakåt:** [Eric Birath (1768 - 1827)](../personer/eric-birath-1768-1827.md), [Cherstin Larsdotter (1774 - 1818)](../personer/cherstin-larsdotter-1774-1818.md), [Ola Andersson (1777 - 1812)](../personer/ola-andersson-1777-1812.md) (nätet), [Catharina Larsdotter (1770 - 1834)](../personer/catharina-larsdotter-1770-1834.md) (nätet), [Nils Persson (1782 - 1838)](../personer/nils-persson-1782-1838.md) (nätet), [Stina Larsdotter (1777 - )](../personer/stina-larsdotter-1777.md) (nätet), [Anders Andersson (1782 - 1856)](../personer/anders-andersson-1782-1856.md) (nätet), [Maria Jansdotter (1789 - 1847)](../personer/maria-jansdotter-1789-1847.md) (nätet), [Nils Nilsson (1787 - 1863)](../personer/nils-nilsson-1787-1863.md) (nätet), [Stina Andersdotter (1789 - 1851)](../personer/stina-andersdotter-1789-1851.md) (nätet), [Olof Johansson (1807 - 1869)](../personer/olof-johansson-1807-1869.md) (nätet), [Stina Johansdotter (1807 - 1845)](../personer/stina-johansdotter-1807-1845.md) (nätet), [Lars Andersson (1808 - 1889)](../personer/lars-andersson-1808-1889.md) (nätet), [Maria Johansdotter (1809 - 1893)](../personer/maria-johansdotter-1809-1893.md) (nätet), [Sven Isacsson (1814 - 1897)](../personer/sven-isacsson-1814-1897.md) (nätet), [Eva Stina Nilsdotter (1817 - 1886)](../personer/eva-stina-nilsdotter-1817-1886.md) (nätet).
+
+**7 led bakåt:** [Johan Birat (1726 - 1800)](../personer/johan-birat-1726-1800.md), [Ingegärd Larsdotter Kindbom (1734 - 1826)](../personer/ingegard-larsdotter-kindbom-1734-1826.md), [Lars Persson (1747 - 1814)](../personer/lars-persson-1747-1814.md) (nätet), [Catharina Gustafsdotter (1749 - 1802)](../personer/catharina-gustafsdotter-1749-1802.md) (nätet), [Lars Jönsson](../personer/lars-jonsson.md) (nätet), [Ellika Jönsdotter](../personer/ellika-jonsdotter.md) (nätet), [Per Larsson (1745 - 1826)](../personer/per-larsson-1745-1826.md) (nätet), [Kerstin Nilsdotter (1749 - 1802)](../personer/kerstin-nilsdotter-1749-1802.md) (nätet), [Anders Andersson](../personer/anders-andersson.md) (nätet), [Margareta](../personer/margareta.md) (nätet).
+
+**8 led bakåt:** [Erik Ersson Birat (1683 - 1757)](../personer/erik-ersson-birat-1683-1757.md), [Maria Larsdotter (1689 - 1775)](../personer/maria-larsdotter-1689-1775.md), [Lars Larsson (1715 - 1767)](../personer/lars-larsson-1715-1767.md) (nätet), [Lena Andersdotter (1721 - 1804)](../personer/lena-andersdotter-1721-1804.md) (nätet).
+
+**9 led bakåt:** [Erik Birat (1650 - )](../personer/erik-birat-1661.md).
+
+**10 led bakåt:** [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md), [Anna (1623 - 1697)](../personer/anna-1623-1697.md).
+
+**11 led bakåt:** [Jean Pira (1593 - 1679)](../personer/jean-pira-1593-1679.md) (obekräftad), [Prisette Françoise Douhan (1607 - 1691)](../personer/prisette-francoise-douhan-1607-1691.md) (obekräftad).

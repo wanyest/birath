@@ -7,6 +7,8 @@ sources:
     title: "Släkten Birath (1988), blad 13 (PDF-sida 16)"
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 22 (PDF-sida 25)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50"
+    title: "Geneanet, sökning BIRATH i Kyrkefalla"
 generation: "VII"
 fodd: "1824-06-03"
 dod: ""
@@ -46,3 +48,7 @@ Yrke: Trädgårdsmästare.
 - Kyrkefalla
 - Undenäs
 - Mölltorp
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 12/5 1904.

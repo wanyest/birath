@@ -5,6 +5,8 @@ description: "Son till Johan Gustaf Birath och Christina Hernberg. Gift med Ingr
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 13 (PDF-sida 16)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50"
+    title: "Geneanet, sökning BIRATH i Kyrkefalla"
 generation: "VI"
 fodd: "1790-08-24"
 dod: "1849-08-19"
@@ -46,3 +48,7 @@ Trädgårdsmästare på Ruders egendom i Kyrkefalla.
 ## Platser
 
 - Kyrkefalla
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) har samma datum (född 24/8 1790).

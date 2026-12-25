@@ -5,6 +5,8 @@ description: "Son till Bror Erland Birath och Nanna Qvarnström. Gift med Hilda 
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 38 (PDF-sida 41)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50"
+    title: "Geneanet, sökning BIRATH i Stockholm"
 generation: "IX"
 fodd: "1895-11-29"
 dod: ""
@@ -29,3 +31,7 @@ Yrke: Häradsskrivare.
 ## Maka/Make
 
 - [Hilda Björn (1900 - )](hilda-bjorn-1900.md)
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet valborgj](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50) anger död 1/7 1972.

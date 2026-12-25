@@ -5,6 +5,8 @@ description: "Son till Eric Johan Birath och Johanna Matilda Ersdotter. Gift med
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 32 (PDF-sida 35)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 1"
 generation: "VIII"
 fodd: "1904-12-08"
 dod: ""
@@ -31,3 +33,7 @@ Son till Eric Johan Birath och Johanna Matilda Ersdotter. Gift med Anna (Karl Ot
 ## Barn
 
 1. [Bengt Birath](bengt-birath-norrahammar.md)
+
+## Uppgifter från nätet
+
+- Obekräftat: [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger född 8/2 1904, död 20/5 1986, gift med Anna Karin Maria Sandberg.

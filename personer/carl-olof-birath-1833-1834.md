@@ -19,7 +19,7 @@ dod: "1834"
 - **Generation:** VII
 - **Född:** 1833-12-24
 - **Död:** 1834
-- **Föräldrar:** [Erik Ersson Birath (1802 - )](erik-ersson-birath-1802.md), [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - )](maria-olsdotter-1806.md)
+- **Föräldrar:** [Erik Ersson Birath (1802 - 1885)](erik-ersson-birath-1802.md), [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](maria-olsdotter-1806.md)
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —

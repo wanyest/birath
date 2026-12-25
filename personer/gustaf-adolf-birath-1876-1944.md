@@ -5,6 +5,8 @@ description: "Son till Gustaf Wilhelm Birath och Johanna Lovisa Karlsson. Gift m
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 34 (PDF-sida 37)"
+  - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 2"
 generation: "IX"
 fodd: "1876-04-25"
 dod: "1944-02-07"
@@ -41,3 +43,7 @@ Död i Eskilstuna.
 5. [Allan Sigfrid Birath (1906 - )](allan-sigfrid-birath-1906.md)
 6. [Per Wilhelm Birath (1907 - )](per-wilhelm-birath-1907.md)
 7. [Margaretha Birath (1909 - )](margaretha-birath-1909.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 25/4 1876).

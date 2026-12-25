@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Sven-Erik Birath"
-description: "Son till Erik Ivar Birath. Gift med Irene Birath. 2 kända barn."
+description: "Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2 kända barn."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 29 (PDF-sida 32)"
@@ -22,14 +22,14 @@ granskning: "osaker"
 - **Generation:** IX
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Erik Ivar Birath (1887 - )](erik-ivar-birath-1887.md)
+- **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md), [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)
 - **Make/Maka:** [Irene Birath](irene-birath.md)
 - **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md), [Kent Birath](kent-birath.md)
 - **Födelseort:** —
 
 ## Beskrivning
 
-Son till Erik Ivar Birath. Gift med Irene Birath. 2 kända barn.
+Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2 kända barn.
 
 ## Maka/Make
 
@@ -47,3 +47,4 @@ Son till Erik Ivar Birath. Gift med Irene Birath. 2 kända barn.
 ## Att granska
 
 - Kopplingen uppåt vilar på bokens blad 29: ”Sven-Erik Birath, 2 barn: Mia och Kent”. Att det är denne Sven-Erik stöds av att Maria Birath Westman kallas Mia och står som ”Mia Birath Westman, Mariestad” bland tidningens abonnenter 1994 (*På Birath-fronten* nr 5). Bekräfta gärna.
+- Att Märta Eugenia Johansson är mor är en slutsats: Erik Ivar gifte sig med henne 1915, men cashol.se tar inte upp detta barn.
