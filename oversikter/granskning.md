@@ -56,7 +56,6 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 - [Edith Birath (1922 - 1992)](../personer/edith-birath-1922-1992.md): Ur Social Security Death Index; kopplingen framgår inte.
 - [Enock Birath (1898 - 1954)](../personer/enock-birath-1898-1954.md): Födelseåret anges med frågetecken.
 - [Erik Birath (1861 - )](../personer/erik-birath-1861.md): Föräldrarna framgår inte.
-- [Jacob Birath (trädgårdsmästare)](../personer/jacob-birath-tradgardsmastare.md): Uppgifterna kommer från professor Gösta Birath i Göteborg, dotterson till Christina. Johan Birath föreslår att grenen kanske hör ihop med någon Jacob på blad 13–14.
 - [Jennie Birath (1903 - 1992)](../personer/jennie-birath-1903-1992.md): Ur Social Security Death Index; kopplingen framgår inte.
 - [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md): Boken anger föräldrarna som Anders (Birath?) och Hedvig Westman och säger att en generation saknas någonstans. Han kan alltså inte kopplas till huvudstammen.
 - [Lisbeth Birath (1963 - )](../personer/lisbeth-birath-1963.md): Födelseåret anges med frågetecken.
@@ -91,7 +90,9 @@ Hittade på nätet utan kontrollerbar källa.
 - [Wilhelm Gideon Birath (1889 - 1904)](../personer/wilhelm-gideon-birath-1889-1904.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.
 - [Carl Ragnar Birath (1898 - 1987)](../personer/carl-ragnar-birath-1898-1987.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.
 - [Elly Sofia Birath (1898 - 1964)](../personer/elly-sofia-birath-1898-1964.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument. Kan vara samma person som Else eller Elsie, döttrar till Karl Arvid i släktens dokument.
-- [Gösta Natanael Birath (1907 - 1998)](../personer/gosta-natanael-birath-1907-1998.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.
+- [Gösta Natanael Birath (1907 - 1998)](../personer/gosta-natanael-birath-1907-1998.md): Dödsdatumet kommer bara från ett släktträd på Geneanet.
+- [Emil Birath (1845 - )](../personer/emil-birath.md): Födelseåret står på en överstruken, svårläst rad i husförhörslängden.
+- [Sofia Birath](../personer/sofia-birath.md): Födelsen är inte belagd i kyrkboken.
 - [Karl Tomas Birath (1908 - 1960)](../personer/karl-tomas-birath-1908-1960.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.
 - [Anna-Britta Birath (1909 - 1957)](../personer/anna-britta-birath-1909-1957.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.
 - Barn till Johan Birat och Maria vid Haddebo bruk i Svennevad (avskrift: Svennevad födelsebok): Maria (23/4 1721), Elisabet (11/10 1724) och Abraham (februari 1728).
@@ -113,7 +114,7 @@ Uppgifter om personer som redan finns i dokumenten. De står på personsidan und
 - [Lars Fredrik Birath (1818 - )](../personer/lars-fredrik-birath-1818.md): [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger född 24/11 1816, död 14/1 1864.
 - [Ulrica Birath (1786 - )](../personer/ulrica-birath-1786.md): [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 21/3 1828.
 - [Christina Lisa Birath (1800 - 1884)](../personer/christina-lisa-birath-1800.md): [Geneanet, trädet jurymen](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 31/5 1890, gift med Johan Eriksson.
-- [Jacob Birath (1796 - )](../personer/jacob-birath-1796.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 31/1 1855, gift med Brita Larsdotter (gifta 9/11 1828).
+- [Jacob Birath (1796 - )](../personer/jacob-birath-1796.md): Ett släktträd på Geneanet anger död 31/1 1855 och vigsel 9/11 1828 med Brita Larsdotter. Vigseldatumet är samma dag och månad som hennes födelsedag.
 - [Hedda Christina Birath (1793 - )](../personer/hedda-christina-birath-1793.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 5/5 1857, gift med Elias Jonsson Moberg (gifta 10/1 1829).
 - [Adam Birath (1787 - )](../personer/adam-birath-1787.md): [släktskriften ”Min morfars släkt och anor”](http://hishistory.se/Morfars%20slakt%20version%203%201%20kort.pdf) anger att han dog 1844 i Nysund och var mästersven vid Lidefors.
 - [Eva Sabina Birath (1801 - )](../personer/eva-sabina-birath-1801.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 19/4 1874, gift med Jakob Pettersson.

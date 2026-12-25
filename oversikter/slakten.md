@@ -46,6 +46,30 @@ Johan Birath, som skrev boken och gav ut *På Birath-fronten*, har samma linje t
 | IX | [Elis Börje Birath (1926 - )](../personer/elis-borje-birath-1926.md) | [Doris Forsberg (1927 - )](../personer/doris-forsberg-1927.md) |
 | X | [Johan Birath (1961 - )](../personer/johan-birath.md) | [Linnea Bergström (1960 - )](../personer/linnea-bergstrom-1960.md) |
 
+## Gösta Biraths gren
+
+Grenen börjar med trädgårdsmästaren [Jacob Birath](../personer/jacob-birath-1796.md), son till [Johan Gustaf Birath (1764 - 1798)](../personer/johan-gustaf-birath-1764-1798.md) i generation V. Kopplingen är belagd i Grevbäcks husförhörslängd och hör alltså till huvudträdet. 19 personer räknat med Jacob.
+
+- [Jacob Birath (1796 - )](../personer/jacob-birath-1796.md)
+- [Brita Larsdotter (1806 - )](../personer/brita-larsdotter-1806.md)
+- [Carl Johan Birath (1829 - )](../personer/carl-birath-jacobs-son.md)
+- [Matilda Teresia Blomqvist (1852 - )](../personer/matilda-teresia-blomqvist-1852.md)
+- [Gustaf Birath (1833 - )](../personer/gustaf-birath-jacobs-son.md)
+- [Alexander Birath (1835 - )](../personer/alexander-birath-1835.md)
+- [Emanuel Birath (1839 - 1844)](../personer/emanuel-birath-1839.md)
+- [Carolina Christina Birath (1842 - )](../personer/christina-birath-jacobs-dotter.md)
+- [Emil Birath (1845 - )](../personer/emil-birath.md)
+- [Sofia Birath](../personer/sofia-birath.md)
+- [Gustaf Emil Birath (1877 - )](../personer/emil-birath-carls-son.md)
+- [Gustafva Olivia Birath (1878 - )](../personer/oliva-birath.md)
+- [Oscar Birath](../personer/oscar-birath.md)
+- [Gustaf Birath (Gustafs son)](../personer/gustaf-birath-gustafs-son.md)
+- [Anna Maria Birath (1876 - )](../personer/anna-maria-birath-1876.md)
+- [Aron Natanael Nilsson (1874 - )](../personer/aron-natanael-nilsson-1874.md)
+- [Brita Maria (1901 - )](../personer/brita-maria-1901.md)
+- [Margit Elvira (1903 - )](../personer/margit-elvira-1903.md)
+- [Gösta Natanael Birath (1907 - 1998)](../personer/gosta-natanael-birath-1907-1998.md)
+
 ## Grenar utanför huvudträdet
 
 ### Carl Ludwig-grenen
@@ -71,21 +95,6 @@ En gren vid bruken i Uppland som ännu inte kunnat kopplas till stamträdet (bla
 - [Greta Birath (1917 - )](../personer/greta-birath-1917.md)
 - [Märta Birath (1923 - )](../personer/marta-birath-1923.md)
 - [Stig-Erik Birath (1951 - )](../personer/stig-erik-birath-1951.md)
-
-### Gösta Biraths gren
-
-En lös gren som börjar med en trädgårdsmästare Jacob Birath (blad 50). 10 personer.
-
-- [Jacob Birath (trädgårdsmästare)](../personer/jacob-birath-tradgardsmastare.md)
-- [Carl Birath (Jacobs son)](../personer/carl-birath-jacobs-son.md)
-- [Gustaf Birath (Jacobs son)](../personer/gustaf-birath-jacobs-son.md)
-- [Emil Birath](../personer/emil-birath.md)
-- [Christina Birath (Jacobs dotter)](../personer/christina-birath-jacobs-dotter.md)
-- [Sofia Birath](../personer/sofia-birath.md)
-- [Emil Birath (Carls son)](../personer/emil-birath-carls-son.md)
-- [Oliva Birath](../personer/oliva-birath.md)
-- [Oscar Birath](../personer/oscar-birath.md)
-- [Gustaf Birath (Gustafs son)](../personer/gustaf-birath-gustafs-son.md)
 
 ### Joseph Biraths gren
 

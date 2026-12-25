@@ -12,6 +12,31 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Gösta Biraths gren hör ihop med huvudsläkten
+
+Gösta Biraths gren har hängt löst. Släktboken börjar den med en trädgårdsmästare Jacob Birath, och Johan Birath gissade att han kunde höra ihop med någon Jacob längre upp i släkten. Det stämmer.
+
+**Beviset:** i Grevbäcks husförhörslängd står trädgårdsdrängen **Jacob Birath, född 4/1 1796 i Kyrkefalla**. Det är samma datum och ort som [Jacob](../personer/jacob-birath-1796.md), son till Johan Gustaf Birath och Christina Hernberg (original). Under honom står hustrun Britta Larsdotter och barnen.[^hf]
+
+![Husförhörslängden: Jacob Birath med familj. Grevbäck A I/4, bild 18.](../bilder/grevback-jacob-biraths-familj.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050390_00018)
+
+**Ledet ner till Gösta:**
+
+1. Dottern [Carolina Christina Birath (1842 - )](../personer/christina-birath-jacobs-dotter.md) föddes 1842 på Munkeberg i Grevbäck (original).[^fb]
+2. Hennes dotter [Anna Maria Birath (1876 - )](../personer/anna-maria-birath-1876.md) står hos henne i folkräkningen 1880.[^f1880]
+3. Anna Marias son [Gösta](../personer/gosta-natanael-birath-1907-1998.md), född 1907, blev professor i Göteborg.[^vad]
+
+**Nya personer:** hustrun [Brita Larsdotter (1806 - )](../personer/brita-larsdotter-1806.md), sönerna [Alexander Birath (1835 - )](../personer/alexander-birath-1835.md) och [Emanuel Birath (1839 - 1844)](../personer/emanuel-birath-1839.md) som inte fanns i släktboken, Carl Johans hustru [Matilda Teresia Blomqvist (1852 - )](../personer/matilda-teresia-blomqvist-1852.md), Göstas far [Aron Natanael Nilsson (1874 - )](../personer/aron-natanael-nilsson-1874.md) och Göstas systrar [Brita Maria (1901 - )](../personer/brita-maria-1901.md) och [Margit Elvira (1903 - )](../personer/margit-elvira-1903.md).
+
+**Ändrat:** den lösa posten för trädgårdsmästaren är sammanslagen med Jacob född 1796. Flera barnbarn har fått födelseår ur folkräkningen.
+
+**Fortfarande osäkert:** Emils födelseår står på en svårläst rad, Sofia finns inte i längden, och dödsdatumen för Jacob och Gösta kommer bara från släktträd på nätet.
+
+[^hf]: [Grevbäck, husförhörslängd A I/4, bild 18](https://sok.riksarkivet.se/bildvisning/C0050390_00018), Riksarkivet.
+[^fb]: [Grevbäck, födelsebok C:3, bild 10](https://sok.riksarkivet.se/bildvisning/C0050400_00010), Riksarkivet.
+[^f1880]: [Folkräkningen 1880](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1880=true&AvanceradSok=False&postid=Folk_116709911&tab=post#tab), Riksarkivet.
+[^vad]: [Vem är det 1969, s. 114](https://runeberg.org/vemardet/1969/0114.html).
+
 ### Källhänvisningar på alla personer
 
 Varje personsida har nu en källsiffra efter uppgifterna och en referenslista. Det gäller födelse, död, föräldrar, make eller maka, barn, platser och anteckningar.

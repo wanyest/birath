@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000026 Gösta Biraths gren kopplad**: Grevbäcks husförhörslängd visar att trädgårdsmästaren Jacob Birath är [Jacob född 1796](personer/jacob-birath-1796.md). Posterna är sammanslagna, nya personer är tillagda och två bilder ur kyrkböckerna ligger i `bilder/`.
 * **000025 Källhänvisningar**: Alla källposter i personfilerna har fått id och [^id] efter uppgifterna, PDF-källorna länkar till rätt sida. Uppgifter utan belägg är märkta (källa saknas).
 * **000024 Fördjupning och bilder**: Ny mapp [fördjupningar](fordjupning/index.md) och ny mapp `bilder/`. Fotnoter på Pira- och Byraat-sidorna.
 * **000023 Forskningslogg**: Ny sida, [forskningsloggen](oversikter/forskningslogg.md), med läsbara anteckningar om efterforskningen.
