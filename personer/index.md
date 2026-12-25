@@ -7,7 +7,7 @@
 
 * [Anna Birath (1646 - 1696)](anna-birath-1646-1696.md) - Dotter till Johan Byraat och Anna.
 * [Catharina Taberman](catharina-taberman.md) - Gift med Erik Birat.
-* [Erik Birat (1650 - )](erik-birat-1661.md) - Son till Johan Byraat och Anna. Gift med Catharina Taberman. 4 kända barn.
+* [Erik Birat (1650 - )](erik-birat-1661.md) - Son till Johan Byraat och Anna. Gift med Catharina Taberman. 4 kända barn, möjligen ett femte.
 * [Johan Bierhatt (1661 - )](johan-bierhatt-1661.md) - Son till Johan Byraat och Anna. 6 kända barn.
 
 # Generation III
@@ -29,6 +29,7 @@
 * [Sara Bierhatt (1705 - )](sara-bierhatt-1705.md) - Dotter till Johan Bierhatt.
 * [Sigrid Nilsdotter (1678 - )](sigrid-nilsdotter-1678.md) - Gift med Swen Ersson Birath. 7 kända barn.
 * [Swen Ersson Birath (1685 - 1766)](swen-ersson-birath-1685-1766.md) - Son till Erik Birat. Gift med Annika och Sigrid Nilsdotter. 8 kända barn.
+* [Abraham Biraat (1690 - )](abraham-biraat-1690.md) - Döpt i Finnerödja 1690, troligen son till Erik Birat.
 
 # Generation IV
 

@@ -12,6 +12,15 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Ett barn till för Erik Birat? Abraham, döpt 1690
+
+I Finnerödjas **dopbok**, läst i original, döps **Abraham Biraat** den 18 februari 1690.[^a-c1] Församlingens dopkladd har samma barn och faddrar, och kallar det **Erik Birats barn**.[^a-kl] Jag har lagt till [Abraham](../personer/abraham-biraat-1690.md) som son till [Erik Birat](../personer/erik-birat-1661.md) i din linje.
+
+**Osäkert:** efternamnet i kladden är delvis utnött, och att det är just släktens Erik är en slutsats. Barnet finns inte i släktens dokument.
+
+[^a-c1]: [Finnerödja C:1, bild 15](https://sok.riksarkivet.se/bildvisning/C0050102_00015), Riksarkivet.
+[^a-kl]: [Finnerödja L I a:1, bild 34](https://sok.riksarkivet.se/bildvisning/C0050111_00034), Riksarkivet.
+
 ### Johan Birats dop 1726 är hittat
 
 [Johan Birat](../personer/johan-birat-1726-1800.md), i din direkta linje, står i Nysunds **dopbok**, läst i original: född 16 juli 1726 vid Lidefors, far Eric Biratz, mor Maria Larsdotter.[^dop1726] Födelsedatumet och föräldrarna i släktboken stämmer alltså. Han är inte längre markerad som osäker.

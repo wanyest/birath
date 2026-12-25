@@ -11,7 +11,8 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 
 ## Din egen linje
 
-- [Erik Birat (1650 - )](../personer/erik-birat-1661.md): Födelseåret är osäkert: släktregistret 1988 anger ”ca 1650 (eventuellt i utlandet)”, boken blad 1 anger ”1661?”. Han är inte återfunnen i något arkiv; namnet sluts av sönernas patronymikon Ersson. Nyare forskning (Släktsammanställning nr 5, rättad i *På Birath-fronten* nr 7) räknar med en Erich Birath född ca 1655, änkan Catharina i Hova 1700–1702 och sönerna Johan (född ca 1675) och Erik (född ca 1683). Sammanställningen finns inte i mappen.
+- [Erik Birat (1650 - )](../personer/erik-birat-1661.md): Födelseåret är osäkert: släktregistret 1988 anger ”ca 1650 (eventuellt i utlandet)”, boken blad 1 anger ”1661?”. Namnet sluts av sönernas patronymikon Ersson; han är kanske fadern i Finnerödjas dopkladd 1690. Nyare forskning (Släktsammanställning nr 5, rättad i *På Birath-fronten* nr 7) räknar med en Erich Birath född ca 1655, änkan Catharina i Hova 1700–1702 och sönerna Johan (född ca 1675) och Erik (född ca 1683). Sammanställningen finns inte i mappen.
+- [Abraham Biraat (1690 - )](../personer/abraham-biraat-1690.md): döpt i Finnerödja 1690. Att fadern är släktens Erik Birat är en slutsats.
 - [Erik Ersson Birat (1683 - 1757)](../personer/erik-ersson-birat-1683-1757.md): Födelseår 1683 eller 1684. Brevet 1987 anger ”1684 eller 1685”.
 - [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md): Dopboken 1887 säger att han var Karl Gustafs och Johannas åttonde barn. Vi känner sju, så ett syskon saknas.
 - [Anders Olsson (Kolaretorp)](../personer/anders-olsson-kolaretorp.md): Ny person ur vigselboken 1829, bror till Maria Olsdotter. Att de har samma far är en slutsats av efternamnet.
