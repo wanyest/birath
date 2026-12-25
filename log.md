@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000033 Fem egna fördjupningar**: Nya artiklar i [fördjupningar](fordjupning/index.md) byggda på kyrkböcker, riksdagstryck, forskningsdatabaser och en räkning i personregistret. Ett porträtt av Bror Birath ligger i `bilder/`.
 * **000032 Bakåt från Johan Byraat**: ingen källa hittad för hans mor eller för Jean Piras föräldrar. [Namnartikeln](fordjupning/namnet-birath.md) har fått nästa steg.
 * **000031 Petter Birats döttrar**: [Katarina Elisabet](personer/katarina-elisabet-birath-1781-1870.md) och [Anna Maria](personer/anna-maria-birath-1785-1877.md) är inkopplade i huvudsläkten efter Kyrkefallas födelseböcker.
 * **000030 Erik Birath 1861 inkopplad**: son till [Eric Adolph Birath](personer/eric-adolph-birath-1829.md) enligt Kvistbros födelsebok. Sju nya personer, och släktbokens uppgift om att Eric Adolph var barnlös stämmer inte.
