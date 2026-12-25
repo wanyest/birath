@@ -58,6 +58,11 @@ Dotter till Ola Andersson och Catharina Larsdotter. Gift med Erik Ersson Birath.
 10. [Christina Beata Birath (1848 - 1930)](christina-beata-birath-1848.md)[^brev][^blad-18][^register]
 11. [Johan August Birath (1852 - 1946)](johan-august-birath-1852-1946.md)[^brev][^blad-18][^register]
 
+## Bilder
+
+- ![Lysning och vigsel 1828–1829: drängen Erik Birat och pigan Maria Olsdotter i Högstena. Kvistbro C:7, bild 159.](../bilder/kvistbro-1828-erik-maria-lysning.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00159)
+- ![Födelseboken 1842: Carl Gustaf, son till smeden Eric Birath och Maja Olsdotter. Kvistbro C:8, bild 9.](../bilder/kvistbro-1842-karl-gustaf-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001550_00009)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1963&tree=3) anger född 7/11 1806, död 4/12 1893, med hänvisning till kyrkböcker.[^cashol-1963]

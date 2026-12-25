@@ -34,6 +34,11 @@ Dotter till Erik Ivar Birath och Märta Eugenia Johansson.[^blad-29][^cashol-180
 
 Sjuksköterska enligt brevet 1987.[^blad-29]
 
+## Bilder
+
+- ![Församlingsboken: Erik Ivar Birath, Märta och barnen i Tingshuset. Mariestad A II a:12, sida 822a.](../bilder/mariestad-1930-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074680_00194) (endast familjen)
+- ![Församlingsboken: familjen efter flytten från Hova i december 1923. Mariestad A II a:9, sida 783.](../bilder/mariestad-1924-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074677_00180) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Tillägg: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1809&tree=3) anger namnet Ingegerd Violet och död 29/4 1991 i Borås. Dödsdatumet är inte kontrollerat mot original.[^cashol-1809]

@@ -66,6 +66,14 @@ Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Jo
 - Hova[^cashol-1805][^hovac8-bild-110][^slaktdata][^mariestadaiia9-bild-180][^hovaei6-bild-63][^brev]
 - Mariestad[^cashol-1805][^mariestadaiia9-bild-180][^mariestadaiia12-bild-194][^brev]
 
+## Bilder
+
+- ![Födelseboken 1887: Erik Ivar, odöpt. Föräldrarna var baptister och vägrade dopet. Hova C:8, bild 110.](../bilder/hova-1887-erik-ivar-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017851_00110)
+- ![Födelseboken 1924: Sven Erik, son till vaktmästaren Erik Ivar Birath och Märta Eugenia Johansson i Tingshuset. Mariestad C:14, bild 134.](../bilder/mariestad-1924-sven-erik-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074719_00134) (endast familjen)
+- ![Lysnings- och vigselboken 1915: Erik Ivar Birath och Märta Eugenia Johansson, vigda 22 augusti. Hova E I:6, bild 63.](../bilder/hova-1915-erik-ivar-marta-vigsel.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101992_00063) (endast familjen)
+- ![Församlingsboken: Erik Ivar Birath, Märta och barnen i Tingshuset. Mariestad A II a:12, sida 822a.](../bilder/mariestad-1930-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074680_00194) (endast familjen)
+- ![Församlingsboken: familjen efter flytten från Hova i december 1923. Mariestad A II a:9, sida 783.](../bilder/mariestad-1924-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074677_00180) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1805&tree=3) anger född 31/7 1887, död 29/11 1965, med hänvisning till kyrkböcker. Han döptes inte, eftersom föräldrarna var baptistiskt sinnade. Han dog i Mariestad och gifte sig 22/8 1915 i Hova med Märta Eugenia Johansson.[^cashol-1805]

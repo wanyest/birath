@@ -89,6 +89,14 @@ Smed. Enligt boken hade Erik Ivar flera syskon, varav ett hade tio eller elva ba
 - Kvistbro[^kvistbroc8-bild-9][^blad-29][^brev][^register]
 - Hova[^cashol-1811][^hovac8-bild-110][^hovaei4-bild-75][^hovaf5-bild-48][^blad-29][^brev][^register]
 
+## Bilder
+
+- ![Födelseboken 1887: Erik Ivar, odöpt. Föräldrarna var baptister och vägrade dopet. Hova C:8, bild 110.](../bilder/hova-1887-erik-ivar-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017851_00110)
+- ![Födelseboken 1842: Carl Gustaf, son till smeden Eric Birath och Maja Olsdotter. Kvistbro C:8, bild 9.](../bilder/kvistbro-1842-karl-gustaf-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001550_00009)
+- ![Lysningsboken 1865: Carl Gustaf Birath och Johanna Johansdotter. Hova E I:4, bild 75.](../bilder/hova-1865-karl-gustaf-johanna-lysning.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050766_00075)
+- ![Dödboken 1924: smeden Karl Gustaf Birath, dödsorsak slag. Hova F:5, bild 48.](../bilder/hova-1924-karl-gustaf-dod.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101997_00048) (endast familjen)
+- ![Dödboken 1920: Johanna Johansdotter, hustru till Karl Gustaf Birath, dödsorsak slag. Hova F:5, bild 23.](../bilder/hova-1920-johanna-dod.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101997_00023) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1811&tree=3) anger född 6/1 1842, död 22/10 1924, med hänvisning till kyrkböcker. Han var smed i Hova och gifte sig där 2/12 1865.[^cashol-1811]

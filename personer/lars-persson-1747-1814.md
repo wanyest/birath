@@ -37,6 +37,10 @@ Gift med Catharina Gustafsdotter. Ett känt barn.[^kvistbroc3-bild-128]
 
 1. [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md)[^kvistbroc3-bild-128]
 
+## Bilder
+
+- ![Födelseboken 1774: Cherstin i Ljungstorp, dotter till Lars Persson och Catrina Gustafsdotter. Kvistbro C:3, bild 128.](../bilder/kvistbro-1774-cherstin-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000823_00128)
+
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1986&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1986]

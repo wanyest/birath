@@ -63,6 +63,14 @@ Dotter till Johan August Johansson och Selma Maria Gustafsdotter. Gift med Erik 
 - Hova[^hovaei6-bild-63][^cashol-1806]
 - Mariestad[^mariestadaiia12-bild-194][^cashol-1806]
 
+## Bilder
+
+- ![Födelseboken 1924: Sven Erik, son till vaktmästaren Erik Ivar Birath och Märta Eugenia Johansson i Tingshuset. Mariestad C:14, bild 134.](../bilder/mariestad-1924-sven-erik-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074719_00134) (endast familjen)
+- ![Lysnings- och vigselboken 1915: Erik Ivar Birath och Märta Eugenia Johansson, vigda 22 augusti. Hova E I:6, bild 63.](../bilder/hova-1915-erik-ivar-marta-vigsel.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101992_00063) (endast familjen)
+- ![Födelseboken 1893: Märta Eugenia, dotter till Johan August Johansson och Selma Maria Gustafsdotter. Amnehärad C:8, bild 98.](../bilder/amnehared-1893-marta-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0019856_00098)
+- ![Församlingsboken: Erik Ivar Birath, Märta och barnen i Tingshuset. Mariestad A II a:12, sida 822a.](../bilder/mariestad-1930-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074680_00194) (endast familjen)
+- ![Församlingsboken: familjen efter flytten från Hova i december 1923. Mariestad A II a:9, sida 783.](../bilder/mariestad-1924-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074677_00180) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1806&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1806]

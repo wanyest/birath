@@ -43,6 +43,11 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Birgit Elisabet
 1. [Håkan Birath (1951 - 1996)](hakan-birath.md)[^blad-29][^cashol-1810]
 2. [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md)[^blad-29][^cashol-1810]
 
+## Bilder
+
+- ![Församlingsboken: Erik Ivar Birath, Märta och barnen i Tingshuset. Mariestad A II a:12, sida 822a.](../bilder/mariestad-1930-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074680_00194) (endast familjen)
+- ![Församlingsboken: familjen efter flytten från Hova i december 1923. Mariestad A II a:9, sida 783.](../bilder/mariestad-1924-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074677_00180) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1810&tree=3) anger född 12/2 1921, död 28/9 1953, med hänvisning till kyrkböcker. Sidan heter Yngve Herbert. Han gifte sig 24/5 1947 och hade sonen Håkan, vilket stämmer med bokens ”Herbert, 2 barn Kristina, Håkan”.[^cashol-1810]

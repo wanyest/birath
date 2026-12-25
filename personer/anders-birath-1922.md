@@ -46,6 +46,11 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Ulla Kristina M
 4. [Annika Birath](annika-birath.md)[^blad-29]
 5. [Helen Birath](helen-birath.md)[^blad-29]
 
+## Bilder
+
+- ![Församlingsboken: Erik Ivar Birath, Märta och barnen i Tingshuset. Mariestad A II a:12, sida 822a.](../bilder/mariestad-1930-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074680_00194) (endast familjen)
+- ![Församlingsboken: familjen efter flytten från Hova i december 1923. Mariestad A II a:9, sida 783.](../bilder/mariestad-1924-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074677_00180) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I424&tree=3) anger född 25/12 1922, död 17/10 1975, med hänvisning till kyrkböcker. Sidan heter Anders Robert.[^cashol-424]

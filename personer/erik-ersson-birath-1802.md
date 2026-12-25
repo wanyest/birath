@@ -73,6 +73,12 @@ Klensmed och torpare på Högstena i Svartå. Gift 1/1 1829. Levde enligt en han
 - Kvistbro[^kvistbroc7-bild-159][^kvistbroc6-bild-22][^blad-18][^register][^brev][^pbf7]
 - Svartå bruk[^blad-18][^register][^brev][^pbf7]
 
+## Bilder
+
+- ![Lysning och vigsel 1828–1829: drängen Erik Birat och pigan Maria Olsdotter i Högstena. Kvistbro C:7, bild 159.](../bilder/kvistbro-1828-erik-maria-lysning.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00159)
+- ![Födelseboken 1842: Carl Gustaf, son till smeden Eric Birath och Maja Olsdotter. Kvistbro C:8, bild 9.](../bilder/kvistbro-1842-karl-gustaf-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001550_00009)
+- ![Födelseboken 1802: Erik, född 25 november, son till mästersven Eric Birat i Svartå. Kvistbro C:6, bild 22.](../bilder/kvistbro-1802-erik-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000826_00022)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1962&tree=3) anger född 25/11 1802, död 14/6 1885, med hänvisning till kyrkböcker.[^cashol-1962]

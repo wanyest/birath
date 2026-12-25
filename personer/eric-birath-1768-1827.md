@@ -66,6 +66,11 @@ Gift 6/10 1799 i Kvistbro. Dog vid Svartå bruk av bröstplågor.[^blad-7][^regi
 - Kvistbro[^kvistbroc7-bild-134][^slaktdata][^blad-7][^register][^brev][^pbf7]
 - Svartå bruk[^kvistbroc7-bild-134][^blad-7][^register][^brev][^pbf7]
 
+## Bilder
+
+- ![Födelseboken 1802: Erik, född 25 november, son till mästersven Eric Birat i Svartå. Kvistbro C:6, bild 22.](../bilder/kvistbro-1802-erik-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000826_00022)
+- ![Dödboken 1827: änklingen och mästersvennen Erik Birat vid Svartå bruk, 59½ år. Kvistbro C:7, bild 134.](../bilder/kvistbro-1827-erik-dod.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00134)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1971&tree=3) anger född 12/1 1768, död 4/7 1827, med hänvisning till kyrkböcker.[^cashol-1971]

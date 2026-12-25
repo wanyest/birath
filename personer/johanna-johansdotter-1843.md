@@ -69,6 +69,12 @@ Dotter till Johannes Nilsson och Maria Stina Andersdotter. Gift med Karl Gustaf 
 6. [Ester Maria Birath (1883 - 1965)](ester-maria-birath-1883-1965.md)[^cashol-1818]
 7. [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^blad-29][^hovac8-bild-110]
 
+## Bilder
+
+- ![Födelseboken 1887: Erik Ivar, odöpt. Föräldrarna var baptister och vägrade dopet. Hova C:8, bild 110.](../bilder/hova-1887-erik-ivar-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017851_00110)
+- ![Lysningsboken 1865: Carl Gustaf Birath och Johanna Johansdotter. Hova E I:4, bild 75.](../bilder/hova-1865-karl-gustaf-johanna-lysning.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050766_00075)
+- ![Dödboken 1920: Johanna Johansdotter, hustru till Karl Gustaf Birath, dödsorsak slag. Hova F:5, bild 23.](../bilder/hova-1920-johanna-dod.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101997_00023) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1812&tree=3) anger född 1/3 1843, död 17/9 1920, med hänvisning till kyrkböcker.[^cashol-1812]

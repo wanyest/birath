@@ -37,6 +37,10 @@ Son till Johannes Nilsson och Charlotta Olofsdotter. Gift med Selma Maria Gustaf
 
 1. [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^amneharadc8-bild-98]
 
+## Bilder
+
+- ![Födelseboken 1893: Märta Eugenia, dotter till Johan August Johansson och Selma Maria Gustafsdotter. Amnehärad C:8, bild 98.](../bilder/amnehared-1893-marta-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0019856_00098)
+
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2013&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2013]

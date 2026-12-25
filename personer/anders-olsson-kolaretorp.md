@@ -26,6 +26,10 @@ granskning: "osaker"
 
 Son till Catharina Larsdotter, bror till Maria (Maja) Olsdotter. Bodde i Kolaretorp 1828 och var giftoman vid systerns vigsel.[^kvistbroc7-bild-159]
 
+## Bilder
+
+- ![Lysning och vigsel 1828–1829: drängen Erik Birat och pigan Maria Olsdotter i Högstena. Kvistbro C:7, bild 159.](../bilder/kvistbro-1828-erik-maria-lysning.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00159)
+
 ## Uppgifter från nätet
 
 - Tillägg: nämns som ”Pigans Broder, Anders Olsson i Kolaretorp” vid vigseln 1829 (original: Kvistbro C:7, [bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159)).[^kvistbroc7-bild-159]

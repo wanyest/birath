@@ -41,6 +41,10 @@ Dotter till Lars Jönsson och Ellika Jönsdotter. Gift med Ola Andersson. Ett k�
 1. [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](maria-olsdotter-1806.md)[^kvistbroc7-bild-159]
 2. [Anders Olsson (Kolaretorp)](anders-olsson-kolaretorp.md)[^kvistbroc7-bild-159]
 
+## Bilder
+
+- ![Lysning och vigsel 1828–1829: drängen Erik Birat och pigan Maria Olsdotter i Högstena. Kvistbro C:7, bild 159.](../bilder/kvistbro-1828-erik-maria-lysning.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00159)
+
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1988&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1988]

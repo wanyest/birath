@@ -36,6 +36,11 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson.[^blad-29][^mariestadaiia
 
 Ogift, Mariestad.[^blad-29]
 
+## Bilder
+
+- ![Församlingsboken: Erik Ivar Birath, Märta och barnen i Tingshuset. Mariestad A II a:12, sida 822a.](../bilder/mariestad-1930-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074680_00194) (endast familjen)
+- ![Församlingsboken: familjen efter flytten från Hova i december 1923. Mariestad A II a:9, sida 783.](../bilder/mariestad-1924-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074677_00180) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1808&tree=3) anger född 8/11 1916, död 28/6 1993, med hänvisning till kyrkböcker. Han var ogift, vilket stämmer med boken.[^cashol-1808]

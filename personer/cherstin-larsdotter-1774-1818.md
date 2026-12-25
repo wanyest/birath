@@ -56,6 +56,11 @@ Dog i barnsbörd vid Svartå bruk.[^blad-7]
 6. [Inga Maria Birath (1811 - 1884)](inga-maria-birath-1811.md)[^brev][^register]
 7. [Anna Beata Birath (1813 - 1872)](anna-beata-birath-1813.md)[^brev][^register]
 
+## Bilder
+
+- ![Födelseboken 1802: Erik, född 25 november, son till mästersven Eric Birat i Svartå. Kvistbro C:6, bild 22.](../bilder/kvistbro-1802-erik-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000826_00022)
+- ![Födelseboken 1774: Cherstin i Ljungstorp, dotter till Lars Persson och Catrina Gustafsdotter. Kvistbro C:3, bild 128.](../bilder/kvistbro-1774-cherstin-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000823_00128)
+
 ## Uppgifter från nätet
 
 - Bekräftar: född 13/10 1774 i Ljungstorp, dotter till Lars Persson och Catharina Gustafsdotter (original: Kvistbro C:3, [bild 128](https://sok.riksarkivet.se/bildvisning/C0000823_00128)). [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3) anger 20/10, vilket inte stämmer med dopboken.[^kvistbroc3-bild-128][^cashol-1972]

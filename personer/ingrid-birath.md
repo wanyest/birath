@@ -28,6 +28,10 @@ dod: ""
 
 Dotter till Erik Ivar Birath och Märta Eugenia Johansson.[^blad-29][^mariestadaiia12-bild-194]
 
+## Bilder
+
+- ![Församlingsboken: Erik Ivar Birath, Märta och barnen i Tingshuset. Mariestad A II a:12, sida 822a.](../bilder/mariestad-1930-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074680_00194) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Bekräftar: Ruth Ingrid, dotter till Erik Ivar och Märta, född 5/7 1929 i Mariestad (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).[^mariestadaiia12-bild-194]

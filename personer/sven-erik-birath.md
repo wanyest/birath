@@ -53,6 +53,12 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2
 
 - Mariestad[^mariestadc14-bild-134][^slaktdata][^brev][^anders]
 
+## Bilder
+
+- ![Födelseboken 1924: Sven Erik, son till vaktmästaren Erik Ivar Birath och Märta Eugenia Johansson i Tingshuset. Mariestad C:14, bild 134.](../bilder/mariestad-1924-sven-erik-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074719_00134) (endast familjen)
+- ![Församlingsboken: Erik Ivar Birath, Märta och barnen i Tingshuset. Mariestad A II a:12, sida 822a.](../bilder/mariestad-1930-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074680_00194) (endast familjen)
+- ![Församlingsboken: familjen efter flytten från Hova i december 1923. Mariestad A II a:9, sida 783.](../bilder/mariestad-1924-familjen-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00074677_00180) (endast familjen)
+
 ## Uppgifter från nätet
 
 - Bekräftar: född 23/9 1924, son till vaktmästaren Erik Ivar Birath (född 31/7 1887) och Märta Eugenia Johansson (född 26/7 1893) i Tingshuset. Döpt 2/12 (original: Mariestad C:14, [bild 134](https://sok.riksarkivet.se/bildvisning/00074719_00134)).[^mariestadc14-bild-134]
