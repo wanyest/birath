@@ -78,9 +78,12 @@ Snickaren Carl Ludwig Birath och hans efterkommande, främst i Stockholm (bokens
 
 ### Upplandsgrenen
 
-En gren vid bruken i Uppland som ännu inte kunnat kopplas till stamträdet (blad 49). 15 personer.
+En gren som börjar med en hammarsmed vid Brevens bruk i Närke och senare fanns i Söderfors i Uppland. Den har ännu inte kunnat kopplas säkert till stamträdet (blad 49). 18 personer.
 
-- [N.N. Birath (Brevens bruk)](../personer/nn-birath-brevens-bruk.md)
+- [Anders Peter Birath (1843 - )](../personer/anders-peter-birath-1843.md)
+- [Johanna Sofia Olsdotter (1842 - )](../personer/johanna-sofia-olsdotter-1842.md)
+- [Anna Charlotta Birath (1877 - )](../personer/anna-charlotta-birath-1877.md)
+- [Josef Emanuel Birath (1881 - )](../personer/josef-emanuel-birath-1881.md)
 - [Erik Sakeus Birath (1879 - )](../personer/erik-sakeus-birath-1879.md)
 - [Hanna Sofia Birath (1882 - )](../personer/hanna-sofia-birath-1882.md)
 - [Hildur Birath](../personer/hildur-birath.md)

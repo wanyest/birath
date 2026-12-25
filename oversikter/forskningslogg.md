@@ -12,6 +12,28 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Grenen från Brevens bruk har fått en stamfar, och ett möjligt spår till huvudsläkten
+
+Släktboken börjar ”Upplandsgrenen” med en okänd ”? Birath”. Nu vet vi vem han var.
+
+**Erik Sakeus födelse 1879** i Asker (original) visar att fadern var **hammarsmeden [Anders Peter Birath](../personer/anders-peter-birath-1843.md)** vid Brevens bruk och modern [Johanna Sofia Olsdotter](../personer/johanna-sofia-olsdotter-1842.md).[^as]
+
+![Födelseboken 1879: Erik Zakeus vid Brevens bruk. Asker C:8, bild 137.](../bilder/asker-1879-erik-zakeus-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/F0001033_00137)
+
+**Folkräkningarna** säger att Anders Peter föddes 1843 i Fägre i Västergötland.[^fr] I pastoratets födelsebok finns **Anders Petter, född 14 januari 1843 i Trästena**, son till den ogifta pigan **Gustafva Birath**, 24 år (original).[^tr]
+
+![Födelseboken 1843: Anders Petter, son till pigan Gustafva Birath. Trästena, bild 25.](../bilder/trastena-1843-anders-petter-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050361_00025)
+
+**Möjlig koppling, inte bevisad:** i huvudsläkten finns [Gustava Birath](../personer/gustava-birath-1819.md), född 1819, dotter till mästersmeden [Jacob Birath](../personer/jacob-birath-1792.md). Åldern stämmer och båda släktgrenarna är smeder. Jag har tittat på Gullhagen och sidorna för socknens övriga i Trästenas husförhörslängd 1841–1857 utan att se pigan. Längden 1831–1841 har jag inte kunnat läsa, eftersom bilderna inte laddades. Därför har jag **inte** kopplat ihop dem. Det som skulle avgöra saken är en längd eller flyttningsattest som visar var Gustafva i Trästena var född.
+
+**Ändrat:** ”N.N. Birath” är nu Anders Peter. Två barn som saknades i boken är tillagda, [Anna Charlotta](../personer/anna-charlotta-birath-1877.md) och [Josef Emanuel](../personer/josef-emanuel-birath-1881.md). [Valfrid](../personer/valfrid-birath.md) stod som dotter men var en son.
+
+**Carl Ludwig-grenen:** jag har sökt i folkräkningarna och Släktdata efter Carl Ludwig (född 1830) och hans son utan att hitta föräldrarna. Grenen är fortfarande lös. Nästa steg vore sonens födelsebok i Stockholm 1859, men jag vet inte vilken församling.
+
+[^as]: [Asker, födelsebok C:8, bild 137](https://sok.riksarkivet.se/bildvisning/F0001033_00137), Riksarkivet.
+[^fr]: [Folkräkningen 1880](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1880=true&AvanceradSok=False&postid=Folk_117239312&tab=post#tab), Riksarkivet.
+[^tr]: [Fägre och Trästena, födelsebok C:5, bild 25](https://sok.riksarkivet.se/bildvisning/C0050361_00025), Riksarkivet.
+
 ### Joseph Birath född 1765 i Lagerfors
 
 Jag har läst Josephs födelse i original. Han föddes den 17 januari 1765 och döptes två dagar senare. Fadern var **Anders Birath, smed vid Lagerfors** i Bällefors, och modern **Hedvig Westman**.[^bf] Det bekräftar släktbokens föräldrar, som boken själv var osäker på.

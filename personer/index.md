@@ -659,7 +659,7 @@
 * [Enock Birath (1898 - 1954)](enock-birath-1898-1954.md) - Son till Carl Johan Ludwig Birath och Johanna Matilda Westerberg.
 * [Erik Birath (1861 - )](erik-birath-1861.md) - Nämns i släktens dokument.
 * [Erik Birath (1914 - )](erik-birath-1914.md) - Son till Bror Karl Birath och Julia Karlsson. Gift med Gertrud Karlsson. 2 kända barn.
-* [Erik Sakeus Birath (1879 - )](erik-sakeus-birath-1879.md) - Son till N.N. Birath (Brevens bruk). Gift med Ester Eriksson. 9 kända barn.
+* [Erik Sakeus Birath (1879 - )](erik-sakeus-birath-1879.md) - Son till hammarsmeden Anders Peter Birath och Johanna Sofia Olsdotter. Gift med Ester Eriksson. 9 kända barn.
 * [Erland Birath (1916 - )](erland-birath-1916.md) - Son till Bror Karl Birath och Julia Karlsson. Gift med Aina Lindén. 3 kända barn.
 * [Ester Eriksson (1882 - )](ester-eriksson-1882.md) - Gift med Erik Sakeus Birath. 9 kända barn.
 * [Eva Birath (Lennarts dotter)](eva-birath-lennarts-dotter.md) - Dotter till Lennart Birath och Brita (Lennarts hustru).
@@ -671,10 +671,10 @@
 * [Gustaf Magnus Schwartz (1783 - 1858)](gustaf-magnus-schwartz-1783-1858.md) - Gift med Maria Sophia Birath.
 * [Göta Birath (1927 - )](gota-birath-1927.md) - Dotter till Bror Karl Birath och Julia Karlsson.
 * [Hanna Birath (1982 - )](hanna-birath-1982.md) - Dotter till Björn Birath.
-* [Hanna Sofia Birath (1882 - )](hanna-sofia-birath-1882.md) - Dotter till N.N. Birath (Brevens bruk).
+* [Hanna Sofia Birath (1882 - )](hanna-sofia-birath-1882.md) - Dotter till hammarsmeden Anders Peter Birath och Johanna Sofia Olsdotter.
 * [Hans Birath (1931 - )](hans-birath-1931.md) - Son till Erik Sakeus Birath och Ester Eriksson.
 * [Herman Birath (1910 - )](herman-birath-1910.md) - Son till Erik Sakeus Birath och Ester Eriksson.
-* [Hildur Birath](hildur-birath.md) - Dotter till N.N. Birath (Brevens bruk).
+* [Hildur Birath (1887 - )](hildur-birath.md) - Dotter till hammarsmeden Anders Peter Birath och Johanna Sofia Olsdotter.
 * [Inga Birath (Lennarts dotter)](inga-birath-lennarts-dotter.md) - Dotter till Lennart Birath och Brita (Lennarts hustru).
 * [Inga Birath (Sixtens dotter) (1913 - )](inga-birath-sixtens-dotter-1913.md) - Dotter till Sixten Birath och Berta Andersson.
 * [Ingela Birath (1973 - )](ingela-birath-1973.md) - Dotter till Jan Birath och Eva Ekberg.
@@ -706,7 +706,6 @@
 * [Marianne Birath (1955 - )](marianne-birath-1955.md) - Dotter till Erland Birath och Aina Lindén.
 * [Mikael Birath (1981 - )](mikael-birath-1981.md) - Son till Jan Birath och Eva Ekberg.
 * [Märta Birath (1923 - )](marta-birath-1923.md) - Dotter till Erik Sakeus Birath och Ester Eriksson.
-* [N.N. Birath (Brevens bruk)](nn-birath-brevens-bruk.md) - 4 kända barn.
 * [Ola Birath](ola-birath.md) - Son till Sigvard Birath och Ingrid (Sigvards hustru). Gift med Anneli Svernås. Ett känt barn.
 * [Pedher Bijrhath](pedher-bijrhath.md) - Nämns i släktens dokument.
 * [Pia Birath](pia-birath.md) - Dotter till Sigvard Birath och Ingrid (Sigvards hustru).
@@ -719,8 +718,12 @@
 * [Ulf Birath (1946 - )](ulf-birath-1946.md) - Son till Erik Birath och Gertrud Karlsson. Ett känt barn.
 * [Ulla Birath](ulla-birath.md) - Dotter till Lennart Birath och Brita (Lennarts hustru).
 * [Uno Birath (1919 - )](uno-birath-1919.md) - Son till Erik Sakeus Birath och Ester Eriksson. Ett känt barn.
-* [Valfrid Birath](valfrid-birath.md) - Dotter till N.N. Birath (Brevens bruk).
+* [Valfrid Birath (1889 - )](valfrid-birath.md) - Son till hammarsmeden Anders Peter Birath och Johanna Sofia Olsdotter.
 * [Verner Birath (1887 - 1931)](verner-birath-1887-1931.md) - Son till Carl Johan Ludwig Birath och Johanna Matilda Westerberg.
 * [Victor Carlsson (1843 - )](victor-carlsson-1843.md) - Son till Adam Tiderman.
 * [Anders Birath (smed i Lagerfors)](anders-birath-lagerfors.md) - Smed vid Lagerfors i Bällefors. Far till Joseph Birath.
 * [Hedvig Westman](hedvig-westman.md) - Mor till Joseph Birath.
+* [Anders Peter Birath (1843 - )](anders-peter-birath-1843.md) - Hammarsmed vid Brevens bruk. Gift med Johanna Sofia Olsdotter. 6 kända barn.
+* [Johanna Sofia Olsdotter (1842 - )](johanna-sofia-olsdotter-1842.md) - Gift med hammarsmeden Anders Peter Birath.
+* [Anna Charlotta Birath (1877 - )](anna-charlotta-birath-1877.md) - Dotter till Anders Peter Birath och Johanna Sofia Olsdotter. Finns inte i släktboken.
+* [Josef Emanuel Birath (1881 - )](josef-emanuel-birath-1881.md) - Son till Anders Peter Birath och Johanna Sofia Olsdotter. Finns inte i släktboken.

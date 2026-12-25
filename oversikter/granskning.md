@@ -60,7 +60,7 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 - [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md): Föräldrarna är belagda i födelseboken 1765, men det är okänt hur fadern, smeden Anders Birath i Lagerfors, hör ihop med huvudstammen.
 - [Lisbeth Birath (1963 - )](../personer/lisbeth-birath-1963.md): Födelseåret anges med frågetecken.
 - [Maria Sophia Birath](../personer/maria-sophia-birath.md): Vilka föräldrar hon har framgår inte. Hon ska inte förväxlas med Maria Sofia (f. 1829), dotter till Eric Adolph, utan att det kontrolleras.
-- [N.N. Birath (Brevens bruk)](../personer/nn-birath-brevens-bruk.md): Förnamnet är okänt (”? Birath” i boken).
+- [Anders Peter Birath (1843 - )](../personer/anders-peter-birath-1843.md): Han kan vara son till [Gustava Birath](../personer/gustava-birath-1819.md) och därmed höra till huvudsläkten, men det är inte belagt.
 - [Pedher Bijrhath](../personer/pedher-bijrhath.md): Släktskapet med Johan Byraat är obevisat.
 
 ## Möjliga nya personer
