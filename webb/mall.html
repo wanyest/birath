@@ -28,14 +28,14 @@ button{cursor:pointer;background:var(--yta);border:1px solid var(--linje);border
 button:hover{border-color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 a{color:var(--accent)}
-header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:12px 20px;border-bottom:3px double var(--linje)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:12px 20px;border-bottom:3px double var(--linje)}
 h1{font:400 30px/1.1 var(--rubrik);margin:0}
 h1 small{display:block;font:600 13px var(--bread);color:var(--svag);margin-top:2px}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav button{border:0;background:none;border-radius:0;border-bottom:3px solid transparent;padding:6px 10px;font-weight:600;color:var(--svag)}
 nav button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--accent)}
-.saknas{margin-left:auto}
-.sok{position:relative;flex:1 1 220px;max-width:340px}
+.saknas{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px}
+.sok{position:relative;flex:1 1 170px;max-width:340px}
 .sok input{width:100%;padding:8px 12px;border:1px solid var(--linje);border-radius:6px;background:var(--yta)}
 #traffar{position:absolute;z-index:30;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--yta);border:1px solid var(--linje);border-radius:8px;box-shadow:var(--skugga);max-height:60vh;overflow:auto}
 #traffar:empty{display:none}
@@ -234,6 +234,11 @@ dialog label{display:block;font-weight:600;margin:10px 0}
 dialog small{display:block;font-weight:400;color:var(--svag)}
 dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:3px;padding:7px 10px;border:1px solid var(--linje);border-radius:6px;background:var(--bg);color:var(--text);font:inherit;font-weight:400}
 dialog [hidden]{display:none}
+#om-markering{position:fixed;z-index:30;box-shadow:var(--skugga)}
+#om-markering[hidden]{display:none}
+#forslag-om{overflow-wrap:anywhere}
+#forslag blockquote{margin:6px 0 0;padding-left:10px;border-left:3px solid var(--linje);font-style:italic;max-height:6.5em;overflow:auto}
+#f-fax{position:absolute!important;left:-9999px}
 #tips{position:fixed;z-index:40;pointer-events:none;background:var(--text);color:var(--bg);font-size:13px;padding:4px 9px;border-radius:5px;max-width:260px}
 #tips[hidden]{display:none}
 @media (max-width:900px){
@@ -252,7 +257,7 @@ dialog [hidden]{display:none}
 <header>
   <h1>Släkten Birath<small id="under"></small></h1>
   <nav role="tablist" id="flikar"></nav>
-  <button class="saknas" data-forslag="ny">Saknas någon?</button>
+  <span class="saknas"><button data-forslag="sida">Kommentera</button> <button data-forslag="ny">Saknas någon?</button></span>
   <div class="sok">
     <input id="sok" type="search" placeholder="Sök person eller ort" autocomplete="off" aria-label="Sök person eller ort">
     <ul id="traffar"></ul>
@@ -265,6 +270,7 @@ dialog [hidden]{display:none}
   <button id="oppna-kort">Visa personkortet</button>
 </div>
 <div id="tips" hidden></div>
+<button id="om-markering" data-forslag="markering" hidden>Kommentera det markerade</button>
 <dialog id="visare" aria-label="Bild">
   <div class="rad"><span id="visare-text"></span><span class="rad"><a id="visare-original" target="_blank" rel="noopener">Originalet</a><button id="visare-stang">Stäng</button></span></div>
   <div class="yta"><img id="visare-bild" alt=""></div>
@@ -274,14 +280,16 @@ dialog [hidden]{display:none}
     <h2 id="forslag-rubrik">Rätta eller lägg till</h2>
     <p class="hjalp" id="forslag-om"></p>
     <label>Vad vill du göra?
-      <select id="f-typ" name="typ"><option>Rätta ett fel</option><option>Lägga till uppgifter</option><option>Berätta om en person som saknas</option><option>Ta bort uppgifter om mig själv</option></select></label>
-    <label>Vad gäller det?
+      <select id="f-typ" name="typ"><option>Rätta ett fel</option><option>Lägga till uppgifter</option><option>Berätta om en person som saknas</option><option>Ta bort uppgifter om mig själv</option><option>Annan synpunkt</option></select></label>
+    <label id="f-falt-rad">Vad gäller det?
       <select id="f-falt" name="falt"><option>Namn</option><option>Födelsedatum eller födelseort</option><option>Dödsdatum</option><option>Föräldrar</option><option>Make eller maka</option><option>Barn</option><option>Yrke eller bostadsort</option><option>Berättelse eller minne</option><option>Annat</option></select></label>
     <label>Vad ska det stå?<textarea id="f-text" name="text" rows="5" required maxlength="4000"></textarea></label>
     <label>Hur vet du det? <small>Till exempel kyrkbok, familjebibel, eget minne eller en länk.</small><textarea id="f-kalla" name="kalla" rows="2" maxlength="1000"></textarea></label>
     <label>Ditt namn, om du vill<input id="f-namn" name="namn" maxlength="100" autocomplete="name"></label>
-    <p class="hjalp">Förslaget öppnas som ett ärende på GitHub, där du själv skickar in det. Du behöver ett GitHub-konto. <strong>Ärendet kan läsas av alla</strong>, så skriv inget som inte får synas. Vill du få uppgifter om dig själv borttagna kan du hellre höra av dig direkt till Anders. Trädet ändras först när förslaget är kontrollerat.</p>
-    <div class="rad"><button type="submit" id="f-skicka">Öppna ärendet på GitHub</button><button type="button" id="f-stang">Stäng</button></div>
+    <input id="f-fax" name="fax" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="hjalp" id="f-hjalp"></p>
+    <div id="f-koll"></div>
+    <div class="rad"><button type="submit" id="f-skicka"></button><button type="button" id="f-stang">Stäng</button></div>
     <p id="f-status" role="status"></p>
     <textarea id="f-kopia" rows="8" readonly hidden aria-label="Förslaget som text"></textarea>
   </form>
@@ -1038,36 +1046,110 @@ function ritaKort() {
 }
 
 /* ---------- rättelser och tillägg ---------- */
-let forslagOm = null;
+// vad förslaget gäller: vy, person, artikel, avsnitt och markerad text
+let om = null, markering = null;
+// med en mottagare (webb/cloudflare.md) skickas förslaget direkt, annars öppnas ett förifyllt ärende
+let viaTjanst = !!(DATA.mottagare && DATA.turnstile && DATA.sida && location.origin === new URL(DATA.sida).origin);
+let kollId = null, kollSkript = null;
+const OFFENTLIGT = "<strong>Det kan läsas av alla</strong>, även namnet du skriver, så skriv inga kontaktuppgifter och inget känsligt om levande personer. Vill du få uppgifter om dig själv borttagna kan du hellre höra av dig direkt till Anders. Trädet ändras först när förslaget är kontrollerat.";
+function sattSatt() {
+  $("#f-skicka").textContent = viaTjanst ? "Skicka förslaget" : "Öppna ärendet på GitHub";
+  $("#f-hjalp").innerHTML = (viaTjanst ? "Förslaget sparas som ett offentligt ärende på GitHub. Du behöver inget konto. " : "Förslaget öppnas som ett ärende på GitHub, där du själv skickar in det. Du behöver ett GitHub-konto. ") + OFFENTLIGT;
+  $("#f-koll").hidden = !viaTjanst;
+}
+// kontrollen mot robotar hämtas först när någon öppnar formuläret
+function visaKoll() {
+  if (!viaTjanst || kollId !== null) return;
+  kollSkript ||= new Promise((klart, fel) => {
+    const sk = document.createElement("script");
+    sk.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    sk.onload = klart; sk.onerror = fel; document.head.append(sk);
+  }).then(() => { kollId = window.turnstile.render("#f-koll", {sitekey: DATA.turnstile, size: "flexible"}); })
+    .catch(() => { viaTjanst = false; sattSatt(); });
+}
+const markeringen = () => {
+  const s = getSelection(), t = s.toString().replace(/\s+/g, " ").trim();
+  if (!t || s.isCollapsed) return null;
+  const nod = s.anchorNode.parentElement, ruta = nod?.closest("#vy,#kortet");
+  if (!ruta) return null;
+  let avsnitt = "";
+  for (const h of ruta.querySelectorAll("h2,h3,h4")) if (h.compareDocumentPosition(s.anchorNode) & Node.DOCUMENT_POSITION_FOLLOWING) avsnitt = [...h.childNodes].filter(n => !n.classList?.contains("ref") && !n.classList?.contains("utankalla")).map(n => n.textContent).join("").trim();
+  return {text: t.slice(0, 1000), avsnitt, iKortet: ruta.id === "kortet", rect: s.getRangeAt(0).getBoundingClientRect()};
+};
+document.addEventListener("selectionchange", () => {
+  const knapp = $("#om-markering"), m = !$("#forslag").open && markeringen();
+  knapp.hidden = !m;
+  if (!m) return;
+  markering = m;
+  knapp.style.left = Math.max(8, Math.min(m.rect.left, innerWidth - knapp.offsetWidth - 8)) + "px";
+  knapp.style.top = Math.max(8, Math.min(m.rect.bottom + 8, innerHeight - knapp.offsetHeight - 8)) + "px";
+});
+document.addEventListener("scroll", () => $("#om-markering").hidden = true, true);
+// annars försvinner markeringen när man trycker på knappen
+$("#om-markering").addEventListener("pointerdown", e => e.preventDefault());
 function oppnaForslag(typ) {
-  const forra = forslagOm;
-  forslagOm = typ === "person" ? P[vald] : null;
-  // en påbörjad text hör till den person den skrevs om
-  if (forra !== forslagOm) $("#f-text").value = $("#f-kalla").value = "";
-  $("#forslag-om").textContent = forslagOm ? "Gäller " + forslagOm.titel : "Skriv vem det gäller och hur personen hör ihop med släkten.";
-  $("#f-typ").selectedIndex = forslagOm ? 0 : 2;
-  $("#f-status").textContent = ""; $("#f-kopia").hidden = true;
+  const m = typ === "markering" ? markering : null;
+  const person = typ === "person" || m?.iKortet ? vald : "";
+  const artikel = !person && typ !== "ny" && vy === "fordjupning" ? amne : "";
+  const nytt = {vy, person, artikel, avsnitt: m?.avsnitt || "", markerat: m?.text || "",
+    personnamn: person ? [P[person].namn, ar(P[person])].filter(Boolean).join(", ") : "", artikelnamn: artikel ? DATA.amnen.find(a => a.id === artikel)?.titel || "" : ""};
+  // en påbörjad text hör till det den skrevs om
+  if (om && JSON.stringify(om) !== JSON.stringify(nytt)) $("#f-text").value = $("#f-kalla").value = "";
+  om = nytt;
+  const vad = typ === "ny" ? "Skriv vem det gäller och hur personen hör ihop med släkten." :
+    "Gäller " + [person ? om.personnamn : artikel ? "artikeln " + om.artikelnamn : "sidan " + VYER.find(x => x[0] === vy)[1].replace(/ \(.*/, ""), om.avsnitt && om.avsnitt !== om.personnamn ? "avsnittet " + om.avsnitt : ""].filter(Boolean).join(", ");
+  $("#forslag-om").innerHTML = esc(vad) + (om.markerat ? `<blockquote>${esc(om.markerat)}</blockquote>` : "");
+  $("#f-typ").value = typ === "ny" ? "Berätta om en person som saknas" : typ === "sida" ? "Annan synpunkt" : "Rätta ett fel";
+  $("#f-falt-rad").hidden = !person;
+  const falten = [...$("#f-falt").options].map(o => o.value);
+  $("#f-falt").value = falten.includes(om.avsnitt) ? om.avsnitt : m ? "Annat" : "Namn";
+  $("#f-status").textContent = ""; $("#f-kopia").hidden = true; $("#om-markering").hidden = true;
+  sattSatt(); visaKoll();
   $("#forslag").showModal();
 }
 $("#f-stang").onclick = () => $("#forslag").close();
+// förslaget som förifyllt ärende, för den som har ett GitHub-konto
+function forArende(d) {
+  const titel = `${d.typ}: ${om.personnamn || om.artikelnamn || "sidan"}` + (om.person ? ` (${d.falt.toLowerCase()})` : "");
+  const lank = DATA.sida ? `${DATA.sida}#${om.vy}${om.person ? "/" + om.person : om.artikel ? "/" + om.artikel : ""}` : "";
+  const text = [["Sida", VYER.find(x => x[0] === om.vy)?.[1]], ["Länk", lank], ["Person", om.personnamn], ["Artikel", om.artikelnamn], ["Avsnitt", om.avsnitt], ["Markerad text", om.markerat],
+    ["Typ", d.typ], ["Gäller", om.person ? d.falt : ""], ["Förslag", d.text], ["Källa", d.kalla], ["Från", d.namn]]
+    .filter(([, v]) => v).map(([k, v]) => `**${k}:** ${v}`).join("\n\n");
+  const adress = brod => DATA.arenden + "?" + new URLSearchParams({title: titel, body: brod});
+  const url = adress(text), lang = url.length > 7000;
+  // för långa adresser avvisas av GitHub, då får texten klistras in för hand
+  return {url: lang ? adress("Klistra in förslaget här.") : url, lang, text};
+}
+function visaKopia(text) {
+  const ruta = $("#f-kopia"); ruta.value = text; ruta.hidden = false; ruta.select();
+  navigator.clipboard?.writeText(text).catch(() => {});
+}
+async function skicka(d) {
+  const status = $("#f-status"), knapp = $("#f-skicka"), token = window.turnstile?.getResponse(kollId);
+  if (!token) return void (status.textContent = "Vänta tills kontrollen ovanför är klar och försök igen.");
+  knapp.disabled = true; status.textContent = "Skickar …";
+  try {
+    const r = await fetch(DATA.mottagare, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({...om, ...d, token})});
+    const svaret = await r.json();
+    if (!r.ok || !svaret.ok) throw new Error(svaret.fel);
+    $("#f-text").value = $("#f-kalla").value = "";
+    status.innerHTML = "Tack! Förslaget är skickat." + (svaret.url ? ` <a href="${esc(svaret.url)}" target="_blank" rel="noopener">Se ärendet.</a>` : "");
+  } catch (fel) {
+    const a = forArende(d);
+    status.innerHTML = `${esc(fel.message && !(fel instanceof TypeError || fel instanceof SyntaxError) ? fel.message : "Förslaget kom inte fram.")} Texten finns kvar. Har du ett GitHub-konto kan du <a href="${esc(a.url)}" target="_blank" rel="noopener">öppna ärendet själv</a>.`;
+    if (a.lang) visaKopia(a.text);
+  }
+  knapp.disabled = false;
+  window.turnstile?.reset(kollId);
+}
 $("#forslag-form").addEventListener("submit", e => {
   e.preventDefault();
   const d = Object.fromEntries(new FormData(e.target));
-  const vem = forslagOm ? forslagOm.titel : "ny person";
-  const titel = `${d.typ}: ${vem}` + (forslagOm ? ` (${d.falt.toLowerCase()})` : "");
-  const text = [["Person", forslagOm ? forslagOm.titel : "(saknas i trädet)"], ["Personens sida", forslagOm ? forslagOm.id : ""], ["Typ", d.typ], ["Gäller", d.falt], ["Förslag", d.text], ["Källa", d.kalla], ["Från", d.namn]]
-    .filter(([, v]) => v).map(([k, v]) => `**${k}:** ${v}`).join("\n\n");
-  const adress = brod => DATA.arenden + "?" + new URLSearchParams({title: titel, body: brod});
-  let url = adress(text);
-  // för långa adresser avvisas av GitHub, då får texten klistras in för hand
-  const lang = url.length > 7000;
-  if (lang) {
-    url = adress("Klistra in förslaget här.");
-    const ruta = $("#f-kopia"); ruta.value = text; ruta.hidden = false; ruta.select();
-    navigator.clipboard?.writeText(text).catch(() => {});
-  }
-  window.open(url, "_blank", "noopener");
-  $("#f-status").innerHTML = (lang ? "Texten är för lång att skicka med. Den är kopierad, klistra in den i ärendet. " : "Skicka in ärendet på GitHub för att förslaget ska komma fram. ") + `<a href="${esc(url)}" target="_blank" rel="noopener">Öppnades inget? Öppna ärendet här.</a>`;
+  if (viaTjanst) return void skicka(d);
+  const a = forArende(d);
+  if (a.lang) visaKopia(a.text);
+  window.open(a.url, "_blank", "noopener");
+  $("#f-status").innerHTML = (a.lang ? "Texten är för lång att skicka med. Den är kopierad, klistra in den i ärendet. " : "Skicka in ärendet på GitHub för att förslaget ska komma fram. ") + `<a href="${esc(a.url)}" target="_blank" rel="noopener">Öppnades inget? Öppna ärendet här.</a>`;
 });
 
 /* ---------- sök ---------- */
@@ -1186,14 +1268,21 @@ new ResizeObserver(() => {
     else dragLinjer();
   });
 }).observe($("#vy"));
-addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VYER.some(x => x[0] === v) && v !== vy) visa(v); });
+// adresser av formen #vy/id öppnar en viss person eller artikel
+function fraAdress() {
+  const [v, id] = location.hash.slice(1).split("/"), finns = VYER.some(x => x[0] === v);
+  if (id && v === "fordjupning" && DATA.amnen.some(a => a.id === id)) amne = id;
+  else if (finns && P[id]) { vy = v; valjTraff(id); }
+  return finns ? v : "";
+}
+addEventListener("hashchange", () => { const annan = location.hash.includes("/"), v = fraAdress(); if (v && (v !== vy || annan)) visa(v); });
 document.fonts?.ready.then(dragLinjer);
 
 $("#flikar").innerHTML = VYER.map(([v, n]) => `<button role="tab" data-v="${v}">${n}</button>`).join("");
 const forstaAr = Math.min(...ALLA.filter(p => p.fy).map(p => p.fy));
 $("#under").textContent = DATA.dolda ? `${ALLA.length} personer. Levande visas inte.` : `${ALLA.length} personer från ${forstaAr} till idag`;
 ritaKort();
-visa(VYER.some(x => x[0] === location.hash.slice(1)) ? location.hash.slice(1) : "solfjadern");
+visa(fraAdress() || "solfjadern");
 </script>
 </body>
 </html>
