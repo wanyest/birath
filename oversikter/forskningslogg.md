@@ -20,7 +20,7 @@ Varje personsida har nu en källsiffra efter uppgifterna och en referenslista. D
 
 **Saknar källa:** sex uppgifter har ingen källa som belägger dem och är märkta *(källa saknas)*.
 
-**Kvar:** bildutsnitt ur kyrkböckerna, först för den direkta linjen.
+**Bilder:** 14 utsnitt ur kyrkböckerna ligger nu på personerna i den direkta linjen, från [Cherstins födelse 1774](../personer/cherstin-larsdotter-1774-1818.md) till [Sven-Eriks födelse 1924](../personer/sven-erik-birath.md). Varje bild länkar till originalet.
 
 ### Stamfadern i original, och frågan om Jean Pira
 
