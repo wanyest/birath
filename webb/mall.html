@@ -354,7 +354,7 @@ function visa(v) {
   vy = v;
   if (v === "solfjadern" && lys) visaDirekta();
   if (v === "tidslinje" && lys) tidlage.visaVald = true;
-  if (v === "familj") tradlage.visaVald = true;
+  if (v === "familj") tradlage.visaVald = true, linjeRot = vald, linjelage.lada = null, linjelage.visaVald = true;
   if (location.hash.slice(1) !== v) try { history.replaceState(null, "", "#" + v); } catch {}
   document.querySelectorAll("#flikar button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
   ritaVy(); $("#vy").scrollTop = 0;
@@ -559,9 +559,9 @@ function barnled(p) {
   return ut || `<div class="led"><h3>Inga kända barn</h3></div>`;
 }
 let familjLage = "nara";
-const familjVal = () => `<div class="rad val"><button data-fl="nara" aria-pressed="${familjLage === "nara"}">Närmaste familjen</button><button data-fl="hela" aria-pressed="${familjLage === "hela"}">Hela trädet</button></div>`;
+const familjVal = () => `<div class="rad val">${[["nara", "Närmaste familjen"], ["linje", "Hela släktlinjen"], ["hela", "Hela trädet"]].map(([v, n]) => `<button data-fl="${v}" aria-pressed="${familjLage === v}">${n}</button>`).join("")}</div>`;
 function ritaFamilj(el) {
-  if (familjLage === "hela") return ritaTrad(el);
+  if (familjLage !== "nara") return ritaTrad(el);
   const p = P[vald], far = p.foraldrar, ff = [...new Set(far.flatMap(f => P[f].foraldrar))], gifta = partners(vald), sys = syskon(vald);
   const led = (rubrik, inneh) => `<div class="led"><h3>${rubrik}</h3>${inneh}</div>`;
   el.innerHTML = `${familjVal()}<div id="familj">
@@ -637,11 +637,48 @@ function planeraTrad() {
   }
   return {noder, rubrikX, bredd: x + spaltB, hojd: Math.max(stora.hojd, ...noder.map(n => n.y + n.h / 2))};
 }
+/* hela släktlinjen: alla anor genom båda föräldrarna till vänster, alla ättlingar till höger.
+   En anfader som man stammar från på två vägar ritas två gånger. */
+let linjeRot = null;
+const linjelage = {lada: null, visaVald: true};
+function planeraLinje(rot) {
+  const noder = [], nodHojd = id => 30 + giftaMed(id).length * 17;
+  let ya = 0;
+  const anor = (id, d) => {
+    const n = {id, x: -d * KOL, h: d ? 30 : nodHojd(id), barn: [], utanGift: d > 0};
+    const start = ya, foraldrar = d < 30 ? P[id].foraldrar.map(f => { const fn = anor(f, d + 1); fn.barn = [n]; return fn; }) : [];
+    n.y = foraldrar.length ? (foraldrar[0].y + foraldrar.at(-1).y) / 2 : start + n.h / 2;
+    ya = Math.max(ya, n.y + n.h / 2 + 7);
+    noder.push(n);
+    return n;
+  };
+  const mitten = anor(rot, 0), nya = [];
+  let yd = 0;
+  const attling = (id, d) => {
+    const h = nodHojd(id), start = yd, barn = d < 30 ? P[id].barn.map(b => attling(b, d + 1)) : [];
+    const n = {id, x: d * KOL, h, barn, y: Math.max(start + h / 2, barn.length ? (barn[0].y + barn.at(-1).y) / 2 : 0)};
+    yd = Math.max(yd, n.y + h / 2 + 7);
+    if (d) nya.push(n);
+    return n;
+  };
+  const ned = attling(rot, 0);
+  for (const n of nya) n.y += mitten.y - ned.y, noder.push(n);
+  mitten.barn = ned.barn;
+  const x0 = Math.min(...noder.map(n => n.x)), y0 = Math.min(...noder.map(n => n.y - n.h / 2)) - 10;
+  for (const n of noder) n.x -= x0, n.y -= y0;
+  return {noder, mitten, bredd: Math.max(...noder.map(n => n.x)) + NODB, hojd: Math.max(...noder.map(n => n.y + n.h / 2)) + 10};
+}
 function ritaTrad(el) {
-  tradPlan ||= planeraTrad();
-  const {noder, bredd, hojd, rubrikX} = tradPlan, direkt = direkta();
-  el.innerHTML = `${familjVal()}${forklaring(false)}
-    <div class="rad zoom"><button data-hz="in" aria-label="Zooma in">+</button><button data-hz="ut" aria-label="Zooma ut">−</button><button data-hz="hela">Visa hela</button><button data-hz="vald">Gå till vald person</button>${lysKnapp()}</div>`;
+  const linje = familjLage === "linje";
+  if (linje) linjeRot ||= vald;
+  const {noder, bredd, hojd, rubrikX, mitten} = linje ? planeraLinje(linjeRot) : (tradPlan ||= planeraTrad());
+  const lage = linje ? linjelage : tradlage, direkt = linje ? null : direkta();
+  const antal = hall => led(linjeRot, hall).size;
+  const info = linje
+    ? `<li class="info">Linjen för ${esc(P[linjeRot].namn)}: ${antal("foraldrar")} ${antal("foraldrar") === 1 ? "ana" : "anor"} och ${antal("barn")} ${antal("barn") === 1 ? "ättling" : "ättlingar"}. Klicka två gånger på en person för att följa den personens linje.</li>`
+    : `<li class="info">Varje person är ritad under en förälder. ”Hela släktlinjen” visar båda föräldrarnas led.</li>`;
+  el.innerHTML = `${familjVal()}${forklaring(false, info)}
+    <div class="rad zoom"><button data-hz="in" aria-label="Zooma in">+</button><button data-hz="ut" aria-label="Zooma ut">−</button><button data-hz="hela">Visa hela</button><button data-hz="vald">Gå till vald person</button>${linje ? "" : lysKnapp()}</div>`;
   const s = svg("svg", {id: "trad", role: "img", "aria-label": "Hela släktträdet"});
   el.append(s);
   knapparIYtan(el, s);
@@ -651,10 +688,10 @@ function ritaTrad(el) {
   const ton = id => !direkt ? "" : direkt.has(id) ? "ljus" : "dov";
   const linjer = svg("g"), rutor = svg("g");
   s.append(linjer, rutor);
-  rutor.append(svg("text", {class: "rubrik", x: rubrikX, y: 30}, "Ingiftas släkter och personer utan känd koppling"));
+  if (!linje) rutor.append(svg("text", {class: "rubrik", x: rubrikX, y: 30}, "Ingiftas släkter och personer utan känd koppling"));
   let valdNod = null;
   for (const n of noder) {
-    const p = P[n.id], x = n.x, y = n.y - n.h / 2, gifta = giftaMed(n.id);
+    const p = P[n.id], x = n.x, y = n.y - n.h / 2, gifta = n.utanGift ? [] : giftaMed(n.id);
     if (n.id === vald) valdNod = n;
     else if (!valdNod && gifta.some(g => g.id === vald)) valdNod = n;
     for (const b of n.barn) {
@@ -677,42 +714,44 @@ function ritaTrad(el) {
     rutor.append(g);
   }
 
-  const satt = () => s.setAttribute("viewBox", tradlage.lada.join(" "));
+  const satt = () => s.setAttribute("viewBox", lage.lada.join(" "));
   const matt = () => [s.clientWidth || 800, s.clientHeight || 500];
   // hur många trädenheter rutan rymmer per bildpunkt när allt syns
   const allt = () => Math.max((bredd + 80) / matt()[0], (hojd + 80) / matt()[1]);
-  const visaAllt = () => { const [b, h] = matt(), k = allt(); tradlage.lada = [(bredd - b * k) / 2, (hojd - h * k) / 2, b * k, h * k]; satt(); };
-  const centrera = (n, k = 1) => { const [b, h] = matt(); tradlage.lada = [n.x + NODB / 2 - b * k * .4, n.y - h * k * .35, b * k, h * k]; satt(); };
+  const visaAllt = () => { const [b, h] = matt(), k = allt(); lage.lada = [(bredd - b * k) / 2, (hojd - h * k) / 2, b * k, h * k]; satt(); };
+  const centrera = (n, k = 1) => { const [b, h] = matt(); lage.lada = [n.x + NODB / 2 - b * k * (linje && n === mitten ? .68 : .4), n.y - h * k * (linje ? .5 : .35), b * k, h * k]; satt(); };
   const [mb, mh] = matt();
-  if (!tradlage.lada) tradlage.visaVald = true;
+  if (!lage.lada) lage.visaVald = true;
   else {
     // behåll mitten och zoomnivån om rutan har ändrat storlek
-    const [x, y, b, h] = tradlage.lada, k = b / tradlage.matt[0];
-    tradlage.lada = [x + b / 2 - mb * k / 2, y + h / 2 - mh * k / 2, mb * k, mh * k];
+    const [x, y, b, h] = lage.lada, k = b / lage.matt[0];
+    lage.lada = [x + b / 2 - mb * k / 2, y + h / 2 - mh * k / 2, mb * k, mh * k];
   }
-  tradlage.matt = [mb, mh];
-  if (tradlage.visaVald && valdNod) centrera(valdNod, tradlage.lada ? Math.min(1.3, tradlage.lada[2] / mb) : 1);
-  else if (!tradlage.lada) visaAllt();
+  lage.matt = [mb, mh];
+  // en liten släktlinje syns hel, annars börjar man vid personen
+  if (linje && lage.visaVald && allt() <= 1.6) visaAllt();
+  else if (lage.visaVald && valdNod) centrera(linje ? mitten : valdNod, linje ? 1.35 : lage.lada ? Math.min(1.3, lage.lada[2] / mb) : 1);
+  else if (!lage.lada) visaAllt();
   else satt();
-  tradlage.visaVald = false;
+  lage.visaVald = false;
 
   const punkt = (x, y) => new DOMPoint(x, y).matrixTransform(s.getScreenCTM().inverse());
   const zooma = (f, q) => {
-    const [x, y, b, h] = tradlage.lada, c = q || {x: x + b / 2, y: y + h / 2};
+    const [x, y, b, h] = lage.lada, c = q || {x: x + b / 2, y: y + h / 2};
     f = Math.min(Math.max(1, allt()) * matt()[0] / b, Math.max(.35 * matt()[0] / b, f));
-    tradlage.lada = [c.x - (c.x - x) * f, c.y - (c.y - y) * f, b * f, h * f]; satt();
+    lage.lada = [c.x - (c.x - x) * f, c.y - (c.y - y) * f, b * f, h * f]; satt();
   };
   dragbar(s, {
     hjul: (f, x, y) => zooma(f, punkt(x, y)),
     flytta: (fran, till) => {
-      const a = punkt(...fran), b = punkt(...till), [x, y, w, h] = tradlage.lada;
-      tradlage.lada = [x + a.x - b.x, y + a.y - b.y, w, h]; satt();
+      const a = punkt(...fran), b = punkt(...till), [x, y, w, h] = lage.lada;
+      lage.lada = [x + a.x - b.x, y + a.y - b.y, w, h]; satt();
     }
   });
   el.querySelectorAll("[data-hz]").forEach(knapp => knapp.onclick = () => {
     const v = knapp.dataset.hz;
     if (v === "hela") visaAllt();
-    else if (v === "vald") { if (valdNod) centrera(valdNod); }
+    else if (v === "vald") { if (valdNod) centrera(valdNod, linje ? 1.35 : 1); }
     else zooma(v === "in" ? .65 : 1 / .65);
   });
 }
@@ -948,7 +987,7 @@ function sok() {
   markerad = 0;
   ul.innerHTML = t.map((p, i) => `<li><button data-sok="${p.id}" class="${i ? "" : "vald"}">${esc(p.namn)}<span>${ar(p)}</span></button></li>`).join("") || `<li class="hjalp">Ingen träff. Prova en del av namnet.</li>`;
 }
-function valjTraff(id) { $("#sok").value = ""; $("#traffar").innerHTML = ""; tidlage.visaVald = tradlage.visaVald = true; if (vy === "kartan") vy = "familj", visa("familj"); valj(id); }
+function valjTraff(id) { $("#sok").value = ""; $("#traffar").innerHTML = ""; tidlage.visaVald = tradlage.visaVald = true; linjeRot = id; linjelage.lada = null; linjelage.visaVald = true; if (vy === "kartan") vy = "familj", visa("familj"); valj(id); }
 $("#sok").addEventListener("input", sok);
 $("#sok").addEventListener("keydown", e => {
   const b = [...document.querySelectorAll("#traffar button")];
@@ -971,7 +1010,7 @@ document.addEventListener("click", e => {
   if (t.tagName === "A") e.preventDefault();
   if (t.id === "stang") return panel(false);
   if (t.id === "oppna-kort") return panel(true);
-  if (d.fl) { familjLage = d.fl; tradlage.visaVald = true; return visa("familj"); }
+  if (d.fl) { familjLage = d.fl; return visa("familj"); }
   if (d.forslag) return oppnaForslag(d.forslag);
   if (d.lys !== undefined) {
     lys = !lys;
@@ -985,7 +1024,11 @@ document.addEventListener("click", e => {
   if (d.mitt) { mitt = d.mitt; return valj(d.mitt, {fran: "fjader", oppna: false}); }
   if (d.upp !== undefined) { if (d.upp) mitt = d.upp; return valj(d.upp || d.id, {fran: "fjader", oppna: !d.upp}); }
   if (d.id) { if (d.id === vald && tradbarn[d.id]) mitt = d.id; return valj(d.id, {fran: "fjader"}); }
-  if (d.p) return valj(d.p);
+  if (d.p) {
+    // andra klicket på en person i släktlinjen följer den personens linje
+    if (vy === "familj" && familjLage === "linje" && d.p === vald && linjeRot !== d.p) linjeRot = d.p, linjelage.lada = null, linjelage.visaVald = true;
+    return valj(d.p);
+  }
   if (d.ga) {
     if (d.ga === "solfjadern") mitt = tradbarn[vald] ? vald : (huvud[vald] || vald), fjaderLada = null;
     if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
@@ -996,7 +1039,7 @@ document.addEventListener("click", e => {
   if (d.filter) { dolda.has(d.filter) ? dolda.delete(d.filter) : dolda.add(d.filter); return ritaVy(); }
   if (d.gren) {
     const forsta = ALLA.filter(p => gren[p.id] === d.gren && tradbarn[p.id]).sort((a, b) => antalAttlingar(b.id) - antalAttlingar(a.id))[0];
-    if (forsta) { tradlage.visaVald = true; mitt = d.gren === "stam" ? stamfar : forsta.id; valj(mitt, {fran: "fjader", oppna: false}); }
+    if (forsta) { tradlage.visaVald = true; linjeRot = null; linjelage.lada = null; linjelage.visaVald = true; mitt = d.gren === "stam" ? stamfar : forsta.id; valj(mitt, {fran: "fjader", oppna: false}); }
   }
 });
 document.addEventListener("change", e => { if (e.target.id === "slakt") { jamfor = e.target.value; const y = $("#kortet").scrollTop; ritaKort(); $("#kortet").scrollTop = y; } });
@@ -1037,7 +1080,7 @@ new ResizeObserver(() => {
   cancelAnimationFrame(omritning);
   omritning = requestAnimationFrame(() => {
     if (vy === "solfjadern") ritaOm();
-    else if (vy === "tidslinje" || (vy === "familj" && familjLage === "hela")) ritaVy();
+    else if (vy === "tidslinje" || (vy === "familj" && familjLage !== "nara")) ritaVy();
     else dragLinjer();
   });
 }).observe($("#vy"));
