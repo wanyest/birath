@@ -186,6 +186,7 @@ dt{color:var(--svag)} dd{margin:0}
 ol.kallor{padding-left:24px}
 ol.kallor li{margin:4px 0;overflow-wrap:break-word}
 .kallor li.hit{background:color-mix(in srgb,var(--accent) 18%,transparent);border-radius:4px}
+.saknas{font-size:11px;font-style:italic;font-weight:400;color:var(--svag);white-space:nowrap}
 sup.ref{line-height:0;margin-left:1px}
 sup.ref button{border:0;background:none;padding:0 2px;color:var(--accent);font-size:11px;font-weight:700;text-decoration:underline;line-height:16px;min-width:14px}
 .bilder{display:grid;gap:12px}
@@ -966,7 +967,8 @@ const kedja = v => `<ul class="kedja">${v.map(([t, i]) => `<li><em>${t}</em>${br
 function ritaKort() {
   const p = P[vald], g = GRENAR[gren[vald]], h = harstamning(vald);
   const not = (...falt) => [...new Set(falt.flatMap(f => p.ref?.[f] || []))].sort((a, b) => a - b).map(n => `<sup class="ref"><button data-ref="${n}">${n}</button></sup>`).join("");
-  const rel = (rubrik, ids, fri = [], falt = "") => ids.length || fri.length ? `<h3>${rubrik}${not(falt)}</h3><div class="lista">${ids.map(bricka).join("")}${fri.map(n => `<span class="bricka" style="--c:var(--stam)">${esc(n)}</span>`).join("")}</div>` : "";
+  const saknas = (...falt) => falt.some(f => p.utan?.includes(f)) ? ' <span class="saknas">källa saknas</span>' : "";
+  const rel = (rubrik, ids, fri = [], falt = "") => ids.length || fri.length ? `<h3>${rubrik}${not(falt)}${saknas(falt)}</h3><div class="lista">${ids.map(bricka).join("")}${fri.map(n => `<span class="bricka" style="--c:var(--stam)">${esc(n)}</span>`).join("")}</div>` : "";
   let slaktskap = "";
   const mal = ALLA.find(x => x.titel === jamfor);
   if (mal && mal.id !== vald) { const v = vagMellan(vald, mal.id); slaktskap = v ? kedja(v) : "<p>Materialet visar ingen koppling mellan de två.</p>"; }
@@ -974,9 +976,9 @@ function ritaKort() {
     <span class="marke" style="--c:var(--${g[1]})"><i class="prick"></i>${g[0]}</span> ${p.gen ? `<span class="marke">Generation ${ROM[p.gen - 1]}</span>` : ""}
     <h2>${esc(p.namn)}</h2><div class="ar">${ar(p) || "Årtal saknas"}</div>
     ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>` : ""}
-    <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}${p.fort ? not("fodd", "fort") : not("fodd")}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}${not("fort")}</dd>` : ""}
-    ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}${not("dod")}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
-    ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>`).join(", ")}</dd>` : ""}</dl>
+    <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}${p.fort ? not("fodd", "fort") + saknas("fodd", "fort") : not("fodd") + saknas("fodd")}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}${not("fort")}${saknas("fort")}</dd>` : ""}
+    ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}${not("dod")}${saknas("dod")}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
+    ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>${p.utanOrt?.includes(o) ? ' <span class="saknas">källa saknas</span>' : ""}`).join(", ")}</dd>` : ""}</dl>
     <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button><button data-forslag="person">Rätta eller lägg till</button></div>
     ${p.bilder.length ? `<h3>Bilder</h3><div class="bilder">${p.bilder.map(b => `<figure><img data-bild="${esc(b.b)}" alt="${esc(b.t)}" data-original="${esc(b.u)}"><figcaption>${esc(b.t)}${b.u ? ` <a href="${esc(b.u)}" target="_blank" rel="noopener">Originalet</a>` : ""}</figcaption></figure>`).join("")}</div>` : ""}
     ${rel("Föräldrar", p.foraldrar, [], "foraldrar")}${rel("Make eller maka", partners(vald), p.makeFri, "make")}${rel("Barn", p.barn, p.barnFri, "barn")}${rel("Syskon", syskon(vald))}

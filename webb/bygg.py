@@ -117,6 +117,15 @@ def grunddata(sek):
     return dict(re.findall(r"^- \*\*([^*]+):\*\*[ \t]*(.*)$", sek.get("Grunddata", ""), re.M))
 
 
+UTAN = re.compile(r"\s*\*{0,2}\(källa saknas\)\*{0,2}", re.I)  # märkning för uppgift utan belägg
+
+
+def sida(url):
+    """PDF-länkens sidhänvisning (#page=N), om den har en."""
+    m = re.search(r"#page=\d+$", url.strip())
+    return m.group(0) if m else ""
+
+
 def malet(fran, url):
     """Sökväg (relativt valvets rot) som en markdownlänk pekar på."""
     url = unquote(url.split("#")[0].strip())
@@ -215,7 +224,7 @@ class Valv:
                 elif mal in self.amnen:
                     ut = f'<a href="#" data-amne="{html.escape(self.amnen[mal])}">{etikett}</a>'
                 elif mal.lower().endswith(".pdf"):
-                    ut = f'<a data-fil="{html.escape(quote(mal))}">{etikett}</a>'
+                    ut = f'<a data-fil="{html.escape(quote(mal) + sida(url))}">{etikett}</a>'
                 else:
                     ut = etikett
             lankar.append(ut)
@@ -396,12 +405,14 @@ class Valv:
             idn += [i for i in noter if i not in idn]
             self.nummer = lambda ident: idn.index(ident) + 1 if ident in idn else None
             med_noter = grunddata(sek)
-            gd = {k: NOT.sub("", v).strip() for k, v in med_noter.items()}
-            ref = {}
+            gd = {k: UTAN.sub("", NOT.sub("", v)).strip() for k, v in med_noter.items()}
+            ref, utan, utan_ort = {}, [], []
             for falt, rubrik in (("fodd", "Född"), ("fort", "Födelseort"), ("dod", "Död"),
                                  ("foraldrar", "Föräldrar"), ("make", "Make/Maka"), ("barn", "Barn")):
                 nr = [self.nummer(i) for i in NOT.findall(med_noter.get(rubrik, ""))]
                 ref[falt] = unika([n for n in nr if n])
+                if UTAN.search(med_noter.get(rubrik, "")):
+                    utan.append(falt)
             titel = meta.get("title") or Path(rel).stem
             namn = re.sub(r"\s*\((?:\d{4})?\s*-\s*(?:\d{4})?\)\s*$", "", titel)
             fodd = meta.get("fodd") or rensa(gd.get("Född", ""))
@@ -409,7 +420,8 @@ class Valv:
             orter = []
             fo = rensa(gd.get("Födelseort", ""))
             for o in [fo] + re.findall(r"^- (.+)$", sek.get("Platser", ""), re.M):
-                o = LANK.sub(r"\1", NOT.sub("", o)).strip()
+                belagd = not UTAN.search(o)
+                o = LANK.sub(r"\1", UTAN.sub("", NOT.sub("", o))).strip()
                 o = re.sub(r"\s*\(.*\)$", "", o)
                 o = ALIAS.get(o, o)
                 # "Mark, Kvistbro" räknas till Kvistbro
@@ -418,6 +430,8 @@ class Valv:
                     o = socken
                 if o and o not in orter:
                     orter.append(o)
+                    if not belagd:
+                        utan_ort.append(o)
             foraldrar, _ = self.lankar(rel, gd.get("Föräldrar", ""))
             make, make_fri = self.lankar(rel, gd.get("Make/Maka", ""))
             for rubrik in ("Maka/Make", "Make", "Maka", "Makor"):
@@ -441,13 +455,13 @@ class Valv:
             kallor = []
             for s in sources:
                 res = s.get("resource", "")
-                lokal = not re.match(r"https?://", res) and re.search(r"\.(pdf|md)$", res, re.I)
+                lokal = not re.match(r"https?://", res) and re.search(r"\.(pdf|md)(#.*)?$", res, re.I)
                 mal = malet(rel, res) if lokal else ""
                 k = {"t": s.get("title") or res}
                 if re.match(r"https?://", res):
                     k["u"] = res
                 if mal.lower().endswith(".pdf"):
-                    k["f"] = quote(mal)
+                    k["f"] = quote(mal) + sida(res)
                 if res and Path(res).suffix.lower() in BILDTYPER and not re.match(r"https?://", res):
                     nyckel = self.bild(rel, res)
                     if nyckel:
@@ -464,7 +478,7 @@ class Valv:
                 "makeFri": make_fri, "barnFri": barn_fri, "texter": texter, "kallor": kallor,
                 "kort": meta.get("description", ""),
                 "bilder": self.bildrader(rel, sek.get("Bilder", "")),
-                "ref": ref,
+                "ref": ref, "utan": utan, "utanOrt": utan_ort,
                 # tomt = belagd, annars "osaker", "mojlig" eller "webb" (se underhall/okf.md)
                 "gransk": meta.get("granskning") if meta.get("granskning") in ("osaker", "mojlig", "webb") else "",
                 "granska": [self.inline(rel, x) for x in re.findall(r"^[-*] (.+)$", sek.get("Att granska", ""), re.M)],
