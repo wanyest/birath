@@ -14,6 +14,8 @@ This repository is an [Open Knowledge Format](https://github.com/open-knowledge-
 - `dokument/` has the scanned source documents and the page about the book.
 - `oversikter/` has pages that summarise across persons.
 - `underhall/` has these instructions.
+- `fordjupning/` has one page per research topic, written in Swedish, with footnotes and a final `Källor` heading.
+- `bilder/` has pictures used on person and topic pages.
 
 ## File names
 
@@ -46,6 +48,10 @@ A finding without any of these rests on what others say.
 ## Research log
 
 `oversikter/forskningslogg.md` is written for the family to read, in Swedish. Whenever research adds or changes something about a person or a relationship, add an entry there: what was searched, what was found, what changed and what is still open. It has one `## YYYY-MM-DD` heading per day, newest first, and one `###` heading per entry. Link persons with relative links to their files. Changes to files or the website belong in `log.md`, not here.
+
+## Pictures
+
+A person or topic page shows pictures under a `Bilder` heading, one bullet each: a Markdown image with a caption that says what it shows, volume and image, followed by a link with the text `Originalet`. Keep files under 300 kB and at most 1600 px wide. End the bullet with `(endast familjen)` if the picture may not be shown publicly, for example when it concerns living people or the right to show it is unclear. Riksarkivet marks most older records as public domain; books that need a login there are family only.
 
 ## Rules
 

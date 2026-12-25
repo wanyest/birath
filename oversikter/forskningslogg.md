@@ -12,6 +12,27 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Stamfadern i original, och frågan om Jean Pira
+
+Anders ville veta om Johan Byraats föräldrar verkligen kan vara Jean Pira och Prisette Douhan. Hela genomgången med källor finns i [Pira, Byraat och Birath](../fordjupning/namnet-birath.md).
+
+![Begravningen i Godegård 1690: ”hammarsmeden Johan Bierhatt, aetat 70”. Godegård C:1 b, bild 114.](../bilder/godegard-1690-johan-bierhatt.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0015737_00114)
+
+**Hittat:**
+
+- [Johan Byraats](../personer/johan-byraat-1620-1690.md) begravning finns i Godegårds kyrkbok. Han skrivs **Johan Bierhatt** och var 70 år (original).
+- Svenskt biografiskt lexikon anser att han var son till [Jean Pira](../personer/jean-pira-1593-1679.md). Kopplingen står kvar, märkt som sannolik.
+
+**Uppdaterat:**
+
+- [Prisette Douhan](../personer/prisette-francoise-douhan-1607-1691.md) är borttagen som Johans mor. Hon hade barn med en annan man medan Jean Pira levde.
+- 11 maj 1690 är begravningsdagen, inte dödsdagen.
+
+**Nya personer:**
+
+- Johans bröder [Regau](../personer/regau-pira.md) och [Nicolas](../personer/nicolas-pira-1691.md) (Svenskt biografiskt lexikon).
+- Möjliga: systern [Katarina](../personer/katarina-pira.md) och Jeans föräldrar [Jean](../personer/jean-pira-1570-1660.md) och [Anna de Pré](../personer/anna-de-pre-1567-1622.md) (ett släktträd utan källa).
+
 ### Hela familjen i Mariestad och Hova, läst i original
 
 Anders loggade in hos Riksarkivet, så att även nyare böcker gick att läsa: Mariestads födelsebok och församlingsböcker och Hovas vigsel- och dödböcker.

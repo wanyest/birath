@@ -1,7 +1,7 @@
 # Generation I
 
 * [Anna (1623 - 1697)](anna-1623-1697.md) - Gift med Johan Byraat. 3 kända barn.
-* [Johan Byraat (1620 - 1690)](johan-byraat-1620-1690.md) - Son till Jean Pira och Prisette Françoise Douhan. Gift med Anna. 3 kända barn.
+* [Johan Byraat (1620 - 1690)](johan-byraat-1620-1690.md) - Släktens äldsta säkra stamfader, i kyrkboken Johan Bierhatt. Sannolikt son till vallonsmeden Jean Pira.
 
 # Generation II
 
@@ -671,7 +671,12 @@
 * [Ingrid (Sigvards hustru)](ingrid-sigvards-hustru.md) - Gift med Sigvard Birath. 3 kända barn.
 * [Jacob Birath (trädgårdsmästare)](jacob-birath-tradgardsmastare.md) - 5 kända barn.
 * [Jan Birath (1945 - )](jan-birath-1945.md) - Son till Erland Birath och Aina Lindén. Gift med Eva Ekberg. 3 kända barn.
-* [Jean Pira (1593 - 1679)](jean-pira-1593-1679.md) - Gift med Prisette Françoise Douhan. Ett känt barn.
+* [Jean Pira (1593 - 1679)](jean-pira-1593-1679.md) - Vallonsmed från Liège. Sannolikt far till stamfadern Johan Byraat.
+* [Jean Pira (1570 - 1660)](jean-pira-1570-1660.md) - Möjlig far till vallonsmeden Jean Pira.
+* [Anna de Pré (1567 - 1622)](anna-de-pre-1567-1622.md) - Möjlig mor till vallonsmeden Jean Pira.
+* [Regau Pira](regau-pira.md) - Hammarsmed vid Österby bruk, son till Jean Pira.
+* [Nicolas Pira (- 1691)](nicolas-pira-1691.md) - Mästerräckare vid Österby bruk, son till Jean Pira.
+* [Katarina Pira](katarina-pira.md) - Möjlig dotter till Jean Pira.
 * [Jennie Birath (1903 - 1992)](jennie-birath-1903-1992.md) - Nämns i släktens dokument.
 * [Johan Birath (1977 - )](johan-birath-1977.md) - Son till Jan Birath och Eva Ekberg.
 * [Johan Birath (Olas son)](johan-birath-olas-son.md) - Son till Ola Birath och Anneli Svernås.
@@ -697,7 +702,7 @@
 * [Oscar Birath](oscar-birath.md) - Son till Gustaf Birath (Jacobs son).
 * [Pedher Bijrhath](pedher-bijrhath.md) - Nämns i släktens dokument.
 * [Pia Birath](pia-birath.md) - Dotter till Sigvard Birath och Ingrid (Sigvards hustru).
-* [Prisette Françoise Douhan (1607 - 1691)](prisette-francoise-douhan-1607-1691.md) - Gift med Jean Pira. Ett känt barn.
+* [Prisette Françoise Douhan (1607 - 1691)](prisette-francoise-douhan-1607-1691.md) - Uppges i släktträd vara Jean Piras hustru. Kopplingen går inte ihop och är borttagen.
 * [Pär Birath](par-birath.md) - Son till Lennart Birath och Brita (Lennarts hustru).
 * [Rut Birath (1912 - )](rut-birath-1912.md) - Dotter till Erik Sakeus Birath och Ester Eriksson.
 * [Sigvard Birath (1931 - )](sigvard-birath-1931.md) - Son till Sixten Birath och Berta Andersson. Gift med Ingrid (Sigvards hustru). 3 kända barn.

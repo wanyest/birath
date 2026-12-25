@@ -68,8 +68,8 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 
 Hittade på nätet utan kontrollerbar källa.
 
-- [Jean Pira (1593 - 1679)](../personer/jean-pira-1593-1679.md): Att han är far till Johan Byraat är inte bevisat. *På Birath-fronten* tar upp teorin utan att kunna styrka den.
-- [Prisette Françoise Douhan (1607 - 1691)](../personer/prisette-francoise-douhan-1607-1691.md): Kopplingen till Johan Byraat kommer från ett enskilt släktträd på Geneanet utan kontrollerbar källa. Årtalen går inte ihop: hon skulle ha varit 13 år när Johan föddes 1620.
+- [Jean Pira (1593 - 1679)](../personer/jean-pira-1593-1679.md): Far till Johan Byraat enligt Svenskt biografiskt lexikon, men ingen handling från 1600-talet är sedd. Se [fördjupningen](../fordjupning/namnet-birath.md). Jeans föräldrar och dottern Katarina är möjliga personer.
+- [Prisette Françoise Douhan (1607 - 1691)](../personer/prisette-francoise-douhan-1607-1691.md): Borttagen som Johan Byraats mor, eftersom hon hade barn med en annan man medan Jean Pira levde. Säg till om ni vill behålla kopplingen ändå.
 - [Anna Birath (1646 - 1696)](../personer/anna-birath-1646-1696.md): Dotter till Johan Byraat bara enligt ett släktträd på Geneanet.
 - [Catharina Taberman](../personer/catharina-taberman.md): Hustru till Erik Birat (Generation II) enligt en släktskrift på nätet. Stämmer med att *På Birath-fronten* nr 7 nämner en änka Catharina i Hova 1700–1702.
 - [Karl Hjalmar Birath (1881 - 1945)](../personer/karl-hjalmar-birath-1881-1945.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.

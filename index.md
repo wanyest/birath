@@ -16,6 +16,7 @@ description: "Släktforskning om släkten Birath: personer, källor och översik
 # Kataloger
 
 * [Personer](personer/index.md) - En sida per person, grupperade efter generation.
+* [Fördjupningar](fordjupning/index.md) - Längre genomgångar av enskilda frågor.
 * [Dokument](dokument/index.md) - Boken, släktregistret, brevet och släkttidningen.
 * [Underhåll](underhall/index.md) - Formatregler och instruktioner.
 

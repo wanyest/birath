@@ -14,7 +14,7 @@ sources:
 
 # Släkten Birath
 
-Stamfader är [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md), kolbärare och senare hammarsmed, som enligt boken kom till Sverige på 1650-talet. Namnet stavas olika över tid: *Byraat, Bierhatt, Birat, Birath.* Registret har 666 personer. Alla finns i [personlistan](../personer/index.md). Osäkra uppgifter är samlade i [granskningslistan](granskning.md).
+Stamfader är [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md), kolbärare och senare hammarsmed, som enligt boken kom till Sverige på 1650-talet. Namnet stavas olika över tid: *Byraat, Bierhatt, Birat, Birath.* Registret har 679 personer. Alla finns i [personlistan](../personer/index.md). Osäkra uppgifter är samlade i [granskningslistan](granskning.md).
 
 ## Linjen till familjen Westman
 
@@ -137,4 +137,5 @@ Räknat bakåt från Anders, en rad per led. Fars sida är inte utforskad. ”(n
 
 **10 led bakåt:** [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md), [Anna (1623 - 1697)](../personer/anna-1623-1697.md).
 
-**11 led bakåt:** [Jean Pira (1593 - 1679)](../personer/jean-pira-1593-1679.md) (obekräftad), [Prisette Françoise Douhan (1607 - 1691)](../personer/prisette-francoise-douhan-1607-1691.md) (obekräftad).
+**11 led bakåt:** [Jean Pira (1593 - 1679)](../personer/jean-pira-1593-1679.md) (sannolik).
+**12 led bakåt:** [Jean Pira (1570 - 1660)](../personer/jean-pira-1570-1660.md) (möjlig), [Anna de Pré (1567 - 1622)](../personer/anna-de-pre-1567-1622.md) (möjlig).
