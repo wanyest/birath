@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000041 Året då h:et kom**: [Namnartikeln](fordjupning/namnet-birath.md) har fått sju belägg ur Kvistbro C:7 (1829–1839). Skiftet från Birat till Birath ligger mellan juni 1837 och juni 1838.
 * **000040 Namnet genom tiden**: [Namnartikeln](fordjupning/namnet-birath.md) är utbyggd med belägg ur kyrkböckerna, en tidslinje och namnet utklippt ur originalen (`bilder/namn-*`).
 * **000035 Fem egna fördjupningar**: Nya artiklar i [fördjupningar](fordjupning/index.md) byggda på kyrkböcker, riksdagstryck, forskningsdatabaser och en räkning i personregistret. Ett porträtt av Bror Birath ligger i `bilder/`.
 * **000034 Kolbäcksgrenen**: [Lars Peter Birath](personer/lars-peter-birath-1839.md) har fått hustru och tre barn ur Kolbäcks kyrkböcker, däribland [Anna Lovisa](personer/anna-lovisa-birath-1869.md), gift Lundin. Författaren [Johan Birath](personer/johan-birath.md) dog 2024. Två riksdagshandlingar om [Bror Karl](personer/bror-karl-birath-1888-1946.md).
