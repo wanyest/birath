@@ -21,6 +21,7 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 
 ## Osäkra uppgifter i släktens dokument
 
+- [Eric Adolph Birath (1829 - 1886)](../personer/eric-adolph-birath-1829.md): Släktboken säger ogift och barnlös, men källorna visar en familj med tre barn.
 - [Annika ( - 1713)](../personer/annika-swens-hustru.md): Osäker hustru. Boken (blad 3) anger henne som Swens första fru och mor till Johan (f. 1706). *På Birath-fronten* nr 2 drar tillbaka det: hon är bara belagd som dopvittne och bör räknas som ”tänkbar” hustru.
 - [Petter Birath (1684 - 1751)](../personer/petter-birath-1684-1751.md): Att han är son till Erik Birat i Nysund är enligt boken bara ett antagande.
 - [Swen Ersson Birath (1685 - 1766)](../personer/swen-ersson-birath-1685-1766.md): Släktregistret anger att han ”sannolikt” är samma person som Swen Eriksson Birath i Undenäs, född 1685.
@@ -55,7 +56,6 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 - [Christina Birath (1961 - )](../personer/christina-birath-1961.md): Födelseåret anges med frågetecken.
 - [Edith Birath (1922 - 1992)](../personer/edith-birath-1922-1992.md): Ur Social Security Death Index; kopplingen framgår inte.
 - [Enock Birath (1898 - 1954)](../personer/enock-birath-1898-1954.md): Födelseåret anges med frågetecken.
-- [Erik Birath (1861 - )](../personer/erik-birath-1861.md): Föräldrarna framgår inte.
 - [Jennie Birath (1903 - 1992)](../personer/jennie-birath-1903-1992.md): Ur Social Security Death Index; kopplingen framgår inte.
 - [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md): Föräldrarna är belagda i födelseboken 1765, men det är okänt hur fadern, smeden Anders Birath i Lagerfors, hör ihop med huvudstammen.
 - [Lisbeth Birath (1963 - )](../personer/lisbeth-birath-1963.md): Födelseåret anges med frågetecken.

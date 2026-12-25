@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000030 Erik Birath 1861 inkopplad**: son till [Eric Adolph Birath](personer/eric-adolph-birath-1829.md) enligt Kvistbros födelsebok. Sju nya personer, och släktbokens uppgift om att Eric Adolph var barnlös stämmer inte.
 * **000029 Grenen från Brevens bruk**: ”N.N. Birath” är hammarsmeden [Anders Peter Birath](personer/anders-peter-birath-1843.md), belagd i Askers födelsebok. Hans egen födelse 1843 är tillagd som sannolik, och en möjlig koppling till huvudstammen är noterad.
 * **000029 Webbsida**: Lade till `webb/` med en interaktiv sida över släkten som byggs från personfilerna, och `docs/` med den publika versionen för GitHub Pages. Förslag om rättelser lämnas som ärenden i repot.
 * **000028 Sju fördjupningar**: Nya artiklar i [fördjupningar](fordjupning/index.md) om Marie Sophie Schwartz, Jean Piras kontrakt, smederna, Jacob Biraths lösöre, baptisterna, Fredrika i Salt Lake City och emigranterna, med bilder ur släktens dokument.

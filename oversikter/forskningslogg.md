@@ -12,6 +12,22 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Erik Birath, metallarbetaren född 1861, hör till huvudsläkten
+
+[Erik Birath](../personer/erik-birath-1861.md) stod ”utan känd koppling”. **Kvistbros födelsebok** (original) visar att han föddes 3/9 1861 i Åstorp, son till inhyses **Erik Adolf Birath** och Brita Persdotter.[^kv]
+
+![Födelseboken 1861: Erik i Åstorp. Kvistbro C:8, bild 144.](../bilder/kvistbro-1861-erik-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001550_00144)
+
+**Folkräkningen 1880** har samma familj, med smeden Erik Adolf född 1829 i Kvistbro, [Brita Kajsa Persdotter](../personer/brita-kajsa-persdotter-1830.md) och barnen Erik, [Anna Lovisa](../personer/anna-lovisa-birath-1863.md) och [Anna Helena](../personer/anna-helena-birath-1868.md).[^f80] Det pekar ut [Eric Adolph Birath](../personer/eric-adolph-birath-1829.md), son till Erik Ersson Birath.
+
+**Det som talar emot:** släktboken säger att Eric Adolph var ogift och barnlös. Jag bedömer att boken har fel, men har märkt honom för granskning eftersom identifieringen bygger på namn, födelseår, socken och yrke.
+
+**Nya personer:** Eriks hustru [Anna Maria Charlotta Hallberg](../personer/anna-maria-charlotta-hallberg-1860.md) och barnen [Edith Gullborg](../personer/edith-gullborg-birath-1884.md), [Erik Charles](../personer/erik-charles-birath-1885.md) och [Bertha Maria](../personer/bertha-maria-birath-1887.md).[^f90] Att Erik hade tre barn stämmer med *På Birath-fronten* nr 7.
+
+[^kv]: [Kvistbro, födelsebok C:8, bild 144](https://sok.riksarkivet.se/bildvisning/C0001550_00144), Riksarkivet.
+[^f80]: [Folkräkningen 1880](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1880=true&AvanceradSok=False&postid=Folk_118049390&tab=post#tab), Riksarkivet.
+[^f90]: [Folkräkningen 1890](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1890=true&AvanceradSok=False&postid=Folk_106893946&tab=post#tab), Riksarkivet.
+
 ### Grenen från Brevens bruk har fått en stamfar, och ett möjligt spår till huvudsläkten
 
 Släktboken börjar ”Upplandsgrenen” med en okänd ”? Birath”. Nu vet vi vem han var.
