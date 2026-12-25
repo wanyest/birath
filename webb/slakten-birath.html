@@ -965,7 +965,7 @@ function vagMellan(a, b) {
 const kedja = v => `<ul class="kedja">${v.map(([t, i]) => `<li><em>${t}</em>${bricka(i)}</li>`).join("")}</ul>`;
 function ritaKort() {
   const p = P[vald], g = GRENAR[gren[vald]], h = harstamning(vald);
-  const not = (...falt) => [...new Set(falt.flatMap(f => p.ref?.[f] || []))].map(n => `<sup class="ref"><button data-ref="${n}">${n}</button></sup>`).join("");
+  const not = (...falt) => [...new Set(falt.flatMap(f => p.ref?.[f] || []))].sort((a, b) => a - b).map(n => `<sup class="ref"><button data-ref="${n}">${n}</button></sup>`).join("");
   const rel = (rubrik, ids, fri = [], falt = "") => ids.length || fri.length ? `<h3>${rubrik}${not(falt)}</h3><div class="lista">${ids.map(bricka).join("")}${fri.map(n => `<span class="bricka" style="--c:var(--stam)">${esc(n)}</span>`).join("")}</div>` : "";
   let slaktskap = "";
   const mal = ALLA.find(x => x.titel === jamfor);
