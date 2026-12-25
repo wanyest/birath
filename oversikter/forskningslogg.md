@@ -12,6 +12,18 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Bakåt från Johan Byraat: inget nytt belagt
+
+Jag har sökt efter Johans mor och Jean Piras föräldrar i uppslagsverk, vallonforskning och släktsidor.
+
+- **Johans mor är fortfarande okänd.** Ingen källa jag hittat namnger Jean Piras hustru, och en av dem skriver att namnet är okänt.[^rogpe]
+- **Jeans föräldrar har inget belägg.** Uppgiften att de hette Jean Pira och Anna de Pré finns i ett släktträd utan hänvisning till handlingar.[^westin] Uppslagsverket *Svenska män och kvinnor* börjar släkten med Jean själv.[^smok]
+- **Det som skulle kunna ge svar** kräver köp, bibliotek eller arkivbesök: Vallonättlingarnas översatta kontrakt och databas, Kjell Lindbloms bok och notariearkivet i Liège. Listan står i [Pira, Byraat och Birath](../fordjupning/namnet-birath.md).
+
+[^rogpe]: [Rogpe: personakt för Jean (Johan) Pira](https://www.rogpe.se/MaPeAncestors/I1982.htm).
+[^westin]: [Geneanet: Maria Westins träd](https://gw.geneanet.org/solros2519?n=pira+birath&oc=&p=jean+johan).
+[^smok]: [Svenska män och kvinnor, band 6: Pira, släkt](https://runeberg.org/smok/6/0151.html).
+
 ### Två döttrar till mästersmeden Petter Birat hittade
 
 [Katarina Elisabet](../personer/katarina-elisabet-birath-1781-1870.md) och [Anna Maria](../personer/anna-maria-birath-1785-1877.md) stod ”utan känd koppling” och fanns bara i släktträd på nätet. **Kyrkefallas födelseböcker** (original) visar att de var döttrar till [Petter Birat](../personer/petter-birat-1749.md) och [Beata Eliasdotter](../personer/beata-l-eliaedotter.md) vid Åhrebergs bruk.[^k81][^k85] Släktboken har inga barn alls för paret.
