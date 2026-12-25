@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000043 Äldre original**: [Namnartikeln](fordjupning/namnet-birath.md) har fått två belägg till ur originalen: Abraham Biraat döpt i Finnerödja 1690 och Johan Birats dop i Nysund 1726 (Nysund C:2, bild 127).
 * **000042 Ärenden för granskningen**: alla 137 personer som behöver gås igenom finns nu i [20 ärenden på GitHub](https://github.com/wanyest/birath/issues?q=label%3Agranskning). Personfilerna anger ärendets nummer i fältet `arende`.
 * **000041 Året då h:et kom**: [Namnartikeln](fordjupning/namnet-birath.md) har fått sju belägg ur Kvistbro C:7 (1829–1839). Skiftet från Birat till Birath ligger mellan juni 1837 och juni 1838.
 * **000040 Namnet genom tiden**: [Namnartikeln](fordjupning/namnet-birath.md) är utbyggd med belägg ur kyrkböckerna, en tidslinje och namnet utklippt ur originalen (`bilder/namn-*`).
