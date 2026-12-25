@@ -54,8 +54,8 @@ Amerikanska folkräkningar och dödsregister kan visa om det finns ättlingar i 
 
 ## Källor
 
-[^pbf4]: [På Birath-fronten nr 4, juni 1994](../dokument/pa-birath-fronten-nr4.pdf), avskrift av utdrag ur Emigrantregistret 3/1 1991.
-[^pbf7]: [På Birath-fronten nr 7, mars 1995](../dokument/pa-birath-fronten-nr7.pdf), tillägg till tabell 31 och 213.
+[^pbf4]: [På Birath-fronten nr 4, juni 1994](../dokument/pa-birath-fronten-nr4.pdf#page=4), avskrift av utdrag ur Emigrantregistret 3/1 1991.
+[^pbf7]: [På Birath-fronten nr 7, mars 1995](../dokument/pa-birath-fronten-nr7.pdf#page=2), tillägg till tabell 31 och 213.
 [^blad15]: [Släkten Birath (1988), blad 15](../dokument/slakten-birath-boken-1988.pdf#page=18).
 [^blad31]: [Släkten Birath (1988), blad 31](../dokument/slakten-birath-boken-1988.pdf#page=34).
 [^blad41]: [Släkten Birath (1988), blad 41](../dokument/slakten-birath-boken-1988.pdf#page=44).

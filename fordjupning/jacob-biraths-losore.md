@@ -49,6 +49,6 @@ Jacobs dotter [Catharina (Cajsa)](../personer/catharina-cajsa-birath-1767-1839.m
 
 ## Källor
 
-[^pbf3]: [På Birath-fronten nr 3, mars 1994](../dokument/pa-birath-fronten-nr3.pdf), ”Ett 200-årigt dokument”. Uppteckningen är avskriven av redaktören, originalet har jag inte sett.
+[^pbf3]: [På Birath-fronten nr 3, mars 1994](../dokument/pa-birath-fronten-nr3.pdf#page=5), ”Ett 200-årigt dokument”. Uppteckningen är avskriven av redaktören, originalet har jag inte sett.
 [^blad3]: [Släkten Birath (1988), blad 3](../dokument/slakten-birath-boken-1988.pdf#page=6).
 [^blad9]: [Släkten Birath (1988), blad 9](../dokument/slakten-birath-boken-1988.pdf#page=12).

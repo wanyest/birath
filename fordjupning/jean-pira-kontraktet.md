@@ -52,7 +52,7 @@ Ett arbetslag gjorde sju stänger på tre och en halv till fyra timmar. Sedan to
 
 ## Källor
 
-[^pbf3]: [På Birath-fronten nr 3, mars 1994](../dokument/pa-birath-fronten-nr3.pdf), med kontraktet översatt av BIW Kjelldorff 1991.
-[^pbf4]: [På Birath-fronten nr 4, juni 1994](../dokument/pa-birath-fronten-nr4.pdf), som citerar Erik Appelgren, *Vallonernas namn*.
+[^pbf3]: [På Birath-fronten nr 3, mars 1994](../dokument/pa-birath-fronten-nr3.pdf#page=7), med kontraktet översatt av BIW Kjelldorff 1991.
+[^pbf4]: [På Birath-fronten nr 4, juni 1994](../dokument/pa-birath-fronten-nr4.pdf#page=7), som citerar Erik Appelgren, *Vallonernas namn*.
 [^sbl]: [Svenskt biografiskt lexikon: Pira, släkt](https://sok.riksarkivet.se/sbl/artikel/7297).
 [^vallon-wiki]: [Wikipedia (engelska): Walloon immigration to Sweden](https://en.wikipedia.org/wiki/Walloon_immigration_to_Sweden).

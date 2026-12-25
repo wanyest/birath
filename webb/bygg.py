@@ -16,6 +16,7 @@ import html
 import json
 import posixpath
 import re
+import shutil
 import sys
 import unicodedata
 from pathlib import Path
@@ -144,8 +145,10 @@ def publikt_urval(text, utelamna):
 
 
 class Valv:
-    def __init__(self, rot, publik=False, utelamna=None):
+    def __init__(self, rot, publik=False, utelamna=None, repo=""):
         self.rot = rot
+        self.repo = repo
+        self.filer = set()  # dokument (PDF) som sidan länkar till
         self.utelamna = utelamna or {}
         self.personer = {}  # sökväg -> rådata
         for f in sorted(rot.rglob("*.md")):
@@ -168,6 +171,12 @@ class Valv:
         # sökväg -> nyckel för varje ämnesfil, så att länkar dit kan följas
         self.amnen = {f.relative_to(rot).as_posix(): f.stem for f in sorted((rot / AMNESMAPP).glob("*.md"))
                       if f.name != "index.md"}
+
+    def pa_github(self, mal):
+        """Adressen där en annan fil i repot kan läsas, eller tom sträng."""
+        if not self.repo or mal.startswith("..") or not (self.rot / mal).is_file():
+            return ""
+        return f"{self.repo}/blob/main/{quote(mal)}"
 
     def fordjupningar(self, publik):
         ut = []
@@ -235,8 +244,11 @@ class Valv:
                     ut = f'<a href="#" data-p="{self.id[mal]}">{etikett}</a>'
                 elif mal in self.amnen:
                     ut = f'<a href="#" data-amne="{html.escape(self.amnen[mal])}">{etikett}</a>'
-                elif mal.lower().endswith(".pdf"):
+                elif mal.lower().endswith(".pdf") and (self.rot / mal).is_file():
+                    self.filer.add(mal)
                     ut = f'<a data-fil="{html.escape(quote(mal) + sida(url))}">{etikett}</a>'
+                elif (adress := self.pa_github(mal)):
+                    ut = f'<a href="{html.escape(adress)}" target="_blank" rel="noopener">{etikett}</a>'
                 else:
                     ut = etikett
             lankar.append(ut)
@@ -472,8 +484,11 @@ class Valv:
                 k = {"t": s.get("title") or res}
                 if re.match(r"https?://", res):
                     k["u"] = res
-                if mal.lower().endswith(".pdf"):
+                if mal.lower().endswith(".pdf") and (self.rot / mal).is_file():
+                    self.filer.add(mal)
                     k["f"] = quote(mal) + sida(res)
+                elif mal and (adress := self.pa_github(mal)):
+                    k["u"] = adress
                 if res and Path(res).suffix.lower() in BILDTYPER and not re.match(r"https?://", res):
                     nyckel = self.bild(rel, res)
                     if nyckel:
@@ -586,14 +601,15 @@ def main():
     args.ut = args.ut or (HERE / "publik" / "index.html" if args.publik else HERE / "slakten-birath.html")
     installningar = json.loads((HERE / "installningar.json").read_text(encoding="utf-8"))
 
-    valv = Valv(args.valv.resolve(), args.publik, installningar.get("utelamna_publikt"))
+    valv = Valv(args.valv.resolve(), args.publik, installningar.get("utelamna_publikt"), installningar.get("repo", ""))
     if not valv.personer:
         sys.exit(f"Hittade inga personfiler (type: Person) under {valv.rot}")
     personer = valv.bygg()
     dolda = 0
     if args.utan_levande:
         personer, dolda = utan_levande(personer)
-    if args.publik:
+    if args.publik and args.utan_levande:
+        # dokumenten nämner levande och följer då inte med
         for p in personer.values():
             p["kallor"] = [{k: v for k, v in s.items() if k != "f"} for s in p["kallor"]]
     loggfil = valv.rot / LOGGFIL
@@ -623,6 +639,8 @@ def main():
         "karta": json.loads((HERE / "karta.json").read_text(encoding="utf-8")),
         # sökväg från den byggda filen till valvets rot, för länkar till PDF:erna
         "rot": "" if args.publik else posixpath.relpath(valv.rot.as_posix(), args.ut.resolve().parent.as_posix()),
+        # dit dokumentlänkarna går när sidan inte öppnas från en fil i repot
+        "dokbas": "" if args.publik else installningar.get("webbadress", ""),
     }
     mall = (HERE / "mall.html").read_text(encoding="utf-8")
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -632,6 +650,15 @@ def main():
         # sidan nämner levande personer och ska inte komma upp i sökmotorer
         sida_html = sida_html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex, nofollow">', 1)
     args.ut.write_text(sida_html, encoding="utf-8", newline="\n")
+    if args.publik and not args.utan_levande:
+        # den publika mappen får egna kopior, så att dokumenten går att öppna på rätt sida
+        for mal in sorted(valv.filer):
+            kopia = args.ut.parent / mal
+            if kopia.resolve() == (valv.rot / mal).resolve():
+                continue
+            kopia.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(valv.rot / mal, kopia)
+        print(f"{len(valv.filer)} dokument kopierade till {args.ut.parent}.")
     print(f"Byggde {args.ut} med {len(personer)} personer ({args.ut.stat().st_size // 1024} kB).")
     if args.utan_levande:
         print(f"{dolda} levande eller möjligen levande personer är utelämnade.")

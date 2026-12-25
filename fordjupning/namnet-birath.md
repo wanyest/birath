@@ -148,9 +148,9 @@ Ett släktträd anger att Jean Pira var son till en äldre [Jean Pira](../person
 [^godegard]: [Godegårds död- och begravningsbok 1690, C:1 b, bild 114](https://sok.riksarkivet.se/bildvisning/C0015737_00114), läst i original.
 [^sbl]: [Svenskt biografiskt lexikon: Pira, släkt](https://sok.riksarkivet.se/sbl/artikel/7297).
 [^pbf2]: [På Birath-fronten nr 2, december 1993](../dokument/pa-birath-fronten-nr2.pdf).
-[^pbf3]: [På Birath-fronten nr 3, mars 1994](../dokument/pa-birath-fronten-nr3.pdf), med kontraktet översatt av Bertil Kjelldorff.
-[^pbf7]: [På Birath-fronten nr 7](../dokument/pa-birath-fronten-nr7.pdf), tillägg till släktsammanställning nr 5.
-[^boken]: [Släkten Birath (1988), blad 1](../dokument/slakten-birath-boken-1988.pdf).
+[^pbf3]: [På Birath-fronten nr 3, mars 1994](../dokument/pa-birath-fronten-nr3.pdf#page=7), med kontraktet översatt av Bertil Kjelldorff.
+[^pbf7]: [På Birath-fronten nr 7](../dokument/pa-birath-fronten-nr7.pdf#page=2), tillägg till släktsammanställning nr 5.
+[^boken]: [Släkten Birath (1988), blad 1](../dokument/slakten-birath-boken-1988.pdf#page=4).
 [^slaktdata]: [Släktdata](https://slaktdata.org/sokfri.php), avskrivna kyrkböcker, sökning på namnet.
 [^kvistbro]: [Kvistbro C:7, bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159), läst i original.
 [^vallon]: [Sällskapet Vallonättlingar: släktlistan](https://vallon.se/slaktlista/), nr 44.
