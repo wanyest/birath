@@ -112,7 +112,7 @@ Boken ifrågasätter om Joseph är en ”äkta” Birath (blad 51). Börjar med 
 
 ### Utan känd koppling
 
-Personer som nämns i *På Birath-fronten* utan att kunna placeras. 10 personer.
+Personer som nämns i *På Birath-fronten* utan att kunna placeras. 8 personer.
 
 - [Pedher Bijrhath](../personer/pedher-bijrhath.md)
 - [Adam Birath (1775 - 1834)](../personer/adam-birath-1775.md)
@@ -121,8 +121,6 @@ Personer som nämns i *På Birath-fronten* utan att kunna placeras. 10 personer.
 - [Edith Birath (1922 - 1992)](../personer/edith-birath-1922-1992.md)
 - [Jennie Birath (1903 - 1992)](../personer/jennie-birath-1903-1992.md)
 - [Abraham Birath (1731 - 1780)](../personer/abraham-birath-1731-1780.md)
-- [Katarina Elisabet Birath (1781 - 1870)](../personer/katarina-elisabet-birath-1781-1870.md)
-- [Anna Maria Birath (1785 - 1877)](../personer/anna-maria-birath-1785-1877.md)
 - [Carl Ragnar Birath (1898 - 1987)](../personer/carl-ragnar-birath-1898-1987.md)
 
 ## Anders Westmans kända anor

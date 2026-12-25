@@ -12,6 +12,19 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Två döttrar till mästersmeden Petter Birat hittade
+
+[Katarina Elisabet](../personer/katarina-elisabet-birath-1781-1870.md) och [Anna Maria](../personer/anna-maria-birath-1785-1877.md) stod ”utan känd koppling” och fanns bara i släktträd på nätet. **Kyrkefallas födelseböcker** (original) visar att de var döttrar till [Petter Birat](../personer/petter-birat-1749.md) och [Beata Eliasdotter](../personer/beata-l-eliaedotter.md) vid Åhrebergs bruk.[^k81][^k85] Släktboken har inga barn alls för paret.
+
+![Födelseboken 1781: Caisa Lisa. Kyrkefalla C:3, bild 93.](../bilder/kyrkefalla-1781-caisa-lisa-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0052884_00093)
+
+![Födelseboken 1785: Anna Maria. Kyrkefalla C:4, bild 24.](../bilder/kyrkefalla-1785-anna-maria-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0052885_00024)
+
+Posten från 1781 ger dessutom Beata ett fullare namn, Beata Lisa Eliasdotter Hörling.
+
+[^k81]: [Kyrkefalla, födelsebok C:3, bild 93](https://sok.riksarkivet.se/bildvisning/C0052884_00093), Riksarkivet.
+[^k85]: [Kyrkefalla, födelsebok C:4, bild 24](https://sok.riksarkivet.se/bildvisning/C0052885_00024), Riksarkivet.
+
 ### Erik Birath, metallarbetaren född 1861, hör till huvudsläkten
 
 [Erik Birath](../personer/erik-birath-1861.md) stod ”utan känd koppling”. **Kvistbros födelsebok** (original) visar att han föddes 3/9 1861 i Åstorp, son till inhyses **Erik Adolf Birath** och Brita Persdotter.[^kv]
