@@ -1,5 +1,8 @@
 # Aktivitetslogg
 
+## 2026-12-25
+* **000015 Födelsedatum för Maria Birath Westman**: Född 1956-06-19, uppgift från Anders Westman. Infört på [personsidan](personer/maria-birath-westman.md).
+
 ## 2026-12-24
 * **000014 Ny filstruktur**: Obsidian används inte längre. Filnamnen är nu korta ASCII-namn, källdokumenten ligger i `dokument/`, översikterna i `oversikter/` och instruktionerna i `underhall/`. `start.md`, `notes/Generationer.md`, `notes/Valvöversikt.md`, Obsidian-vyerna och den tomma journalmappen är borttagna; deras unika innehåll finns i [översikterna](oversikter/index.md). Rubrikerna för make/maka är enhetliga. Källhänvisningar till boken pekar nu på skanningen. Inga släktuppgifter eller källor har ändrats. Länkar till fyra personer som saknade mål pekar nu på deras sidor (Johan Erik, Swen Ersson, Petter Ersson och Cherstin II), där motsatt relation redan bekräftar dem.
 * **000013 Anpassning till OKF v0.3**: Valvet anpassat till Open Knowledge Format v0.3. Alla Markdown-filer utom index.md och log.md har fått frontmatter med type, title och description. Wikilinks har bytts till vanliga Markdown-länkar. Källistor har flyttats till frontmatter-fältet sources. Gamla index.md:s översikter ligger nu i Valvöversikt, och regler för framtida ändringar finns i [OKF-reglerna](underhall/okf.md). Inga släktuppgifter eller källor har ändrats. Mappen är länkad till GitHub-repot wanyest/birath.

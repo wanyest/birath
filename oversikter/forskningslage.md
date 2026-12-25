@@ -19,7 +19,7 @@ description: "Öppna frågor, kända luckor och personer som saknar egen sida."
 
 - Placera [Petter Birath (1684 - 1751)](../personer/petter-birath-1684-1751.md) och [Swen Ersson Birath (1685 - 1766)](../personer/swen-ersson-birath-1685-1766.md) tydligare i släktträdet (mellanled mellan 1700-tal och 1900-tal saknas).
 - Komplettera generation för de 20 personer som saknar den.
-- Fyll på födelse- och dödsdatum: 139 av 177 saknar dödsdatum och 49 saknar födelsedatum. Det gäller bland andra [Sven-Erik Birath](../personer/sven-erik-birath.md), [Irene Birath](../personer/irene-birath.md), [Maria Birath Westman](../personer/maria-birath-westman.md), [Jan Westman](../personer/jan-westman.md), [Olof Westman (1987 - )](../personer/olof-westman-1987.md) och [Johan Birath](../personer/johan-birath.md).
+- Fyll på födelse- och dödsdatum: 139 av 177 saknar dödsdatum och 48 saknar födelsedatum. Det gäller bland andra [Sven-Erik Birath](../personer/sven-erik-birath.md), [Irene Birath](../personer/irene-birath.md), [Jan Westman](../personer/jan-westman.md), [Olof Westman (1987 - )](../personer/olof-westman-1987.md) och [Johan Birath](../personer/johan-birath.md).
 - Skapa profil för Philip Westman.
 - Spåra **nr 1** av *[På Birath-fronten](pa-birath-fronten.md)* (troligen september 1993) samt eventuella nummer efter mars 1995.
 - Knyta Johan Birath (f. 1852, Boxholm-Bofors; enligt *På Birath-fronten* nr 4 & 7) till existerande personprofil.
