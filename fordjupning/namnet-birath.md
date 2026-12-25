@@ -117,14 +117,36 @@ sources:
   - id: wikinamn
     resource: "https://sv.wikipedia.org/wiki/Birath"
     title: "Wikipedia: Birath"
+  - id: kvist29
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00058"
+    title: "Kvistbro C:7, bild 58"
+  - id: kvist31
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00065"
+    title: "Kvistbro C:7, bild 65"
+  - id: kvist35
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00083"
+    title: "Kvistbro C:7, bild 83"
+  - id: kvist36
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00091"
+    title: "Kvistbro C:7, bild 91"
+  - id: kvist37
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00097"
+    title: "Kvistbro C:7, bild 97"
+  - id: kvist38
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00103"
+    title: "Kvistbro C:7, bild 103"
+  - id: kvist39
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00109"
+    title: "Kvistbro C:7, bild 109"
 ---
 
 # Namnet Birath genom tiden
 
 ## Kort svar
 
-- **I kyrkböckerna jag läst** står det Bierhatt 1690, Birath 1765, Birat 1781 till 1828 och Birath från 1842.
-- **I vår direkta linje** får namnet sitt h mellan 1828 och 1842. Samma man skrivs Birat som ung dräng och Birath som smed.[^kvistbro][^kvist42]
+- **I kyrkböckerna jag läst** står det Bierhatt 1690, Birath 1765, Birat 1781 till 1837 och Birath från 1838.
+- **I Kvistbro kommer h:et mellan juni 1837 och juni 1838**, när en ny handstil tar över i boken. Samma fadder skrivs Conrad Birat det ena året och Conrad Birath det andra.[^kvist37][^kvist38]
+- **I vår direkta linje** skrivs Erik Birat 1829, 1831, 1835 och 1836, och Birath när en son döps 1842.[^kvist36][^kvist42]
 - **Det fanns inget enskilt byte.** Bällefors skrev Birath redan 1765, sexton år före de poster i Kyrkefalla som har Birat.[^ballefors][^kyrk81]
 - **Byraat och Pira** har jag inte sett i någon kyrkbok.
 
@@ -146,7 +168,7 @@ Här är namnet utklippt ur böckerna. Sidorna säger sällan vem som höll penn
 
 Raden lyder, som jag läser den: ”Noch begroffz hammarsmeden Johan Bierhatt, aetat: 70.” Begravningen står efter en den 11 maj, och ”noch” betyder samma dag.[^godegard]
 
-### 1765 till 1828: oftast utan h
+### 1765 till 1837: oftast utan h
 
 **1765, Bällefors: Birath** (smeden Anders)[^ballefors]
 
@@ -168,9 +190,33 @@ Raden lyder, som jag läser den: ”Noch begroffz hammarsmeden Johan Bierhatt, a
 
 ![1828 i Kvistbro: namnet skrivet Birat. Kvistbro C:7, bild 159.](../bilder/namn-1828-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00159)
 
+**1829, Kvistbro: Birat** (Erik, far)[^kvist29]
+
+![1829 i Kvistbro: namnet skrivet Birat. Kvistbro C:7, bild 58.](../bilder/namn-1829-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00058)
+
+**1831, Kvistbro: Birat** (smeden Erik, far)[^kvist31]
+
+![1831 i Kvistbro: namnet skrivet Birat. Kvistbro C:7, bild 65.](../bilder/namn-1831-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00065)
+
+**1835, Kvistbro: Birat** (torparen Erik Ersson, far)[^kvist35]
+
+![1835 i Kvistbro: namnet skrivet Birat. Kvistbro C:7, bild 83.](../bilder/namn-1835-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00083)
+
+**1837, Kvistbro: Birat** (Conrad, fadder)[^kvist37]
+
+![1837 i Kvistbro: namnet skrivet Birat. Kvistbro C:7, bild 97.](../bilder/namn-1837-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00097)
+
 I Bällefors står det redan med h. De andra har Birat.
 
-### 1842 till 1887: Birath
+### 1838 till 1887: Birath
+
+**1838, Kvistbro: Birath** (Conrad, fadder)[^kvist38]
+
+![1838 i Kvistbro: namnet skrivet Birath. Kvistbro C:7, bild 103.](../bilder/namn-1838-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00103)
+
+**1839, Kvistbro: Birath** (bonden Olof, far)[^kvist39]
+
+![1839 i Kvistbro: namnet skrivet Birath. Kvistbro C:7, bild 109.](../bilder/namn-1839-kvistbro.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00109)
 
 **1842, Kvistbro: Birath** (smeden Eric, samma Erik)[^kvist42]
 
@@ -196,7 +242,19 @@ I Bällefors står det redan med h. De andra har Birat.
 
 ![1887 i Hova: namnet skrivet Birath. Hova C:8, bild 110.](../bilder/namn-1887-hova.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017851_00110)
 
-Från 1842 har alla poster jag läst Birath, i Kvistbro, Grevbäck, Trästena, Hova, Kolbäck, Asker och Mariestad.
+Från juni 1838 har alla poster jag läst Birath, i Kvistbro, Grevbäck, Trästena, Hova, Kolbäck, Asker och Mariestad.
+
+## Året då h:et kom
+
+Kvistbros födelsebok visar skiftet tydligast. I juni 1837 står en av faddrarna som ”Koldr. Conrad Birat” vid Svartå.[^kvist37]
+
+![Fadderraden i juni 1837: Koldr. Conrad Birat vid Svartå Mellanbruk. Kvistbro C:7, bild 97.](../bilder/kvistbro-1837-conrad-birat.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00097)
+
+Ett år senare står ”Koldr. Conrad Birath” vid Svartå.[^kvist38] Titeln och orten är desamma, så det är troligen samma man. Men handstilen är en annan. Den nya handen börjar i boken i mitten av maj 1838.
+
+![Fadderraden i juni 1838: Koldr. Conrad Birath och pigan Lovisa Petersson vid Svartå. Kvistbro C:7, bild 103.](../bilder/kvistbro-1838-conrad-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00103)
+
+Det tyder på att stavningen följde den som skrev, inte att familjen bytte namn. Vem den nya skrivaren var har jag inte kunnat se.
 
 ## Alla belägg ur originalen
 
@@ -209,6 +267,13 @@ Från 1842 har alla poster jag läst Birath, i Kvistbro, Grevbäck, Trästena, H
 | 1802 | Birat | Kvistbro | mästersven Eric[^kvist02] |
 | 1827 | Birat | Kvistbro | mästersven Erik, död[^kvist27] |
 | 1828 | Birat | Kvistbro | drängen Erik, född 1802[^kvistbro] |
+| 1829 | Birat | Kvistbro | Erik, far[^kvist29] |
+| 1831 | Birat | Kvistbro | smeden Erik, far[^kvist31] |
+| 1835 | Birat | Kvistbro | torparen Erik Ersson, far[^kvist35] |
+| 1836 | Birat | Kvistbro | torparen Erik Ersson, far[^kvist36] |
+| 1837 | Birat | Kvistbro | Conrad, fadder[^kvist37] |
+| 1838 | Birath | Kvistbro | Conrad, fadder[^kvist38] |
+| 1839 | Birath | Kvistbro | bonden Olof, far[^kvist39] |
 | 1842 | Birath | Kvistbro | smeden Eric, samma Erik[^kvist42] |
 | 1842 | Birath | Grevbäck | trädgårdsdrängen Jacob[^grev42] |
 | 1843 | Birath | Trästena | pigan Gustafva[^trast43] |
@@ -220,7 +285,7 @@ Från 1842 har alla poster jag läst Birath, i Kvistbro, Grevbäck, Trästena, H
 | 1915 | Birath | Hova | åkeriägaren Erik Ivar[^hova15] |
 | 1924 | Birath | Mariestad | vaktmästaren Erik Ivar[^mar24] |
 
-Posterna 1842 i Grevbäck, 1843 i Trästena och 1802 i Kvistbro har inget utklipp här, eftersom namnet är svårläst eller trångt i bilden. Sidorna från 1915 och 1924 kräver inloggning och visas inte.
+Posterna 1836 i Kvistbro, 1842 i Grevbäck, 1843 i Trästena och 1802 i Kvistbro har inget utklipp här, eftersom namnet är svårläst eller trångt i bilden. Sidorna från 1915 och 1924 kräver inloggning och visas inte.
 
 ## Former ur avskrifter, register och tryck
 
@@ -246,7 +311,7 @@ I slutet av 2022 hette 512 personer i Sverige Birath.[^wikinamn]
 ## Vad som saknas
 
 - Originalen mellan 1690 och 1765. Dopet i Finnerödja 1690 och böckerna i Nysund och Undenäs står först.
-- Kvistbro mellan 1828 och 1842, för att se vilket år h:et kommer.
+- Vem som förde Kvistbros födelsebok före och efter maj 1838, och om de andra socknarna fick sitt h samtidigt.
 - Mantalslängder och bruksräkenskaper, som jag inte har läst alls.
 
 ## Från Pira till Birath?
@@ -306,6 +371,13 @@ Ett släktträd anger att Jean Pira var son till en äldre [Jean Pira](../person
 [^kvist02]: [Kvistbro C:6, bild 22](https://sok.riksarkivet.se/bildvisning/C0000826_00022), läst i original.
 [^kvist27]: [Kvistbro C:7, bild 134](https://sok.riksarkivet.se/bildvisning/C0000827_00134), läst i original.
 [^kvistbro]: [Kvistbro C:7, bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159), läst i original.
+[^kvist29]: [Kvistbro C:7, bild 58](https://sok.riksarkivet.se/bildvisning/C0000827_00058), läst i original.
+[^kvist31]: [Kvistbro C:7, bild 65](https://sok.riksarkivet.se/bildvisning/C0000827_00065), läst i original.
+[^kvist35]: [Kvistbro C:7, bild 83](https://sok.riksarkivet.se/bildvisning/C0000827_00083), läst i original.
+[^kvist36]: [Kvistbro C:7, bild 91](https://sok.riksarkivet.se/bildvisning/C0000827_00091), läst i original.
+[^kvist37]: [Kvistbro C:7, bild 97](https://sok.riksarkivet.se/bildvisning/C0000827_00097), läst i original.
+[^kvist38]: [Kvistbro C:7, bild 103](https://sok.riksarkivet.se/bildvisning/C0000827_00103), läst i original.
+[^kvist39]: [Kvistbro C:7, bild 109](https://sok.riksarkivet.se/bildvisning/C0000827_00109), läst i original.
 [^kvist42]: [Kvistbro C:8, bild 9](https://sok.riksarkivet.se/bildvisning/C0001550_00009), läst i original.
 [^grev42]: [Grevbäck C:3, bild 10](https://sok.riksarkivet.se/bildvisning/C0050400_00010), läst i original.
 [^trast43]: [Fägre och Trästena C:5, bild 25](https://sok.riksarkivet.se/bildvisning/C0050361_00025), läst i original.
