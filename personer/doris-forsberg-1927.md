@@ -25,7 +25,7 @@ granskning: "osaker"
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Elis Börje Birath (1926 - )](elis-borje-birath-1926.md)[^brev][^blad-39][^register]
-- **Barn:** [Anders Börje Birath (1954 - )](anders-borje-birath-1954.md)[^brev][^blad-39][^register], [Johan Birath (1961 - )](johan-birath.md)[^brev][^blad-39][^register]
+- **Barn:** [Anders Börje Birath (1954 - )](anders-borje-birath-1954.md)[^brev][^blad-39][^register], [Johan Birath (1961 - 2024)](johan-birath.md)[^brev][^blad-39][^register]
 - **Födelseort:** Boxholm[^blad-39]
 
 ## Beskrivning
@@ -39,7 +39,7 @@ Gift med Elis Börje Birath. 2 kända barn.[^brev][^blad-39][^register]
 ## Barn
 
 1. [Anders Börje Birath (1954 - )](anders-borje-birath-1954.md)[^brev][^blad-39][^register]
-2. [Johan Birath (1961 - )](johan-birath.md)[^brev][^blad-39][^register]
+2. [Johan Birath (1961 - 2024)](johan-birath.md)[^brev][^blad-39][^register]
 
 ## Att granska
 

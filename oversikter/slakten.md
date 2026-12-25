@@ -44,7 +44,7 @@ Johan Birath, som skrev boken och gav ut *På Birath-fronten*, har samma linje t
 | VII | [Johan August Birath (1852 - 1946)](../personer/johan-august-birath-1852-1946.md) | [Johanna Andersdotter (1851 - 1929)](../personer/johanna-andersdotter-1851-1929.md) |
 | VIII | [Elis Gottfrid Birath (1893 - 1952)](../personer/elis-gottfrid-birath-1893-1952.md) | [Gunhild Palmqvist (1893 - 1973)](../personer/gunhild-palmqvist-1893-1973.md) |
 | IX | [Elis Börje Birath (1926 - )](../personer/elis-borje-birath-1926.md) | [Doris Forsberg (1927 - )](../personer/doris-forsberg-1927.md) |
-| X | [Johan Birath (1961 - )](../personer/johan-birath.md) | [Linnea Bergström (1960 - )](../personer/linnea-bergstrom-1960.md) |
+| X | [Johan Birath (1961 - 2024)](../personer/johan-birath.md) | [Linnea Bergström (1960 - )](../personer/linnea-bergstrom-1960.md) |
 
 ## Gösta Biraths gren
 

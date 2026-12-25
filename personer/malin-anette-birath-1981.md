@@ -22,7 +22,7 @@ dod: ""
 - **Generation:** XI
 - **Född:** 1981-12-18[^register][^brev][^blad-39]
 - **Död:** —
-- **Föräldrar:** [Johan Birath (1961 - )](johan-birath.md)[^brev][^blad-39][^register]
+- **Föräldrar:** [Johan Birath (1961 - 2024)](johan-birath.md)[^brev][^blad-39][^register]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —

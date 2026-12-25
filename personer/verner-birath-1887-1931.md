@@ -16,7 +16,7 @@ dod: "1931"
 - **Generation:** —
 - **Född:** 1887[^blad-45]
 - **Död:** 1931[^blad-45]
-- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
+- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —

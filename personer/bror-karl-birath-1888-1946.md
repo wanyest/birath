@@ -12,6 +12,12 @@ sources:
   - id: blad-46
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=49"
     title: "Släkten Birath (1988), blad 46 (PDF-sida 49)"
+  - id: protokoll1943
+    resource: "https://data.riksdagen.se/dokument/e49d32"
+    title: "Första kammarens protokoll 18 november 1943"
+  - id: utredning1944
+    resource: "https://data.riksdagen.se/dokument/E640Rber"
+    title: "Riksdagstryck, utredning 1944 (E640Rber)"
 generation: ""
 fodd: "1888-05-07"
 dod: "1946-11-25"
@@ -22,7 +28,7 @@ dod: "1946-11-25"
 - **Generation:** —
 - **Född:** 1888-05-07[^swerik-project][^blad-45]
 - **Död:** 1946-11-25[^swerik-project][^blad-45]
-- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
+- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
 - **Make/Maka:** [Julia Karlsson (1888 - 1974)](julia-karlsson-1888-1974.md)[^blad-46]
 - **Barn:** [Erik Birath (1914 - )](erik-birath-1914.md)[^blad-46], [Erland Birath (1916 - )](erland-birath-1916.md)[^blad-46], [Margit Birath (Bror Karls dotter) (1922 - )](margit-birath-bror-karls-dotter-1922.md)[^blad-46], [Göta Birath (1927 - )](gota-birath-1927.md)[^blad-46]
 - **Födelseort:** —
@@ -49,3 +55,5 @@ Karlsborg och Stockholm.[^blad-45]
 ## Uppgifter från nätet
 
 - Bekräftar: [SWERIK](https://swerik-project.github.io/person-catalog/i-NQX3X3edpeqDbQG4eYhZLk), en katalog över riksdagsledamöter, anger född 7/5 1888 i Dörarp och död 25/11 1946 i Hedvig Eleonora församling, Stockholm. Han satt i första kammaren 1943.[^swerik-project]
+- Tillägg: [första kammarens protokoll](https://data.riksdagen.se/dokument/e49d32) visar att ”snickaren Bror Birath, Karlsborg” tog plats i kammaren 1943.[^protokoll1943]
+- Tillägg: i en [utredning 1944](https://data.riksdagen.se/dokument/E640Rber) förekommer han som ”Birath, B. K., tygverkmästare”.[^utredning1944]

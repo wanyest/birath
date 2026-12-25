@@ -16,7 +16,7 @@ dod: ""
 - **Generation:** XI
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Johan Birath (1961 - )](johan-birath.md)[^pbf7], [Linnea Bergström (1960 - )](linnea-bergstrom-1960.md)[^pbf7]
+- **Föräldrar:** [Johan Birath (1961 - 2024)](johan-birath.md)[^pbf7], [Linnea Bergström (1960 - )](linnea-bergstrom-1960.md)[^pbf7]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —

@@ -21,6 +21,7 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 
 ## Osäkra uppgifter i släktens dokument
 
+- [Carl Johan Ludwig Birath (1859 - )](../personer/carl-johan-ludwig-birath-1859-1913.md): Släktbokens dödsdatum 1913 stämmer inte, han levde 1930.
 - [Eric Adolph Birath (1829 - 1886)](../personer/eric-adolph-birath-1829.md): Släktboken säger ogift och barnlös, men källorna visar en familj med tre barn.
 - [Annika ( - 1713)](../personer/annika-swens-hustru.md): Osäker hustru. Boken (blad 3) anger henne som Swens första fru och mor till Johan (f. 1706). *På Birath-fronten* nr 2 drar tillbaka det: hon är bara belagd som dopvittne och bör räknas som ”tänkbar” hustru.
 - [Petter Birath (1684 - 1751)](../personer/petter-birath-1684-1751.md): Att han är son till Erik Birat i Nysund är enligt boken bara ett antagande.

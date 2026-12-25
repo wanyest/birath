@@ -22,7 +22,7 @@ dod: "1977-01-16"
 - **Generation:** —
 - **Född:** 1895-01-31[^slaktdata][^blad-45]
 - **Död:** 1977-01-16[^blad-45]
-- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
+- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
 - **Make/Maka:** [Berta Andersson](berta-andersson.md)[^blad-48]
 - **Barn:** [Inga Birath (Sixtens dotter) (1913 - )](inga-birath-sixtens-dotter-1913.md)[^blad-48], [Lennart Birath (1928 - )](lennart-birath-1928.md)[^blad-48], [Sigvard Birath (1931 - )](sigvard-birath-1931.md)[^blad-48]
 - **Födelseort:** —

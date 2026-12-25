@@ -16,7 +16,7 @@ dod: "1947"
 - **Generation:** —
 - **Född:** 1892-09-22[^blad-45]
 - **Död:** 1947[^blad-45]
-- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
+- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
 - **Make/Maka:** [Ada Johansson (1892 - 1986)](ada-johansson-1892-1986.md)[^blad-45]
 - **Barn:** [Dagny Birath (1916 - )](dagny-birath-1916.md)[^blad-45], [Gert Birath (1936 - )](gert-birath-1936.md)[^blad-45]
 - **Födelseort:** —
