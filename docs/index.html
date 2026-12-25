@@ -532,12 +532,15 @@ function dragbar(el, {hjul, flytta, ejHar = () => false, scrolla = false}) {
     hjul(Math.exp(Math.max(-.5, Math.min(.5, steg * (e.ctrlKey ? .01 : .0022)))), e.clientX, e.clientY);
   }, {passive: false});
   const fingrar = new Map();
-  let start = null, dragit = false, skala = 1;
+  let start = null, dragit = false, skala = 1, pek = null;
+  el.addEventListener("pointermove", e => pek = [e.clientX, e.clientY]);
   // Safari på Mac skickar nypningen på styrplattan som egna händelser. På pekskärm följs fingrarna nedan.
   el.addEventListener("gesturestart", e => { e.preventDefault(); skala = 1; });
   el.addEventListener("gesturechange", e => {
     e.preventDefault();
-    if (!fingrar.size) hjul(skala / e.scale, e.clientX, e.clientY);
+    const r = el.getBoundingClientRect();
+    const var_ = Number.isFinite(e.clientX) ? [e.clientX, e.clientY] : pek || [r.left + r.width / 2, r.top + r.height / 2];
+    if (!fingrar.size) hjul(skala / e.scale, ...var_);
     skala = e.scale;
   });
   el.addEventListener("pointerdown", e => {
@@ -838,7 +841,7 @@ function ritaTid(el) {
   ruta.style.height = Math.max(320, el.clientHeight - ovanfor - 26) + "px";
   const n = folk.length || 1, W = ruta.clientWidth, minH = Math.min(19, (ruta.clientHeight - AXEL - 6) / n), zmin = minH / 19, zmax = 6;
   const direkt = direkta();
-  let B = W, h = 19;
+  let B = W, h = 19, fyll = () => {};
   const rita = () => {
     tidlage.z = Math.min(zmax, Math.max(zmin, tidlage.z));
     const hela = tidlage.z <= zmin * 1.001;
@@ -858,7 +861,7 @@ function ritaTid(el) {
       defs.append(l);
     }
     const stapel = Math.max(1, Math.min(h * .55, 16)), fs = Math.max(9, Math.min(14, h * .7));
-    folk.forEach((p, i) => {
+    const rad = (p, i) => {
       const slut = p.dy || Math.min(NU, p.fy + 55), y = i * h + 3;
       const ljus = direkt && direkt.has(p.id);
       const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : "") + (!direkt ? "" : ljus ? " ljus" : " dov"), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
@@ -869,15 +872,37 @@ function ritaTid(el) {
         const langst = x(slut) + 190 > B;
         g.append(svg("text", {x: langst ? x(p.fy) - 6 : x(slut) + 6, y: y + h / 2, "dominant-baseline": "central", "text-anchor": langst ? "end" : "start", style: `font-size:${fs}px`}, forst(p) + p.namn + (h >= 26 ? " · " + ar(p) : "")));
       }
-      s.append(g);
-    });
+      return g;
+    };
+    const lager = svg("g"); s.append(lager);
     ruta.replaceChildren(axel, s);
+    // bara raderna som syns ritas, annars blir zoomen ryckig med flera hundra personer
+    let fran = 0, till = 0;
+    fyll = (tvinga = false) => {
+      const hojdRuta = ruta.clientHeight, forsta = Math.max(0, Math.floor((ruta.scrollTop - AXEL) / h)), sista = Math.min(folk.length, Math.ceil((ruta.scrollTop + hojdRuta) / h));
+      if (!tvinga && forsta >= fran && sista <= till) return;
+      const extra = Math.ceil(hojdRuta / h / 2);
+      fran = Math.max(0, forsta - extra); till = Math.min(folk.length, sista + extra);
+      lager.replaceChildren(...folk.slice(fran, till).map((p, nr) => rad(p, fran + nr)));
+    };
   };
-  // zoomen håller kvar det år och den rad som ligger under pekaren
+  // zoomen håller kvar det år och den rad som ligger under pekaren. Rullningen avrundas
+  // av webbläsaren, så det exakta läget sparas för att punkten inte ska glida under nypningen.
+  let exakt = [0, 0];
+  const lagePa = (verkligt, nara) => Math.abs(verkligt - nara) < 1 ? nara : verkligt;
   const zooma = (f, mx = ruta.clientWidth / 2, my = ruta.clientHeight / 2) => {
-    const ax = (ruta.scrollLeft + mx) / B, rad = (ruta.scrollTop + my - AXEL) / h;
+    const ax = (lagePa(ruta.scrollLeft, exakt[0]) + mx) / B, radnr = (lagePa(ruta.scrollTop, exakt[1]) + my - AXEL) / h;
     tidlage.z *= f; rita();
-    ruta.scrollLeft = ax * B - mx; ruta.scrollTop = rad * h + AXEL - my;
+    exakt = [ax * B - mx, radnr * h + AXEL - my];
+    ruta.scrollLeft = exakt[0]; ruta.scrollTop = exakt[1];
+    fyll(true);
+  };
+  // en styrplatta skickar fler händelser än skärmen hinner visa: samla dem till en per bildruta
+  let vantar = null;
+  const zoomaSnart = (f, mx, my) => {
+    if (vantar) { vantar = [vantar[0] * f, mx, my]; return; }
+    vantar = [f, mx, my];
+    requestAnimationFrame(() => { const v = vantar; vantar = null; if (ruta.isConnected) $("#tips").hidden = true, zooma(...v); });
   };
   const i = (cx, cy) => { const r = ruta.getBoundingClientRect(); return [cx - r.left, cy - r.top]; };
   rita();
@@ -889,16 +914,17 @@ function ritaTid(el) {
     if (i >= 0) { const x = (P[vald].fy - min) / (max - min) * B; if (x < ruta.scrollLeft || x > ruta.scrollLeft + ruta.clientWidth - 200) ruta.scrollLeft = x - ruta.clientWidth / 3; }
     tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop;
   }
-  ruta.addEventListener("scroll", () => { tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop; });
+  fyll(true);
+  ruta.addEventListener("scroll", () => { tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop; fyll(); });
   dragbar(ruta, {
     scrolla: true,
-    hjul: (f, cx, cy) => zooma(1 / f, ...i(cx, cy)),
+    hjul: (f, cx, cy) => zoomaSnart(1 / f, ...i(cx, cy)),
     flytta: (fran, till) => { ruta.scrollLeft += fran[0] - till[0]; ruta.scrollTop += fran[1] - till[1]; },
     // rullningslisten ska gå att dra i som vanligt
     ejHar: e => { const [x, y] = i(e.clientX, e.clientY); return x > ruta.clientWidth || y > ruta.clientHeight; }
   });
   el.querySelectorAll("[data-tz]").forEach(b => b.onclick = () => {
-    if (b.dataset.tz === "hela" || b.dataset.tz === "start") tidlage.z = b.dataset.tz === "hela" ? zmin : 1, rita(), ruta.scrollTo(0, 0);
+    if (b.dataset.tz === "hela" || b.dataset.tz === "start") tidlage.z = b.dataset.tz === "hela" ? zmin : 1, rita(), ruta.scrollTo(0, 0), fyll(true);
     else zooma(b.dataset.tz === "in" ? 1 / .65 : .65);
   });
 }
