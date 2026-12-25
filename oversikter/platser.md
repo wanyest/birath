@@ -59,7 +59,7 @@ Listan byggs på orterna i personsidorna och visar var släkten rört sig. Den �
 
 ## Boxholm
 
-[Johan August Birath (1852 - 1946)](../personer/johan-august-birath-1852-1946.md), [Johan Birath (1961 - )](../personer/johan-birath.md).
+[Johan August Birath (1852 - 1946)](../personer/johan-august-birath-1852-1946.md), [Johan Birath (1961 - 2024)](../personer/johan-birath.md).
 
 ## Eskilstuna
 

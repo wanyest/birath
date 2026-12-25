@@ -12,6 +12,29 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Lars Petter flyttade till Västmanland
+
+En änka Anna Lovisa Lundin, född Birath 31/7 1869, finns i riksdagens handlingar från 1928.[^lundin] Folkräkningen gav hennes födelseförsamling, Kolbäck i Västmanland.[^l30] I **födelseboken**, läst i original, står flickan född det datumet som **Anna Sofia**, dotter till drängen Lars Birath och Gustafva Christina Persdotter.[^lf]
+
+**Husförhörslängden**, också läst i original, visar att fadern är [Lars Peter Birath](../personer/lars-peter-birath-1839.md), född i Kvistbro 1839.[^lhf] Släktboken slutar vid hans födelse. Nu vet vi att han flyttade 1859, gifte sig 1865 och fick tre barn: [Per August](../personer/per-august-birath-1865.md), en [Anna Sophia](../personer/anna-sophia-birath-1868.md) som dog efter några dagar och [Anna Lovisa](../personer/anna-lovisa-birath-1869.md). Brodern [Olof](../personer/olof-birath-1837.md) bodde också i Finntorp.
+
+Anna Lovisa gifte sig med förmannen [Carl Teodor Lundin](../personer/carl-teodor-lundin.md) i Eskilstuna och hade fem barn, vars namn jag inte känner.
+
+**Att tänka på:** hon döptes Anna Sofia men kallas Anna Lovisa från 1880. Datum, plats och föräldrar stämmer, så jag räknar det som samma person.
+
+[^lundin]: [Bankoutskottets utlåtande 1928 nr 32](https://data.riksdagen.se/dokument/DP10Bu32), riksdagen.
+[^l30]: [Folkräkningen 1930](https://sok.riksarkivet.se/folkrakningar/?Fornamn=Anna+Lovisa&Efternamn=Lundin&DatumFran=1869&DatumTill=1869&Folk1900=true&Folk1910=true&AvanceradSok=False&postid=Folk_129477213&tab=post#tab), Riksarkivet.
+[^lf]: [Kolbäck C:6, bild 160](https://sok.riksarkivet.se/bildvisning/A0012329_00160), Riksarkivet.
+[^lhf]: [Kolbäck A I:15 a, bild 34](https://sok.riksarkivet.se/bildvisning/C0009444_00034), Riksarkivet.
+
+### Författaren Johan Birath och riksdagsmannen Bror
+
+[Johan Birath](../personer/johan-birath.md), som skrev släktboken, dog 24/6 2024.[^wj] [Bror Karl Birath](../personer/bror-karl-birath-1888-1946.md) syns i riksdagens handlingar 1943 och 1944, först som snickare i Karlsborg och sedan som tygverkmästare.[^b43][^b44]
+
+[^wj]: [Wikipedia: Johan Birath](https://sv.wikipedia.org/wiki/Johan_Birath), som hänvisar till Sveriges dödbok.
+[^b43]: [Första kammarens protokoll 18 november 1943](https://data.riksdagen.se/dokument/e49d32).
+[^b44]: [Utredning 1944](https://data.riksdagen.se/dokument/E640Rber).
+
 ### Carl Ludwig-grenen: sonen levde längre än boken säger
 
 [Carl Johan Ludwig](../personer/carl-johan-ludwig-birath-1859-1913.md), snickaren född 1859, står i släktboken som död 1913. **Folkräkningen 1930** har honom i livet, med Johanna Matilda och sonen Klas Enok.[^k30] Jag har tagit bort dödsdatumet.

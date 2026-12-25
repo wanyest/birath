@@ -12,6 +12,12 @@ sources:
   - id: blad-46
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=49"
     title: "Släkten Birath (1988), blad 46 (PDF-sida 49)"
+  - id: protokoll1943
+    resource: "https://data.riksdagen.se/dokument/e49d32"
+    title: "Första kammarens protokoll 18 november 1943"
+  - id: utredning1944
+    resource: "https://data.riksdagen.se/dokument/E640Rber"
+    title: "Riksdagstryck, utredning 1944 (E640Rber)"
 generation: ""
 fodd: "1888-05-07"
 dod: "1946-11-25"
@@ -49,3 +55,5 @@ Karlsborg och Stockholm.[^blad-45]
 ## Uppgifter från nätet
 
 - Bekräftar: [SWERIK](https://swerik-project.github.io/person-catalog/i-NQX3X3edpeqDbQG4eYhZLk), en katalog över riksdagsledamöter, anger född 7/5 1888 i Dörarp och död 25/11 1946 i Hedvig Eleonora församling, Stockholm. Han satt i första kammaren 1943.[^swerik-project]
+- Tillägg: [första kammarens protokoll](https://data.riksdagen.se/dokument/e49d32) visar att ”snickaren Bror Birath, Karlsborg” tog plats i kammaren 1943.[^protokoll1943]
+- Tillägg: i en [utredning 1944](https://data.riksdagen.se/dokument/E640Rber) förekommer han som ”Birath, B. K., tygverkmästare”.[^utredning1944]

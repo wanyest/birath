@@ -24,7 +24,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Elis Gottfrid Birath (1893 - 1952)](elis-gottfrid-birath-1893-1952.md)[^brev][^blad-39][^register], [Gunhild Palmqvist (1893 - 1973)](gunhild-palmqvist-1893-1973.md)[^brev][^blad-39][^register]
 - **Make/Maka:** [Doris Forsberg (1927 - )](doris-forsberg-1927.md)[^brev][^blad-39][^register]
-- **Barn:** [Anders Börje Birath (1954 - )](anders-borje-birath-1954.md)[^brev][^blad-39][^register], [Johan Birath (1961 - )](johan-birath.md)[^brev][^blad-39][^register]
+- **Barn:** [Anders Börje Birath (1954 - )](anders-borje-birath-1954.md)[^brev][^blad-39][^register], [Johan Birath (1961 - 2024)](johan-birath.md)[^brev][^blad-39][^register]
 - **Födelseort:** Boxholm[^blad-39]
 
 ## Beskrivning
@@ -40,4 +40,4 @@ Yrke: Plåtslagare.[^blad-39]
 ## Barn
 
 1. [Anders Börje Birath (1954 - )](anders-borje-birath-1954.md)[^brev][^blad-39][^register]
-2. [Johan Birath (1961 - )](johan-birath.md)[^brev][^blad-39][^register]
+2. [Johan Birath (1961 - 2024)](johan-birath.md)[^brev][^blad-39][^register]

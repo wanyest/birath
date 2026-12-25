@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000034 Kolbäcksgrenen**: [Lars Peter Birath](personer/lars-peter-birath-1839.md) har fått hustru och tre barn ur Kolbäcks kyrkböcker, däribland [Anna Lovisa](personer/anna-lovisa-birath-1869.md), gift Lundin. Författaren [Johan Birath](personer/johan-birath.md) dog 2024. Två riksdagshandlingar om [Bror Karl](personer/bror-karl-birath-1888-1946.md).
 * **000033 Carl Johan Ludwig Birath levde 1930**: släktbokens dödsdatum 1913 är borttaget från [hans sida](personer/carl-johan-ludwig-birath-1859-1913.md).
 * **000032 Bakåt från Johan Byraat**: ingen källa hittad för hans mor eller för Jean Piras föräldrar. [Namnartikeln](fordjupning/namnet-birath.md) har fått nästa steg.
 * **000031 Petter Birats döttrar**: [Katarina Elisabet](personer/katarina-elisabet-birath-1781-1870.md) och [Anna Maria](personer/anna-maria-birath-1785-1877.md) är inkopplade i huvudsläkten efter Kyrkefallas födelseböcker.

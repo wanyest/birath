@@ -260,7 +260,7 @@
 * [Justus Birath (1814 - )](justus-birath-1814.md) - Son till Carl Birath och Inga Maja Högberg. 7 kända barn.
 * [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter. Gift med Johanna Johansdotter. 7 kända barn.
 * [Knut Ulrik Birath (1846 - 1913)](knut-ulrik-birath-1846-1913.md) - Son till Eric Adolph Birath och Catharina Elisabeth Österberg. Gift med Sophia Albertina Andersson. 3 kända barn.
-* [Lars Peter Birath (1839 - )](lars-peter-birath-1839.md) - Son till Olof Birath och Anna Maja Olsdotter.
+* [Lars Peter Birath (1839 - )](lars-peter-birath-1839.md) - Son till Olof Birath och Anna Maja Olsdotter. Gift med Gustafva Christina Persdotter. 3 kända barn.
 * [Lovisa Carolina Hagberg](lovisa-carolina-hagberg.md) - Gift med Jacob August Birath. 7 kända barn.
 * [Ludwig Birath (1819 - 1873)](ludwig-birath-1819-1873.md) - Son till Carl Birath och Inga Maja Högberg. Gift med Sara Maria Björndahl. 9 kända barn.
 * [Maria Mathilda Birath (1831 - 1909)](maria-mathilda-birath-1831.md) - Dotter till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
@@ -287,6 +287,7 @@
 * [Emil Birath (1845 - )](emil-birath.md) - Son till Jacob Birath och Brita Larsdotter.
 * [Sofia Birath](sofia-birath.md) - Dotter till trädgårdsmästaren Jacob Birath.
 * [Brita Kajsa Persdotter (1830 - )](brita-kajsa-persdotter-1830.md) - Gift med smeden Eric Adolph Birath. 3 kända barn.
+* [Gustafva Christina Persdotter (1842 - )](gustafva-christina-persdotter-1842.md) - Gift med Lars Peter Birath i Kolbäck 1865.
 
 # Generation VIII
 
@@ -417,6 +418,10 @@
 * [Anna Maria Charlotta Hallberg (1860 - )](anna-maria-charlotta-hallberg-1860.md) - Gift med metallarbetaren Erik Birath. 3 kända barn.
 * [Anna Lovisa Birath (1863 - )](anna-lovisa-birath-1863.md) - Dotter till Eric Adolph Birath och Brita Kajsa Persdotter. Finns inte i släktboken.
 * [Anna Helena Birath (1868 - )](anna-helena-birath-1868.md) - Dotter till Eric Adolph Birath och Brita Kajsa Persdotter. Finns inte i släktboken.
+* [Per August Birath (1865 - )](per-august-birath-1865.md) - Son till Lars Peter Birath och Gustafva Christina Persdotter.
+* [Anna Sophia Birath (1868 - 1868)](anna-sophia-birath-1868.md) - Dotter till Lars Peter Birath, död som spädbarn.
+* [Anna Lovisa Birath (1869 - )](anna-lovisa-birath-1869.md) - Dotter till Lars Peter Birath. Gift med Carl Teodor Lundin i Eskilstuna.
+* [Carl Teodor Lundin (- 1927)](carl-teodor-lundin.md) - Förman i Eskilstuna, gift med Anna Lovisa Birath.
 
 # Generation IX
 
@@ -565,7 +570,7 @@
 * [Jan Erik Oskar Birath (1941 - )](jan-erik-oskar-birath-1941.md) - Son till Carl Evert Birath och Edla Andersdotter. Gift med Helena Zwirner. 2 kända barn.
 * [Jan Westman](jan-westman.md) - Gift med Maria Birath Westman. 2 kända barn.
 * [Johan Birath (1904 - )](johan-birath-1904.md) - Son till Carl Johan Birath och Kristina Vilhelmina Eriksson.
-* [Johan Birath (1961 - )](johan-birath.md) - Son till Elis Börje Birath och Doris Forsberg. Gift med Linnea Bergström. 2 kända barn.
+* [Johan Birath (1961 - 2024)](johan-birath.md) - Son till Elis Börje Birath och Doris Forsberg. Gift med Linnea Bergström. 2 kända barn.
 * [Karin Birath (1901 - )](karin-birath-1901.md) - Dotter till Carl Johan Birath och Kristina Vilhelmina Eriksson.
 * [Karin Birath (1909 - )](karin-birath-1909.md) - Dotter till Axel Vilhelm Birath och Elin Kristina Eriksson.
 * [Karl Birath (1907 - )](karl-birath-1907.md) - Son till Carl Johan Birath och Kristina Vilhelmina Eriksson.
