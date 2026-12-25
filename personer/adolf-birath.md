@@ -3,7 +3,8 @@ type: Person
 title: "Adolf Birath"
 description: "Son till Jacob August Birath och Lovisa Carolina Hagberg."
 sources:
-  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+  - id: blad-20
+    resource: "../dokument/slakten-birath-boken-1988.pdf#page=23"
     title: "Släkten Birath (1988), blad 20 (PDF-sida 23)"
 generation: "VIII"
 fodd: ""
@@ -15,13 +16,13 @@ dod: ""
 - **Generation:** VIII
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Jacob August Birath (1824 - 1916)](jacob-august-birath-1824-1916.md), [Lovisa Carolina Hagberg](lovisa-carolina-hagberg.md)
+- **Föräldrar:** [Jacob August Birath (1824 - 1916)](jacob-august-birath-1824-1916.md)[^blad-20], [Lovisa Carolina Hagberg](lovisa-carolina-hagberg.md)[^blad-20]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Son till Jacob August Birath och Lovisa Carolina Hagberg.
+Son till Jacob August Birath och Lovisa Carolina Hagberg.[^blad-20]
 
-Inga barn?
+Inga barn?[^blad-20]

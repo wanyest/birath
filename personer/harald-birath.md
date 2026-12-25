@@ -3,11 +3,14 @@ type: Person
 title: "Harald Birath"
 description: "Son till Karl Arvid Birath."
 sources:
-  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+  - id: blad-20
+    resource: "../dokument/slakten-birath-boken-1988.pdf#page=23"
     title: "Släkten Birath (1988), blad 20 (PDF-sida 23)"
-  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+  - id: blad-21
+    resource: "../dokument/slakten-birath-boken-1988.pdf#page=24"
     title: "Släkten Birath (1988), blad 21 (PDF-sida 24)"
-  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+  - id: slaktdata
+    resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: ""
@@ -19,17 +22,17 @@ dod: ""
 - **Generation:** IX
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Karl Arvid Birath (1864 - )](karl-arvid-birath-1864.md)
+- **Föräldrar:** [Karl Arvid Birath (1864 - )](karl-arvid-birath-1864.md)[^blad-21][^blad-20]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Son till Karl Arvid Birath.
+Son till Karl Arvid Birath.[^blad-21][^blad-20]
 
-Brevens bruk.
+Brevens bruk.[^blad-20][^blad-21]
 
 ## Uppgifter från nätet
 
-- Obekräftat: kan vara samma person. Sveriges dödbok har Karl Harald Birath, född 20/7 1905 i Asker (Sveriges dödbok via Släktdata).
+- Obekräftat: kan vara samma person. Sveriges dödbok har Karl Harald Birath, född 20/7 1905 i Asker (Sveriges dödbok via Släktdata).[^slaktdata]

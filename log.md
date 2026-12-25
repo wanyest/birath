@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000025 Källhänvisningar**: Alla källposter i personfilerna har fått id och [^id] efter uppgifterna, PDF-källorna länkar till rätt sida. Uppgifter utan belägg är märkta (källa saknas).
 * **000024 Fördjupning och bilder**: Ny mapp [fördjupningar](fordjupning/index.md) och ny mapp `bilder/`. Fotnoter på Pira- och Byraat-sidorna.
 * **000023 Forskningslogg**: Ny sida, [forskningsloggen](oversikter/forskningslogg.md), med läsbara anteckningar om efterforskningen.
 * **000022 Inloggad läsning hos Riksarkivet**: Mariestads födelsebok och församlingsböcker samt Hovas vigsel- och dödböcker lästes i original. Sven-Erik Biraths föräldrar är Erik Ivar Birath och Märta Eugenia Johansson. Syskonen har fått födelsedatum, och vigseln 1915 och dödsfallen 1920 och 1924 är bekräftade.

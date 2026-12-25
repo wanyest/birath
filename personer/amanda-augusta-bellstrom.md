@@ -3,7 +3,8 @@ type: Person
 title: "Amanda Augusta Bellström"
 description: "Gift med Johan Alfred Birath."
 sources:
-  - resource: "../dokument/pa-birath-fronten-nr7.pdf"
+  - id: pbf7
+    resource: "../dokument/pa-birath-fronten-nr7.pdf"
     title: "På Birath-fronten nr 7, mars 1995"
 generation: "IX"
 fodd: ""
@@ -16,14 +17,14 @@ dod: ""
 - **Född:** —
 - **Död:** —
 - **Föräldrar:** —
-- **Make/Maka:** [Johan Alfred Birath (1849 - )](johan-alfred-birath-1849.md)
+- **Make/Maka:** [Johan Alfred Birath (1849 - )](johan-alfred-birath-1849.md)[^pbf7]
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Gift med Johan Alfred Birath.
+Gift med Johan Alfred Birath.[^pbf7]
 
 ## Maka/Make
 
-- [Johan Alfred Birath (1849 - )](johan-alfred-birath-1849.md)
+- [Johan Alfred Birath (1849 - )](johan-alfred-birath-1849.md)[^pbf7]

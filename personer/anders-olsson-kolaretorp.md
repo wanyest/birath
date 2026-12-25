@@ -3,7 +3,8 @@ type: Person
 title: "Anders Olsson (Kolaretorp)"
 description: "Son till Catharina Larsdotter, bror till Maria (Maja) Olsdotter."
 sources:
-  - resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00159"
+  - id: kvistbroc7-bild-159
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00159"
     title: "Riksarkivet: Kvistbro C:7 (SE/ULA/10675/C/7), bild 159"
 generation: "VI"
 fodd: ""
@@ -16,19 +17,19 @@ granskning: "osaker"
 - **Generation:** VI
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Ola Andersson (1777 - 1812)](ola-andersson-1777-1812.md), [Catharina Larsdotter (1770 - 1834)](catharina-larsdotter-1770-1834.md)
+- **Föräldrar:** [Ola Andersson (1777 - 1812)](ola-andersson-1777-1812.md)[^kvistbroc7-bild-159], [Catharina Larsdotter (1770 - 1834)](catharina-larsdotter-1770-1834.md)[^kvistbroc7-bild-159]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Son till Catharina Larsdotter, bror till Maria (Maja) Olsdotter. Bodde i Kolaretorp 1828 och var giftoman vid systerns vigsel.
+Son till Catharina Larsdotter, bror till Maria (Maja) Olsdotter. Bodde i Kolaretorp 1828 och var giftoman vid systerns vigsel.[^kvistbroc7-bild-159]
 
 ## Uppgifter från nätet
 
-- Tillägg: nämns som ”Pigans Broder, Anders Olsson i Kolaretorp” vid vigseln 1829 (original: Kvistbro C:7, [bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159)).
+- Tillägg: nämns som ”Pigans Broder, Anders Olsson i Kolaretorp” vid vigseln 1829 (original: Kvistbro C:7, [bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159)).[^kvistbroc7-bild-159]
 
 ## Att granska
 
-- Att Ola Andersson är far är en slutsats av efternamnet. Han kan vara halvbror.
+- Att Ola Andersson är far är en slutsats av efternamnet. Han kan vara halvbror.[^kvistbroc7-bild-159]

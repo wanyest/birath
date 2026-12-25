@@ -3,11 +3,14 @@ type: Person
 title: "Knut Birath (1919 - )"
 description: "Son till Albert Karl Erik Birath och Anna (från Rättvik)."
 sources:
-  - resource: "../dokument/pa-birath-fronten-nr6.pdf"
+  - id: pbf6
+    resource: "../dokument/pa-birath-fronten-nr6.pdf"
     title: "På Birath-fronten nr 6, december 1994"
-  - resource: "../dokument/pa-birath-fronten-nr7.pdf"
+  - id: pbf7
+    resource: "../dokument/pa-birath-fronten-nr7.pdf"
     title: "På Birath-fronten nr 7, mars 1995"
-  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+  - id: slaktdata
+    resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1919"
@@ -17,17 +20,17 @@ dod: ""
 ## Grunddata
 
 - **Generation:** IX
-- **Född:** 1919
+- **Född:** 1919[^pbf6][^pbf7]
 - **Död:** —
-- **Föräldrar:** [Albert Karl Erik Birath (1882 - 1942)](albert-karl-erik-birath-1882-1942.md), [Anna (från Rättvik)](anna-fran-rattvik.md)
+- **Föräldrar:** [Albert Karl Erik Birath (1882 - 1942)](albert-karl-erik-birath-1882-1942.md)[^pbf7][^pbf6], [Anna (från Rättvik)](anna-fran-rattvik.md)[^pbf7][^pbf6]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Son till Albert Karl Erik Birath och Anna (från Rättvik).
+Son till Albert Karl Erik Birath och Anna (från Rättvik).[^pbf7][^pbf6]
 
 ## Uppgifter från nätet
 
-- Tillägg: sannolikt samma person. Sveriges dödbok har Karl Knut Birath, född 18/9 1919 i Brännkyrka (Sveriges dödbok via Släktdata).
+- Tillägg: sannolikt samma person. Sveriges dödbok har Karl Knut Birath, född 18/9 1919 i Brännkyrka (Sveriges dödbok via Släktdata).[^slaktdata]

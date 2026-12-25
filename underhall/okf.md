@@ -53,6 +53,12 @@ A finding without any of these rests on what others say.
 
 A person or topic page shows pictures under a `Bilder` heading, one bullet each: a Markdown image with a caption that says what it shows, volume and image, followed by a link with the text `Originalet`. Keep files under 300 kB and at most 1600 px wide. End the bullet with `(endast familjen)` if the picture may not be shown publicly, for example when it concerns living people or the right to show it is unclear. Riksarkivet marks most older records as public domain; books that need a login there are family only.
 
+## Citations
+
+Every entry in a person file's `sources` has an `id` (a to z, digits and hyphens) and a `resource` that points as close to the fact as possible, such as a page in a PDF or an image in a church book. Put `[^id]` after each fact in the body. No footnote definitions are needed in person files.
+
+Cite a source only for what it says. A fact that no listed source supports is marked `*(källa saknas)*`. Topic pages and the research log use ordinary footnotes with definitions at the bottom.
+
 ## Rules
 
 - Every `.md` file except `index.md` and `log.md` has `type`, `title` and `description`.

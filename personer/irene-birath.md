@@ -3,7 +3,8 @@ type: Person
 title: "Irene Birath"
 description: "Gift med Sven-Erik Birath. Ett känt barn."
 sources:
-  - resource: "Uppgift från Anders Westman"
+  - id: anders
+    resource: "Uppgift från Anders Westman"
     title: "Uppgift från Anders Westman"
 generation: "IX"
 fodd: ""
@@ -16,18 +17,18 @@ dod: ""
 - **Född:** —
 - **Död:** —
 - **Föräldrar:** —
-- **Make/Maka:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md)
-- **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md)
+- **Make/Maka:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^anders]
+- **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^anders]
 - **Födelseort:** —
 
 ## Beskrivning
 
-Gift med Sven-Erik Birath. Ett känt barn.
+Gift med Sven-Erik Birath. Ett känt barn.[^anders]
 
 ## Maka/Make
 
-- [Sven-Erik Birath (1924 - )](sven-erik-birath.md)
+- [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^anders]
 
 ## Barn
 
-1. [Maria Birath Westman (1956 - )](maria-birath-westman.md)
+1. [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^anders]

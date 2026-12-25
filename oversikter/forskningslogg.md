@@ -12,6 +12,16 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Källhänvisningar på alla personer
+
+Varje personsida har nu en källsiffra efter uppgifterna och en referenslista. Det gäller födelse, död, föräldrar, make eller maka, barn, platser och anteckningar.
+
+**Så har källorna kopplats:** uppgifter ur släktboken hänvisar till det blad där familjen står, och uppgifter ur kyrkböcker och webben till den sida där de hittades. Kopplingen är gjord automatiskt utifrån vad jag antecknade när uppgiften lades in. Jag har inte läst om varje sida för att kontrollera den.
+
+**Saknar källa:** sex uppgifter har ingen källa som belägger dem och är märkta *(källa saknas)*.
+
+**Kvar:** bildutsnitt ur kyrkböckerna, först för den direkta linjen.
+
 ### Stamfadern i original, och frågan om Jean Pira
 
 Anders ville veta om Johan Byraats föräldrar verkligen kan vara Jean Pira och Prisette Douhan. Hela genomgången med källor finns i [Pira, Byraat och Birath](../fordjupning/namnet-birath.md).

@@ -3,13 +3,17 @@ type: Person
 title: "Erik Gilbert Birath (1916 - 1993)"
 description: "Son till Erik Ivar Birath och Märta Eugenia Johansson."
 sources:
-  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+  - id: blad-29
+    resource: "../dokument/slakten-birath-boken-1988.pdf#page=32"
     title: "Släkten Birath (1988), blad 29 (PDF-sida 32)"
-  - resource: "https://www.cashol.se/tng/getperson.php?personID=I1808&tree=3"
+  - id: cashol-1808
+    resource: "https://www.cashol.se/tng/getperson.php?personID=I1808&tree=3"
     title: "cashol.se (Stefan Holmström): Erik Gilbert Birath, med hänvisning till kyrkböcker"
-  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+  - id: slaktdata
+    resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
-  - resource: "https://sok.riksarkivet.se/bildvisning/00074680_00194"
+  - id: mariestadaiia12-bild-194
+    resource: "https://sok.riksarkivet.se/bildvisning/00074680_00194"
     title: "Riksarkivet: Mariestad A II a:12 (SE/GLA/13361/A II a/12), bild 194 (sida 822a)"
 generation: "IX"
 fodd: "1916-11-08"
@@ -19,21 +23,21 @@ dod: "1993-06-28"
 ## Grunddata
 
 - **Generation:** IX
-- **Född:** 1916-11-08
-- **Död:** 1993-06-28
-- **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md), [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)
+- **Född:** 1916-11-08[^cashol-1808][^slaktdata][^mariestadaiia12-bild-194]
+- **Död:** 1993-06-28[^cashol-1808]
+- **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^blad-29][^mariestadaiia12-bild-194], [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^cashol-1808][^mariestadaiia12-bild-194]
 - **Make/Maka:** —
 - **Barn:** —
-- **Födelseort:** Hova
+- **Födelseort:** Hova[^slaktdata][^mariestadaiia12-bild-194]
 
 ## Beskrivning
 
-Son till Erik Ivar Birath och Märta Eugenia Johansson.
+Son till Erik Ivar Birath och Märta Eugenia Johansson.[^blad-29][^mariestadaiia12-bild-194][^cashol-1808]
 
-Ogift, Mariestad.
+Ogift, Mariestad.[^blad-29]
 
 ## Uppgifter från nätet
 
-- Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1808&tree=3) anger född 8/11 1916, död 28/6 1993, med hänvisning till kyrkböcker. Han var ogift, vilket stämmer med boken.
-- Bekräftar: Sveriges dödbok har födelsedatum 8/11 1916 och födelseförsamling Hova (Sveriges dödbok via Släktdata).
-- Bekräftar: son till Erik Ivar och Märta, född 8/11 1916 i Hova (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).
+- Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1808&tree=3) anger född 8/11 1916, död 28/6 1993, med hänvisning till kyrkböcker. Han var ogift, vilket stämmer med boken.[^cashol-1808]
+- Bekräftar: Sveriges dödbok har födelsedatum 8/11 1916 och födelseförsamling Hova (Sveriges dödbok via Släktdata).[^slaktdata]
+- Bekräftar: son till Erik Ivar och Märta, född 8/11 1916 i Hova (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).[^mariestadaiia12-bild-194]

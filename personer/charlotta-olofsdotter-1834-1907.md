@@ -3,7 +3,8 @@ type: Person
 title: "Charlotta Olofsdotter (1834 - 1907)"
 description: "Dotter till Olof Johansson och Stina Johansdotter. Gift med Johannes Nilsson. Ett känt barn."
 sources:
-  - resource: "https://www.cashol.se/tng/getperson.php?personID=I2019&tree=3"
+  - id: cashol-2019
+    resource: "https://www.cashol.se/tng/getperson.php?personID=I2019&tree=3"
     title: "cashol.se (Stefan Holmström): Charlotta Olofsdotter, med hänvisning till kyrkböcker"
 generation: "VI"
 fodd: "1834-10-04"
@@ -14,25 +15,25 @@ granskning: "webb"
 ## Grunddata
 
 - **Generation:** VI
-- **Född:** 1834-10-04
-- **Död:** 1907-04-29
-- **Föräldrar:** [Olof Johansson (1807 - 1869)](olof-johansson-1807-1869.md), [Stina Johansdotter (1807 - 1845)](stina-johansdotter-1807-1845.md)
-- **Make/Maka:** [Johannes Nilsson (1823 - 1891)](johannes-nilsson-1823-1891.md)
-- **Barn:** [Johan August Johansson (1859 - 1896)](johan-august-johansson-1859-1896.md)
-- **Födelseort:** Amnehärad
+- **Född:** 1834-10-04[^cashol-2019]
+- **Död:** 1907-04-29[^cashol-2019]
+- **Föräldrar:** [Olof Johansson (1807 - 1869)](olof-johansson-1807-1869.md)[^cashol-2019], [Stina Johansdotter (1807 - 1845)](stina-johansdotter-1807-1845.md)[^cashol-2019]
+- **Make/Maka:** [Johannes Nilsson (1823 - 1891)](johannes-nilsson-1823-1891.md)[^cashol-2019]
+- **Barn:** [Johan August Johansson (1859 - 1896)](johan-august-johansson-1859-1896.md)[^cashol-2019]
+- **Födelseort:** Amnehärad[^cashol-2019]
 
 ## Beskrivning
 
-Dotter till Olof Johansson och Stina Johansdotter. Gift med Johannes Nilsson. Ett känt barn.
+Dotter till Olof Johansson och Stina Johansdotter. Gift med Johannes Nilsson. Ett känt barn.[^cashol-2019]
 
 ## Maka/Make
 
-- [Johannes Nilsson (1823 - 1891)](johannes-nilsson-1823-1891.md)
+- [Johannes Nilsson (1823 - 1891)](johannes-nilsson-1823-1891.md)[^cashol-2019]
 
 ## Barn
 
-1. [Johan August Johansson (1859 - 1896)](johan-august-johansson-1859-1896.md)
+1. [Johan August Johansson (1859 - 1896)](johan-august-johansson-1859-1896.md)[^cashol-2019]
 
 ## Uppgifter från nätet
 
-- Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2019&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.
+- Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2019&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2019]

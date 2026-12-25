@@ -3,9 +3,11 @@ type: Person
 title: "Lars Persson (1747 - 1814)"
 description: "Gift med Catharina Gustafsdotter. Ett känt barn."
 sources:
-  - resource: "https://www.cashol.se/tng/getperson.php?personID=I1986&tree=3"
+  - id: cashol-1986
+    resource: "https://www.cashol.se/tng/getperson.php?personID=I1986&tree=3"
     title: "cashol.se (Stefan Holmström): Lars Persson, med hänvisning till kyrkböcker"
-  - resource: "https://sok.riksarkivet.se/bildvisning/C0000823_00128"
+  - id: kvistbroc3-bild-128
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000823_00128"
     title: "Riksarkivet: Kvistbro C:3 (SE/ULA/10675/C/3), bild 128"
 generation: "IV"
 fodd: "1747-02-20"
@@ -16,26 +18,26 @@ granskning: "webb"
 ## Grunddata
 
 - **Generation:** IV
-- **Född:** 1747-02-20
-- **Död:** 1814-12-05
+- **Född:** 1747-02-20[^cashol-1986]
+- **Död:** 1814-12-05[^cashol-1986]
 - **Föräldrar:** —
-- **Make/Maka:** [Catharina Gustafsdotter (1749 - 1802)](catharina-gustafsdotter-1749-1802.md)
-- **Barn:** [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md)
-- **Födelseort:** Kvistbro
+- **Make/Maka:** [Catharina Gustafsdotter (1749 - 1802)](catharina-gustafsdotter-1749-1802.md)[^kvistbroc3-bild-128]
+- **Barn:** [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md)[^kvistbroc3-bild-128]
+- **Födelseort:** Kvistbro[^kvistbroc3-bild-128][^cashol-1986]
 
 ## Beskrivning
 
-Gift med Catharina Gustafsdotter. Ett känt barn.
+Gift med Catharina Gustafsdotter. Ett känt barn.[^kvistbroc3-bild-128]
 
 ## Maka/Make
 
-- [Catharina Gustafsdotter (1749 - 1802)](catharina-gustafsdotter-1749-1802.md)
+- [Catharina Gustafsdotter (1749 - 1802)](catharina-gustafsdotter-1749-1802.md)[^kvistbroc3-bild-128]
 
 ## Barn
 
-1. [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md)
+1. [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md)[^kvistbroc3-bild-128]
 
 ## Uppgifter från nätet
 
-- Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1986&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.
-- Bekräftar: far respektive mor till Cherstin, född 13/10 1774 i Ljungstorp (original: Kvistbro C:3, [bild 128](https://sok.riksarkivet.se/bildvisning/C0000823_00128)). Parets egna datum är inte kontrollerade mot original.
+- Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1986&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1986]
+- Bekräftar: far respektive mor till Cherstin, född 13/10 1774 i Ljungstorp (original: Kvistbro C:3, [bild 128](https://sok.riksarkivet.se/bildvisning/C0000823_00128)). Parets egna datum är inte kontrollerade mot original.[^kvistbroc3-bild-128]

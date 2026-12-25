@@ -3,9 +3,11 @@ type: Person
 title: "Carin Bierhatt (1685 - )"
 description: "Dotter till Johan Bierhatt."
 sources:
-  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+  - id: blad-1
+    resource: "../dokument/slakten-birath-boken-1988.pdf#page=4"
     title: "Släkten Birath (1988), blad 1 (PDF-sida 4)"
-  - resource: "../dokument/slaktregister-1988.pdf"
+  - id: register
+    resource: "../dokument/slaktregister-1988.pdf"
     title: "Släktregister 1988"
 generation: "III"
 fodd: "ca 1685"
@@ -15,13 +17,13 @@ dod: ""
 ## Grunddata
 
 - **Generation:** III
-- **Född:** ca 1685
+- **Född:** ca 1685[^blad-1]
 - **Död:** —
-- **Föräldrar:** [Johan Bierhatt (1661 - )](johan-bierhatt-1661.md)
+- **Föräldrar:** [Johan Bierhatt (1661 - )](johan-bierhatt-1661.md)[^blad-1][^register]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Dotter till Johan Bierhatt.
+Dotter till Johan Bierhatt.[^blad-1][^register]
