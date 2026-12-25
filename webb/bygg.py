@@ -25,6 +25,12 @@ PLATSER = {
     "Mariestad": (58.71, 13.82), "Boxholm": (58.20, 15.05), "Godegård": (58.73, 15.17),
     "Åkerby bruk": (60.36, 17.53), "Tierp": (60.34, 17.51), "Stockholm": (59.33, 18.07),
     "Göteborg": (57.71, 11.97), "Eskilstuna": (59.37, 16.51),
+    "Amnehärad": (58.97, 14.07), "Undenäs": (58.67, 14.43), "Karlskoga": (59.33, 14.52),
+    "Södra Råda": (59.00, 14.15), "Visnum": (59.10, 14.13), "Svennevad": (59.02, 15.38),
+    "Torsö": (58.80, 13.85), "Ransäter": (59.77, 13.44), "Vetlanda": (57.43, 15.08),
+    "Mölltorp": (58.50, 14.42), "Karlsborg": (58.54, 14.51), "Aspa bruk": (58.76, 14.80),
+    "Askersund": (58.88, 14.90), "Örebro": (59.27, 15.21), "Degerfors": (59.24, 14.43),
+    "Kristinehamn": (59.31, 14.11),
 }
 # Delplatser och stavningar som räknas till en av orterna ovan.
 ALIAS = {
@@ -32,7 +38,7 @@ ALIAS = {
     "Nyövre, Kvistbro": "Kvistbro", "Toppedo, Kvistbro": "Kvistbro",
     "Bodilsbergs masugn": "Kvistbro", "Lidefors bruk, Ramundeboda": "Ramundeboda",
     "Vedevågs bruk, Nysund": "Nysund", "Godegård, Östra Götland": "Godegård",
-    "Åkerby bruk, Uppland": "Åkerby bruk",
+    "Åkerby bruk, Uppland": "Åkerby bruk", "Bofors": "Karlskoga", "Aspa": "Aspa bruk",
 }
 ROMERSKA = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"]
 RELATIONSRUBRIKER = {"Grunddata", "Beskrivning", "Maka/Make", "Make", "Maka", "Makor", "Barn", "Platser"}
@@ -200,6 +206,10 @@ class Valv:
                 o = LANK.sub(r"\1", o).strip()
                 o = re.sub(r"\s*\(.*\)$", "", o)
                 o = ALIAS.get(o, o)
+                # "Mark, Kvistbro" räknas till Kvistbro
+                socken = o.rsplit(", ", 1)[-1]
+                if o not in PLATSER and socken in PLATSER:
+                    o = socken
                 if o and o not in orter:
                     orter.append(o)
             foraldrar, _ = self.lankar(rel, gd.get("Föräldrar", ""))
@@ -241,8 +251,8 @@ class Valv:
                 "foraldrar": unika(foraldrar), "make": unika(make), "barn": unika(barn),
                 "makeFri": make_fri, "barnFri": barn_fri, "texter": texter, "kallor": kallor,
                 "kort": meta.get("description", ""),
-                # tomt = belagd, "osaker" eller "mojlig" (se underhall/okf.md)
-                "gransk": meta.get("granskning") if meta.get("granskning") in ("osaker", "mojlig") else "",
+                # tomt = belagd, annars "osaker", "mojlig" eller "webb" (se underhall/okf.md)
+                "gransk": meta.get("granskning") if meta.get("granskning") in ("osaker", "mojlig", "webb") else "",
                 "granska": [self.inline(rel, x) for x in re.findall(r"^[-*] (.+)$", sek.get("Att granska", ""), re.M)],
             }
         # Gör relationerna ömsesidiga, oavsett vilken sida uppgiften står på.
