@@ -177,6 +177,17 @@ aside a[data-p]{cursor:pointer}
 dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:10px 0}
 dt{color:var(--svag)} dd{margin:0}
 .kallor{font-size:14px;color:var(--svag)}
+.bilder{display:grid;gap:12px}
+.bilder figure{margin:0}
+.bilder figcaption{font-size:13px;color:var(--svag);margin-top:3px}
+img[data-bild]{display:block;max-width:100%;height:auto;border:1px solid var(--linje);border-radius:6px;background:var(--bg);cursor:zoom-in}
+.bilder img[data-bild]{width:100%;max-height:260px;object-fit:contain}
+.knapplank{border:0;background:none;padding:0;text-align:left;color:var(--accent);text-decoration:underline}
+dialog#visare{width:min(1200px,calc(100vw - 16px));max-width:none;padding:12px}
+#visare .rad{justify-content:space-between;margin-bottom:8px;font-size:14px}
+#visare .yta{overflow:auto;max-height:calc(92vh - 90px);border-radius:6px;background:var(--bg)}
+#visare img{display:block;max-width:100%;margin:0 auto;cursor:zoom-in}
+#visare .yta.full img{max-width:none;width:200%;cursor:zoom-out}
 #slakt{width:100%;padding:6px 10px;border:1px solid var(--linje);border-radius:6px;background:var(--bg)}
 .kedja{list-style:none;padding:0!important}
 .kedja li{display:flex;gap:8px;align-items:baseline;margin:3px 0}
@@ -241,6 +252,10 @@ dialog [hidden]{display:none}
   <button id="oppna-kort">Visa personkortet</button>
 </div>
 <div id="tips" hidden></div>
+<dialog id="visare" aria-label="Bild">
+  <div class="rad"><span id="visare-text"></span><span class="rad"><a id="visare-original" target="_blank" rel="noopener">Originalet</a><button id="visare-stang">Stäng</button></span></div>
+  <div class="yta"><img id="visare-bild" alt=""></div>
+</dialog>
 <dialog id="forslag" aria-labelledby="forslag-rubrik">
   <form id="forslag-form">
     <h2 id="forslag-rubrik">Rätta eller lägg till</h2>
@@ -369,6 +384,19 @@ function forklaring(filter, extra = "") {
     `<li><button ${filter ? `data-filter="${g}" aria-pressed="${!dolda.has(g)}"` : `data-gren="${g}"`} style="--c:var(--${c})"><i class="prick"></i>${n}</button></li>`).join("") +
     Object.keys(MARKNING).filter(m => ALLA.some(p => p.gransk === m)).map(m => `<li><span class="flagga ${m}" title="${MARKNING[m][1]}">${tecken(m)} ${MARKNING[m][0]}</span></li>`).join("") + extra + `</ul>`;
 }
+// bilderna ligger en gång var i DATA och sätts in där de visas
+const fyllBilder = el => el.querySelectorAll("img[data-bild]").forEach(i => { i.src = DATA.bilder[i.dataset.bild]; i.tabIndex = 0; });
+function visaBild(nyckel, text, original) {
+  const d = $("#visare"), a = $("#visare-original");
+  $("#visare-bild").src = DATA.bilder[nyckel];
+  $("#visare-bild").alt = $("#visare-text").textContent = text || "";
+  a.hidden = !original; if (original) a.href = original;
+  d.querySelector(".yta").classList.remove("full");
+  d.showModal();
+}
+$("#visare-stang").onclick = () => $("#visare").close();
+$("#visare-bild").onclick = () => $("#visare .yta").classList.toggle("full");
+document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches?.("img[data-bild]")) e.target.click(); });
 // flyttar vyns zoomknappar in i den zoombara ytan
 function knapparIYtan(el, yta, extra = "") {
   const omslag = document.createElement("div");
@@ -596,6 +624,7 @@ function dragLinjer() {
 /* ---------- forskningsloggen ---------- */
 function ritaLogg(el) {
   el.innerHTML = `<div class="logg">${DATA.logg}</div>`;
+  fyllBilder(el);
   if (location.protocol === "file:") el.querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
 }
 
@@ -925,6 +954,7 @@ function ritaKort() {
     ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
     ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>`).join(", ")}</dd>` : ""}</dl>
     <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button><button data-forslag="person">Rätta eller lägg till</button></div>
+    ${p.bilder.length ? `<h3>Bilder</h3><div class="bilder">${p.bilder.map(b => `<figure><img data-bild="${esc(b.b)}" alt="${esc(b.t)}" data-original="${esc(b.u)}"><figcaption>${esc(b.t)}${b.u ? ` <a href="${esc(b.u)}" target="_blank" rel="noopener">Originalet</a>` : ""}</figcaption></figure>`).join("")}</div>` : ""}
     ${rel("Föräldrar", p.foraldrar)}${rel("Make eller maka", partners(vald), p.makeFri)}${rel("Barn", p.barn, p.barnFri)}${rel("Syskon", syskon(vald))}
     ${p.texter.map(([r, t]) => `<h3>${esc(r)}</h3>${t}`).join("")}
     <h3>Linjen bakåt</h3>
@@ -934,7 +964,8 @@ function ritaKort() {
     <input id="slakt" list="namnlista" placeholder="Välj en annan person" aria-label="Jämför med person" value="${esc(jamfor)}">
     <datalist id="namnlista">${ALLA.map(x => `<option value="${esc(x.titel)}">`).join("")}</datalist>${slaktskap}
     <h3>Källor</h3>
-    ${p.kallor.length ? `<ul class="kallor">${p.kallor.map(k => `<li>${k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ul>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
+    ${p.kallor.length ? `<ul class="kallor">${p.kallor.map(k => `<li>${k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ul>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
+  fyllBilder($("#kortet"));
   if (location.protocol === "file:") $("#kortet").querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
 }
 
@@ -1003,12 +1034,13 @@ $("#sok").addEventListener("keydown", e => {
 
 /* ---------- klick ---------- */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!t) return;
   const d = t.dataset;
   if (t.tagName === "A") e.preventDefault();
   if (t.id === "stang") return panel(false);
+  if (d.bild !== undefined) return visaBild(d.bild, d.text || t.alt, d.original);
   if (t.id === "oppna-kort") return panel(true);
   if (d.fl) { familjLage = d.fl; return visa("familj"); }
   if (d.forslag) return oppnaForslag(d.forslag);

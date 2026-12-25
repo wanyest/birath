@@ -10,6 +10,7 @@ Alla .md-filer med `type: Person` i frontmatter tas med, oavsett var i mappen
 de ligger. Inga filer utöver den byggda sidan ändras. Kräver bara Python 3.
 """
 import argparse
+import base64
 import datetime
 import html
 import json
@@ -48,6 +49,11 @@ ROMERSKA = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "
 RELATIONSRUBRIKER = {"Grunddata", "Beskrivning", "Maka/Make", "Make", "Maka", "Makor", "Barn", "Platser"}
 # anteckningarna som visas under fliken Loggen, relativt valvets rot
 LOGGFIL = "oversikter/forskningslogg.md"
+BILD = re.compile(r"!\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
+# bildfiler som bäddas in i sidan, så att de syns var HTML-filen än öppnas
+BILDTYPER = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
+# punkter som slutar så här utelämnas ur bygget för webben
+FAMILJEN = re.compile(r"^[ \t]*(?:[-*]|\d+\.) .*\(endast familjen\)[ \t\r]*$\n?", re.M | re.I)
 LANK = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
 
 
@@ -113,7 +119,7 @@ def malet(fran, url):
 
 
 class Valv:
-    def __init__(self, rot):
+    def __init__(self, rot, publik=False):
         self.rot = rot
         self.personer = {}  # sökväg -> rådata
         for f in sorted(rot.rglob("*.md")):
@@ -122,10 +128,38 @@ class Valv:
                 continue
             meta, body, sources = frontmatter(f.read_text(encoding="utf-8-sig"))
             if meta.get("type", "").lower() == "person":
+                if publik:
+                    body = FAMILJEN.sub("", body)
+                    sources = [s for s in sources if not s.get("title", "").rstrip().lower().endswith("(endast familjen)")]
                 self.personer[rel] = (meta, body, sources)
         tagna = set()
         self.id = {p: slug(Path(p).stem, tagna) for p in self.personer}
         self.brutna = []
+        self.bilder = {}  # sökväg -> data-URI
+        self.saknade_bilder = []
+
+    def bild(self, fran, url):
+        """Nyckeln för en bildfil i valvet, eller None om den inte går att visa."""
+        mal = malet(fran, url)
+        if mal not in self.bilder:
+            fil = (self.rot / mal).resolve()
+            typ = BILDTYPER.get(fil.suffix.lower())
+            if not typ or not fil.is_relative_to(self.rot) or not fil.is_file():
+                self.saknade_bilder.append((fran, url))
+                return None
+            self.bilder[mal] = f"data:{typ};base64,{base64.b64encode(fil.read_bytes()).decode()}"
+        return mal
+
+    def bildrader(self, fran, text):
+        """Sektionen Bilder: en bild per rad, med bildtext och länk till originalet."""
+        ut = []
+        for rad in text.split("\n"):
+            b = BILD.search(rad)
+            nyckel = b and self.bild(fran, b.group(2))
+            if nyckel:
+                original = next((u for _, u in LANK.findall(BILD.sub("", rad)) if re.match(r"https?://", u)), "")
+                ut.append({"b": nyckel, "t": b.group(1), "u": original})
+        return ut
 
     def lankar(self, fran, text):
         """(personer som länkas, övriga namn i en kommaseparerad relationsrad)."""
@@ -161,8 +195,14 @@ class Valv:
             lankar.append(ut)
             return f"\x00{len(lankar) - 1}\x00"
 
+        def bild(m):
+            nyckel = self.bild(fran, m.group(2))
+            lankar.append(f'<img data-bild="{html.escape(nyckel)}" alt="{html.escape(m.group(1))}">' if nyckel
+                          else self.enkel(m.group(1)))
+            return f"\x00{len(lankar) - 1}\x00"
+
         # länkarna lyfts ut först så att fetstil och kursiv kan omsluta dem
-        rest = self.enkel(LANK.sub(lank, text))
+        rest = self.enkel(LANK.sub(lank, BILD.sub(bild, text)))
         return re.sub("\x00(\\d+)\x00", lambda m: lankar[int(m.group(1))], rest)
 
     @staticmethod
@@ -325,7 +365,7 @@ class Valv:
             for rubrik, inneh in sek.items():
                 if rubrik == "Grunddata" or (rubrik in RELATIONSRUBRIKER and rubrik != "Beskrivning"):
                     continue
-                if rubrik == "Att granska" or rubrik == "Källor" and "Inga källor registrerade" in inneh:
+                if rubrik in ("Att granska", "Bilder") or rubrik == "Källor" and "Inga källor registrerade" in inneh:
                     continue
                 texter.append([rubrik, self.block(rel, inneh)])
             # Rader i Barn/Make-sektioner med egna uppgifter (inte bara ett namn) tas med.
@@ -344,6 +384,10 @@ class Valv:
                     k["u"] = res
                 if mal.lower().endswith(".pdf"):
                     k["f"] = quote(mal)
+                if res and Path(res).suffix.lower() in BILDTYPER and not re.match(r"https?://", res):
+                    nyckel = self.bild(rel, res)
+                    if nyckel:
+                        k["b"] = nyckel
                 kallor.append(k)
             romersk = (meta.get("generation") or "").strip()
             ut[pid] = {
@@ -354,6 +398,7 @@ class Valv:
                 "foraldrar": unika(foraldrar), "make": unika(make), "barn": unika(barn),
                 "makeFri": make_fri, "barnFri": barn_fri, "texter": texter, "kallor": kallor,
                 "kort": meta.get("description", ""),
+                "bilder": self.bildrader(rel, sek.get("Bilder", "")),
                 # tomt = belagd, annars "osaker", "mojlig" eller "webb" (se underhall/okf.md)
                 "gransk": meta.get("granskning") if meta.get("granskning") in ("osaker", "mojlig", "webb") else "",
                 "granska": [self.inline(rel, x) for x in re.findall(r"^[-*] (.+)$", sek.get("Att granska", ""), re.M)],
@@ -432,7 +477,7 @@ def utan_levande(personer):
         for k in ("foraldrar", "make", "barn"):
             p[k] = [x for x in p[k] if x not in dolda]
         # Fri text och namn utan egen sida kan nämna levande och tas därför inte med.
-        p.update(texter=[], granska=[], makeFri=[], barnFri=[], kort="", yrke="")
+        p.update(texter=[], granska=[], makeFri=[], barnFri=[], kort="", yrke="", bilder=[])
         p["kallor"] = [s for s in p["kallor"] if not any(n in s["t"].lower() for n in dolda_namn)]
         kvar[i] = p
     return kvar, len(dolda)
@@ -448,7 +493,7 @@ def main():
     args.ut = args.ut or (HERE / "publik" / "index.html" if args.publik else HERE / "slakten-birath.html")
     installningar = json.loads((HERE / "installningar.json").read_text(encoding="utf-8"))
 
-    valv = Valv(args.valv.resolve())
+    valv = Valv(args.valv.resolve(), args.publik)
     if not valv.personer:
         sys.exit(f"Hittade inga personfiler (type: Person) under {valv.rot}")
     personer = valv.bygg()
@@ -462,10 +507,16 @@ def main():
     # loggen är fri text som kan nämna levande
     logg = ""
     if loggfil.exists() and not args.utan_levande:
-        logg = valv.logg(LOGGFIL, frontmatter(loggfil.read_text(encoding="utf-8-sig"))[1])
+        text = frontmatter(loggfil.read_text(encoding="utf-8-sig"))[1]
+        logg = valv.logg(LOGGFIL, FAMILJEN.sub("", text) if args.publik else text)
+    bilder = {} if args.utan_levande else valv.bilder
+    if args.utan_levande:
+        for p in personer.values():
+            p["kallor"] = [{k: v for k, v in s.items() if k != "b"} for s in p["kallor"]]
     data = {
         "personer": personer,
         "logg": logg,
+        "bilder": bilder,
         "publik": args.publik,
         "dolda": dolda,
         # webbadress dit rättelser skickas, se webb/rattelser.md
@@ -484,6 +535,11 @@ def main():
     print(f"Byggde {args.ut} med {len(personer)} personer ({args.ut.stat().st_size // 1024} kB).")
     if args.utan_levande:
         print(f"{dolda} levande eller möjligen levande personer är utelämnade.")
+    if bilder:
+        storlek = sum(len(v) for v in bilder.values()) // 1024
+        print(f"{len(bilder)} bilder inbäddade ({storlek} kB).")
+    for fran, url in unika(valv.saknade_bilder):
+        print(f"Bilden går inte att visa: {url} (i {fran})")
     if valv.brutna:
         print(f"{len(valv.brutna)} länkar pekar på personfiler som inte finns:")
         for fran, namn in unika(valv.brutna):

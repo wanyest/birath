@@ -7,3 +7,13 @@
 * [Inställningar](installningar.json) - Adressen dit förslag skickas.
 * [Sidmall](mall.html) - Utseende och funktioner.
 * [Kartdata](karta.json) - Kustlinjer från Natural Earth och sjöar © OpenStreetMap-bidragsgivare (ODbL).
+
+# Bilder på personerna
+
+Lägg bildfilen i `bilder/` (JPEG eller PNG, gärna under 300 kB) och skriv en
+punkt under `## Bilder` i personfilen:
+
+    - ![Vad bilden visar, bok och sida](../bilder/namn.jpg) [Originalet](https://…)
+
+Bilderna bäddas in i sidan. En punkt som slutar med `(endast familjen)` tas inte
+med i bygget för webben.
