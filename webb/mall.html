@@ -34,7 +34,8 @@ h1 small{display:block;font:600 13px var(--bread);color:var(--svag);margin-top:2
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav button{border:0;background:none;border-radius:0;border-bottom:3px solid transparent;padding:6px 10px;font-weight:600;color:var(--svag)}
 nav button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--accent)}
-.sok{margin-left:auto;position:relative;flex:1 1 220px;max-width:340px}
+.saknas{margin-left:auto}
+.sok{position:relative;flex:1 1 220px;max-width:340px}
 .sok input{width:100%;padding:8px 12px;border:1px solid var(--linje);border-radius:6px;background:var(--yta)}
 #traffar{position:absolute;z-index:30;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--yta);border:1px solid var(--linje);border-radius:8px;box-shadow:var(--skugga);max-height:60vh;overflow:auto}
 #traffar:empty{display:none}
@@ -133,6 +134,14 @@ dt{color:var(--svag)} dd{margin:0}
 .granskrad{border-bottom:1px solid var(--linje);padding:10px 0;max-width:80ch}
 .granskrad ul{margin:6px 0 0;padding-left:20px}
 .filter button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
+dialog{width:min(520px,calc(100vw - 24px));max-height:92vh;overflow:auto;border:1px solid var(--linje);border-radius:12px;background:var(--yta);color:var(--text);padding:20px 22px;box-shadow:var(--skugga)}
+dialog::backdrop{background:rgba(10,18,20,.55)}
+dialog h2{font:400 26px/1.15 var(--rubrik);margin:0}
+dialog label{display:block;font-weight:600;margin:10px 0}
+dialog small{display:block;font-weight:400;color:var(--svag)}
+dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:3px;padding:7px 10px;border:1px solid var(--linje);border-radius:6px;background:var(--bg);color:var(--text);font:inherit;font-weight:400}
+dialog .fylls-ej{position:absolute;left:-9999px}
+dialog [hidden]{display:none}
 #tips{position:fixed;z-index:40;pointer-events:none;background:var(--text);color:var(--bg);font-size:13px;padding:4px 9px;border-radius:5px;max-width:260px}
 #tips[hidden]{display:none}
 @media (max-width:900px){
@@ -149,6 +158,7 @@ dt{color:var(--svag)} dd{margin:0}
 <header>
   <h1>Släkten Birath<small id="under"></small></h1>
   <nav role="tablist" id="flikar"></nav>
+  <button class="saknas" data-forslag="ny">Saknas någon?</button>
   <div class="sok">
     <input id="sok" type="search" placeholder="Sök person eller ort" autocomplete="off" aria-label="Sök person eller ort">
     <ul id="traffar"></ul>
@@ -159,6 +169,25 @@ dt{color:var(--svag)} dd{margin:0}
   <aside id="kortet" aria-live="polite"></aside>
 </div>
 <div id="tips" hidden></div>
+<dialog id="forslag" aria-labelledby="forslag-rubrik">
+  <form id="forslag-form">
+    <h2 id="forslag-rubrik">Rätta eller lägg till</h2>
+    <p class="hjalp" id="forslag-om"></p>
+    <label>Vad vill du göra?
+      <select id="f-typ" name="typ"><option>Rätta ett fel</option><option>Lägga till uppgifter</option><option>Berätta om en person som saknas</option><option>Ta bort uppgifter om mig själv</option></select></label>
+    <label>Vad gäller det?
+      <select id="f-falt" name="falt"><option>Namn</option><option>Födelsedatum eller födelseort</option><option>Dödsdatum</option><option>Föräldrar</option><option>Make eller maka</option><option>Barn</option><option>Yrke eller bostadsort</option><option>Berättelse eller minne</option><option>Annat</option></select></label>
+    <label>Vad ska det stå?<textarea id="f-text" name="text" rows="5" required maxlength="4000"></textarea></label>
+    <label>Hur vet du det? <small>Till exempel kyrkbok, familjebibel, eget minne eller en länk.</small><textarea id="f-kalla" name="kalla" rows="2" maxlength="1000"></textarea></label>
+    <label>Ditt namn<input id="f-namn" name="namn" required maxlength="100" autocomplete="name"></label>
+    <label>E-post eller telefon, om vi får höra av oss<input id="f-kontakt" name="kontakt" maxlength="100"></label>
+    <label class="fylls-ej" aria-hidden="true">Lämna tomt<input id="f-webbplats" name="webbplats" tabindex="-1" autocomplete="off"></label>
+    <p class="hjalp">Förslaget sparas för granskning tillsammans med ditt namn. Trädet ändras först när någon har kontrollerat det.</p>
+    <div class="rad"><button type="submit" id="f-skicka">Skicka förslaget</button><button type="button" id="f-stang">Stäng</button></div>
+    <p id="f-status" role="status"></p>
+    <textarea id="f-kopia" rows="8" readonly hidden aria-label="Förslaget som text"></textarea>
+  </form>
+</dialog>
 <script>
 const DATA = /*DATA*/null;
 const P = DATA.personer, ALLA = Object.values(P), NS = "http://www.w3.org/2000/svg", NU = new Date().getFullYear();
@@ -196,7 +225,7 @@ const gren = {};
 {
   const sprid = (id, g) => { if (gren[id]) return; gren[id] = g; (tradbarn[id] || []).forEach(b => sprid(b, g)); };
   const hitta = (namn, fy) => ALLA.find(p => p.namn === namn && (!fy || p.fy === fy));
-  for (const [g, namn, fy] of [["erik","Erik Ersson Birat"],["swen","Swen Ersson Birath"],["petter","Petter Birath",1684],["johan","Johan Ersson Birat"],["mstad","Sven-Erik Birath"]]) {
+  for (const [g, namn, fy] of [["erik","Erik Ersson Birat"],["swen","Swen Ersson Birath"],["petter","Petter Birath",1684],["johan","Johan Ersson Birat"],["mstad",DATA.mstad]]) {
     const p = hitta(namn, fy); if (p) sprid(p.id, g);
   }
   const s = [stamfar, ...(tradbarn[stamfar] || []).flatMap(i => [i, ...(tradbarn[i] || [])])];
@@ -478,7 +507,7 @@ function ritaKort() {
     <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}</dd>` : ""}
     ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
     ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>`).join(", ")}</dd>` : ""}</dl>
-    <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button></div>
+    <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button><button data-forslag="person">Rätta eller lägg till</button></div>
     ${rel("Föräldrar", p.foraldrar)}${rel("Make eller maka", partners(vald), p.makeFri)}${rel("Barn", p.barn, p.barnFri)}${rel("Syskon", syskon(vald))}
     ${p.texter.map(([r, t]) => `<h3>${esc(r)}</h3>${t}`).join("")}
     <h3>Linjen bakåt</h3>
@@ -491,6 +520,44 @@ function ritaKort() {
     ${p.kallor.length ? `<ul class="kallor">${p.kallor.map(k => `<li>${k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ul>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
   if (location.protocol === "file:") $("#kortet").querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
 }
+
+/* ---------- rättelser och tillägg ---------- */
+let forslagOm = null;
+function oppnaForslag(typ) {
+  const forra = forslagOm;
+  forslagOm = typ === "person" ? P[vald] : null;
+  // en påbörjad text hör till den person den skrevs om
+  if (forra !== forslagOm) $("#f-text").value = $("#f-kalla").value = "";
+  $("#forslag-om").textContent = forslagOm ? "Gäller " + forslagOm.titel : "Skriv vem det gäller och hur personen hör ihop med släkten.";
+  $("#f-typ").selectedIndex = forslagOm ? 0 : 2;
+  $("#f-status").textContent = ""; $("#f-kopia").hidden = true; $("#f-skicka").disabled = false;
+  $("#forslag").showModal();
+}
+$("#f-stang").onclick = () => $("#forslag").close();
+$("#forslag-form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(e.target));
+  d.person = forslagOm ? forslagOm.titel : ""; d.id = forslagOm ? forslagOm.id : "";
+  const status = $("#f-status");
+  const somText = () => [["Person", d.person || "(saknas i trädet)"], ["Typ", d.typ], ["Gäller", d.falt], ["Förslag", d.text], ["Källa", d.kalla], ["Från", d.namn], ["Kontakt", d.kontakt]].map(([k, v]) => k + ": " + (v || "-")).join("\n");
+  const reserv = async inledning => {
+    const ruta = $("#f-kopia"); ruta.value = somText(); ruta.hidden = false; ruta.select();
+    let kopierat = false;
+    try { await navigator.clipboard.writeText(ruta.value); kopierat = true; } catch {}
+    status.textContent = inledning + (kopierat ? " Texten är kopierad. Klistra in den i ett mejl eller meddelande till den som sköter sidan." : " Kopiera texten nedan och skicka den till den som sköter sidan.");
+  };
+  if (!DATA.mottagare) return reserv("Sidan kan inte skicka förslag ännu.");
+  $("#f-skicka").disabled = true; status.textContent = "Skickar…";
+  try {
+    // text/plain håller anropet enkelt så att mottagaren inte behöver hantera CORS-förfrågningar
+    const svar = await fetch(DATA.mottagare, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify(d)});
+    if (!svar.ok || !(await svar.json()).ok) throw new Error("avvisat");
+    e.target.reset(); status.textContent = "Tack! Förslaget är skickat och väntar på granskning.";
+  } catch {
+    $("#f-skicka").disabled = false;
+    await reserv("Det gick inte att bekräfta att förslaget kom fram.");
+  }
+});
 
 /* ---------- sök ---------- */
 let markerad = 0;
@@ -519,12 +586,13 @@ $("#sok").addEventListener("keydown", e => {
 
 /* ---------- klick ---------- */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-id],#stang");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-id],#stang");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!t) return;
   const d = t.dataset;
   if (t.tagName === "A") e.preventDefault();
   if (t.id === "stang") return $("#kortet").classList.remove("oppen");
+  if (d.forslag) return oppnaForslag(d.forslag);
   if (d.sok) return valjTraff(d.sok);
   if (d.v) return visa(d.v);
   if (d.mitt) { mitt = d.mitt; return valj(d.mitt, {fran: "fjader", oppna: false}); }
@@ -560,7 +628,7 @@ document.fonts?.ready.then(dragLinjer);
 
 $("#flikar").innerHTML = VYER.map(([v, n]) => `<button role="tab" data-v="${v}">${n}</button>`).join("");
 const forstaAr = Math.min(...ALLA.filter(p => p.fy).map(p => p.fy));
-$("#under").textContent = `${ALLA.length} personer från ${forstaAr} till idag`;
+$("#under").textContent = DATA.publik ? `${ALLA.length} personer. Levande visas inte.` : `${ALLA.length} personer från ${forstaAr} till idag`;
 ritaKort();
 visa(VYER.some(x => x[0] === location.hash.slice(1)) ? location.hash.slice(1) : "solfjadern");
 </script>

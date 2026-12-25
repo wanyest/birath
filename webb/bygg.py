@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Bygger webbsidan för släkten Birath (en enda HTML-fil) från personfilerna.
 
-    python webb/bygg.py
+    python webb/bygg.py           # hela släkten, för eget bruk
+    python webb/bygg.py --publik  # utan levande och möjligen levande personer
 
 Alla .md-filer med `type: Person` i frontmatter tas med, oavsett var i mappen
 de ligger. Inga filer utöver den byggda sidan ändras. Kräver bara Python 3.
 """
 import argparse
+import datetime
 import html
 import json
 import posixpath
@@ -291,27 +293,87 @@ def unika(lista):
     return list(dict.fromkeys(lista))
 
 
+def mojligen_levande(personer):
+    """Id för alla som inte säkert är döda.
+
+    Död räknas den som har ett dödsår, eller som måste vara född för mer än 110
+    år sedan enligt egna eller släktingarnas årtal. Allt annat räknas som levande.
+    """
+    grans = datetime.date.today().year - 110
+    okand = 9999
+    senast = {i: min(p["fy"] or okand, p["dy"] or okand) for i, p in personer.items()}
+    andrad = True
+    while andrad:
+        andrad = False
+        for i, p in personer.items():
+            varden = [senast[i]]
+            varden += [senast[b] - 13 for b in p["barn"]]  # förälder före barn
+            varden += [senast[f] + 70 for f in p["foraldrar"]]
+            varden += [personer[m]["dy"] for m in p["make"] if personer[m]["dy"]]
+            if min(varden) < senast[i]:
+                senast[i], andrad = min(varden), True
+    return {i for i, p in personer.items() if not p["dy"] and senast[i] >= grans}
+
+
+def publikt_urval(personer):
+    """Tar bort levande personer och all fri text ur sidans data."""
+    dolda = mojligen_levande(personer)
+
+    def stam(namn):
+        return re.sub(r"\s*\(.*?\)", "", namn).strip().lower()
+
+    dolda_namn = {stam(personer[i]["namn"]) for i in dolda}
+    dolda_namn = {n for n in dolda_namn if " " in n}
+    kvar = {}
+    for i, p in personer.items():
+        if i in dolda:
+            continue
+        for k in ("foraldrar", "make", "barn"):
+            p[k] = [x for x in p[k] if x not in dolda]
+        # Fri text och namn utan egen sida kan nämna levande och tas därför inte med.
+        p.update(texter=[], granska=[], makeFri=[], barnFri=[], kort="", yrke="")
+        p["kallor"] = [{k: v for k, v in s.items() if k != "f"} for s in p["kallor"]
+                       if not any(n in s["t"].lower() for n in dolda_namn)]
+        kvar[i] = p
+    return kvar, len(dolda)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--valv", type=Path, default=HERE.parent, help="mappen med släktmaterialet")
-    ap.add_argument("--ut", type=Path, default=HERE / "slakten-birath.html", help="filen som byggs")
+    ap.add_argument("--ut", type=Path, help="filen som byggs")
+    ap.add_argument("--publik", action="store_true", help="utelämna levande personer och fri text")
     args = ap.parse_args()
+    args.ut = args.ut or (HERE / "publik" / "index.html" if args.publik else HERE / "slakten-birath.html")
+    installningar = json.loads((HERE / "installningar.json").read_text(encoding="utf-8"))
 
     valv = Valv(args.valv.resolve())
     if not valv.personer:
         sys.exit(f"Hittade inga personfiler (type: Person) under {valv.rot}")
     personer = valv.bygg()
+    dolda = 0
+    if args.publik:
+        personer, dolda = publikt_urval(personer)
     data = {
         "personer": personer,
+        "publik": args.publik,
+        "dolda": dolda,
+        # webbadress dit rättelser skickas, se webb/rattelser.md
+        "mottagare": installningar.get("mottagare", ""),
+        # namnet tas bara med om personen själv finns med i sidan
+        "mstad": next((p["namn"] for p in personer.values() if p["namn"] == "Sven-Erik Birath"), ""),
         "platser": PLATSER,
         "karta": json.loads((HERE / "karta.json").read_text(encoding="utf-8")),
         # sökväg från den byggda filen till valvets rot, för länkar till PDF:erna
-        "rot": posixpath.relpath(valv.rot.as_posix(), args.ut.resolve().parent.as_posix()),
+        "rot": "" if args.publik else posixpath.relpath(valv.rot.as_posix(), args.ut.resolve().parent.as_posix()),
     }
     mall = (HERE / "mall.html").read_text(encoding="utf-8")
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    args.ut.parent.mkdir(parents=True, exist_ok=True)
     args.ut.write_text(mall.replace("/*DATA*/null", js), encoding="utf-8", newline="\n")
     print(f"Byggde {args.ut} med {len(personer)} personer ({args.ut.stat().st_size // 1024} kB).")
+    if args.publik:
+        print(f"Publik version: {dolda} levande eller möjligen levande personer är utelämnade.")
     if valv.brutna:
         print(f"{len(valv.brutna)} länkar pekar på personfiler som inte finns:")
         for fran, namn in unika(valv.brutna):
