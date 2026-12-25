@@ -1,5 +1,10 @@
 # Fördjupningar
 
+* [Elva ögonblick ur kyrkböckerna](kyrkbockerna.md) - Den direkta linjen från 1690 till 1924, sida för sida.
+* [När kyrkböckerna rättade släktboken](originalen-rattade.md) - Sex fynd i originalen.
+* [Lungprofessorn Gösta Birath](gosta-birath.md) - Från en trädgårdsdrängs familj till forskningen om lungorna.
+* [Snickaren i riksdagen: Bror Birath](bror-birath.md) - Och andra Birathar i riksdagens papper.
+* [Släkten i siffror](slakten-i-siffror.md) - Namn, socknar och åldrar.
 * [Författaren som föddes Birath: Marie Sophie Schwartz](marie-sophie-schwartz.md) - En av 1800-talets mest översatta svenska författare var med stor sannolikhet en släkting.
 * [Pira, Byraat och Birath](namnet-birath.md) - Hur namnet har stavats, och om stamfadern Johan Byraat var son till vallonsmeden Jean Pira.
 * [Kontraktet i Liège 1626](jean-pira-kontraktet.md) - Vad vallonsmeden Jean Pira lovade när han reste till Sverige.
