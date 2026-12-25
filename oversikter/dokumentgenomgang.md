@@ -56,7 +56,7 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Carl Erik Birath (c.Konrad) | [Carl Erik Birath (1835 - )](../personer/carl-erik-birath-1835.md), [Karl Erik Birath (1908 - )](../personer/karl-erik-birath-1908.md) |
 | Carl Fredrik Birath (1829 - ) | [Carl Fredrik Birath (1792 - )](../personer/carl-fredrik-birath-1792.md), [Carl Fredrik Birath (1858 - 1861)](../personer/carl-fredrik-birath-1858-1861.md) |
 | Carl Johan Birath | [Carl Johan Birath (1792 - )](../personer/carl-johan-birath-1792.md), [Carl Johan Birath (1872 - 1957)](../personer/carl-johan-birath-1872-1957.md), [Carl Johan Birath (1875 - 1877)](../personer/carl-johan-birath-1875-1877.md) |
-| Carl Johan Ludwig Birath (1855 - 1925) | [Carl Johan Ludwig Birath (1859 - 1913)](../personer/carl-johan-ludwig-birath-1859-1913.md) |
+| Carl Johan Ludwig Birath (1855 - 1925) | [Carl Johan Ludwig Birath (1859 - )](../personer/carl-johan-ludwig-birath-1859-1913.md) |
 | Carl Olof Birath | [Carl Olof Birath (1833 - 1834)](../personer/carl-olof-birath-1833-1834.md) |
 | Carl Petter Birath (1851 - ) | [Karl Konrad Birath (1851 - 1919)](../personer/karl-konrad-birath-1851-1919.md) |
 | Carl Petter Birath (Stockholm) | [Carl Petter Birath (1826 - 1893)](../personer/carl-petter-birath-1826-1893.md) |

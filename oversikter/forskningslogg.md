@@ -12,6 +12,17 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Carl Ludwig-grenen: sonen levde längre än boken säger
+
+[Carl Johan Ludwig](../personer/carl-johan-ludwig-birath-1859-1913.md), snickaren född 1859, står i släktboken som död 1913. **Folkräkningen 1930** har honom i livet, med Johanna Matilda och sonen Klas Enok.[^k30] Jag har tagit bort dödsdatumet.
+
+I **folkräkningen 1890** bodde familjen i Dörarp i Småland. Han skrivs där **Birat**, född i Stockholm.[^k90] Det är värt att söka på den stavningen (och Birot) även för andra i grenen.
+
+**Församlingen i Stockholm** har jag inte hittat. Folkräkningarna säger bara ”Stockholm”, och jag hittade varken hans far Carl Ludwig eller hans mor Catharina Maria Björkner där. Nästa steg är husförhörslängden i Dörarp eller Karlsborg, som brukar ange födelseförsamling.
+
+[^k30]: [Folkräkningen 1930](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_131181011&tab=post#tab), Riksarkivet.
+[^k90]: [Folkräkningen 1890](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birat&Folk1890=true&AvanceradSok=False&postid=Folk_101393519&tab=post#tab), Riksarkivet.
+
 ### Bakåt från Johan Byraat: inget nytt belagt
 
 Jag har sökt efter Johans mor och Jean Piras föräldrar i uppslagsverk, vallonforskning och släktsidor.

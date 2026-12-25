@@ -657,7 +657,7 @@
 * [Bror Karl Birath (1888 - 1946)](bror-karl-birath-1888-1946.md) - Son till Carl Johan Ludwig Birath och Johanna Matilda Westerberg. Gift med Julia Karlsson. 4 kända barn.
 * [Carl Birath (1800 - )](carl-birath-1800.md) - Son till Joseph Birath och Brita Stina Carlsdotter.
 * [Carl Elmer Birath (1890 - 1991)](carl-elmer-birath-1890-1991.md) - Gift med Gertrud Lindberg.
-* [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md) - Son till Carl Ludwig Birath och Catharina Maria Björkner. Gift med Johanna Matilda Westerberg. 6 kända barn.
+* [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md) - Son till Carl Ludwig Birath och Catharina Maria Björkner. Gift med Johanna Matilda Westerberg. 6 kända barn.
 * [Carl Ludwig Birath (1830 - )](carl-ludwig-birath-1830.md) - Gift med Catharina Maria Björkner. Ett känt barn.
 * [Carl Ragnar Birath (1898 - 1987)](carl-ragnar-birath-1898-1987.md) - Nämns i släktens dokument.
 * [Catharina Maria Björkner (1836 - 1896)](catharina-maria-bjorkner-1836-1896.md) - Gift med Carl Ludwig Birath. Ett känt barn.

@@ -19,7 +19,7 @@ granskning: "osaker"
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Catharina Maria Björkner (1836 - 1896)](catharina-maria-bjorkner-1836-1896.md)[^blad-45]
-- **Barn:** [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45]
+- **Barn:** [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -34,7 +34,7 @@ Yrke: Trädgårdsdräng i Stockholm.[^blad-45]
 
 ## Barn
 
-1. [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45]
+1. [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45]
 
 ## Att granska
 

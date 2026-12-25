@@ -18,7 +18,7 @@ dod: "1896-12-28"
 - **Död:** 1896-12-28[^blad-45]
 - **Föräldrar:** —
 - **Make/Maka:** [Carl Ludwig Birath (1830 - )](carl-ludwig-birath-1830.md)[^blad-45]
-- **Barn:** [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45]
+- **Barn:** [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -31,4 +31,4 @@ Gift med Carl Ludwig Birath. Ett känt barn.[^blad-45]
 
 ## Barn
 
-1. [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45]
+1. [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45]

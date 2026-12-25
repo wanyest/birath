@@ -22,7 +22,7 @@ dod: "1946-11-25"
 - **Generation:** —
 - **Född:** 1888-05-07[^swerik-project][^blad-45]
 - **Död:** 1946-11-25[^swerik-project][^blad-45]
-- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - 1913)](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
+- **Föräldrar:** [Carl Johan Ludwig Birath (1859 - )](carl-johan-ludwig-birath-1859-1913.md)[^blad-45], [Johanna Matilda Westerberg (1861 - 1938)](johanna-matilda-westerberg-1861-1938.md)[^blad-45]
 - **Make/Maka:** [Julia Karlsson (1888 - 1974)](julia-karlsson-1888-1974.md)[^blad-46]
 - **Barn:** [Erik Birath (1914 - )](erik-birath-1914.md)[^blad-46], [Erland Birath (1916 - )](erland-birath-1916.md)[^blad-46], [Margit Birath (Bror Karls dotter) (1922 - )](margit-birath-bror-karls-dotter-1922.md)[^blad-46], [Göta Birath (1927 - )](gota-birath-1927.md)[^blad-46]
 - **Födelseort:** —
