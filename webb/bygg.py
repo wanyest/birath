@@ -132,9 +132,21 @@ def malet(fran, url):
     return posixpath.normpath(posixpath.join(posixpath.dirname(fran), url))
 
 
+def publikt_urval(text, utelamna):
+    """Tar bort det som inte ska ut på webben: familjens egna rader samt de meningar och
+    avsnitt som räknas upp under utelamna_publikt i installningar.json."""
+    text = FAMILJEN.sub("", text)
+    for mening in utelamna.get("meningar", []):
+        text = re.sub(re.escape(mening) + r"(?:\[\^[^\]]+\])*[ \t]*", "", text)
+    for rubrik in utelamna.get("rubriker", []):
+        text = re.sub(r"^(#{2,}) " + re.escape(rubrik) + r"[ \t\r]*$.*?(?=^#{2,} |\Z)", "", text, flags=re.M | re.S)
+    return text
+
+
 class Valv:
-    def __init__(self, rot, publik=False):
+    def __init__(self, rot, publik=False, utelamna=None):
         self.rot = rot
+        self.utelamna = utelamna or {}
         self.personer = {}  # sökväg -> rådata
         for f in sorted(rot.rglob("*.md")):
             rel = f.relative_to(rot).as_posix()
@@ -143,7 +155,7 @@ class Valv:
             meta, body, sources = frontmatter(f.read_text(encoding="utf-8-sig"))
             if meta.get("type", "").lower() == "person":
                 if publik:
-                    body = FAMILJEN.sub("", body)
+                    body = publikt_urval(body, self.utelamna)
                     sources = [s for s in sources if not s.get("title", "").rstrip().lower().endswith("(endast familjen)")]
                 self.personer[rel] = (meta, body, sources)
         tagna = set()
@@ -162,7 +174,7 @@ class Valv:
         for rel, nyckel in self.amnen.items():
             meta, body, _ = frontmatter((self.rot / rel).read_text(encoding="utf-8-sig"))
             if publik:
-                body = FAMILJEN.sub("", body)
+                body = publikt_urval(body, self.utelamna)
             rubrik = re.match(r"\s*# +(.+)\n", body)
             if rubrik:
                 body = body[rubrik.end():]
@@ -574,7 +586,7 @@ def main():
     args.ut = args.ut or (HERE / "publik" / "index.html" if args.publik else HERE / "slakten-birath.html")
     installningar = json.loads((HERE / "installningar.json").read_text(encoding="utf-8"))
 
-    valv = Valv(args.valv.resolve(), args.publik)
+    valv = Valv(args.valv.resolve(), args.publik, installningar.get("utelamna_publikt"))
     if not valv.personer:
         sys.exit(f"Hittade inga personfiler (type: Person) under {valv.rot}")
     personer = valv.bygg()
@@ -589,7 +601,7 @@ def main():
     logg = ""
     if loggfil.exists() and not args.utan_levande:
         text = frontmatter(loggfil.read_text(encoding="utf-8-sig"))[1]
-        logg = valv.logg(LOGGFIL, FAMILJEN.sub("", text) if args.publik else text)
+        logg = valv.logg(LOGGFIL, publikt_urval(text, valv.utelamna) if args.publik else text)
     # fri text som kan nämna levande, precis som loggen
     amnen = [] if args.utan_levande else valv.fordjupningar(args.publik)
     bilder = {} if args.utan_levande else valv.bilder
@@ -615,7 +627,11 @@ def main():
     mall = (HERE / "mall.html").read_text(encoding="utf-8")
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     args.ut.parent.mkdir(parents=True, exist_ok=True)
-    args.ut.write_text(mall.replace("/*DATA*/null", js), encoding="utf-8", newline="\n")
+    sida_html = mall.replace("/*DATA*/null", js)
+    if args.publik:
+        # sidan nämner levande personer och ska inte komma upp i sökmotorer
+        sida_html = sida_html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex, nofollow">', 1)
+    args.ut.write_text(sida_html, encoding="utf-8", newline="\n")
     print(f"Byggde {args.ut} med {len(personer)} personer ({args.ut.stat().st_size // 1024} kB).")
     if args.utan_levande:
         print(f"{dolda} levande eller möjligen levande personer är utelämnade.")

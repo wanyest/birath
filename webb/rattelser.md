@@ -21,6 +21,8 @@ Utan adress visar formuläret texten så att den kan kopieras och skickas för h
 
 ## Publik version
 
-`python webb/bygg.py --publik` bygger `webb/publik/index.html` med alla personer, även levande. Länkarna till dokumenten tas bort. Publiceringen väntar tills Anders säger till.
+`python webb/bygg.py --publik --ut docs/index.html` bygger sidan som visas med GitHub Pages, med alla personer, även levande (Anders 2026-12-25). Länkarna till dokumenten tas bort, liksom punkter och källor märkta `(endast familjen)`, och meningar och avsnitt under `utelamna_publikt` i [installningar.json](installningar.json). Sidan ber sökmotorer att inte ta med den.
 
-Vill man i stället utelämna alla som inte säkert är döda går det att lägga till `--utan-levande`. Då försvinner också all löpande text och namn utan egen sida.
+GitHub Pages ställs in under repots Settings, Pages: ”Deploy from a branch” med mappen `/docs`. Sidan uppdateras när `docs/index.html` ändras på den valda grenen.
+
+Vill man utelämna alla som inte säkert är döda går det att lägga till `--utan-levande`. Då försvinner också all löpande text och namn utan egen sida.
