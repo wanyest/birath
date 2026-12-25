@@ -233,7 +233,6 @@ dialog h2{font:400 26px/1.15 var(--rubrik);margin:0}
 dialog label{display:block;font-weight:600;margin:10px 0}
 dialog small{display:block;font-weight:400;color:var(--svag)}
 dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:3px;padding:7px 10px;border:1px solid var(--linje);border-radius:6px;background:var(--bg);color:var(--text);font:inherit;font-weight:400}
-dialog .fylls-ej{position:absolute;left:-9999px}
 dialog [hidden]{display:none}
 #tips{position:fixed;z-index:40;pointer-events:none;background:var(--text);color:var(--bg);font-size:13px;padding:4px 9px;border-radius:5px;max-width:260px}
 #tips[hidden]{display:none}
@@ -280,11 +279,9 @@ dialog [hidden]{display:none}
       <select id="f-falt" name="falt"><option>Namn</option><option>Födelsedatum eller födelseort</option><option>Dödsdatum</option><option>Föräldrar</option><option>Make eller maka</option><option>Barn</option><option>Yrke eller bostadsort</option><option>Berättelse eller minne</option><option>Annat</option></select></label>
     <label>Vad ska det stå?<textarea id="f-text" name="text" rows="5" required maxlength="4000"></textarea></label>
     <label>Hur vet du det? <small>Till exempel kyrkbok, familjebibel, eget minne eller en länk.</small><textarea id="f-kalla" name="kalla" rows="2" maxlength="1000"></textarea></label>
-    <label>Ditt namn<input id="f-namn" name="namn" required maxlength="100" autocomplete="name"></label>
-    <label>E-post eller telefon, om vi får höra av oss<input id="f-kontakt" name="kontakt" maxlength="100"></label>
-    <label class="fylls-ej" aria-hidden="true">Lämna tomt<input id="f-webbplats" name="webbplats" tabindex="-1" autocomplete="off"></label>
-    <p class="hjalp">Förslaget sparas för granskning tillsammans med ditt namn. Trädet ändras först när någon har kontrollerat det.</p>
-    <div class="rad"><button type="submit" id="f-skicka">Skicka förslaget</button><button type="button" id="f-stang">Stäng</button></div>
+    <label>Ditt namn, om du vill<input id="f-namn" name="namn" maxlength="100" autocomplete="name"></label>
+    <p class="hjalp">Förslaget öppnas som ett ärende på GitHub, där du själv skickar in det. Du behöver ett GitHub-konto. <strong>Ärendet kan läsas av alla</strong>, så skriv inget som inte får synas. Vill du få uppgifter om dig själv borttagna kan du hellre höra av dig direkt till Anders. Trädet ändras först när förslaget är kontrollerat.</p>
+    <div class="rad"><button type="submit" id="f-skicka">Öppna ärendet på GitHub</button><button type="button" id="f-stang">Stäng</button></div>
     <p id="f-status" role="status"></p>
     <textarea id="f-kopia" rows="8" readonly hidden aria-label="Förslaget som text"></textarea>
   </form>
@@ -1010,33 +1007,28 @@ function oppnaForslag(typ) {
   if (forra !== forslagOm) $("#f-text").value = $("#f-kalla").value = "";
   $("#forslag-om").textContent = forslagOm ? "Gäller " + forslagOm.titel : "Skriv vem det gäller och hur personen hör ihop med släkten.";
   $("#f-typ").selectedIndex = forslagOm ? 0 : 2;
-  $("#f-status").textContent = ""; $("#f-kopia").hidden = true; $("#f-skicka").disabled = false;
+  $("#f-status").textContent = ""; $("#f-kopia").hidden = true;
   $("#forslag").showModal();
 }
 $("#f-stang").onclick = () => $("#forslag").close();
-$("#forslag-form").addEventListener("submit", async e => {
+$("#forslag-form").addEventListener("submit", e => {
   e.preventDefault();
   const d = Object.fromEntries(new FormData(e.target));
-  d.person = forslagOm ? forslagOm.titel : ""; d.id = forslagOm ? forslagOm.id : "";
-  const status = $("#f-status");
-  const somText = () => [["Person", d.person || "(saknas i trädet)"], ["Typ", d.typ], ["Gäller", d.falt], ["Förslag", d.text], ["Källa", d.kalla], ["Från", d.namn], ["Kontakt", d.kontakt]].map(([k, v]) => k + ": " + (v || "-")).join("\n");
-  const reserv = async inledning => {
-    const ruta = $("#f-kopia"); ruta.value = somText(); ruta.hidden = false; ruta.select();
-    let kopierat = false;
-    try { await navigator.clipboard.writeText(ruta.value); kopierat = true; } catch {}
-    status.textContent = inledning + (kopierat ? " Texten är kopierad. Klistra in den i ett mejl eller meddelande till den som sköter sidan." : " Kopiera texten nedan och skicka den till den som sköter sidan.");
-  };
-  if (!DATA.mottagare) return reserv("Sidan kan inte skicka förslag ännu.");
-  $("#f-skicka").disabled = true; status.textContent = "Skickar…";
-  try {
-    // text/plain håller anropet enkelt så att mottagaren inte behöver hantera CORS-förfrågningar
-    const svar = await fetch(DATA.mottagare, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify(d)});
-    if (!svar.ok || !(await svar.json()).ok) throw new Error("avvisat");
-    e.target.reset(); status.textContent = "Tack! Förslaget är skickat och väntar på granskning.";
-  } catch {
-    $("#f-skicka").disabled = false;
-    await reserv("Det gick inte att bekräfta att förslaget kom fram.");
+  const vem = forslagOm ? forslagOm.titel : "ny person";
+  const titel = `${d.typ}: ${vem}` + (forslagOm ? ` (${d.falt.toLowerCase()})` : "");
+  const text = [["Person", forslagOm ? forslagOm.titel : "(saknas i trädet)"], ["Personens sida", forslagOm ? forslagOm.id : ""], ["Typ", d.typ], ["Gäller", d.falt], ["Förslag", d.text], ["Källa", d.kalla], ["Från", d.namn]]
+    .filter(([, v]) => v).map(([k, v]) => `**${k}:** ${v}`).join("\n\n");
+  const adress = brod => DATA.arenden + "?" + new URLSearchParams({title: titel, body: brod});
+  let url = adress(text);
+  // för långa adresser avvisas av GitHub, då får texten klistras in för hand
+  const lang = url.length > 7000;
+  if (lang) {
+    url = adress("Klistra in förslaget här.");
+    const ruta = $("#f-kopia"); ruta.value = text; ruta.hidden = false; ruta.select();
+    navigator.clipboard?.writeText(text).catch(() => {});
   }
+  window.open(url, "_blank", "noopener");
+  $("#f-status").innerHTML = (lang ? "Texten är för lång att skicka med. Den är kopierad, klistra in den i ärendet. " : "Skicka in ärendet på GitHub för att förslaget ska komma fram. ") + `<a href="${esc(url)}" target="_blank" rel="noopener">Öppnades inget? Öppna ärendet här.</a>`;
 });
 
 /* ---------- sök ---------- */

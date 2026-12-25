@@ -615,8 +615,8 @@ def main():
         "bilder": bilder,
         "publik": args.publik,
         "dolda": dolda,
-        # webbadress dit rättelser skickas, se webb/rattelser.md
-        "mottagare": installningar.get("mottagare", ""),
+        # adressen för nytt ärende på GitHub, dit förslagen går, se webb/rattelser.md
+        "arenden": installningar["arenden"],
         # namnet tas bara med om personen själv finns med i sidan
         "mstad": next((p["namn"] for p in personer.values() if p["namn"] == "Sven-Erik Birath"), ""),
         "platser": PLATSER,
