@@ -13,6 +13,8 @@ sources:
     title: "Brev från Johan Birath 1987-04-26"
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1963&tree=3"
     title: "cashol.se (Stefan Holmström): Maria (Maja, ”Finn-Maja”) Olsdotter, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00159"
+    title: "Riksarkivet: Kvistbro C:7 (SE/ULA/10675/C/7), bild 159"
 generation: "VI"
 fodd: "1806-11-07"
 dod: "1893-12-04"
@@ -53,3 +55,4 @@ Dotter till Ola Andersson och Catharina Larsdotter. Gift med Erik Ersson Birath.
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1963&tree=3) anger född 7/11 1806, död 4/12 1893, med hänvisning till kyrkböcker.
+- Bekräftar: lysningen 9 och 23/11 1828 och vigseln 1/1 1829 mellan tjänstedrängen Erik Birat och pigan Maria Olsdotter i Högstena. Giftomannen var brudens bror Anders Olsson i Kolaretorp, som intygade att modern, änkan Carin Larsdotter, gav sitt bifall (original: Kvistbro C:7, [bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159)).

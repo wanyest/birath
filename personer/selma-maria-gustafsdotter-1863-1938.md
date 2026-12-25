@@ -5,6 +5,8 @@ description: "Dotter till Anders Gustaf Larsson och Anna Stina Svensdotter. Gift
 sources:
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I2014&tree=3"
     title: "cashol.se (Stefan Holmström): Selma Maria Gustafsdotter, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/A0019856_00098"
+    title: "Riksarkivet: Amnehärad C:8 (SE/GLA/13009/C/8), bild 98"
 generation: "VII"
 fodd: "1863-08-22"
 dod: "1938-05-31"
@@ -36,3 +38,4 @@ Dotter till Anders Gustaf Larsson och Anna Stina Svensdotter. Gift med Johan Aug
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2014&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.
+- Bekräftar: förälder till Märta Eugenia, född 26/7 1893 i Gatternäset, Amnehärad (original: Amnehärad C:8, [bild 98](https://sok.riksarkivet.se/bildvisning/A0019856_00098)). Egna datum är inte kontrollerade mot original.

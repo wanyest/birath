@@ -5,6 +5,8 @@ description: "Son till Bror Erland Birath och Nanna Qvarnström. Gift med Ester 
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 38 (PDF-sida 41)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1888-05-12"
 dod: "1963-07-15"
@@ -29,3 +31,7 @@ Yrke: Jordbrukskonsulent.
 ## Maka/Make
 
 - [Ester Roiner (1894 - )](ester-roiner-1894.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 12/5 1888 och födelseförsamling Asker (Sveriges dödbok via Släktdata).

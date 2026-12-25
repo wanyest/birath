@@ -15,6 +15,10 @@ sources:
     title: "På Birath-fronten nr 7, mars 1995"
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1962&tree=3"
     title: "cashol.se (Stefan Holmström): Erik Ersson Birath, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00159"
+    title: "Riksarkivet: Kvistbro C:7 (SE/ULA/10675/C/7), bild 159"
+  - resource: "https://sok.riksarkivet.se/bildvisning/C0000826_00022"
+    title: "Riksarkivet: Kvistbro C:6 (SE/ULA/10675/C/6), bild 22"
 generation: "VI"
 fodd: "1802-11-25"
 dod: "1885-06-14"
@@ -64,3 +68,5 @@ Klensmed och torpare på Högstena i Svartå. Gift 1/1 1829. Levde enligt en han
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1962&tree=3) anger född 25/11 1802, död 14/6 1885, med hänvisning till kyrkböcker.
+- Bekräftar: lysningen 9 och 23/11 1828 och vigseln 1/1 1829 mellan tjänstedrängen Erik Birat och pigan Maria Olsdotter i Högstena. Giftomannen var brudens bror Anders Olsson i Kolaretorp, som intygade att modern, änkan Carin Larsdotter, gav sitt bifall (original: Kvistbro C:7, [bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159)).
+- Bekräftar: född 25/11 1802, son till mästersven Eric Birat och Kjerstin Larsdotter i Svartå. Modern var 28 år (original: Kvistbro C:6, [bild 22](https://sok.riksarkivet.se/bildvisning/C0000826_00022)).

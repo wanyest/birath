@@ -15,7 +15,9 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 - [Erik Ersson Birat (1683 - 1757)](../personer/erik-ersson-birat-1683-1757.md): Födelseår 1683 eller 1684. Brevet 1987 anger ”1684 eller 1685”.
 - [Johan Birat (1726 - 1800)](../personer/johan-birat-1726-1800.md): Boken blad 2 har ”1617” överstruket/felskrivet framför 1726; brevet och registret anger 1726.
 - [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md): Brevet 1987 citerar Birger Stolpe: ”Tingshusvaktmästare Eric Birath, Ö Järnvägsgatan 9, Mariestad har en dotter Inga Birath, sjuksköterska”. Att det är Erik Ivar är en slutsats: han har en dotter Inga och sonen Erik Gilbert bodde i Mariestad.
-- [Sven-Erik Birath](../personer/sven-erik-birath.md): Kopplingen uppåt vilar på bokens blad 29: ”Sven-Erik Birath, 2 barn: Mia och Kent”. Att det är denne Sven-Erik stöds av att Maria Birath Westman kallas Mia och står som ”Mia Birath Westman, Mariestad” bland tidningens abonnenter 1994 (*På Birath-fronten* nr 5). Bekräfta gärna. Att Märta Eugenia Johansson är mor är en slutsats: Erik Ivar gifte sig med henne 1915, men cashol.se tar inte upp detta barn.
+- [Sven-Erik Birath](../personer/sven-erik-birath.md): Kopplingen uppåt vilar på bokens blad 29: ”Sven-Erik Birath, 2 barn: Mia och Kent”. Att det är denne Sven-Erik stöds av att Maria Birath Westman kallas Mia och står som ”Mia Birath Westman, Mariestad” bland tidningens abonnenter 1994 (*På Birath-fronten* nr 5). Bekräfta gärna. Att Märta Eugenia Johansson är mor är en slutsats: Erik Ivar gifte sig med henne 1915, men cashol.se tar inte upp detta barn. Sveriges dödbok har en Sven Erik Birath född 23/9 1924 i Mariestad. Är det han?
+- [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md): Dopboken 1887 säger att han var Karl Gustafs och Johannas åttonde barn. Vi känner sju, så ett syskon saknas.
+- [Anders Olsson (Kolaretorp)](../personer/anders-olsson-kolaretorp.md): Ny person ur vigselboken 1829, bror till Maria Olsdotter. Att de har samma far är en slutsats av efternamnet.
 
 ## Osäkra uppgifter i släktens dokument
 
@@ -27,13 +29,12 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 - [Johan Birat (1706 - )](../personer/johan-birat-1706.md): Boken har en son Johan född 1706 med Annika. *På Birath-fronten* nr 2 menar att han troligen är samma person som Jean, född 1718.
 - [Sven Birat (1717 - )](../personer/sven-birat-1717.md): Boken: ”Det lär finnas en Sven född 1717. Kan detta vara en son till Johan?”
 - [Carl (Johan) Tiderman (1765 - 1809)](../personer/carl-johan-tiderman-1765-1809.md): Dödsdatum: *På Birath-fronten* nr 6 anger 6/9 1809 i brödtexten och 2/10 1809 i Victor Carlssons släkts berättelse. Namnet skrivs både Carl och Carl Johan; nr 5 kallar Fredrikas far Johan Tiderman.
-- [Cherstin Larsdotter (1774 - 1818)](../personer/cherstin-larsdotter-1774-1818.md): Födelsedatum: släktens dokument anger 13/10 1774, cashol.se (ur kyrkböckerna) anger 20/10 1774.
 - [Johan Birath (1771 - )](../personer/johan-birath-1771.md): Födelsedatum: släktens dokument anger 8/1 1771, cashol.se (ur kyrkböckerna) anger 8/10 1771.
 - [Johan Gustaf Birath (1763 - 1763)](../personer/johan-gustaf-birath-1763-1763.md): Boken blad 7 anger 14/7 1763, registret och brevet 19/7 1763.
 - [Johan Gustaf Birath (1764 - 1798)](../personer/johan-gustaf-birath-1764-1798.md): Boken blad 8 har ett oläsligt dagtal (”?/10 1764”).
 - [Maria Jansdotter (1789 - 1847)](../personer/maria-jansdotter-1789-1847.md): Cashol.se påpekar att flera Maria Jansdotter föddes 1789, så identiteten bör kontrolleras.
 - [Stina Larsdotter (eller Persdotter)](../personer/stina-swens-hustru.md): Boken blad 8 skriver Stina Larsdotter, blad 12 Stina Persdotter.
-- [Carl Birath (1782 - 1830)](../personer/carl-birath-1782-1830.md): Dödsdagen är svårläst i boken (12 eller 22 november 1830). Blad 10 är dessutom avskuret i skanningen; fler barn till Eric Birat kan saknas.
+- [Carl Birath (1782 - 1830)](../personer/carl-birath-1782-1830.md): Blad 10 är avskuret i skanningen; fler barn till Eric Birat kan saknas.
 - [Eric Birath (1799 - )](../personer/eric-birath-1799.md): Födelsedagen anges som ”1 eller 3/6 1799”.
 - [Olof Birath (1804 - 1867)](../personer/olof-birath-1804-1867.md): Födelsedatum: registret 1988 och brevet 1987 anger 11/9 1804, boken blad 11 och 19 anger 9/11 1804.
 - [Conrad Birath (1836 - 1897)](../personer/conrad-birath-1836.md): Födelsedatum: släktens dokument anger 31/5 1836, cashol.se (ur kyrkböckerna) anger 3/5 1836.
@@ -96,6 +97,11 @@ Hittade på nätet utan kontrollerbar källa.
 - [Gösta Natanael Birath (1907 - 1998)](../personer/gosta-natanael-birath-1907-1998.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.
 - [Karl Tomas Birath (1908 - 1960)](../personer/karl-tomas-birath-1908-1960.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.
 - [Anna-Britta Birath (1909 - 1957)](../personer/anna-britta-birath-1909-1957.md): Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.
+- Barn till Johan Birat och Maria vid Haddebo bruk i Svennevad (avskrift: Svennevad födelsebok): Maria (23/4 1721), Elisabet (11/10 1724) och Abraham (februari 1728).
+- Smeder i Ingatorp, Jönköpings län (avskrift: Ingatorp C:4 och C:5): Anders Jeansson Birath, gift 22/6 1738 med Kierstin Stefansdotter; hammarsmeden Johan Birath, gift 9/8 1750 med Brita Mårtensdotter; gamle hammarsmeden Jean Birath, död 22/3 1764.
+- Johanna, född 2/4 1791, dotter till Bengt Jonsson Waller och Maria Lisa Birat (avskrift: Kyrkefalla födelsebok).
+- Ur Sveriges dödbok, födda i trakter där släkten fanns och utan egen sida: Nils Evert (9/6 1912, Hova), Nils Artur (21/1 1918, Hova), Karl Vilhelm (23/3 1898, Hova), Charlotta Vilhelmina (20/12 1859, Amnehärad), Henning Reinhold (22/4 1898) och Lilly Eugenia (12/2 1902, båda Degerfors), Ruth Margret (25/3 1912, Svennevad), Elsa Elisabet (25/6 1906, Lyrestad), Klas Enok (3/11 1898, Karlsborg).
+- Ur Sveriges dödbok, andra orter: Bo Gunnar (12/9 1931, Ludvika), Herman Åke (4/7 1936, Söderfors), Wilhelmina Rydén (25/5 1869, Sura), Rune Algot (20/12 1933, Brännkyrka), Märta Ingeborg (7/5 1900, Åsbo), Gunnar Åke (8/3 1926, Engelbrekt), Mats Lennart (13/8 1931, Hagfors), Sven (14/3 1924, Hagfors), Erik Ivar (6/11 1911, Hova, en annan än din), Elsa Valborg (30/7 1909, Karlstad), Matilda Charlotta Lindgren (14/3 1861).
 
 ## Obekräftade tilläggsuppgifter från nätet
 
@@ -104,14 +110,11 @@ Uppgifter om personer som redan finns i dokumenten. De står på personsidan und
 - [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md): [Geneanet, Mia Larssons träd](https://gw.geneanet.org/miavbg?lang=en&n=pira+birath&p=johan+johann+jean) anger att han föddes 1620, kanske i Kvistbro, och att föräldrarna var Jean Pira och Prisette Douhan. [släktskriften ”Min morfars släkt och anor”](http://hishistory.se/Morfars%20slakt%20version%203%201%20kort.pdf) återger forskaren Bertil Kjelldorffs uppgift att han var son till vallonsmeden Jean Pira.
 - [Erik Birat (1650 - )](../personer/erik-birat-1661.md): [släktskriften ”Min morfars släkt och anor”](http://hishistory.se/Morfars%20slakt%20version%203%201%20kort.pdf) anger att han var hammarsmed i Finnerödja, född ca 1655, död 1698 vid Stora Välevattnet och gift med Catharina Taberman.
 - [Anneka Birat (1732 - )](../personer/annika-birat-1732.md): [Geneanet, trädet bozzecj](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 16/1 1818, gift med Jonas Larsson Mörk.
-- [Beata Maria Birat (1764 - )](../personer/beata-maria-birat.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 3/6 1831, gift med Peter Forsberg (gifta 1788).
 - [Ingegärd Larsdotter Kindbom (1734 - 1826)](../personer/ingegard-larsdotter-kindbom-1734-1826.md): [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2571&tree=3) anger född 22/6 1737, men släktens dokument anger 22/6 1734.
 - [Johan Birath (1771 - )](../personer/johan-birath-1771.md): [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2571&tree=3) anger född 8/10 1771, men släktens dokument anger 8/1 1771.
 - [Swen Birath (1761 - )](../personer/swen-birath-1761.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 11/5 1830, gift med Kristina Persdotter (gifta 11/10 1789).
-- [Carl Birath (1782 - 1830)](../personer/carl-birath-1782-1830.md): [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 12/11 1830.
 - [Lars Fredrik Birath (1818 - )](../personer/lars-fredrik-birath-1818.md): [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger född 24/11 1816, död 14/1 1864.
 - [Ulrica Birath (1786 - )](../personer/ulrica-birath-1786.md): [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 21/3 1828.
-- [Cherstin Larsdotter (1774 - 1818)](../personer/cherstin-larsdotter-1774-1818.md): [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3) anger född 20/10 1774, men släktens dokument anger 13/10 1774.
 - [Christina Lisa Birath (1800 - 1884)](../personer/christina-lisa-birath-1800.md): [Geneanet, trädet jurymen](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 31/5 1890, gift med Johan Eriksson.
 - [Jacob Birath (1796 - )](../personer/jacob-birath-1796.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 31/1 1855, gift med Brita Larsdotter (gifta 9/11 1828).
 - [Hedda Christina Birath (1793 - )](../personer/hedda-christina-birath-1793.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Kyrkefalla&size=50) anger död 5/5 1857, gift med Elias Jonsson Moberg (gifta 10/1 1829).
@@ -139,6 +142,25 @@ Uppgifter om personer som redan finns i dokumenten. De står på personsidan und
 - [Karl Otto Birath (1904 - )](../personer/karl-otto-birath-1904.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger född 8/2 1904, död 20/5 1986, gift med Anna Karin Maria Sandberg.
 - [Hulda Birath](../personer/hulda-birath.md): [Geneanet, trädet marithad](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger född 29/4 1901, död 28/1 1958, gift med Axel Emanuel Karlsson.
 - [Maria Sophia Birath](../personer/maria-sophia-birath.md): [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50) anger född 4/7 1819, död 7/5 1894.
+- [Axel Vilhelm Birath (1879 - 1958)](../personer/axel-vilhelm-birath-1879-1958.md): Sveriges dödbok har Axel Vilhelm Birath, född 13/8 1879 i By, vilket skiljer sig från registrets 30/8 1879 (Sveriges dödbok via Släktdata).
+- [Carl Gustaf Birath (1879 - )](../personer/carl-gustaf-birath-1879.md): Sveriges dödbok har Karl Gustav Birath, född 7/10 1879 i Kvistbro, vilket skiljer sig från registrets 2/10 1879 (Sveriges dödbok via Släktdata).
+- [Christina Lisa Birath (1800 - 1884)](../personer/christina-lisa-birath-1800.md): änkan Stina Lisa Birat gifte sig 19/9 1841 med Abram Ersson (avskrift: Kvistbro C:7, Släktdata).
+- [Elsie Birath (Karl Arvids dotter)](../personer/elsie-birath-karl-arvids-dotter.md): kan vara samma person. Sveriges dödbok har Elise Maria Birath, född 1/2 1908 i Asker (Sveriges dödbok via Släktdata).
+- [Eva Birath (Karl Arvids dotter)](../personer/eva-birath-karl-arvids-dotter.md): kan vara samma person. Sveriges dödbok har Eva Viktoria Birath, född 9/10 1892 i Asker (Sveriges dödbok via Släktdata).
+- [Hanna Sofia Birath (1882 - )](../personer/hanna-sofia-birath-1882.md): Sveriges dödbok har Hanna Sofia Hammarström Birath, född 29/12 1882 i Asker, vilket skiljer sig från registrets 28/12 1882 (Sveriges dödbok via Släktdata).
+- [Harald Birath](../personer/harald-birath.md): kan vara samma person. Sveriges dödbok har Karl Harald Birath, född 20/7 1905 i Asker (Sveriges dödbok via Släktdata).
+- [Helmer Birath](../personer/helmer-birath.md): kan vara samma person. Sveriges dödbok har Arvid Helmer Birath, född 2/5 1903 i Asker (Sveriges dödbok via Släktdata).
+- [Herbert Birath](../personer/herbert-birath.md): kan vara samma person. Sveriges dödbok har Gustaf Herbert Birath, född 27/5 1910 i Asker (Sveriges dödbok via Släktdata).
+- [Herman Birath (1910 - )](../personer/herman-birath-1910.md): Sveriges dödbok har Erik Herman Birath, född 24/7 1910 i Asker, vilket skiljer sig från registrets 26/7 1910 (Sveriges dödbok via Släktdata).
+- [Hildur Birath](../personer/hildur-birath.md): kan vara samma person. Sveriges dödbok har Hildur Elisabet Löfström Birath, född 19/9 1887 i Asker (Sveriges dödbok via Släktdata).
+- [Karl Otto Birath (1904 - )](../personer/karl-otto-birath-1904.md): Sveriges dödbok har Karl Otto Birath, född 8/2 1904 i Kvistbro, vilket skiljer sig från registrets 8/12 1904 (Sveriges dödbok via Släktdata).
+- [Margareta Birath (1932 - )](../personer/margareta-birath-1932.md): Sveriges dödbok har Anna Margareta Birath, född 29/10 1932 i Medåker, vilket skiljer sig från registrets 25/10 1932 (Sveriges dödbok via Släktdata).
+- [Oscar Gerhard Birath (1907 - )](../personer/oscar-gerhard-birath-1907.md): Sveriges dödbok har Oskar Gerhard Birath, född 11/1 1907 i Karlskoga, vilket skiljer sig från registrets 1/11 1907 (Sveriges dödbok via Släktdata).
+- [Rickard Birath (1913 - )](../personer/rickard-birath-1913.md): Sveriges dödbok har Rickard Birath, född 1/2 1913 i Stöde, vilket skiljer sig från registrets 1/12 1913 (Sveriges dödbok via Släktdata).
+- [Sven-Erik Birath](../personer/sven-erik-birath.md): Sveriges dödbok har en Sven Erik Birath född 23/9 1924 i Mariestad. Han kan vara den här personen (Sveriges dödbok via Släktdata).
+- [Ulrica Birath (1786 - )](../personer/ulrica-birath-1786.md): en piga Ulrika Birath gifte sig 28/11 1813 med klockaren Peter Landgren (avskrift: Kvistbro C:6, Släktdata).
+- [Uno Birath (1919 - )](../personer/uno-birath-1919.md): Sveriges dödbok har Uno Emanuel Birath, född 21/4 1919 i Söderfors, vilket skiljer sig från registrets 22/4 1919 (Sveriges dödbok via Släktdata).
+- [Valfrid Birath](../personer/valfrid-birath.md): kan vara samma person. Sveriges dödbok har Valfrid Andreas Birath, född 7/11 1889 i Asker (Sveriges dödbok via Släktdata).
 
 ## Nya personer från kyrkboksbaserad källa
 

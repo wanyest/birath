@@ -7,6 +7,8 @@ sources:
     title: "Släkten Birath (1988), blad 38 (PDF-sida 41)"
   - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50"
     title: "Geneanet, sökning BIRATH i Stockholm"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1895-11-29"
 dod: ""
@@ -35,3 +37,4 @@ Yrke: Häradsskrivare.
 ## Uppgifter från nätet
 
 - Obekräftat: [Geneanet, trädet valborgj](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50) anger död 1/7 1972.
+- Bekräftar: Sveriges dödbok har födelsedatum 29/11 1895 och födelseförsamling Strängnäs (Sveriges dödbok via Släktdata).

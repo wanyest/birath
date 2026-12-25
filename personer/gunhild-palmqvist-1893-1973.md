@@ -9,6 +9,8 @@ sources:
     title: "Släktregister 1988"
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VIII"
 fodd: "1893-09-15"
 dod: "1973-05-21"
@@ -39,3 +41,7 @@ Gift med Elis Gottfrid Birath. 5 kända barn.
 3. [Elis Börje Birath (1926 - )](elis-borje-birath-1926.md)
 4. [Nils Elis Birath (1928 - )](nils-elis-birath-1928.md)
 5. [Ruth Inger Birath (1931 - )](ruth-inger-birath-1931.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 15/9 1893 och födelseförsamling Hällestad (Sveriges dödbok via Släktdata).

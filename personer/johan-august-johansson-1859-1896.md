@@ -5,6 +5,8 @@ description: "Son till Johannes Nilsson och Charlotta Olofsdotter. Gift med Selm
 sources:
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I2013&tree=3"
     title: "cashol.se (Stefan Holmström): Johan August Johansson, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/A0019856_00098"
+    title: "Riksarkivet: Amnehärad C:8 (SE/GLA/13009/C/8), bild 98"
 generation: "VII"
 fodd: "1859-06-25"
 dod: "1896-08-04"
@@ -36,3 +38,4 @@ Son till Johannes Nilsson och Charlotta Olofsdotter. Gift med Selma Maria Gustaf
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2013&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.
+- Bekräftar: förälder till Märta Eugenia, född 26/7 1893 i Gatternäset, Amnehärad (original: Amnehärad C:8, [bild 98](https://sok.riksarkivet.se/bildvisning/A0019856_00098)). Egna datum är inte kontrollerade mot original.

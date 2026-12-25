@@ -9,6 +9,8 @@ sources:
     title: "Släktregister 1988"
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VII"
 fodd: "1833-12-24"
 dod: "1834"
@@ -27,3 +29,7 @@ dod: "1834"
 ## Beskrivning
 
 Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter.
+
+## Uppgifter från nätet
+
+- Tillägg: död 7/5 1834 i smittkoppor (avskrift: Kvistbro C:7, Släktdata).

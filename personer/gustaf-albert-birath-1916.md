@@ -5,6 +5,8 @@ description: "Son till Carl Gustaf Birath och Agneta Lovisa Hårdh. Gift med Sal
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 41 (PDF-sida 44)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1916-07-20"
 dod: ""
@@ -29,3 +31,7 @@ Yrke: Diamantborrare.
 ## Maka/Make
 
 - [Sally Lindberg](sally-lindberg.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 20/7 1916 och födelseförsamling Kvistbro (Sveriges dödbok via Släktdata).

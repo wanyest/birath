@@ -9,6 +9,8 @@ sources:
     title: "Släkten Birath (1988), blad 21 (PDF-sida 24)"
   - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50"
     title: "Geneanet, sökning BIRATH i Stockholm"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: ""
 dod: ""
@@ -31,3 +33,4 @@ Son till Karl Arvid Birath.
 ## Uppgifter från nätet
 
 - Obekräftat: [Geneanet, trädet valborgj](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Stockholm&size=50) anger född 27/5 1910, död 10/6 1980, gift med Rut Signe Persson.
+- Obekräftat: kan vara samma person. Sveriges dödbok har Gustaf Herbert Birath, född 27/5 1910 i Asker (Sveriges dödbok via Släktdata).

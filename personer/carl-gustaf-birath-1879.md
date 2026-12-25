@@ -5,6 +5,8 @@ description: "Son till Carl Gustaf Birath och Johanna Olsdotter. Gift med Agneta
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 31 (PDF-sida 34)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VIII"
 fodd: "1879-10-02"
 dod: ""
@@ -40,3 +42,7 @@ Högaberg, Kvistbro.
 ## Platser
 
 - Kvistbro
+
+## Uppgifter från nätet
+
+- Obekräftat: Sveriges dödbok har Karl Gustav Birath, född 7/10 1879 i Kvistbro, vilket skiljer sig från datumet ovan (Sveriges dödbok via Släktdata).

@@ -11,6 +11,8 @@ sources:
     title: "På Birath-fronten nr 5, september 1994"
   - resource: "Uppgift från Anders Westman"
     title: "Uppgift från Anders Westman"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: ""
 dod: ""
@@ -43,6 +45,10 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2
 ## Platser
 
 - Mariestad
+
+## Uppgifter från nätet
+
+- Obekräftat: Sveriges dödbok har en Sven Erik Birath född 23/9 1924 i Mariestad. Han kan vara den här personen (Sveriges dödbok via Släktdata).
 
 ## Att granska
 

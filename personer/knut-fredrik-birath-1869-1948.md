@@ -5,6 +5,8 @@ description: "Son till Knut Ulrik Birath och Sophia Albertina Andersson. Gift me
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 17 (PDF-sida 20)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VIII"
 fodd: "1869-06-08"
 dod: "1948-03-11"
@@ -33,3 +35,7 @@ Yrke: Bagarmästare.
 ## Barn
 
 1. [Rickard Birath (1913 - )](rickard-birath-1913.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 8/6 1869 och födelseförsamling Maria Magdalena (Sveriges dödbok via Släktdata).

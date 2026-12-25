@@ -5,6 +5,8 @@ description: "Son till Axel Vilhelm Birath och Elin Kristina Eriksson. 2 kända 
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 36 (PDF-sida 39)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "X"
 fodd: "1912-11-28"
 dod: ""
@@ -30,3 +32,7 @@ Yrke: Stålverksarbetare, Horndal.
 
 1. [Christer Birath (1948 - )](christer-birath-1948.md)
 2. [Bengt Birath](bengt-birath.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 28/11 1912 och födelseförsamling By (Sveriges dödbok via Släktdata).

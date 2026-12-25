@@ -9,6 +9,10 @@ sources:
     title: "Släkten Birath (1988), blad 29 (PDF-sida 32)"
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1812&tree=3"
     title: "cashol.se (Stefan Holmström): Johanna Johansdotter, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/A0017851_00110"
+    title: "Riksarkivet: Hova C:8 (SE/GLA/13222/C/8), bild 110"
+  - resource: "https://sok.riksarkivet.se/bildvisning/C0050766_00075"
+    title: "Riksarkivet: Hova E I:4 (SE/GLA/13222/E I/4), bild 75"
 generation: "VII"
 fodd: "1843-03-01"
 dod: "1920-09-17"
@@ -45,3 +49,5 @@ Dotter till Johannes Nilsson och Maria Stina Andersdotter. Gift med Karl Gustaf 
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1812&tree=3) anger född 1/3 1843, död 17/9 1920, med hänvisning till kyrkböcker.
+- Tillägg: när sonen Erik Ivar föddes 1887 bodde paret i Västerhemtorp. Dopboken anger att de var baptister och vägrade dopet, och att barnet var deras åttonde (original: Hova C:8, [bild 110](https://sok.riksarkivet.se/bildvisning/A0017851_00110)).
+- Bekräftar: vigsel 2/12 1865 i Hova, nr 33 (lysning 8/10). Drängen Karl Gustaf Birath, född 6/1 1842, och pigan Johanna Johansdotter, född 1/3 1843, i Västerhemtorp (original: Hova E I:4, [bild 75](https://sok.riksarkivet.se/bildvisning/C0050766_00075)).

@@ -5,6 +5,8 @@ description: "Son till Bror Erland Birath och Nanna Qvarnström. Gift med Hildur
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 38 (PDF-sida 41)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1890-04-17"
 dod: "1980-07-05"
@@ -34,3 +36,7 @@ Yrke: Läroverksadjunkt.
 
 1. [Ingrid Birath (Svens dotter) (1929 - )](ingrid-birath-svens-dotter-1929.md)
 2. [Margareta Birath (1932 - )](margareta-birath-1932.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 17/4 1890 och födelseförsamling Asker (Sveriges dödbok via Släktdata).

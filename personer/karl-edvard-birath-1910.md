@@ -5,6 +5,8 @@ description: "Son till Carl Gustaf Birath och Agneta Lovisa Hårdh. Gift med Els
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 41 (PDF-sida 44)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1910-09-09"
 dod: ""
@@ -32,3 +34,7 @@ Son till Carl Gustaf Birath och Agneta Lovisa Hårdh. Gift med Elsa Elisabeth H�
 
 1. [Astrid Elisabeth Marianne Birath (1939 - )](astrid-elisabeth-marianne-birath-1939.md)
 2. [Rolf Gunnar Birath (1943 - )](rolf-gunnar-birath-1943.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 9/9 1910 och födelseförsamling Kvistbro (Sveriges dödbok via Släktdata).

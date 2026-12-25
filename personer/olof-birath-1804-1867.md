@@ -11,6 +11,8 @@ sources:
     title: "Brev från Johan Birath 1987-04-26"
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3"
     title: "cashol.se (Stefan Holmström): Anna Beata Birath, med hänvisning till kyrkböcker"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VI"
 fodd: "1804-09-11"
 dod: "1867-01-12"
@@ -55,6 +57,7 @@ Yrke: Brukare.
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3) anger född 11/9 1804, död 12/1 1867, med hänvisning till kyrkböcker.
+- Bekräftar: vigsel 25/3 1832 mellan skomakaren Olof Birat och Anna Maja Olsdotter (avskrift: Kvistbro C:7, Släktdata).
 
 ## Att granska
 

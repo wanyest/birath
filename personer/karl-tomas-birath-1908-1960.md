@@ -5,6 +5,8 @@ description: "Son till Karl Hjalmar Birath."
 sources:
   - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
     title: "Geneanet, sökning BIRATH i Svartå, sida 1"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "X"
 fodd: "1908-09-07"
 dod: "1960-09-02"
@@ -30,6 +32,7 @@ Föräldrar enligt trädet: Karl Hjalmar Birath och Johanna Sofia Adolfsson.
 ## Uppgifter från nätet
 
 - Obekräftat: [Geneanet, trädet janned2](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50).
+- Bekräftar: Sveriges dödbok har födelsedatum 7/9 1908 och födelseförsamling Kvistbro (Sveriges dödbok via Släktdata).
 
 ## Att granska
 

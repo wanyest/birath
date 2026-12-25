@@ -5,6 +5,8 @@ description: "Son till Gustaf Adolf Birath och Hulda Eugenia Edström. Gift med 
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 30 (PDF-sida 33)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1906-01-23"
 dod: ""
@@ -32,3 +34,7 @@ Son till Gustaf Adolf Birath och Hulda Eugenia Edström. Gift med Wega Käck. 2 
 
 1. [Irene Birath (Gunnars dotter) (1932 - )](irene-birath-gunnars-dotter-1932.md)
 2. [Margit Birath (1935 - )](margit-birath-1935.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 23/1 1906 och födelseförsamling Ekeby (Sveriges dödbok via Släktdata).

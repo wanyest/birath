@@ -7,6 +7,8 @@ sources:
     title: "På Birath-fronten nr 6, december 1994"
   - resource: "../dokument/pa-birath-fronten-nr7.pdf"
     title: "På Birath-fronten nr 7, mars 1995"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VIII"
 fodd: ""
 dod: ""
@@ -36,3 +38,7 @@ Gift med Albert Karl Erik Birath. 4 kända barn.
 2. [Märta Birath (1910 - )](marta-birath-1910.md)
 3. [Knut Birath (1919 - )](knut-birath-1919.md)
 4. [Inga Birath](inga-birath.md)
+
+## Uppgifter från nätet
+
+- Tillägg: sannolikt samma person. Sveriges dödbok har Anna Birath Andersson, född 16/7 1884 i Rättvik (Sveriges dödbok via Släktdata).

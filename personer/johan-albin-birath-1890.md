@@ -7,6 +7,8 @@ sources:
     title: "Släkten Birath (1988), blad 32 (PDF-sida 35)"
   - resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
     title: "Geneanet, sökning BIRATH i Svartå, sida 3"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VIII"
 fodd: "1890-11-08"
 dod: ""
@@ -34,3 +36,4 @@ Son till Eric Johan Birath och Johanna Matilda Ersdotter. 2 kända barn.
 ## Uppgifter från nätet
 
 - Bekräftar: [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 8/11 1890).
+- Bekräftar: Sveriges dödbok har födelsedatum 8/11 1890 och födelseförsamling Kvistbro (Sveriges dödbok via Släktdata).

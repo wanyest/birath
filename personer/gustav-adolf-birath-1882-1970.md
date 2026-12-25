@@ -5,6 +5,8 @@ description: "Son till Gustaf Adolf Birath och Lovisa Edgren. Gift med Johanna K
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 35 (PDF-sida 38)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1882-06-21"
 dod: "1970"
@@ -34,3 +36,7 @@ Yrke: Järnsvarvare, Falun.
 
 1. [Georg Birath (1907 - )](georg-birath-1907.md)
 2. [Gunborg Birath (1908 - )](gunborg-birath-1908.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 21/6 1882 och födelseförsamling By (Sveriges dödbok via Släktdata).

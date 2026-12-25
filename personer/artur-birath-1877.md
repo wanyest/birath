@@ -5,6 +5,8 @@ description: "Son till Johan Henrik Leander Birath och Johanna Kristina Johansso
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 37 (PDF-sida 40)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1877-03-24"
 dod: ""
@@ -34,3 +36,7 @@ Yrke: Bruksförvaltare, Horndal.
 
 1. [Inger Birath (1909 - )](inger-birath-1909.md)
 2. [Åke Birath (1912 - )](ake-birath-1912.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 24/3 1877 och födelseförsamling Arboga (Sveriges dödbok via Släktdata).

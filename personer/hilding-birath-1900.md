@@ -7,6 +7,8 @@ sources:
     title: "Släkten Birath (1988), blad 20 (PDF-sida 23)"
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 21 (PDF-sida 24)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1900"
 dod: ""
@@ -27,3 +29,7 @@ dod: ""
 Son till Karl Arvid Birath.
 
 Brevens bruk. Gift med Margret.
+
+## Uppgifter från nätet
+
+- Tillägg: sannolikt samma person. Sveriges dödbok har Jakob Hilding Birath, född 26/10 1900 i Asker (Sveriges dödbok via Släktdata).

@@ -5,6 +5,8 @@ description: "Dotter till Eric Birat."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 10 (PDF-sida 13)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VI"
 fodd: "1811-01-26"
 dod: ""
@@ -23,3 +25,7 @@ dod: ""
 ## Beskrivning
 
 Dotter till Eric Birat.
+
+## Uppgifter från nätet
+
+- Tillägg: död 9/3 1811 av bröstsjuka, dotter till Erik Birath (avskrift: Kvistbro C:6, Släktdata).

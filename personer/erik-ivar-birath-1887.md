@@ -9,6 +9,10 @@ sources:
     title: "Brev från Johan Birath 1987-04-26"
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1805&tree=3"
     title: "cashol.se (Stefan Holmström): Erik Ivar Birath, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/A0017851_00110"
+    title: "Riksarkivet: Hova C:8 (SE/GLA/13222/C/8), bild 110"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VIII"
 fodd: "1887-07-31"
 dod: "1965-11-29"
@@ -52,6 +56,8 @@ Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Jo
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1805&tree=3) anger född 31/7 1887, död 29/11 1965, med hänvisning till kyrkböcker. Han döptes inte, eftersom föräldrarna var baptistiskt sinnade. Han dog i Mariestad och gifte sig 22/8 1915 i Hova med Märta Eugenia Johansson.
+- Bekräftar: född 31/7 1887 i Västerhemtorp, Hova, son till smeden Karl Gustaf Birath och Johanna Johansdotter. Han var deras åttonde barn. Dopboken noterar ”Odöpt” och att föräldrarna var baptister och vägrade dopet (original: Hova C:8, [bild 110](https://sok.riksarkivet.se/bildvisning/A0017851_00110)).
+- Bekräftar: Sveriges dödbok har födelsedatum 31/7 1887 och födelseförsamling Hova (Sveriges dödbok via Släktdata).
 
 ## Att granska
 

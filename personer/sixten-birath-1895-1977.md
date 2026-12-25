@@ -5,6 +5,8 @@ description: "Son till Carl Johan Ludwig Birath och Johanna Matilda Westerberg. 
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 45 (PDF-sida 48)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: ""
 fodd: "1895-01-31"
 dod: "1977-01-16"
@@ -33,3 +35,7 @@ Son till Carl Johan Ludwig Birath och Johanna Matilda Westerberg. Gift med Berta
 1. [Inga Birath (Sixtens dotter) (1913 - )](inga-birath-sixtens-dotter-1913.md)
 2. [Lennart Birath (1928 - )](lennart-birath-1928.md)
 3. [Sigvard Birath (1931 - )](sigvard-birath-1931.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 31/1 1895 och födelseförsamling Karlsborg (Sveriges dödbok via Släktdata).

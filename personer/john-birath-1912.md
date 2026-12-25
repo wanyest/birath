@@ -5,6 +5,8 @@ description: "Son till David Henrik Birath och Anna Mathilda Öhrman."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 20 (PDF-sida 23)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1912"
 dod: ""
@@ -25,3 +27,7 @@ dod: ""
 Son till David Henrik Birath och Anna Mathilda Öhrman.
 
 Askersund.
+
+## Uppgifter från nätet
+
+- Tillägg: sannolikt samma person. Sveriges dödbok har John Henrik Birath, född 2/11 1912 i Askersunds landsförsamling (Sveriges dödbok via Släktdata).

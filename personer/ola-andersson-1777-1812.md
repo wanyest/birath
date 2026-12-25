@@ -18,7 +18,7 @@ granskning: "webb"
 - **Död:** 1812-06-09
 - **Föräldrar:** —
 - **Make/Maka:** [Catharina Larsdotter (1770 - 1834)](catharina-larsdotter-1770-1834.md)
-- **Barn:** [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](maria-olsdotter-1806.md)
+- **Barn:** [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](maria-olsdotter-1806.md), [Anders Olsson (Kolaretorp)](anders-olsson-kolaretorp.md)
 - **Födelseort:** Kvistbro
 
 ## Beskrivning
@@ -32,6 +32,7 @@ Gift med Catharina Larsdotter. Ett känt barn.
 ## Barn
 
 1. [Maria (Maja, ”Finn-Maja”) Olsdotter (1806 - 1893)](maria-olsdotter-1806.md)
+2. [Anders Olsson (Kolaretorp)](anders-olsson-kolaretorp.md)
 
 ## Uppgifter från nätet
 

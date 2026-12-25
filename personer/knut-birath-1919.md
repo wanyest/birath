@@ -7,6 +7,8 @@ sources:
     title: "På Birath-fronten nr 6, december 1994"
   - resource: "../dokument/pa-birath-fronten-nr7.pdf"
     title: "På Birath-fronten nr 7, mars 1995"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1919"
 dod: ""
@@ -25,3 +27,7 @@ dod: ""
 ## Beskrivning
 
 Son till Albert Karl Erik Birath och Anna (från Rättvik).
+
+## Uppgifter från nätet
+
+- Tillägg: sannolikt samma person. Sveriges dödbok har Karl Knut Birath, född 18/9 1919 i Brännkyrka (Sveriges dödbok via Släktdata).

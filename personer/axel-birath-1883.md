@@ -5,6 +5,8 @@ description: "Son till Frans Gustaf Birath och Johanna Kristina Sjögren."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 33 (PDF-sida 36)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1883-05-12"
 dod: ""
@@ -23,3 +25,7 @@ dod: ""
 ## Beskrivning
 
 Son till Frans Gustaf Birath och Johanna Kristina Sjögren.
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 12/5 1883 och födelseförsamling Karlskoga (Sveriges dödbok via Släktdata).

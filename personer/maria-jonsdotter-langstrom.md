@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Erik Birat (1721 - 1772)](erik-birat-1721-1772.md)
-- **Barn:** [Carl Birat (1754 - 1771)](carl-birat-1754-1771.md), [Johan Erland Birat (1756 - 1759)](johan-erland-birat-1756-1759.md), [Eric Birat (1759 - 1845)](eric-birat-1759-1845.md), [Ulrica Birat (1761 - )](ulrica-birat-1761.md), [Beata Maria Birat (1764 - )](beata-maria-birat.md)
+- **Barn:** [Carl Birat (1754 - 1771)](carl-birat-1754-1771.md), [Johan Erland Birat (1756 - 1759)](johan-erland-birat-1756-1759.md), [Eric Birat (1759 - 1845)](eric-birat-1759-1845.md), [Ulrica Birat (1761 - 1830)](ulrica-birat-1761.md), [Beata Maria Birat (1764 - 1831)](beata-maria-birat.md)
 - **Födelseort:** —
 
 ## Beskrivning
@@ -37,5 +37,5 @@ Gift med Erik Birat. 5 kända barn.
 1. [Carl Birat (1754 - 1771)](carl-birat-1754-1771.md)
 2. [Johan Erland Birat (1756 - 1759)](johan-erland-birat-1756-1759.md)
 3. [Eric Birat (1759 - 1845)](eric-birat-1759-1845.md)
-4. [Ulrica Birat (1761 - )](ulrica-birat-1761.md)
-5. [Beata Maria Birat (1764 - )](beata-maria-birat.md)
+4. [Ulrica Birat (1761 - 1830)](ulrica-birat-1761.md)
+5. [Beata Maria Birat (1764 - 1831)](beata-maria-birat.md)

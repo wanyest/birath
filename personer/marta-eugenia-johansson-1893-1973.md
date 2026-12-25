@@ -5,6 +5,10 @@ description: "Dotter till Johan August Johansson och Selma Maria Gustafsdotter. 
 sources:
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1806&tree=3"
     title: "cashol.se (Stefan Holmström): Märta Eugenia Johansson, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/A0019856_00098"
+    title: "Riksarkivet: Amnehärad C:8 (SE/GLA/13009/C/8), bild 98"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VIII"
 fodd: "1893-07-26"
 dod: "1973-04-08"
@@ -50,3 +54,5 @@ Dotter till Johan August Johansson och Selma Maria Gustafsdotter. Gift med Erik 
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1806&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.
+- Bekräftar: född 26/7 1893 (döpt 6/8), tredje barnet till hemmansägaren Johan August Johansson och Selma Maria Gustafsdotter, Gatternäset i Amnehärad (original: Amnehärad C:8, [bild 98](https://sok.riksarkivet.se/bildvisning/A0019856_00098)).
+- Bekräftar: Sveriges dödbok har födelsedatum 26/7 1893 och födelseförsamling Amnehärad (Sveriges dödbok via Släktdata).

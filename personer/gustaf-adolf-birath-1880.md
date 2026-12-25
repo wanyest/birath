@@ -11,6 +11,8 @@ sources:
     title: "Brev från Johan Birath 1987-04-26"
   - resource: "../dokument/pa-birath-fronten-nr4.pdf"
     title: "På Birath-fronten nr 4, juni 1994"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "VIII"
 fodd: "1880-11-06"
 dod: ""
@@ -43,6 +45,10 @@ Enligt *På Birath-fronten* nr 4 sannolikt uppfinnaren av nötknäpparen i dess 
 
 1. [Gunborg Birath (1902 - )](gunborg-birath-1902.md)
 2. [Gunnar Birath (1906 - )](gunnar-birath-1906.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 6/11 1880 och födelseförsamling Åsbo (Sveriges dödbok via Släktdata).
 
 ## Att granska
 

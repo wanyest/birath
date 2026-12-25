@@ -5,6 +5,8 @@ description: "Dotter till Sven Birath och Hildur Eriksson."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 38 (PDF-sida 41)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "X"
 fodd: "1929-08-23"
 dod: ""
@@ -23,3 +25,7 @@ dod: ""
 ## Beskrivning
 
 Dotter till Sven Birath och Hildur Eriksson.
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 23/8 1929 och födelseförsamling Linköping (Sveriges dödbok via Släktdata).

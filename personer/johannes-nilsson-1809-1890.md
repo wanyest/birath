@@ -5,6 +5,8 @@ description: "Son till Nils Persson och Stina Larsdotter. Gift med Maria Stina A
 sources:
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1994&tree=3"
     title: "cashol.se (Stefan Holmström): Johannes Nilsson, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/C0050766_00075"
+    title: "Riksarkivet: Hova E I:4 (SE/GLA/13222/E I/4), bild 75"
 generation: "VI"
 fodd: "1809-08-12"
 dod: "1890-08-30"
@@ -41,3 +43,4 @@ Son till Nils Persson och Stina Larsdotter. Gift med Maria Stina Andersdotter. E
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1994&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.
+- Bekräftar: Johannes Nilsson i Västerhemtorp var Johannas far och gav sitt muntliga samtycke till vigseln 1865 (original: Hova E I:4, [bild 75](https://sok.riksarkivet.se/bildvisning/C0050766_00075)).

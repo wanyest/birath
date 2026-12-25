@@ -11,10 +11,13 @@ sources:
     title: "Brev från Johan Birath 1987-04-26"
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3"
     title: "cashol.se (Stefan Holmström): Anna Beata Birath, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/C0000823_00128"
+    title: "Riksarkivet: Kvistbro C:3 (SE/ULA/10675/C/3), bild 128"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "V"
 fodd: "1774-10-13"
 dod: "1818-02-16"
-granskning: "osaker"
 ---
 
 ## Grunddata
@@ -49,8 +52,5 @@ Dog i barnsbörd vid Svartå bruk.
 
 ## Uppgifter från nätet
 
-- Obekräftat: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3) anger född 20/10 1774, men släktens dokument anger 13/10 1774.
-
-## Att granska
-
-- Födelsedatum: släktens dokument anger 13/10 1774, cashol.se (ur kyrkböckerna) anger 20/10 1774.
+- Bekräftar: född 13/10 1774 i Ljungstorp, dotter till Lars Persson och Catharina Gustafsdotter (original: Kvistbro C:3, [bild 128](https://sok.riksarkivet.se/bildvisning/C0000823_00128)). [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1972&tree=3) anger 20/10, vilket inte stämmer med dopboken.
+- Bekräftar: vigsel 6/10 1799, mästersven Erik Birath och pigan Kjerstin Larsdotter i Svartå (avskrift: Kvistbro C:5, Släktdata).

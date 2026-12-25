@@ -5,6 +5,8 @@ description: "Son till Gustaf Adolf Birath och Lovisa Edgren. Gift med Kristina 
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
     title: "Släkten Birath (1988), blad 35 (PDF-sida 38)"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "IX"
 fodd: "1872-06-10"
 dod: "1957-06-03"
@@ -35,3 +37,7 @@ Yrke: Smed, Horndal.
 1. [Karin Birath (1901 - )](karin-birath-1901.md)
 2. [Johan Birath (1904 - )](johan-birath-1904.md)
 3. [Karl Birath (1907 - )](karl-birath-1907.md)
+
+## Uppgifter från nätet
+
+- Bekräftar: Sveriges dödbok har födelsedatum 10/6 1872 och födelseförsamling Lerbäck (Sveriges dödbok via Släktdata).

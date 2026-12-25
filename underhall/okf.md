@@ -25,13 +25,23 @@ Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`,
 
 ## Review marking
 
-`granskning` is an optional frontmatter field. Leave it out when the facts are backed by the family documents or by a family member.
+`granskning` is an optional frontmatter field. Leave it out when the facts are backed by the family documents, by a family member, or by an original church book page that has been read.
 
-- `granskning: "osaker"`: the person is in the family documents, but a fact or a link is uncertain, contradicted or inferred.
+- `granskning: "osaker"`: the person is in the family documents or an original church book, but a fact or a link is uncertain, contradicted or inferred.
 - `granskning: "mojlig"`: a possible new person or link found outside the family documents and not confirmed.
 - `granskning: "webb"`: a person added from an online source that cites parish records. The originals have not been checked.
 
 `Att granska` lists, as bullets, what needs review. `Uppgifter från nätet` lists web findings as bullets that start with `Bekräftar:`, `Tillägg:` or `Obekräftat:` and link to the page. Add the page to `sources` as well. A web finding never overwrites a fact from the documents. `oversikter/granskning.md` collects everything that is open.
+
+## How a finding was checked
+
+A finding from a church book or a state register ends with how it was checked, in parentheses:
+
+- `(original: <volume>, bild N)`, with the image number linked: the page itself was read in Riksarkivet's image viewer. An original may settle a reading that the family documents leave open.
+- `(avskrift: <volume>, Släktdata)`: read in a transcription of the church book, not in the original.
+- `(Sveriges dödbok via Släktdata)`: the state death index, 1947–2006.
+
+A finding without any of these rests on what others say.
 
 ## Rules
 

@@ -13,6 +13,10 @@ sources:
     title: "På Birath-fronten nr 7, mars 1995"
   - resource: "https://www.cashol.se/tng/getperson.php?personID=I1971&tree=3"
     title: "cashol.se (Stefan Holmström): Eric Birath, med hänvisning till kyrkböcker"
+  - resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00134"
+    title: "Riksarkivet: Kvistbro C:7 (SE/ULA/10675/C/7), bild 134"
+  - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
 generation: "V"
 fodd: "1768-01-12"
 dod: "1827-07-04"
@@ -58,3 +62,5 @@ Gift 6/10 1799 i Kvistbro. Dog vid Svartå bruk av bröstplågor.
 ## Uppgifter från nätet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1971&tree=3) anger född 12/1 1768, död 4/7 1827, med hänvisning till kyrkböcker.
+- Bekräftar: död 4/7 1827, änkling och mästersven vid Svartå bruk, 59½ år, bröstplåga (original: Kvistbro C:7, [bild 134](https://sok.riksarkivet.se/bildvisning/C0000827_00134)).
+- Bekräftar: vigsel 6/10 1799, mästersven Erik Birath och pigan Kjerstin Larsdotter i Svartå (avskrift: Kvistbro C:5, Släktdata).
