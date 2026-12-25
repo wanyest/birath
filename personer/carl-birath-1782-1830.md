@@ -22,6 +22,7 @@ generation: "VI"
 fodd: "1782-03-19"
 dod: "1830-11-12"
 granskning: "osaker"
+arende: "33"
 ---
 
 ## Grunddata

@@ -16,6 +16,7 @@ generation: "VIII"
 fodd: "1847-03-28"
 dod: "1884-06-03"
 granskning: "osaker"
+arende: "32"
 ---
 
 ## Grunddata

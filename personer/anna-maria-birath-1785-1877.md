@@ -15,6 +15,7 @@ sources:
 generation: "VI"
 fodd: "1785-05-11"
 dod: "1877-01-28"
+arende: "21"
 ---
 
 ## Grunddata

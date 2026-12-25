@@ -16,6 +16,7 @@ generation: "V"
 fodd: "1770-03-22"
 dod: "1834-11-12"
 granskning: "webb"
+arende: "27"
 ---
 
 ## Grunddata

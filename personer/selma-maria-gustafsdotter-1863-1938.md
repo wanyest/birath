@@ -13,6 +13,7 @@ generation: "VII"
 fodd: "1863-08-22"
 dod: "1938-05-31"
 granskning: "webb"
+arende: "25"
 ---
 
 ## Grunddata

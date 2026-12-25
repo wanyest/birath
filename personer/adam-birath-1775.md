@@ -16,6 +16,7 @@ generation: ""
 fodd: "1775"
 dod: "1834"
 granskning: "osaker"
+arende: "21"
 ---
 
 ## Grunddata

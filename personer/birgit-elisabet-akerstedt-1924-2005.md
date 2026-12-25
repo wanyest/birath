@@ -10,6 +10,7 @@ generation: "IX"
 fodd: "1924-05-03"
 dod: "2005-07-08"
 granskning: "webb"
+arende: "37"
 ---
 
 ## Grunddata

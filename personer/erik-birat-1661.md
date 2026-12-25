@@ -19,6 +19,7 @@ generation: "II"
 fodd: "ca 1650"
 dod: ""
 granskning: "osaker"
+arende: "19"
 ---
 
 ## Grunddata

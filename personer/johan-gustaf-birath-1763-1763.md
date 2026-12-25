@@ -16,6 +16,7 @@ generation: "V"
 fodd: "1763-07-19"
 dod: "1763-08-14"
 granskning: "osaker"
+arende: "20"
 ---
 
 ## Grunddata

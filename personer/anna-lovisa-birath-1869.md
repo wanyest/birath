@@ -24,6 +24,7 @@ sources:
 generation: "VIII"
 fodd: "1869-07-31"
 dod: ""
+arende: "36"
 ---
 
 ## Grunddata

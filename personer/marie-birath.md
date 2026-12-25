@@ -16,6 +16,7 @@ generation: "IX"
 fodd: "1933-08-15"
 dod: ""
 granskning: "osaker"
+arende: "37"
 ---
 
 ## Grunddata

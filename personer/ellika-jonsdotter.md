@@ -10,6 +10,7 @@ generation: "IV"
 fodd: ""
 dod: ""
 granskning: "webb"
+arende: "27"
 ---
 
 ## Grunddata

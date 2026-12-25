@@ -16,6 +16,7 @@ generation: ""
 fodd: ""
 dod: "1691"
 granskning: "webb"
+arende: "17"
 ---
 
 ## Grunddata

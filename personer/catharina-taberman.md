@@ -10,6 +10,7 @@ generation: "II"
 fodd: ""
 dod: ""
 granskning: "mojlig"
+arende: "19"
 ---
 
 ## Grunddata

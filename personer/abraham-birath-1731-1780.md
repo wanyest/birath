@@ -10,6 +10,7 @@ generation: ""
 fodd: "1731"
 dod: "1780-07-11"
 granskning: "mojlig"
+arende: "19"
 ---
 
 ## Grunddata

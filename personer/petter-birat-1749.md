@@ -15,6 +15,7 @@ sources:
 generation: "V"
 fodd: "1749-09-20"
 dod: ""
+arende: "21"
 ---
 
 ## Grunddata

@@ -10,6 +10,7 @@ generation: "V"
 fodd: ""
 dod: ""
 granskning: "webb"
+arende: "24"
 ---
 
 ## Grunddata

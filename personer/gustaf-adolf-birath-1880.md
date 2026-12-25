@@ -22,6 +22,7 @@ generation: "VIII"
 fodd: "1880-11-06"
 dod: ""
 granskning: "osaker"
+arende: "32"
 ---
 
 ## Grunddata

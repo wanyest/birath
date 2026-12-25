@@ -16,6 +16,7 @@ generation: "IX"
 fodd: "1918-05-27"
 dod: ""
 granskning: "osaker"
+arende: "37"
 ---
 
 ## Grunddata

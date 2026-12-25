@@ -19,6 +19,7 @@ generation: "V"
 fodd: "1771-01-08"
 dod: ""
 granskning: "osaker"
+arende: "20"
 ---
 
 ## Grunddata

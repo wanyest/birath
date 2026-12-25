@@ -10,6 +10,7 @@ generation: "V"
 fodd: "1764-10"
 dod: "1798"
 granskning: "osaker"
+arende: "20"
 ---
 
 ## Grunddata

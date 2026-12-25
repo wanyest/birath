@@ -19,6 +19,7 @@ generation: "IV"
 fodd: "1734-06-22"
 dod: "1826-03-24"
 granskning: "osaker"
+arende: "20"
 ---
 
 ## Grunddata

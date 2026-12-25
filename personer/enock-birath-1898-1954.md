@@ -10,6 +10,7 @@ generation: ""
 fodd: "1898"
 dod: "1954"
 granskning: "osaker"
+arende: "34"
 ---
 
 ## Grunddata

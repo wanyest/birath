@@ -10,6 +10,7 @@ generation: "VI"
 fodd: "1834-05-20"
 dod: "1907-01-17"
 granskning: "webb"
+arende: "25"
 ---
 
 ## Grunddata

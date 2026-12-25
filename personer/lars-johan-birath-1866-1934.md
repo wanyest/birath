@@ -10,6 +10,7 @@ generation: "VIII"
 fodd: "1866-08-09"
 dod: "1934-07-08"
 granskning: "webb"
+arende: "28"
 ---
 
 ## Grunddata

@@ -10,6 +10,7 @@ generation: ""
 fodd: "1903-03-22"
 dod: "1992-12"
 granskning: "osaker"
+arende: "35"
 ---
 
 ## Grunddata

@@ -10,6 +10,7 @@ generation: "IX"
 fodd: "1879-03-31"
 dod: "1919-06-17"
 granskning: "mojlig"
+arende: "31"
 ---
 
 ## Grunddata

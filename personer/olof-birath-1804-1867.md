@@ -25,6 +25,7 @@ generation: "VI"
 fodd: "1804-09-11"
 dod: "1867-01-12"
 granskning: "osaker"
+arende: "32"
 ---
 
 ## Grunddata

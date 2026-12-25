@@ -13,6 +13,7 @@ generation: "VIII"
 fodd: "1872-12-22"
 dod: "1951-01-12"
 granskning: "webb"
+arende: "28"
 ---
 
 ## Grunddata

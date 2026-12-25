@@ -16,6 +16,7 @@ generation: "VII"
 fodd: "1845"
 dod: ""
 granskning: "osaker"
+arende: "29"
 ---
 
 ## Grunddata

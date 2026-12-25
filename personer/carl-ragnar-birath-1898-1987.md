@@ -13,6 +13,7 @@ generation: ""
 fodd: "1898-03-10"
 dod: "1987-03-05"
 granskning: "mojlig"
+arende: "31"
 ---
 
 ## Grunddata
