@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Irene Birath"
-description: "Gift med Sven-Erik Birath. 2 kända barn."
+description: "Gift med Sven-Erik Birath. Ett känt barn."
 sources:
   - resource: "Uppgift från Anders Westman"
     title: "Uppgift från Anders Westman"
@@ -17,12 +17,12 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md)
-- **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md), [Kent Birath](kent-birath.md)
+- **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md)
 - **Födelseort:** —
 
 ## Beskrivning
 
-Gift med Sven-Erik Birath. 2 kända barn.
+Gift med Sven-Erik Birath. Ett känt barn.
 
 ## Maka/Make
 
@@ -31,4 +31,3 @@ Gift med Sven-Erik Birath. 2 kända barn.
 ## Barn
 
 1. [Maria Birath Westman (1956 - )](maria-birath-westman.md)
-2. [Kent Birath](kent-birath.md)
