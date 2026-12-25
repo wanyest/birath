@@ -22,6 +22,7 @@ generation: ""
 fodd: "1843-01-14"
 dod: ""
 granskning: "osaker"
+arende: "23"
 ---
 
 ## Grunddata

@@ -10,6 +10,7 @@ generation: "VI"
 fodd: "1799-06-03"
 dod: ""
 granskning: "osaker"
+arende: "32"
 ---
 
 ## Grunddata

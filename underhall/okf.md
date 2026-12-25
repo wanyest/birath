@@ -37,6 +37,15 @@ Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`,
 
 `Att granska` lists, as bullets, what needs review. `Uppgifter från nätet` lists web findings as bullets that start with `Bekräftar:`, `Tillägg:` or `Obekräftat:` and link to the page. Add the page to `sources` as well. A web finding never overwrites a fact from the documents. `oversikter/granskning.md` collects everything that is open.
 
+## Issues for open questions
+
+Everything under review is also followed in GitHub issues with the label `granskning`, one issue per question or branch, with a checklist of persons. `arende` is an optional frontmatter field that holds the issue number, for example `arende: "17"`, on each person listed in that issue.
+
+- A person who gets `granskning` or `Att granska` is added to the checklist of the issue that fits, or to a new one, and gets `arende`.
+- When a point is settled, remove the marking or bullet and `arende`, and tick the person in the issue. Close the issue when every box is ticked.
+- Other labels: `pågår` (someone is working on it), `behöver Anders`, `behöver arkivbesök`, and `webbförslag` for proposals sent from the website.
+- Living persons may be named in the issues (Anders, 2026-12-25). Nothing that the public site leaves out goes into an issue.
+
 ## How a finding was checked
 
 A finding from a church book or a state register ends with how it was checked, in parentheses:

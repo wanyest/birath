@@ -13,6 +13,7 @@ generation: "IX"
 fodd: "1898-05-03"
 dod: "1964-11-24"
 granskning: "mojlig"
+arende: "31"
 ---
 
 ## Grunddata

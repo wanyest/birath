@@ -10,6 +10,7 @@ generation: ""
 fodd: "1961"
 dod: ""
 granskning: "osaker"
+arende: "37"
 ---
 
 ## Grunddata

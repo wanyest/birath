@@ -10,6 +10,7 @@ generation: "III"
 fodd: "1715"
 dod: "1767-09-08"
 granskning: "webb"
+arende: "26"
 ---
 
 ## Grunddata

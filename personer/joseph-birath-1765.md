@@ -13,6 +13,7 @@ generation: ""
 fodd: "1765-01-17"
 dod: ""
 granskning: "osaker"
+arende: "22"
 ---
 
 ## Grunddata

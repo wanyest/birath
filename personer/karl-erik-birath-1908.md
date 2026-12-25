@@ -16,6 +16,7 @@ generation: "IX"
 fodd: "1908-01-30"
 dod: ""
 granskning: "osaker"
+arende: "32"
 ---
 
 ## Grunddata

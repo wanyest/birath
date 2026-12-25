@@ -10,6 +10,7 @@ generation: "II"
 fodd: "1646"
 dod: "1696"
 granskning: "mojlig"
+arende: "17"
 ---
 
 ## Grunddata

@@ -16,6 +16,7 @@ generation: "VII"
 fodd: "1839-07-28"
 dod: ""
 granskning: "osaker"
+arende: "33"
 ---
 
 ## Grunddata

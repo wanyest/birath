@@ -30,6 +30,7 @@ sources:
 generation: "I"
 fodd: "1620"
 dod: "1690-05-11"
+arende: "17"
 ---
 
 ## Grunddata

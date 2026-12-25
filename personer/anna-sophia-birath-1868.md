@@ -9,6 +9,7 @@ sources:
 generation: "VIII"
 fodd: "1868-03-05"
 dod: "1868-03-07"
+arende: "36"
 ---
 
 ## Grunddata

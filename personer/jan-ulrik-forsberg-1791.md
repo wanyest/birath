@@ -10,6 +10,7 @@ generation: "VI"
 fodd: "1791-03-11"
 dod: ""
 granskning: "webb"
+arende: "24"
 ---
 
 ## Grunddata

@@ -13,6 +13,7 @@ generation: "X"
 fodd: "1908-09-07"
 dod: "1960-09-02"
 granskning: "mojlig"
+arende: "31"
 ---
 
 ## Grunddata

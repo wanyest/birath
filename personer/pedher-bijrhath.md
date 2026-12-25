@@ -10,6 +10,7 @@ generation: ""
 fodd: ""
 dod: ""
 granskning: "osaker"
+arende: "17"
 ---
 
 ## Grunddata

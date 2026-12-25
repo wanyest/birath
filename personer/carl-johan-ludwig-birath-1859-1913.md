@@ -16,6 +16,7 @@ generation: ""
 fodd: "1859-05-08"
 dod: ""
 granskning: "osaker"
+arende: "34"
 ---
 
 ## Grunddata

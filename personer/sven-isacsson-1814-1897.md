@@ -10,6 +10,7 @@ generation: "V"
 fodd: "1814-04-17"
 dod: "1897-05-21"
 granskning: "webb"
+arende: "25"
 ---
 
 ## Grunddata

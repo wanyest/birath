@@ -10,6 +10,7 @@ generation: "III"
 fodd: "1721"
 dod: "1804-08-19"
 granskning: "webb"
+arende: "26"
 ---
 
 ## Grunddata

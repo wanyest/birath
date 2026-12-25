@@ -13,6 +13,7 @@ generation: ""
 fodd: ""
 dod: ""
 granskning: "osaker"
+arende: "22"
 ---
 
 ## Grunddata

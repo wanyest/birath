@@ -18,6 +18,7 @@ sources:
 generation: "VIII"
 fodd: "1876"
 dod: ""
+arende: "29"
 ---
 
 ## Grunddata

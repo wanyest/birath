@@ -25,6 +25,7 @@ generation: "VII"
 fodd: "1829-04-06"
 dod: "1886-12-30"
 granskning: "osaker"
+arende: "23"
 ---
 
 ## Grunddata

@@ -18,6 +18,7 @@ sources:
 generation: "VII"
 fodd: "1839-08-03"
 dod: ""
+arende: "36"
 ---
 
 ## Grunddata

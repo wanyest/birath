@@ -13,6 +13,7 @@ generation: "V"
 fodd: ""
 dod: ""
 granskning: "osaker"
+arende: "19"
 ---
 
 ## Grunddata

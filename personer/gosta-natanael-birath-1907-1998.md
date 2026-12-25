@@ -21,6 +21,7 @@ sources:
 generation: "IX"
 fodd: "1907-12-06"
 dod: "1998-11-13"
+arende: "29"
 ---
 
 ## Grunddata

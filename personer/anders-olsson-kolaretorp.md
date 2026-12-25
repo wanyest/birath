@@ -10,6 +10,7 @@ generation: "VI"
 fodd: ""
 dod: ""
 granskning: "osaker"
+arende: "27"
 ---
 
 ## Grunddata

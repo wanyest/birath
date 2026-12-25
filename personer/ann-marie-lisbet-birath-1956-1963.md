@@ -10,6 +10,7 @@ generation: "X"
 fodd: "1956-09-27"
 dod: "1963-09-30"
 granskning: "webb"
+arende: "37"
 ---
 
 ## Grunddata

@@ -13,6 +13,7 @@ generation: "VII"
 fodd: "1811-08-26"
 dod: "1811-11-02"
 granskning: "mojlig"
+arende: "30"
 ---
 
 ## Grunddata

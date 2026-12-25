@@ -10,6 +10,7 @@ generation: "VII"
 fodd: "1822-01-19"
 dod: "1853-09-14"
 granskning: "osaker"
+arende: "23"
 ---
 
 ## Grunddata

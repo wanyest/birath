@@ -10,6 +10,7 @@ generation: ""
 fodd: "1830-04-14"
 dod: ""
 granskning: "osaker"
+arende: "34"
 ---
 
 ## Grunddata

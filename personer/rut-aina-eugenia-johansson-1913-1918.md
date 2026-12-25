@@ -10,6 +10,7 @@ generation: "IX"
 fodd: "1913-10-30"
 dod: "1918-06-24"
 granskning: "webb"
+arende: "37"
 ---
 
 ## Grunddata

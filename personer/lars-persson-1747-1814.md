@@ -13,6 +13,7 @@ generation: "IV"
 fodd: "1747-02-20"
 dod: "1814-12-05"
 granskning: "webb"
+arende: "27"
 ---
 
 ## Grunddata

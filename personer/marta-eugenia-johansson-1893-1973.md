@@ -25,6 +25,7 @@ generation: "VIII"
 fodd: "1893-07-26"
 dod: "1973-04-08"
 granskning: "webb"
+arende: "25"
 ---
 
 ## Grunddata

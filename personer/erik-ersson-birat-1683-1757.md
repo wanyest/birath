@@ -22,6 +22,7 @@ generation: "III"
 fodd: "1683"
 dod: "1757-03-06"
 granskning: "osaker"
+arende: "19"
 ---
 
 ## Grunddata

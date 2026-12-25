@@ -16,6 +16,7 @@ generation: "III"
 fodd: "1684-02"
 dod: "1751-08-29"
 granskning: "osaker"
+arende: "19"
 ---
 
 ## Grunddata

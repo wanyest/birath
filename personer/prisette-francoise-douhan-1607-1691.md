@@ -19,6 +19,7 @@ generation: ""
 fodd: "1607"
 dod: "1691"
 granskning: "mojlig"
+arende: "17"
 ---
 
 ## Grunddata

@@ -13,6 +13,7 @@ generation: "IV"
 fodd: "1717"
 dod: ""
 granskning: "osaker"
+arende: "19"
 ---
 
 ## Grunddata

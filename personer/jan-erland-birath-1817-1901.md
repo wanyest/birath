@@ -16,6 +16,7 @@ generation: "VII"
 fodd: "1817-01-04"
 dod: "1901-10-26"
 granskning: "osaker"
+arende: "32"
 ---
 
 ## Grunddata

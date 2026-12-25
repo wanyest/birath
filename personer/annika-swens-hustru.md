@@ -13,6 +13,7 @@ generation: "III"
 fodd: ""
 dod: "före 1713"
 granskning: "osaker"
+arende: "19"
 ---
 
 ## Grunddata

@@ -10,6 +10,7 @@ generation: "VIII"
 fodd: "1839-08-13"
 dod: "1893-12-19"
 granskning: "mojlig"
+arende: "30"
 ---
 
 ## Grunddata

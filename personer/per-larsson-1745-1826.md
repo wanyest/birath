@@ -10,6 +10,7 @@ generation: "IV"
 fodd: "1745-09-29"
 dod: "1826-10-28"
 granskning: "webb"
+arende: "26"
 ---
 
 ## Grunddata
