@@ -207,6 +207,8 @@ dialog#visare{width:min(1200px,calc(100vw - 16px));max-width:none;padding:12px}
 .kedja em{color:var(--svag);font-size:13px;min-width:64px;text-align:right}
 .kortknappar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
 .kommentera{float:right;margin:0 0 8px 12px}
+.bubbla{display:inline-flex;align-items:center;justify-content:center;width:40px;height:36px;padding:0;color:var(--accent)}
+.bubbla svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .zoomyta,#familj{clear:right}
 /* granskning: streckad = osäker, prickad = möjlig, dubbel linje = från nätkälla */
 .kort.osaker,.bricka.osaker,.kort.mojlig,.bricka.mojlig{border-top:2px dashed var(--varning);border-right:2px dashed var(--varning);border-bottom:2px dashed var(--varning)}
@@ -254,7 +256,7 @@ dialog [hidden]{display:none}
   #fjader{height:70vh}
   .forklaring{font-size:13px;gap:2px 8px}
   /* på smal skärm får knappen en egen rad, annars trycks förklaringen ihop */
-  .kommentera{float:none;display:block;margin:0 0 8px auto}
+  .kommentera{float:none;display:flex;margin:0 0 8px auto}
 }
 </style>
 </head>
@@ -357,7 +359,10 @@ const arendelank = p => p.arende ? `<p class="arendelank"><a href="${esc(DATA.ar
 // personen vars rad ska visas när sidan öppnas från en länk
 let granskRad = "";
 // en enda knapp uppe till höger i den vy som visas
-const KNAPP = '<button class="kommentera" data-forslag="sida">Kommentera</button>';
+// pratbubblan; ordet står kvar som hjälptext och för skärmläsare
+const BUBBLA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M7.5 9h9M7.5 12.5h6"/></svg>';
+const bubbelknapp = (typ, klass = "") => `<button class="bubbla ${klass}" data-forslag="${typ}" aria-label="Kommentera" title="Kommentera">${BUBBLA}</button>`;
+const KNAPP = bubbelknapp("sida", "kommentera");
 const attGranska = ALLA.filter(p => p.gransk || p.granska.length).sort((a, b) => (a.fy || 9999) - (b.fy || 9999) || a.namn.localeCompare(b.namn, "sv"));
 let granskFilter = "";
 const partners = id => [...new Set([...P[id].make, ...P[id].barn.flatMap(b => P[b].foraldrar)])].filter(i => i !== id && !P[id].foraldrar.includes(i));
@@ -1035,7 +1040,7 @@ function ritaKort() {
   let slaktskap = "";
   const mal = ALLA.find(x => x.titel === jamfor);
   if (mal && mal.id !== vald) { const v = vagMellan(vald, mal.id); slaktskap = v ? kedja(v) : "<p>Materialet visar ingen koppling mellan de två.</p>"; }
-  $("#kortet").innerHTML = `<div class="kortknappar"><button data-forslag="person">Kommentera</button><button id="stang" aria-label="Stäng personkortet">Stäng</button></div>
+  $("#kortet").innerHTML = `<div class="kortknappar">${bubbelknapp("person")}<button id="stang" aria-label="Stäng personkortet">Stäng</button></div>
     <span class="marke" style="--c:var(--${g[1]})"><i class="prick"></i>${g[0]}</span> ${p.gen ? `<span class="marke">Generation ${ROM[p.gen - 1]}</span>` : ""}
     <h2>${esc(p.namn)}</h2><div class="ar">${ar(p) || "Årtal saknas"}</div>
     ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}${arendelank(p)}</div>` : ""}
