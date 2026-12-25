@@ -17,7 +17,10 @@ sources:
     title: "Första kammarens protokoll 18 november 1943"
   - id: utredning1944
     resource: "https://data.riksdagen.se/dokument/E640Rber"
-    title: "Riksdagstryck, utredning 1944 (E640Rber)"
+    title: "Berättelse om vad i rikets styrelse sig tilldragit, 1945 års riksdag"
+  - id: avtal1931
+    resource: "https://data.riksdagen.se/dokument/DS10Su39"
+    title: "Statsutskottets utlåtande 1931 nr 39"
 generation: ""
 fodd: "1888-05-07"
 dod: "1946-11-25"
@@ -52,8 +55,13 @@ Karlsborg och Stockholm.[^blad-45]
 3. [Margit Birath (Bror Karls dotter) (1922 - )](margit-birath-bror-karls-dotter-1922.md)[^blad-46]
 4. [Göta Birath (1927 - )](gota-birath-1927.md)[^blad-46]
 
+## Bilder
+
+- ![Bror Birath. Foto ur Porträttarkiv.se via Wikimedia Commons, CC BY 4.0, beskuret.](../bilder/portratt-bror-karl-birath.jpg) [Originalet](https://commons.wikimedia.org/wiki/File:Bror_Birath_SPA_%28cropped%29.jpg)
+
 ## Uppgifter från nätet
 
 - Bekräftar: [SWERIK](https://swerik-project.github.io/person-catalog/i-NQX3X3edpeqDbQG4eYhZLk), en katalog över riksdagsledamöter, anger född 7/5 1888 i Dörarp och död 25/11 1946 i Hedvig Eleonora församling, Stockholm. Han satt i första kammaren 1943.[^swerik-project]
 - Tillägg: [första kammarens protokoll](https://data.riksdagen.se/dokument/e49d32) visar att ”snickaren Bror Birath, Karlsborg” tog plats i kammaren 1943.[^protokoll1943]
 - Tillägg: i en [utredning 1944](https://data.riksdagen.se/dokument/E640Rber) förekommer han som ”Birath, B. K., tygverkmästare”.[^utredning1944]
+- Tillägg: ”B. Birath” undertecknade 4/2 1931 ett avtal för Karlsborgs kommun med statens kasernkommitté. Att det är han är en slutsats ([utlåtande 1931](https://data.riksdagen.se/dokument/DS10Su39)).[^avtal1931]
