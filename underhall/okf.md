@@ -16,6 +16,7 @@ This repository is an [Open Knowledge Format](https://github.com/open-knowledge-
 - `underhall/` has these instructions.
 - `fordjupning/` has one page per research topic, written in Swedish, with footnotes and a final `Källor` heading.
 - `bilder/` has pictures used on person and topic pages.
+- `.github/README.md` is the repo's front page on GitHub. It is outside the bundle and has no frontmatter.
 - `webb/` has the website built from the person files. Run `python webb/bygg.py` after changing them, and `python webb/bygg.py --publik --ut docs/index.html` for the public copy in `docs/`, which GitHub Pages shows. The page names living people.
 
 ## File names
