@@ -12,6 +12,69 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Bakåt från Johan Byraat: inget nytt belagt
+
+Jag har sökt efter Johans mor och Jean Piras föräldrar i uppslagsverk, vallonforskning och släktsidor.
+
+- **Johans mor är fortfarande okänd.** Ingen källa jag hittat namnger Jean Piras hustru, och en av dem skriver att namnet är okänt.[^rogpe]
+- **Jeans föräldrar har inget belägg.** Uppgiften att de hette Jean Pira och Anna de Pré finns i ett släktträd utan hänvisning till handlingar.[^westin] Uppslagsverket *Svenska män och kvinnor* börjar släkten med Jean själv.[^smok]
+- **Det som skulle kunna ge svar** kräver köp, bibliotek eller arkivbesök: Vallonättlingarnas översatta kontrakt och databas, Kjell Lindbloms bok och notariearkivet i Liège. Listan står i [Pira, Byraat och Birath](../fordjupning/namnet-birath.md).
+
+[^rogpe]: [Rogpe: personakt för Jean (Johan) Pira](https://www.rogpe.se/MaPeAncestors/I1982.htm).
+[^westin]: [Geneanet: Maria Westins träd](https://gw.geneanet.org/solros2519?n=pira+birath&oc=&p=jean+johan).
+[^smok]: [Svenska män och kvinnor, band 6: Pira, släkt](https://runeberg.org/smok/6/0151.html).
+
+### Två döttrar till mästersmeden Petter Birat hittade
+
+[Katarina Elisabet](../personer/katarina-elisabet-birath-1781-1870.md) och [Anna Maria](../personer/anna-maria-birath-1785-1877.md) stod ”utan känd koppling” och fanns bara i släktträd på nätet. **Kyrkefallas födelseböcker** (original) visar att de var döttrar till [Petter Birat](../personer/petter-birat-1749.md) och [Beata Eliasdotter](../personer/beata-l-eliaedotter.md) vid Åhrebergs bruk.[^k81][^k85] Släktboken har inga barn alls för paret.
+
+![Födelseboken 1781: Caisa Lisa. Kyrkefalla C:3, bild 93.](../bilder/kyrkefalla-1781-caisa-lisa-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0052884_00093)
+
+![Födelseboken 1785: Anna Maria. Kyrkefalla C:4, bild 24.](../bilder/kyrkefalla-1785-anna-maria-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0052885_00024)
+
+Posten från 1781 ger dessutom Beata ett fullare namn, Beata Lisa Eliasdotter Hörling.
+
+[^k81]: [Kyrkefalla, födelsebok C:3, bild 93](https://sok.riksarkivet.se/bildvisning/C0052884_00093), Riksarkivet.
+[^k85]: [Kyrkefalla, födelsebok C:4, bild 24](https://sok.riksarkivet.se/bildvisning/C0052885_00024), Riksarkivet.
+
+### Erik Birath, metallarbetaren född 1861, hör till huvudsläkten
+
+[Erik Birath](../personer/erik-birath-1861.md) stod ”utan känd koppling”. **Kvistbros födelsebok** (original) visar att han föddes 3/9 1861 i Åstorp, son till inhyses **Erik Adolf Birath** och Brita Persdotter.[^kv]
+
+![Födelseboken 1861: Erik i Åstorp. Kvistbro C:8, bild 144.](../bilder/kvistbro-1861-erik-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001550_00144)
+
+**Folkräkningen 1880** har samma familj, med smeden Erik Adolf född 1829 i Kvistbro, [Brita Kajsa Persdotter](../personer/brita-kajsa-persdotter-1830.md) och barnen Erik, [Anna Lovisa](../personer/anna-lovisa-birath-1863.md) och [Anna Helena](../personer/anna-helena-birath-1868.md).[^f80] Det pekar ut [Eric Adolph Birath](../personer/eric-adolph-birath-1829.md), son till Erik Ersson Birath.
+
+**Det som talar emot:** släktboken säger att Eric Adolph var ogift och barnlös. Jag bedömer att boken har fel, men har märkt honom för granskning eftersom identifieringen bygger på namn, födelseår, socken och yrke.
+
+**Nya personer:** Eriks hustru [Anna Maria Charlotta Hallberg](../personer/anna-maria-charlotta-hallberg-1860.md) och barnen [Edith Gullborg](../personer/edith-gullborg-birath-1884.md), [Erik Charles](../personer/erik-charles-birath-1885.md) och [Bertha Maria](../personer/bertha-maria-birath-1887.md).[^f90] Att Erik hade tre barn stämmer med *På Birath-fronten* nr 7.
+
+[^kv]: [Kvistbro, födelsebok C:8, bild 144](https://sok.riksarkivet.se/bildvisning/C0001550_00144), Riksarkivet.
+[^f80]: [Folkräkningen 1880](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1880=true&AvanceradSok=False&postid=Folk_118049390&tab=post#tab), Riksarkivet.
+[^f90]: [Folkräkningen 1890](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1890=true&AvanceradSok=False&postid=Folk_106893946&tab=post#tab), Riksarkivet.
+
+### Grenen från Brevens bruk har fått en stamfar, och ett möjligt spår till huvudsläkten
+
+Släktboken börjar ”Upplandsgrenen” med en okänd ”? Birath”. Nu vet vi vem han var.
+
+**Erik Sakeus födelse 1879** i Asker (original) visar att fadern var **hammarsmeden [Anders Peter Birath](../personer/anders-peter-birath-1843.md)** vid Brevens bruk och modern [Johanna Sofia Olsdotter](../personer/johanna-sofia-olsdotter-1842.md).[^as]
+
+![Födelseboken 1879: Erik Zakeus vid Brevens bruk. Asker C:8, bild 137.](../bilder/asker-1879-erik-zakeus-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/F0001033_00137)
+
+**Folkräkningarna** säger att Anders Peter föddes 1843 i Fägre i Västergötland.[^fr] I pastoratets födelsebok finns **Anders Petter, född 14 januari 1843 i Trästena**, son till den ogifta pigan **Gustafva Birath**, 24 år (original).[^tr]
+
+![Födelseboken 1843: Anders Petter, son till pigan Gustafva Birath. Trästena, bild 25.](../bilder/trastena-1843-anders-petter-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050361_00025)
+
+**Möjlig koppling, inte bevisad:** i huvudsläkten finns [Gustava Birath](../personer/gustava-birath-1819.md), född 1819, dotter till mästersmeden [Jacob Birath](../personer/jacob-birath-1792.md). Åldern stämmer och båda släktgrenarna är smeder. Jag har tittat på Gullhagen och sidorna för socknens övriga i Trästenas husförhörslängd 1841–1857 utan att se pigan. Längden 1831–1841 har jag inte kunnat läsa, eftersom bilderna inte laddades. Därför har jag **inte** kopplat ihop dem. Det som skulle avgöra saken är en längd eller flyttningsattest som visar var Gustafva i Trästena var född.
+
+**Ändrat:** ”N.N. Birath” är nu Anders Peter. Två barn som saknades i boken är tillagda, [Anna Charlotta](../personer/anna-charlotta-birath-1877.md) och [Josef Emanuel](../personer/josef-emanuel-birath-1881.md). [Valfrid](../personer/valfrid-birath.md) stod som dotter men var en son.
+
+**Carl Ludwig-grenen:** jag har sökt i folkräkningarna och Släktdata efter Carl Ludwig (född 1830) och hans son utan att hitta föräldrarna. Grenen är fortfarande lös. Nästa steg vore sonens födelsebok i Stockholm 1859, men jag vet inte vilken församling.
+
+[^as]: [Asker, födelsebok C:8, bild 137](https://sok.riksarkivet.se/bildvisning/F0001033_00137), Riksarkivet.
+[^fr]: [Folkräkningen 1880](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1880=true&AvanceradSok=False&postid=Folk_117239312&tab=post#tab), Riksarkivet.
+[^tr]: [Fägre och Trästena, födelsebok C:5, bild 25](https://sok.riksarkivet.se/bildvisning/C0050361_00025), Riksarkivet.
+
 ### Joseph Birath född 1765 i Lagerfors
 
 Jag har läst Josephs födelse i original. Han föddes den 17 januari 1765 och döptes två dagar senare. Fadern var **Anders Birath, smed vid Lagerfors** i Bällefors, och modern **Hedvig Westman**.[^bf] Det bekräftar släktbokens föräldrar, som boken själv var osäker på.

@@ -48,6 +48,15 @@ sources:
   - id: anarkiv
     resource: "https://www.anarkiv.se/anarkiv/forskn/sok/personakt.asp?pnr=26334&db=slakten"
     title: "Anarkiv: Jean Pira"
+  - id: rogpe
+    resource: "https://www.rogpe.se/MaPeAncestors/I1982.htm"
+    title: "Rogpe: personakt för Jean (Johan) Pira"
+  - id: smok
+    resource: "https://runeberg.org/smok/6/0151.html"
+    title: "Svenska män och kvinnor, band 6: Pira, släkt"
+  - id: forskning
+    resource: "https://vallon.se/forskning/"
+    title: "Sällskapet Vallonättlingar: forskning"
   - id: osterlovsta
     resource: "https://sok.riksarkivet.se/bildvisning/C0004803_00009"
     title: "Österlövsta C:1, bild 9"
@@ -122,10 +131,16 @@ Träden anger henne som Jeans hustru och Johans mor.[^mia][^westin] Men hon hade
 
 Ett släktträd anger att Jean Pira var son till en äldre [Jean Pira](../personer/jean-pira-1570-1660.md) och [Anna de Pré](../personer/anna-de-pre-1567-1622.md).[^westin] Det saknar källa. De står i registret som möjliga personer.
 
+**Vem var Johans mor?** Jag har inte hittat någon källa som namnger Jean Piras hustru. En annan släktforskning skriver uttryckligen att hennes namn är okänt.[^rogpe]
+
+**Vem var Jeans föräldrar?** Bara ett träd på nätet har ett svar, och det hänvisar i andra hand till andra sammanställningar, inte till någon handling.[^westin] Uppslagsverket *Svenska män och kvinnor* börjar släkten med Jean själv, vallonsmed från Liège, anställd 1626 av Louis De Geer vid Österby bruk.[^smok] Det säger inget om hans föräldrar.
+
 ## Nästa steg
 
 - Mantalslängder för Åkerby, Åmmekvarn och Långstorp på 1640- och 1650-talen.
 - Bruksräkenskaperna för Leufsta, som ett släktregister på nätet hänvisar till.[^anarkiv]
+- Sällskapet Vallonättlingars översatta invandringskontrakt (*Vallonkontrakt 2*) och databasen VALLON 7, som båda säljs av sällskapet.[^forskning]
+- Belgiska statsarkivet i Liège, där notariekontrakten från 1626 bör finnas. Det kräver sökning på franska och kanske ett besök.[^forskning]
 - Kjell Lindbloms bok *Vallonsläkter under 1600-talet*, del 2, som lexikonet bygger på.[^sbl] Den finns på bibliotek.
 
 ## Källor
@@ -146,3 +161,6 @@ Ett släktträd anger att Jean Pira var son till en äldre [Jean Pira](../person
 [^tillberga]: [Tillbergafoto: Prisette Douhan](https://tillbergafoto.se/farfar/p7048d2b8.html).
 [^anarkiv]: [Anarkiv: Jean Pira](https://www.anarkiv.se/anarkiv/forskn/sok/personakt.asp?pnr=26334&db=slakten).
 [^osterlovsta]: [Österlövsta C:1, bild 9](https://sok.riksarkivet.se/bildvisning/C0004803_00009).
+[^rogpe]: [Rogpe: personakt för Jean (Johan) Pira](https://www.rogpe.se/MaPeAncestors/I1982.htm).
+[^smok]: [Svenska män och kvinnor, band 6: Pira, släkt](https://runeberg.org/smok/6/0151.html).
+[^forskning]: [Sällskapet Vallonättlingar: forskning](https://vallon.se/forskning/).
