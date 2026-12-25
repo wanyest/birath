@@ -78,7 +78,8 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 .zoomyta>.rad.zoom>*{pointer-events:auto}
 .zoomyta>.rad.zoom button{background:var(--yta);box-shadow:var(--skugga);padding:4px 10px;font-size:14px;min-height:32px}
 .zoomyta>.rad.zoom button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
-.zoomyta>.rad.zoom .lyser{background:color-mix(in srgb,var(--yta) 92%,transparent);border-radius:6px;padding:3px 8px;text-align:right}
+/* texten ligger på en egen rad under knapparna, utanför deras flöde, så att de inte flyttas */
+.zoomyta>.rad.zoom .lyser{position:absolute;top:calc(100% + 6px);right:0;width:max-content;max-width:min(560px,calc(100vw - 60px));background:color-mix(in srgb,var(--yta) 92%,transparent);border-radius:6px;padding:3px 8px;text-align:right}
 .tidyta>.rad.zoom{top:32px;right:24px;max-width:calc(100% - 34px)}
 #fjader path.ljus{fill:color-mix(in srgb,var(--c) 72%,var(--yta))}
 #fjader .dov{opacity:.13}
@@ -186,7 +187,7 @@ dt{color:var(--svag)} dd{margin:0}
 ol.kallor{padding-left:24px}
 ol.kallor li{margin:4px 0;overflow-wrap:break-word}
 .kallor li.hit{background:color-mix(in srgb,var(--accent) 18%,transparent);border-radius:4px}
-.saknas{font-size:11px;font-style:italic;font-weight:400;color:var(--svag);white-space:nowrap}
+.utankalla{font-size:11px;font-style:italic;font-weight:400;color:var(--svag);white-space:nowrap}
 sup.ref{line-height:0;margin-left:1px}
 sup.ref button{border:0;background:none;padding:0 2px;color:var(--accent);font-size:11px;font-weight:700;text-decoration:underline;line-height:16px;min-width:14px}
 .bilder{display:grid;gap:12px}
@@ -967,7 +968,7 @@ const kedja = v => `<ul class="kedja">${v.map(([t, i]) => `<li><em>${t}</em>${br
 function ritaKort() {
   const p = P[vald], g = GRENAR[gren[vald]], h = harstamning(vald);
   const not = (...falt) => [...new Set(falt.flatMap(f => p.ref?.[f] || []))].sort((a, b) => a - b).map(n => `<sup class="ref"><button data-ref="${n}">${n}</button></sup>`).join("");
-  const saknas = (...falt) => falt.some(f => p.utan?.includes(f)) ? ' <span class="saknas">källa saknas</span>' : "";
+  const saknas = (...falt) => falt.some(f => p.utan?.includes(f)) ? ' <span class="utankalla">källa saknas</span>' : "";
   const rel = (rubrik, ids, fri = [], falt = "") => ids.length || fri.length ? `<h3>${rubrik}${not(falt)}${saknas(falt)}</h3><div class="lista">${ids.map(bricka).join("")}${fri.map(n => `<span class="bricka" style="--c:var(--stam)">${esc(n)}</span>`).join("")}</div>` : "";
   let slaktskap = "";
   const mal = ALLA.find(x => x.titel === jamfor);
@@ -978,7 +979,7 @@ function ritaKort() {
     ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>` : ""}
     <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}${p.fort ? not("fodd", "fort") + saknas("fodd", "fort") : not("fodd") + saknas("fodd")}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}${not("fort")}${saknas("fort")}</dd>` : ""}
     ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}${not("dod")}${saknas("dod")}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
-    ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>${p.utanOrt?.includes(o) ? ' <span class="saknas">källa saknas</span>' : ""}`).join(", ")}</dd>` : ""}</dl>
+    ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>${p.utanOrt?.includes(o) ? ' <span class="utankalla">källa saknas</span>' : ""}`).join(", ")}</dd>` : ""}</dl>
     <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button><button data-forslag="person">Rätta eller lägg till</button></div>
     ${p.bilder.length ? `<h3>Bilder</h3><div class="bilder">${p.bilder.map(b => `<figure><img data-bild="${esc(b.b)}" alt="${esc(b.t)}" data-original="${esc(b.u)}"><figcaption>${esc(b.t)}${b.u ? ` <a href="${esc(b.u)}" target="_blank" rel="noopener">Originalet</a>` : ""}</figcaption></figure>`).join("")}</div>` : ""}
     ${rel("Föräldrar", p.foraldrar, [], "foraldrar")}${rel("Make eller maka", partners(vald), p.makeFri, "make")}${rel("Barn", p.barn, p.barnFri, "barn")}${rel("Syskon", syskon(vald))}
