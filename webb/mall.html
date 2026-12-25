@@ -125,6 +125,12 @@ span.bricka{border-style:dashed}
 .logg .tabell{overflow-x:auto}
 .logg table{border-collapse:collapse;font-size:14px;width:100%}
 .logg th,.logg td{border:1px solid var(--linje);padding:4px 8px;text-align:left;vertical-align:top}
+.amnen{display:grid;gap:12px}
+.amnen button{text-align:left;padding:14px 18px;border-radius:10px;background:var(--yta)}
+.amnen b{display:block;font:700 18px var(--namn)}
+.amnen span{display:block;color:var(--svag);font-size:14px}
+.logg h2+h3{margin-top:12px}
+.logg h3{margin:22px 0 6px;font:700 19px var(--namn)}
 /* hela trädet */
 .val button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
 .val{gap:6px;margin-bottom:4px}
@@ -349,6 +355,7 @@ function lysKnapp() {
 /* ---------- tillstånd ---------- */
 const VYER = [["solfjadern","Solfjädern"],["familj","Familjen"],["tidslinje","Tidslinjen"],["kartan","Kartan"]];
 if (attGranska.length) VYER.push(["granska", `Att granska (${attGranska.length})`]);
+if (DATA.amnen.length) VYER.push(["fordjupning", "Fördjupning"]);
 if (DATA.logg) VYER.push(["logg", "Loggen"]);
 let vy = "solfjadern", vald = stamfar, mitt = stamfar, ort = null, jamfor = "";
 const dolda = new Set();
@@ -376,7 +383,7 @@ function visa(v) {
 }
 function ritaVy() {
   $("#tips").hidden = true;
-  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, granska: ritaGranska, logg: ritaLogg})[vy]($("#vy"));
+  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, granska: ritaGranska, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
 }
 // vad färgerna och kantlinjerna betyder; i tidslinjen filtrerar grenarna, annars hoppar de till grenen
 function forklaring(filter, extra = "") {
@@ -619,6 +626,17 @@ function dragLinjer() {
     s.append(svg("path", {d: `M${x1} ${y1}C${x1} ${m} ${x2} ${m - 14} ${x2} ${y2}`}));
   }
   f.prepend(s);
+}
+
+/* ---------- fördjupningar ---------- */
+let amne = "";
+function ritaFordjupning(el) {
+  const a = DATA.amnen.find(x => x.id === amne);
+  el.innerHTML = a
+    ? `<div class="logg"><button class="knapplank" data-amne="">← Alla ämnen</button><h2>${esc(a.titel)}</h2>${a.html}</div>`
+    : `<div class="logg"><h2>Fördjupning</h2><div class="amnen">${DATA.amnen.map(x => `<button data-amne="${esc(x.id)}"><b>${esc(x.titel)}</b>${x.kort ? `<span>${esc(x.kort)}</span>` : ""}</button>`).join("")}</div></div>`;
+  fyllBilder(el);
+  if (location.protocol === "file:") el.querySelectorAll("a[data-fil]").forEach(x => { x.href = DATA.rot + "/" + x.dataset.fil; x.target = "_blank"; });
 }
 
 /* ---------- forskningsloggen ---------- */
@@ -1034,12 +1052,13 @@ $("#sok").addEventListener("keydown", e => {
 
 /* ---------- klick ---------- */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!t) return;
   const d = t.dataset;
   if (t.tagName === "A") e.preventDefault();
   if (t.id === "stang") return panel(false);
+  if (d.amne !== undefined) { amne = d.amne; if (vy !== "fordjupning") return visa("fordjupning"); ritaVy(); return void ($("#vy").scrollTop = 0); }
   if (d.bild !== undefined) return visaBild(d.bild, d.text || t.alt, d.original);
   if (t.id === "oppna-kort") return panel(true);
   if (d.fl) { familjLage = d.fl; return visa("familj"); }

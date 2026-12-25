@@ -17,3 +17,8 @@ punkt under `## Bilder` i personfilen:
 
 Bilderna bäddas in i sidan. En punkt som slutar med `(endast familjen)` tas inte
 med i bygget för webben.
+
+# Fördjupningar
+
+En fil per ämne i mappen `fordjupning/`, med `title` och `description` i
+frontmatter, visas under fliken Fördjupning.

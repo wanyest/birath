@@ -49,6 +49,8 @@ ROMERSKA = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "
 RELATIONSRUBRIKER = {"Grunddata", "Beskrivning", "Maka/Make", "Make", "Maka", "Makor", "Barn", "Platser"}
 # anteckningarna som visas under fliken Loggen, relativt valvets rot
 LOGGFIL = "oversikter/forskningslogg.md"
+# fördjupningar under egen flik, en fil per ämne
+AMNESMAPP = "fordjupning"
 BILD = re.compile(r"!\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
 # bildfiler som bäddas in i sidan, så att de syns var HTML-filen än öppnas
 BILDTYPER = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
@@ -137,6 +139,22 @@ class Valv:
         self.brutna = []
         self.bilder = {}  # sökväg -> data-URI
         self.saknade_bilder = []
+        # sökväg -> nyckel för varje ämnesfil, så att länkar dit kan följas
+        self.amnen = {f.relative_to(rot).as_posix(): f.stem for f in sorted((rot / AMNESMAPP).glob("*.md"))
+                      if f.name != "index.md"}
+
+    def fordjupningar(self, publik):
+        ut = []
+        for rel, nyckel in self.amnen.items():
+            meta, body, _ = frontmatter((self.rot / rel).read_text(encoding="utf-8-sig"))
+            if publik:
+                body = FAMILJEN.sub("", body)
+            rubrik = re.match(r"\s*# +(.+)\n", body)
+            if rubrik:
+                body = body[rubrik.end():]
+            ut.append({"id": nyckel, "titel": meta.get("title") or (rubrik.group(1).strip() if rubrik else nyckel),
+                       "kort": meta.get("description", ""), "html": self.logg(rel, body, anteckningar=False)})
+        return sorted(ut, key=lambda a: a["titel"].lower())
 
     def bild(self, fran, url):
         """Nyckeln för en bildfil i valvet, eller None om den inte går att visa."""
@@ -188,6 +206,8 @@ class Valv:
                 mal = malet(fran, url)
                 if mal in self.id:
                     ut = f'<a href="#" data-p="{self.id[mal]}">{etikett}</a>'
+                elif mal in self.amnen:
+                    ut = f'<a href="#" data-amne="{html.escape(self.amnen[mal])}">{etikett}</a>'
                 elif mal.lower().endswith(".pdf"):
                     ut = f'<a data-fil="{html.escape(quote(mal))}">{etikett}</a>'
                 else:
@@ -241,8 +261,8 @@ class Valv:
         toms()
         return "".join(ut)
 
-    def logg(self, fran, text):
-        """Forskningsloggen som HTML. Varje "##" är en dag och varje "###" en anteckning."""
+    def logg(self, fran, text, anteckningar=True):
+        """Löptext i markdown som HTML. I loggen är varje "##" en dag och varje "###" en anteckning."""
         ut, lista, stycke, tabell, citat = [], [], [], [], []
         oppen = False  # en anteckning som ska stängas
 
@@ -303,9 +323,9 @@ class Valv:
                     datum = re.match(r"(\d{4})-(\d\d)-(\d\d)\b(.*)", titel)
                     if datum and 1 <= int(datum.group(2)) <= 12:
                         titel = f"{int(datum.group(3))} {MANADER[int(datum.group(2)) - 1]} {datum.group(1)}{datum.group(4)}"
-                    klass = ' class="dag"' if niva == 2 else ""
+                    klass = ' class="dag"' if niva == 2 and anteckningar else ""
                     ut.append(f"<h{niva + 1}{klass}>{rad_html(titel)}</h{niva + 1}>")
-                elif niva == 3:
+                elif niva == 3 and anteckningar:
                     stang()
                     ut.append(f"<article><h4>{rad_html(titel)}</h4>")
                     oppen = True
@@ -509,6 +529,8 @@ def main():
     if loggfil.exists() and not args.utan_levande:
         text = frontmatter(loggfil.read_text(encoding="utf-8-sig"))[1]
         logg = valv.logg(LOGGFIL, FAMILJEN.sub("", text) if args.publik else text)
+    # fri text som kan nämna levande, precis som loggen
+    amnen = [] if args.utan_levande else valv.fordjupningar(args.publik)
     bilder = {} if args.utan_levande else valv.bilder
     if args.utan_levande:
         for p in personer.values():
@@ -516,6 +538,7 @@ def main():
     data = {
         "personer": personer,
         "logg": logg,
+        "amnen": amnen,
         "bilder": bilder,
         "publik": args.publik,
         "dolda": dolda,
