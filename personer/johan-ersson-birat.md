@@ -1,10 +1,16 @@
 ---
 type: Person
 title: "Johan Ersson Birat"
-description: "Johan Ersson Birat tillhör Generation III och var son till Erik Birat (1661 - )."
+description: "Son till Erik Birat. Gift med Britta Nilsdotter. 2 kända barn."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath, sid 5 (Generation III)"
+    title: "Släkten Birath (1988), blad 1 (PDF-sida 4)"
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 4 (PDF-sida 7)"
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 5 (PDF-sida 8)"
+  - resource: "../dokument/slaktregister-1988.pdf"
+    title: "Släktregister 1988"
 generation: "III"
 fodd: ""
 dod: ""
@@ -15,19 +21,22 @@ dod: ""
 - **Generation:** III
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Erik Birat (1661 - )](erik-birat-1661.md)
+- **Föräldrar:** [Erik Birat (1650 - )](erik-birat-1661.md)
 - **Make/Maka:** [Britta Nilsdotter](britta-nilsdotter.md)
-- **Barn:** [Johan Birat (1719 - )](johan-birat-1719.md)
-- **Födelseort:** —
+- **Barn:** [Catharina Birat (1706 - )](catharina-birat-1706.md), [Sven Birat (1717 - )](sven-birat-1717.md)
+- **Födelseort:** Nysund
 
 ## Beskrivning
 
-Johan Ersson Birat tillhör Generation III och var son till [Erik Birat (1661 - )](erik-birat-1661.md). Han gifte sig 1705 med Britta Nilsdotter. Den mest troliga sonen är [Johan Birat (1719 - )](johan-birat-1719.md), vars ättlingar bildar en egen gren i släkten.
+Son till Erik Birat. Gift med Britta Nilsdotter. 2 kända barn.
+
+Gift 1705 i Nysund. Bodde i Limkärra åtminstone 1716–1719. Grenen är enligt boken troligen utdöd.
 
 ## Maka/Make
 
-- [Britta Nilsdotter](britta-nilsdotter.md) — gifta 1705
+- [Britta Nilsdotter](britta-nilsdotter.md)
 
 ## Barn
 
-1. [Johan Birat (1719 - )](johan-birat-1719.md)
+1. [Catharina Birat (1706 - )](catharina-birat-1706.md)
+2. [Sven Birat (1717 - )](sven-birat-1717.md)

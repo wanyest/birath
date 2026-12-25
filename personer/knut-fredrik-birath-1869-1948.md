@@ -1,0 +1,35 @@
+---
+type: Person
+title: "Knut Fredrik Birath (1869 - 1948)"
+description: "Son till Knut Ulrik Birath och Sophia Albertina Andersson. Gift med Inga Augusta Svensson. Ett känt barn."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 17 (PDF-sida 20)"
+generation: "VIII"
+fodd: "1869-06-08"
+dod: "1948-03-11"
+---
+
+## Grunddata
+
+- **Generation:** VIII
+- **Född:** 1869-06-08
+- **Död:** 1948-03-11
+- **Föräldrar:** [Knut Ulrik Birath (1846 - 1913)](knut-ulrik-birath-1846-1913.md), [Sophia Albertina Andersson (1846 - 1920)](sophia-albertina-andersson-1846-1920.md)
+- **Make/Maka:** [Inga Augusta Svensson (1874 - 1943)](inga-augusta-svensson-1874-1943.md)
+- **Barn:** [Rickard Birath (1913 - )](rickard-birath-1913.md)
+- **Födelseort:** Stockholm
+
+## Beskrivning
+
+Son till Knut Ulrik Birath och Sophia Albertina Andersson. Gift med Inga Augusta Svensson. Ett känt barn.
+
+Yrke: Bagarmästare.
+
+## Maka/Make
+
+- [Inga Augusta Svensson (1874 - 1943)](inga-augusta-svensson-1874-1943.md)
+
+## Barn
+
+1. [Rickard Birath (1913 - )](rickard-birath-1913.md)

@@ -1,0 +1,45 @@
+---
+type: Person
+title: "Ludwig Birath (1819 - 1873)"
+description: "Son till Carl Birath och Inga Maja Högberg. Gift med Sara Maria Björndahl. 9 kända barn."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 16 (PDF-sida 19)"
+generation: "VII"
+fodd: "1819-07-07"
+dod: "1873-11-10"
+---
+
+## Grunddata
+
+- **Generation:** VII
+- **Född:** 1819-07-07
+- **Död:** 1873-11-10
+- **Föräldrar:** [Carl Birath (1782 - 1830)](carl-birath-1782-1830.md), [Inga Maja Högberg (1788 - 1846)](inga-maja-hogberg-1788-1846.md)
+- **Make/Maka:** [Sara Maria Björndahl (1822 - 1871)](sara-maria-bjorndahl-1822-1871.md)
+- **Barn:** [Gustaf Adolf Birath (1845 - 1931)](gustaf-adolf-birath-1845-1931.md), [Carl Ludwig Birath (1847 - 1876)](carl-ludwig-birath-1847-1876.md), [Johan Henrik Leander Birath (1849 - 1931)](johan-henrik-leander-birath-1849-1931.md), [Emma Kristina Birath (1852 - )](emma-kristina-birath-1852.md), [Johanna Vilhelmina Birath (1854 - )](johanna-vilhelmina-birath-1854.md), [Bror Erland Birath (1858 - 1908)](bror-erland-birath-1858-1908.md), [Oskar Birath (1861 - 1881)](oskar-birath-1861-1881.md), [Maria Viktoria Birath (1864 - )](maria-viktoria-birath-1864.md), [Axel Birath (1868 - 1890)](axel-birath-1868-1890.md)
+- **Födelseort:** Svartå
+
+## Beskrivning
+
+Son till Carl Birath och Inga Maja Högberg. Gift med Sara Maria Björndahl. 9 kända barn.
+
+Yrke: Smed.
+
+Till Karlskoga 1843 och Asker 1845.
+
+## Maka/Make
+
+- [Sara Maria Björndahl (1822 - 1871)](sara-maria-bjorndahl-1822-1871.md)
+
+## Barn
+
+1. [Gustaf Adolf Birath (1845 - 1931)](gustaf-adolf-birath-1845-1931.md)
+2. [Carl Ludwig Birath (1847 - 1876)](carl-ludwig-birath-1847-1876.md)
+3. [Johan Henrik Leander Birath (1849 - 1931)](johan-henrik-leander-birath-1849-1931.md)
+4. [Emma Kristina Birath (1852 - )](emma-kristina-birath-1852.md)
+5. [Johanna Vilhelmina Birath (1854 - )](johanna-vilhelmina-birath-1854.md)
+6. [Bror Erland Birath (1858 - 1908)](bror-erland-birath-1858-1908.md)
+7. [Oskar Birath (1861 - 1881)](oskar-birath-1861-1881.md)
+8. [Maria Viktoria Birath (1864 - )](maria-viktoria-birath-1864.md)
+9. [Axel Birath (1868 - 1890)](axel-birath-1868-1890.md)

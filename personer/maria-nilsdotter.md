@@ -1,10 +1,10 @@
 ---
 type: Person
 title: "Maria Nilsdotter"
-description: "Maria Nilsdotter var första maka till Johan Birat (1719 - ) (Generation IV)."
+description: "Gift med Johan Birat."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath, sid 8 (Generation IV)"
+    title: "Släkten Birath (1988), blad 5 (PDF-sida 8)"
 generation: "IV"
 fodd: ""
 dod: ""
@@ -22,7 +22,7 @@ dod: ""
 
 ## Beskrivning
 
-Maria Nilsdotter var första maka till [Johan Birat (1719 - )](johan-birat-1719.md) (Generation IV).
+Gift med Johan Birat.
 
 ## Maka/Make
 

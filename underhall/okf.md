@@ -21,7 +21,16 @@ Lowercase ASCII with hyphens, for example `jacob-birath-kyrkefalla-1822-1894.md`
 
 ## Person files
 
-Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`, `fodd` and `dod`. The body uses these headings, in this order, where there is something to say: `Grunddata`, `Beskrivning`, `Maka/Make`, `Barn`, `Platser`, `Källor`. `Grunddata` lists `Generation`, `Född`, `Död`, `Föräldrar`, `Make/Maka`, `Barn` and `Födelseort`, with links to other person files.
+Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`, `fodd` and `dod`. The body uses these headings, in this order, where there is something to say: `Grunddata`, `Beskrivning`, `Maka/Make`, `Barn`, `Platser`, `Uppgifter från nätet`, `Att granska`, `Källor`. `Grunddata` lists `Generation`, `Född`, `Död`, `Föräldrar`, `Make/Maka`, `Barn` and `Födelseort`, with links to other person files.
+
+## Review marking
+
+`granskning` is an optional frontmatter field. Leave it out when the facts are backed by the family documents or by a family member.
+
+- `granskning: "osaker"`: the person is in the family documents, but a fact or a link is uncertain, contradicted or inferred.
+- `granskning: "mojlig"`: a possible new person or link found outside the family documents and not confirmed.
+
+`Att granska` lists, as bullets, what needs review. `Uppgifter från nätet` lists web findings as bullets that start with `Bekräftar:`, `Tillägg:` or `Obekräftat:` and link to the page. Add the page to `sources` as well. A web finding never overwrites a fact from the documents. `oversikter/granskning.md` collects everything that is open.
 
 ## Rules
 

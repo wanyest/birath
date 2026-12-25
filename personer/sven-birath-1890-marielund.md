@@ -1,0 +1,32 @@
+---
+type: Person
+title: "Sven Birath (1890 - )"
+description: "Son till Johan Henrik Leander Birath och Johanna Kristina Johansson. 2 kända barn."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 37 (PDF-sida 40)"
+generation: "IX"
+fodd: "1890-09-28"
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** IX
+- **Född:** 1890-09-28
+- **Död:** —
+- **Föräldrar:** [Johan Henrik Leander Birath (1849 - 1931)](johan-henrik-leander-birath-1849-1931.md), [Johanna Kristina Johansson (1853 - )](johanna-kristina-johansson-1853.md)
+- **Make/Maka:** —
+- **Barn:** [Sven Olof Birath (1926 - )](sven-olof-birath-1926.md), [Hans Birath](hans-birath.md)
+- **Födelseort:** —
+
+## Beskrivning
+
+Son till Johan Henrik Leander Birath och Johanna Kristina Johansson. 2 kända barn.
+
+Yrke: Handelsföreståndare, Marielund.
+
+## Barn
+
+1. [Sven Olof Birath (1926 - )](sven-olof-birath-1926.md)
+2. [Hans Birath](hans-birath.md)

@@ -1,0 +1,29 @@
+---
+type: Person
+title: "Axel Hjalmar Birath (1919 - )"
+description: "Son till Frans Oskar Birath och Johanna Espman. Gift med Märta Fredriksson."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 40 (PDF-sida 43)"
+generation: "IX"
+fodd: "1919-07-07"
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** IX
+- **Född:** 1919-07-07
+- **Död:** —
+- **Föräldrar:** [Frans Oskar Birath (1877 - 1938)](frans-oskar-birath-1877-1938.md), [Johanna Espman (1882 - )](johanna-espman-1882.md)
+- **Make/Maka:** [Märta Fredriksson (1920 - )](marta-fredriksson-1920.md)
+- **Barn:** —
+- **Födelseort:** Karlskoga
+
+## Beskrivning
+
+Son till Frans Oskar Birath och Johanna Espman. Gift med Märta Fredriksson.
+
+## Maka/Make
+
+- [Märta Fredriksson (1920 - )](marta-fredriksson-1920.md)

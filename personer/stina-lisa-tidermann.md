@@ -1,29 +1,37 @@
 ---
 type: Person
-title: "Stina Lisa Tidermann"
-description: "Stina Lisa Tidermann var andra maka till Johan Birat (1726 - 1800) och bodde i Kvistbro-trakten."
+title: "Stina Lisa Tiderman (1771 - )"
+description: "Gift med Johan Birath. 3 kända barn."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath, sid 10 (Generation IV)"
-generation: "IV"
-fodd: ""
+    title: "Släkten Birath (1988), blad 9 (PDF-sida 12)"
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 15 (PDF-sida 18)"
+generation: "V"
+fodd: "1771"
 dod: ""
 ---
 
 ## Grunddata
 
-- **Generation:** IV
-- **Född:** —
+- **Generation:** V
+- **Född:** 1771
 - **Död:** —
 - **Föräldrar:** —
-- **Make/Maka:** [Johan Birat (1726 - 1800)](johan-birat-1726-1800.md)
-- **Barn:** —
+- **Make/Maka:** [Johan Birath (1760 - )](johan-birath-1760.md)
+- **Barn:** [Carl Johan Birath (1792 - )](carl-johan-birath-1792.md), [Carolina Birath (1796 - )](carolina-birath-1796-2.md), [Eric Birath (1799 - )](eric-birath-1799.md)
 - **Födelseort:** —
 
 ## Beskrivning
 
-Stina Lisa Tidermann var andra maka till [Johan Birat (1726 - 1800)](johan-birat-1726-1800.md) och bodde i Kvistbro-trakten.
+Gift med Johan Birath. 3 kända barn.
 
 ## Maka/Make
 
-- [Johan Birat (1726 - 1800)](johan-birat-1726-1800.md)
+- [Johan Birath (1760 - )](johan-birath-1760.md)
+
+## Barn
+
+1. [Carl Johan Birath (1792 - )](carl-johan-birath-1792.md)
+2. [Carolina Birath (1796 - )](carolina-birath-1796-2.md)
+3. [Eric Birath (1799 - )](eric-birath-1799.md)

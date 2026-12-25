@@ -1,25 +1,29 @@
 ---
 type: Person
 title: "Catharina Birath (1809 - )"
-description: "Catharina Birath tillhör Generation VII och var dotter till Olof Birath (1802 - 1861) och Anna Stina Persdotter (1823 - 1900)."
+description: "Dotter till Eric Birath och Cherstin Larsdotter."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath, sid 14"
-generation: "VII"
-fodd: "1809"
+    title: "Släkten Birath (1988), blad 11 (PDF-sida 14)"
+  - resource: "../dokument/slaktregister-1988.pdf"
+    title: "Släktregister 1988"
+  - resource: "../dokument/brev-1987-04-26.pdf"
+    title: "Brev från Johan Birath 1987-04-26"
+generation: "VI"
+fodd: "1809-03-12"
 dod: ""
 ---
 
 ## Grunddata
 
-- **Generation:** VII
-- **Född:** 1809
+- **Generation:** VI
+- **Född:** 1809-03-12
 - **Död:** —
-- **Föräldrar:** [Olof Birath (1802 - 1861)](olof-birath-1802-1861.md), [Anna Stina Persdotter (1823 - 1900)](anna-stina-persdotter-1823-1900.md)
+- **Föräldrar:** [Eric Birath (1768 - 1827)](eric-birath-1768-1827.md), [Cherstin Larsdotter (1774 - 1818)](cherstin-larsdotter-1774-1818.md)
 - **Make/Maka:** —
 - **Barn:** —
-- **Födelseort:** —
+- **Födelseort:** Kvistbro
 
 ## Beskrivning
 
-Catharina Birath tillhör Generation VII och var dotter till [Olof Birath (1802 - 1861)](olof-birath-1802-1861.md) och [Anna Stina Persdotter (1823 - 1900)](anna-stina-persdotter-1823-1900.md).
+Dotter till Eric Birath och Cherstin Larsdotter.

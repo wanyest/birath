@@ -1,34 +1,36 @@
 ---
 type: Person
 title: "Anders Westman (1984 - )"
-description: "Anders Westman är son till Jan Westman och Maria Birath Westman."
-generation: ""
+description: "Son till Jan Westman och Maria Birath Westman. Ett känt barn."
+sources:
+  - resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman"
+generation: "XI"
 fodd: "1984-09-30"
 dod: ""
 ---
 
 ## Grunddata
 
-- **Generation:** —
+- **Generation:** XI
 - **Född:** 1984-09-30
 - **Död:** —
-- **Föräldrar:** [Jan Westman](jan-westman.md), [Maria Birath Westman](maria-birath-westman.md)
+- **Föräldrar:** [Jan Westman](jan-westman.md), [Maria Birath Westman (1956 - )](maria-birath-westman.md)
 - **Make/Maka:** —
-- **Barn:** Philip Westman
+- **Barn:** [Philip Westman](philip-westman.md)
 - **Födelseort:** —
 
 ## Beskrivning
 
-Anders Westman är son till [Jan Westman](jan-westman.md) och [Maria Birath Westman](maria-birath-westman.md). Har koppling till Mariestad och Göteborg.
+Son till Jan Westman och Maria Birath Westman. Ett känt barn.
 
-## Maka/Make
-
-—
+Har koppling till Mariestad och Göteborg.
 
 ## Barn
 
-1. Philip Westman
+1. [Philip Westman](philip-westman.md)
 
-## Källor
+## Platser
 
-Inga källor registrerade ännu.
+- Mariestad
+- Göteborg

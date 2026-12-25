@@ -1,0 +1,49 @@
+---
+type: Person
+title: "Gustaf Adolf Birath (1880 - )"
+description: "Son till Johan August Birath och Johanna Andersdotter. Gift med Hulda Eugenia Edström. 2 kända barn."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 30 (PDF-sida 33)"
+  - resource: "../dokument/slaktregister-1988.pdf"
+    title: "Släktregister 1988"
+  - resource: "../dokument/brev-1987-04-26.pdf"
+    title: "Brev från Johan Birath 1987-04-26"
+  - resource: "../dokument/pa-birath-fronten-nr4.pdf"
+    title: "På Birath-fronten nr 4, juni 1994"
+generation: "VIII"
+fodd: "1880-11-06"
+dod: ""
+granskning: "osaker"
+---
+
+## Grunddata
+
+- **Generation:** VIII
+- **Född:** 1880-11-06
+- **Död:** —
+- **Föräldrar:** [Johan August Birath (1852 - 1946)](johan-august-birath-1852-1946.md), [Johanna Andersdotter (1851 - 1929)](johanna-andersdotter-1851-1929.md)
+- **Make/Maka:** [Hulda Eugenia Edström (1882 - )](hulda-eugenia-edstrom-1882.md)
+- **Barn:** [Gunborg Birath (1902 - )](gunborg-birath-1902.md), [Gunnar Birath (1906 - )](gunnar-birath-1906.md)
+- **Födelseort:** Boxholm
+
+## Beskrivning
+
+Son till Johan August Birath och Johanna Andersdotter. Gift med Hulda Eugenia Edström. 2 kända barn.
+
+Yrke: Smältsmed.
+
+Enligt *På Birath-fronten* nr 4 sannolikt uppfinnaren av nötknäpparen i dess nuvarande form; han sökte aldrig patent.
+
+## Maka/Make
+
+- [Hulda Eugenia Edström (1882 - )](hulda-eugenia-edstrom-1882.md)
+
+## Barn
+
+1. [Gunborg Birath (1902 - )](gunborg-birath-1902.md)
+2. [Gunnar Birath (1906 - )](gunnar-birath-1906.md)
+
+## Att granska
+
+- Hustruns namn: boken blad 30 anger Hulda Eugenia Edström (f. 1882). *På Birath-fronten* nr 4 kallar hustrun Jenny (f. 1879), vilket i boken är brodern Johan Fritjofs hustru.

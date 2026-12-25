@@ -1,26 +1,25 @@
 ---
 type: Person
 title: "Ingrid Birath"
-description: "Denna fil är en platshållare."
-generation: ""
+description: "Dotter till Erik Ivar Birath."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 29 (PDF-sida 32)"
+generation: "IX"
 fodd: ""
 dod: ""
 ---
 
 ## Grunddata
 
-- **Generation:** —
+- **Generation:** IX
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** —
+- **Föräldrar:** [Erik Ivar Birath (1887 - )](erik-ivar-birath-1887.md)
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Denna fil är en platshållare. Enligt verifierade uppgifter är [Björn Birath (1929 - )](bjorn-birath-1929.md) gift med [Margareta Ohlsson](margareta-ohlsson.md) och deras barn är [Nils Birath (1957 - )](nils-birath-1957.md) och [Jörgen Birath (1961 - )](jorgen-birath-1961.md). Om "Ingrid Birath" är en annan person behöver detta utredas mot källan.
-
-## Källor
-
-- Uppgift ej verifierad mot [Släkten Birath](../dokument/slakten-birath.md)
+Dotter till Erik Ivar Birath.

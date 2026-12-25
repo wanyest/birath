@@ -1,0 +1,25 @@
+---
+type: Person
+title: "Oskar Birath (1861 - 1881)"
+description: "Son till Ludwig Birath och Sara Maria Björndahl."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 28 (PDF-sida 31)"
+generation: "VIII"
+fodd: "1861-03-29"
+dod: "1881-07-15"
+---
+
+## Grunddata
+
+- **Generation:** VIII
+- **Född:** 1861-03-29
+- **Död:** 1881-07-15
+- **Föräldrar:** [Ludwig Birath (1819 - 1873)](ludwig-birath-1819-1873.md), [Sara Maria Björndahl (1822 - 1871)](sara-maria-bjorndahl-1822-1871.md)
+- **Make/Maka:** —
+- **Barn:** —
+- **Födelseort:** —
+
+## Beskrivning
+
+Son till Ludwig Birath och Sara Maria Björndahl.

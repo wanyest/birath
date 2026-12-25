@@ -1,28 +1,28 @@
 ---
 type: Person
-title: "Beata L. Eliaedotter"
-description: "Beata L. Eliaedotter var maka till Petter Birat (1749 - ), son till Petter Ersson Birat (Generation IV)."
+title: "Beata L. Eliaedotter (1751 - )"
+description: "Gift med Petter Birat."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath, sid 8 (Generation IV)"
-generation: "IV"
-fodd: ""
+    title: "Släkten Birath (1988), blad 5 (PDF-sida 8)"
+generation: "V"
+fodd: "1751"
 dod: ""
 ---
 
 ## Grunddata
 
-- **Generation:** IV
-- **Född:** —
+- **Generation:** V
+- **Född:** 1751
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Petter Birat (1749 - )](petter-birat-1749.md)
 - **Barn:** —
-- **Födelseort:** —
+- **Födelseort:** Undenäs
 
 ## Beskrivning
 
-Beata L. Eliaedotter var maka till [Petter Birat (1749 - )](petter-birat-1749.md), son till Petter Ersson Birat (Generation IV).
+Gift med Petter Birat.
 
 ## Maka/Make
 

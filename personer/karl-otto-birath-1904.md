@@ -1,0 +1,33 @@
+---
+type: Person
+title: "Karl Otto Birath (1904 - )"
+description: "Son till Eric Johan Birath och Johanna Matilda Ersdotter. Gift med Anna (Karl Ottos hustru). Ett känt barn."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 32 (PDF-sida 35)"
+generation: "VIII"
+fodd: "1904-12-08"
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** VIII
+- **Född:** 1904-12-08
+- **Död:** —
+- **Föräldrar:** [Eric Johan Birath (1864 - )](eric-johan-birath-1864.md), [Johanna Matilda Ersdotter (1865 - )](johanna-matilda-ersdotter-1865.md)
+- **Make/Maka:** [Anna (Karl Ottos hustru)](anna-karl-ottos-hustru.md)
+- **Barn:** [Bengt Birath](bengt-birath-norrahammar.md)
+- **Födelseort:** Kvistbro
+
+## Beskrivning
+
+Son till Eric Johan Birath och Johanna Matilda Ersdotter. Gift med Anna (Karl Ottos hustru). Ett känt barn.
+
+## Maka/Make
+
+- [Anna (Karl Ottos hustru)](anna-karl-ottos-hustru.md)
+
+## Barn
+
+1. [Bengt Birath](bengt-birath-norrahammar.md)

@@ -1,29 +1,31 @@
 ---
 type: Person
-title: "Anna Maria Fagerten"
-description: "Anna Maria Fagerten var andra maka till Erik Birat (1721 - 1772)."
+title: "Anna Maria Fagent (1758 - 1808)"
+description: "Gift med Eric Birat."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath, sid 9 (Generation IV)"
-generation: "IV"
-fodd: ""
-dod: ""
+    title: "Släkten Birath (1988), blad 6 (PDF-sida 9)"
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 10 (PDF-sida 13)"
+generation: "V"
+fodd: "1758-07-14"
+dod: "1808-06-21"
 ---
 
 ## Grunddata
 
-- **Generation:** IV
-- **Född:** —
-- **Död:** —
+- **Generation:** V
+- **Född:** 1758-07-14
+- **Död:** 1808-06-21
 - **Föräldrar:** —
-- **Make/Maka:** [Erik Birat (1721 - 1772)](erik-birat-1721-1772.md)
+- **Make/Maka:** [Eric Birat (1759 - 1845)](eric-birat-1759-1845.md)
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Anna Maria Fagerten var andra maka till [Erik Birat (1721 - 1772)](erik-birat-1721-1772.md). Hon var masterska vid Svartå bruk.
+Gift med Eric Birat.
 
 ## Maka/Make
 
-- [Erik Birat (1721 - 1772)](erik-birat-1721-1772.md)
+- [Eric Birat (1759 - 1845)](eric-birat-1759-1845.md)

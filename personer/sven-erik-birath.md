@@ -1,34 +1,35 @@
 ---
 type: Person
 title: "Sven-Erik Birath"
-description: "Sven-Erik Birath är make till Irene Birath och far till Maria Birath Westman."
+description: "Son till Erik Ivar Birath. Gift med Irene Birath. 2 kända barn."
 sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 29 (PDF-sida 32)"
   - resource: "../dokument/brev-1987-04-26.pdf"
-    title: "Brev 1987-04-26 — brev från Johan Birath, Boxholm, 1987-04-26"
-generation: ""
+    title: "Brev från Johan Birath 1987-04-26"
+  - resource: "../dokument/pa-birath-fronten-nr5.pdf"
+    title: "På Birath-fronten nr 5, september 1994"
+  - resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman"
+generation: "IX"
 fodd: ""
 dod: ""
+granskning: "osaker"
 ---
 
 ## Grunddata
 
-- **Generation:** —
+- **Generation:** IX
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** —
+- **Föräldrar:** [Erik Ivar Birath (1887 - )](erik-ivar-birath-1887.md)
 - **Make/Maka:** [Irene Birath](irene-birath.md)
-- **Barn:** [Maria Birath Westman](maria-birath-westman.md)
+- **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md), [Kent Birath](kent-birath.md)
 - **Födelseort:** —
 
 ## Beskrivning
 
-Sven-Erik Birath är make till [Irene Birath](irene-birath.md) och far till [Maria Birath Westman](maria-birath-westman.md). Han tillhör Mariestadsgrenen av Birath-släkten.
-
-## Släktsammanhang
-
-Brevet **[Brev 1987-04-26](../dokument/brev-1987-04-26.pdf)** från 1987-04-26, skrivet av släktforskaren [Johan Birath](johan-birath.md) i Boxholm till Mariestad, bekräftar den mariestadska Birath-linjens härstamning. Enligt brevet var mottagarens farfar **Karl Gustaf Birath (f. 1842)**, bror till **Johan August Birath (f. 1852)**. Båda var söner till Eric Erson Birath (f. 1802). Brevet nämner också en "Tingshusvaktmästare Eric Birath i Mariestad" (sannolikt en tidigare generation) och hans dotter **Inga Birath** (sjuksköterska).
-
-Om brevets mottagare var Sven-Eriks far så går linjen: Eric Erson Birath (1802) → Karl Gustaf (1842) → [okänd far till Sven-Erik] → **Sven-Erik Birath**. Länken till de äldre generationerna i Boxholm är därmed högst sannolik men saknar ännu full dokumentation i valvet.
+Son till Erik Ivar Birath. Gift med Irene Birath. 2 kända barn.
 
 ## Maka/Make
 
@@ -36,8 +37,13 @@ Om brevets mottagare var Sven-Eriks far så går linjen: Eric Erson Birath (1802
 
 ## Barn
 
-1. [Maria Birath Westman](maria-birath-westman.md)
+1. [Maria Birath Westman (1956 - )](maria-birath-westman.md)
+2. [Kent Birath](kent-birath.md)
 
 ## Platser
 
 - Mariestad
+
+## Att granska
+
+- Kopplingen uppåt vilar på bokens blad 29: ”Sven-Erik Birath, 2 barn: Mia och Kent”. Att det är denne Sven-Erik stöds av att Maria Birath Westman kallas Mia och står som ”Mia Birath Westman, Mariestad” bland tidningens abonnenter 1994 (*På Birath-fronten* nr 5). Bekräfta gärna.

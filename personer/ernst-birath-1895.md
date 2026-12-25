@@ -1,0 +1,31 @@
+---
+type: Person
+title: "Ernst Birath (1895 - )"
+description: "Son till Bror Erland Birath och Nanna Qvarnström. Gift med Hilda Björn."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 38 (PDF-sida 41)"
+generation: "IX"
+fodd: "1895-11-29"
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** IX
+- **Född:** 1895-11-29
+- **Död:** —
+- **Föräldrar:** [Bror Erland Birath (1858 - 1908)](bror-erland-birath-1858-1908.md), [Nanna Qvarnström (1864 - 1907)](nanna-qvarnstrom-1864-1907.md)
+- **Make/Maka:** [Hilda Björn (1900 - )](hilda-bjorn-1900.md)
+- **Barn:** —
+- **Födelseort:** —
+
+## Beskrivning
+
+Son till Bror Erland Birath och Nanna Qvarnström. Gift med Hilda Björn.
+
+Yrke: Häradsskrivare.
+
+## Maka/Make
+
+- [Hilda Björn (1900 - )](hilda-bjorn-1900.md)

@@ -1,0 +1,25 @@
+---
+type: Person
+title: "Inga Birath (Lennarts dotter)"
+description: "Dotter till Lennart Birath och Brita (Lennarts hustru)."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 48 (PDF-sida 51)"
+generation: ""
+fodd: ""
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** —
+- **Född:** —
+- **Död:** —
+- **Föräldrar:** [Lennart Birath (1928 - )](lennart-birath-1928.md), [Brita (Lennarts hustru)](brita-lennarts-hustru.md)
+- **Make/Maka:** —
+- **Barn:** —
+- **Födelseort:** —
+
+## Beskrivning
+
+Dotter till Lennart Birath och Brita (Lennarts hustru). Hör till Carl Ludwig-grenen.

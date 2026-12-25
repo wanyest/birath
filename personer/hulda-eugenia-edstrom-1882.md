@@ -1,0 +1,34 @@
+---
+type: Person
+title: "Hulda Eugenia Edström (1882 - )"
+description: "Gift med Gustaf Adolf Birath. 2 kända barn."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 30 (PDF-sida 33)"
+generation: "VIII"
+fodd: "1882-11-03"
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** VIII
+- **Född:** 1882-11-03
+- **Död:** —
+- **Föräldrar:** —
+- **Make/Maka:** [Gustaf Adolf Birath (1880 - )](gustaf-adolf-birath-1880.md)
+- **Barn:** [Gunborg Birath (1902 - )](gunborg-birath-1902.md), [Gunnar Birath (1906 - )](gunnar-birath-1906.md)
+- **Födelseort:** —
+
+## Beskrivning
+
+Gift med Gustaf Adolf Birath. 2 kända barn.
+
+## Maka/Make
+
+- [Gustaf Adolf Birath (1880 - )](gustaf-adolf-birath-1880.md)
+
+## Barn
+
+1. [Gunborg Birath (1902 - )](gunborg-birath-1902.md)
+2. [Gunnar Birath (1906 - )](gunnar-birath-1906.md)

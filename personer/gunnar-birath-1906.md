@@ -1,0 +1,34 @@
+---
+type: Person
+title: "Gunnar Birath (1906 - )"
+description: "Son till Gustaf Adolf Birath och Hulda Eugenia Edström. Gift med Wega Käck. 2 kända barn."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 30 (PDF-sida 33)"
+generation: "IX"
+fodd: "1906-01-23"
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** IX
+- **Född:** 1906-01-23
+- **Död:** —
+- **Föräldrar:** [Gustaf Adolf Birath (1880 - )](gustaf-adolf-birath-1880.md), [Hulda Eugenia Edström (1882 - )](hulda-eugenia-edstrom-1882.md)
+- **Make/Maka:** [Wega Käck (1906 - )](wega-kack-1906.md)
+- **Barn:** [Irene Birath (Gunnars dotter) (1932 - )](irene-birath-gunnars-dotter-1932.md), [Margit Birath (1935 - )](margit-birath-1935.md)
+- **Födelseort:** —
+
+## Beskrivning
+
+Son till Gustaf Adolf Birath och Hulda Eugenia Edström. Gift med Wega Käck. 2 kända barn.
+
+## Maka/Make
+
+- [Wega Käck (1906 - )](wega-kack-1906.md)
+
+## Barn
+
+1. [Irene Birath (Gunnars dotter) (1932 - )](irene-birath-gunnars-dotter-1932.md)
+2. [Margit Birath (1935 - )](margit-birath-1935.md)

@@ -1,0 +1,25 @@
+---
+type: Person
+title: "Jan Gustaf Birath (1817 - )"
+description: "Son till Jacob Birath och Caisa Persdotter."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 12 (PDF-sida 15)"
+generation: "VII"
+fodd: "1817"
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** VII
+- **Född:** 1817
+- **Död:** —
+- **Föräldrar:** [Jacob Birath (1792 - )](jacob-birath-1792.md), [Caisa Persdotter (1790 - )](caisa-persdotter-1790.md)
+- **Make/Maka:** —
+- **Barn:** —
+- **Födelseort:** —
+
+## Beskrivning
+
+Son till Jacob Birath och Caisa Persdotter.

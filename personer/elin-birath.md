@@ -1,0 +1,27 @@
+---
+type: Person
+title: "Elin Birath"
+description: "Dotter till Conrad Birath."
+sources:
+  - resource: "../dokument/slakten-birath-boken-1988.pdf"
+    title: "Släkten Birath (1988), blad 27 (PDF-sida 30)"
+generation: "VIII"
+fodd: ""
+dod: ""
+---
+
+## Grunddata
+
+- **Generation:** VIII
+- **Född:** —
+- **Död:** —
+- **Föräldrar:** [Conrad Birath (1817 - 1902)](conrad-birath-1817-1902.md)
+- **Make/Maka:** —
+- **Barn:** —
+- **Födelseort:** —
+
+## Beskrivning
+
+Dotter till Conrad Birath.
+
+Död som liten.

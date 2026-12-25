@@ -10,6 +10,8 @@ description: "Släktforskning om släkten Birath: personer, källor och översik
 * [På Birath-fronten](oversikter/pa-birath-fronten.md) - Översikt över släkttidningen På Birath-fronten (1993–1995), nummer för nummer.
 * [Platser](oversikter/platser.md) - Orter, bruk och miljöer i släktens historia.
 * [Forskningsläge](oversikter/forskningslage.md) - Öppna frågor, kända luckor och personer som saknar egen sida.
+* [Att granska](oversikter/granskning.md) - Osäkra uppgifter och motsägelser att gå igenom.
+* [Dokumentgenomgången 2026-12-25](oversikter/dokumentgenomgang.md) - Vad genomgången av originalen ändrade och vilka sidor som togs bort.
 
 # Kataloger
 

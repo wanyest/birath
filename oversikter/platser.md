@@ -1,34 +1,178 @@
 ---
 type: Overview
 title: "Platser"
-description: "Orter, bruk och miljöer i släktens historia."
+description: "Orter och bruk i släktens historia, med de personer som knutits till dem."
 ---
+
 
 # Platser
 
-## Sverige
+Listan byggs på orterna i personsidorna och visar var släkten rört sig. Den är inte fullständig, eftersom många personer saknar uppgift om ort.
 
-- **Åkerby bruk, Uppland** — tidig boplats för [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md) (barndop 1661). Nämns i [Släkten Birath](../dokument/slakten-birath.md).
-- **Godegård, Östra Götland** — Johan Byraats senare boplats och huvudort för tidiga generationer; [Johan Bierhatt (1661 - )](../personer/johan-bierhatt-1661.md)s verksamhetsort.
-- **Kvistbro** — kärnsocken för generation V–VIII (bl.a. Bodilsbergs masugn och Nyövre).
-- **Ramundeboda** — gren i generation V.
-- **Kyrkefalla** — gren i generation VII–VIII.
-- **Boxholm** — författarort för [Släkten Birath](../dokument/slakten-birath.md); [Johan Birath](../personer/johan-birath.md)s hemadress 1988–1995 (Falkvägen 24, 590 10 Boxholm) och redaktionsort för *[På Birath-fronten](pa-birath-fronten.md)*.
-- **Stockholm / Södermanland** — spridningsort i generation VII.
-- **Uppland** — gren i generation VIII. Upplands-grenen är en lös gren som omnämns sid 49 i [Släkten Birath](../dokument/slakten-birath.md).
-- **Göteborg** — gren i generation VII–VIII, samtida anknytning ([Anders Westman (1984 - )](../personer/anders-westman-1984.md)).
-- **Mariestad** — knuten till [Anders Westman (1984 - )](../personer/anders-westman-1984.md) och Mariestadsgrenen (se [brevet 1987-04-26](../dokument/brev-1987-04-26.pdf)).
-- **Kumla by** — Pedher Bijrhath, ryttmästare 1645 (*På Birath-fronten* nr 2).
-- **Järvsö** — Albert Karl Erik Birath, bagare 1925–1942 (*På Birath-fronten* nr 6 & 7).
-- **Bofors / Valåsen / Svartå** — hammarsmedsmiljöer som följetongen i *På Birath-fronten* nr 6–7 skildrar.
+## Kvistbro
 
-## USA
+[Johan Birat (1726 - 1800)](../personer/johan-birat-1726-1800.md), [Eric Birat (1759 - 1845)](../personer/eric-birat-1759-1845.md), [Eric Birath (1768 - 1827)](../personer/eric-birath-1768-1827.md), [Eric Adolph Birath (1799 - 1858)](../personer/eric-adolph-birath-1799-1858.md), [Erik Ersson Birath (1802 - )](../personer/erik-ersson-birath-1802.md), [Karl Gustaf Birath (1842 - )](../personer/karl-gustaf-birath-1842.md), [Carl Gustaf Birath (1846 - 1926)](../personer/carl-gustaf-birath-1846-1926.md), [Johan August Birath (1852 - 1946)](../personer/johan-august-birath-1852-1946.md) och 1 till.
 
-- **USA** — [Gustaf Birath (USA) (1836 - 1875)](../personer/gustaf-birath-usa-1836-1875.md).
-- **Salt Lake City** — emigrationsmål för Fredrika Birath-Tiderman (1862; *På Birath-fronten* nr 5).
-- **McKeesport, Pennsylvania** — Carl Elmer Birath (1890–1991; *På Birath-fronten* nr 7).
+## Kyrkefalla
 
-## Näringar
+[Petter Birath (1684 - 1751)](../personer/petter-birath-1684-1751.md), [Erik Birat (1727 - 1800)](../personer/erik-birat-1727-1800.md), [Johan Birat (1719 - )](../personer/johan-birat-1719.md), [Johan Gustaf Birath (1790 - 1849)](../personer/johan-gustaf-birath-1790-1849.md), [Fredrika Birath-Tiderman (1804 - )](../personer/fredrika-birath-tiderman-1804.md), [August Birath (1824 - )](../personer/august-birath-1824.md).
 
-- **Bodilsbergs masugn, Kvistbro** — industrianknytning i generation V.
-- **Brukssläkten** — Birath-namnet som brukskarlar i Kvistbro.
+## Undenäs
+
+[Swen Ersson Birath (1685 - 1766)](../personer/swen-ersson-birath-1685-1766.md), [Erik Birat (1727 - 1800)](../personer/erik-birat-1727-1800.md), [Jacob Birat (1730 - 1804)](../personer/jacob-birat-1730-1804.md), [Fredrika Birath-Tiderman (1804 - )](../personer/fredrika-birath-tiderman-1804.md), [Jacob August Birath (1824 - 1916)](../personer/jacob-august-birath-1824-1916.md), [August Birath (1824 - )](../personer/august-birath-1824.md).
+
+## Mariestad
+
+[Otto Wilhelm Birath (1839 - )](../personer/otto-wilhelm-birath-1839.md), [Erik Ivar Birath (1887 - )](../personer/erik-ivar-birath-1887.md), [Sven-Erik Birath](../personer/sven-erik-birath.md), [Maria Birath Westman (1956 - )](../personer/maria-birath-westman.md), [Anders Westman (1984 - )](../personer/anders-westman-1984.md).
+
+## Nysund
+
+[Erik Ersson Birat (1683 - 1757)](../personer/erik-ersson-birat-1683-1757.md), [Swen Ersson Birath (1685 - 1766)](../personer/swen-ersson-birath-1685-1766.md), [Erik Birat (1721 - 1772)](../personer/erik-birat-1721-1772.md), [Johan Birat (1726 - 1800)](../personer/johan-birat-1726-1800.md), [Jan Erland Birath (1817 - 1901)](../personer/jan-erland-birath-1817-1901.md).
+
+## Ramundeboda
+
+[Erik Birat (1727 - 1800)](../personer/erik-birat-1727-1800.md), [Jacob Birat (1730 - 1804)](../personer/jacob-birat-1730-1804.md), [Sven Birath (1755 - )](../personer/sven-birath-1755.md), [Petter Birath (1757 - )](../personer/petter-birath-1757.md), [Johan Birath (1760 - )](../personer/johan-birath-1760.md).
+
+## Svartå bruk
+
+[Erik Birat (1721 - 1772)](../personer/erik-birat-1721-1772.md), [Eric Birat (1759 - 1845)](../personer/eric-birat-1759-1845.md), [Eric Birath (1768 - 1827)](../personer/eric-birath-1768-1827.md), [Erik Ersson Birath (1802 - )](../personer/erik-ersson-birath-1802.md).
+
+## Karlskoga
+
+[Sven Birath (1755 - )](../personer/sven-birath-1755.md), [Jan Erland Birath (1817 - 1901)](../personer/jan-erland-birath-1817-1901.md), [Carl Gustaf Birath (1846 - 1926)](../personer/carl-gustaf-birath-1846-1926.md).
+
+## Amnehärad
+
+[Erik Johan Birath (1832 - )](../personer/erik-johan-birath-1832.md), [Otto Wilhelm Birath (1839 - )](../personer/otto-wilhelm-birath-1839.md).
+
+## Askersund
+
+[Jacob Birat (1730 - 1804)](../personer/jacob-birat-1730-1804.md), [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md).
+
+## Aspa bruk
+
+[Jacob Birath (1792 - )](../personer/jacob-birath-1792.md), [Jacob August Birath (1824 - 1916)](../personer/jacob-august-birath-1824-1916.md).
+
+## Boxholm
+
+[Johan August Birath (1852 - 1946)](../personer/johan-august-birath-1852-1946.md), [Johan Birath (1961 - )](../personer/johan-birath.md).
+
+## Eskilstuna
+
+[Conrad Birath (1817 - 1902)](../personer/conrad-birath-1817-1902.md), [Victor Carlsson (1843 - )](../personer/victor-carlsson-1843.md).
+
+## Godegård
+
+[Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md), [Johan Bierhatt (1661 - )](../personer/johan-bierhatt-1661.md).
+
+## Hova
+
+[Karl Gustaf Birath (1842 - )](../personer/karl-gustaf-birath-1842.md), [Erik Ivar Birath (1887 - )](../personer/erik-ivar-birath-1887.md).
+
+## Kil
+
+[Eric Birath (1799 - )](../personer/eric-birath-1799.md), [Otto Wilhelm Birath (1839 - )](../personer/otto-wilhelm-birath-1839.md).
+
+## Lerbäck
+
+[Johan Birath (1760 - )](../personer/johan-birath-1760.md), [Eric Birath (1799 - )](../personer/eric-birath-1799.md).
+
+## Svennevad
+
+[Sven Birath (1755 - )](../personer/sven-birath-1755.md), [Johan Birath (1760 - )](../personer/johan-birath-1760.md).
+
+## Bo
+
+[Joseph Birath (1765 - )](../personer/joseph-birath-1765.md).
+
+## Bofors
+
+[Johan August Birath (1852 - 1946)](../personer/johan-august-birath-1852-1946.md).
+
+## Degerfors
+
+[Erik Birat (1721 - 1772)](../personer/erik-birat-1721-1772.md).
+
+## Edsberg
+
+[Eric Adolph Birath (1799 - 1858)](../personer/eric-adolph-birath-1799-1858.md).
+
+## Falconer
+
+[Edith Birath (1922 - 1992)](../personer/edith-birath-1922-1992.md).
+
+## Fryksände
+
+[Adam Birath (1775 - 1834)](../personer/adam-birath-1775.md).
+
+## Garpenberg
+
+[Nils Elis Birath (1928 - )](../personer/nils-elis-birath-1928.md).
+
+## Göteborg
+
+[Anders Westman (1984 - )](../personer/anders-westman-1984.md).
+
+## Husqvarna
+
+[Victor Carlsson (1843 - )](../personer/victor-carlsson-1843.md).
+
+## Järvsö
+
+[Albert Karl Erik Birath (1882 - 1942)](../personer/albert-karl-erik-birath-1882-1942.md).
+
+## Kristinehamn
+
+[Erik Johan Birath (1832 - )](../personer/erik-johan-birath-1832.md).
+
+## Kumla
+
+[Pedher Bijrhath](../personer/pedher-bijrhath.md).
+
+## Leksberg
+
+[Petter Birath (1757 - )](../personer/petter-birath-1757.md).
+
+## Miami
+
+[Jennie Birath (1903 - 1992)](../personer/jennie-birath-1903-1992.md).
+
+## Mölltorp
+
+[August Birath (1824 - )](../personer/august-birath-1824.md).
+
+## Nyed
+
+[Adam Birath (1775 - 1834)](../personer/adam-birath-1775.md).
+
+## Ransäter
+
+[Adam Birath (1775 - 1834)](../personer/adam-birath-1775.md).
+
+## Salt Lake City
+
+[Fredrika Birath-Tiderman (1804 - )](../personer/fredrika-birath-tiderman-1804.md).
+
+## Solna
+
+[Albert Karl Erik Birath (1882 - 1942)](../personer/albert-karl-erik-birath-1882-1942.md).
+
+## Södra Råda
+
+[Erik Johan Birath (1832 - )](../personer/erik-johan-birath-1832.md).
+
+## Visnum
+
+[Otto Wilhelm Birath (1839 - )](../personer/otto-wilhelm-birath-1839.md).
+
+## Åkerby bruk
+
+[Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md).
+
+## Ölsboda
+
+[Erik Birat (1721 - 1772)](../personer/erik-birat-1721-1772.md).
+
+## Örebro
+
+[Eric Adolph Birath (1799 - 1858)](../personer/eric-adolph-birath-1799-1858.md).

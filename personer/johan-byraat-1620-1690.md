@@ -1,16 +1,14 @@
 ---
 type: Person
 title: "Johan Byraat (1620 - 1690)"
-description: "Johan Byraat är den äldsta kända stamfadern i släkten Birath."
+description: "Gift med Anna. 2 kända barn."
 sources:
   - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath, sid 1"
-  - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath (boken, 1988)"
+    title: "Släkten Birath (1988), blad 1 (PDF-sida 4)"
   - resource: "../dokument/slaktregister-1988.pdf"
-    title: "Släktregister 1988 — Från Johan Byraat till Johan Birath"
+    title: "Släktregister 1988"
   - resource: "../dokument/pa-birath-fronten-nr2.pdf"
-    title: "På Birath-fronten nr 2, december 1993 — teorier om Pedher Bijrhath (1645) och Pira-ursprung"
+    title: "På Birath-fronten nr 2, december 1993"
 generation: "I"
 fodd: "1620"
 dod: "1690-05-11"
@@ -22,28 +20,30 @@ dod: "1690-05-11"
 - **Född:** 1620
 - **Död:** 1690-05-11
 - **Föräldrar:** —
-- **Make/Maka:** Anna (f. 1623, d. 1697-05-21)
-- **Barn:** [Erik Birat (1661 - )](erik-birat-1661.md), [Johan Bierhatt (1661 - )](johan-bierhatt-1661.md)
-- **Födelseort:** Åkerby bruk, Uppland
+- **Make/Maka:** [Anna (1623 - 1697)](anna-1623-1697.md)
+- **Barn:** [Erik Birat (1650 - )](erik-birat-1661.md), [Johan Bierhatt (1661 - )](johan-bierhatt-1661.md)
+- **Födelseort:** —
 
 ## Beskrivning
 
-Johan Byraat är den äldsta kända stamfadern i släkten Birath. Han invandrade till Sverige på 1650-talet och bosatte sig först vid **Åkerby bruk** i Uppland, där ett barn döptes 1661. Därefter flyttade han till **Godegård** i Östra Götland.
+Gift med Anna. 2 kända barn.
+
+Yrke: Kolbärare, senare hammarsmed.
+
+Äldsta säkert belagda stamfadern. Invandrade till Sverige på 1650-talet, bodde vid Åkerby bruk i Uppland och senare vid Godegård i Östergötland.
+
+I *På Birath-fronten* nr 2 diskuteras ryttmästaren Pedher Bijrhath (Kumla by 1645) som möjlig släkting eller tidigare led. Teorin om Jean/Johan Pira som ursprung tas upp i nr 2, 3, 5 och 6. Ingen av teorierna är bevisad.
 
 ## Maka/Make
 
-- **Anna** — f. 1623, d. 1697-05-21
+- [Anna (1623 - 1697)](anna-1623-1697.md)
 
 ## Barn
 
-1. [Erik Birat (1661 - )](erik-birat-1661.md)
+1. [Erik Birat (1650 - )](erik-birat-1661.md)
 2. [Johan Bierhatt (1661 - )](johan-bierhatt-1661.md)
 
 ## Platser
 
-- Åkerby bruk, Uppland
-- Godegård, Östra Götland
-
-## Forskningstrådar
-
-I *[På Birath-fronten](../oversikter/pa-birath-fronten.md)* nr 2 (december 1993) diskuteras **Pedher Bijrhath**, ryttmästare i Kumla by 1645, som ett möjligt tidigare led före Johan Byraat — men släktskapet är inte bevisat. Samma nummer tar också upp **Pira/Pire** (valloner) som en alternativ teori för släktens ursprung. Inget har kunnat verifieras; Johan Byraat kvarstår tills vidare som den bekräftade stamfadern.
+- Åkerby bruk
+- Godegård
