@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Släkten Birath</title>
+<meta name="claude:search" content="Interaktivt släktträd med solfjäder, familjevy, tidslinje och karta. Man klickar sig mellan personer, söker på namn och ser hur två personer hör ihop.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* layout: rubrikrad med flikar och sök, vyn till vänster, personkortet till höger */
+:root{
+  --bg:#f7f8f6; --yta:#ffffff; --text:#16272c; --svag:#586a6f; --linje:#d5ddda; --accent:#8e2f24; --skugga:0 8px 30px rgba(22,39,44,.10);
+  --varning:#9a5b00; --webb:#6a4ce2; --erik:#f47230; --swen:#257de0; --petter:#00b894; --johan:#f2a600; --mstad:#ee7fac; --stam:#8a979c;
+  --rubrik:"Libre Caslon Display","Libre Caslon Text",Georgia,serif; --namn:"Libre Caslon Text",Georgia,serif; --bread:"Source Sans 3",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1517; --yta:#171f22; --text:#e8eeec; --svag:#9aaaae; --linje:#2c383c; --accent:#e08374; --skugga:0 8px 30px rgba(0,0,0,.45);
+  --varning:#f0b43c; --webb:#9887ef; --erik:#e76624; --swen:#338ced; --petter:#00a888; --johan:#d28e05; --mstad:#e24d8b; --stam:#6f7d82; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0f1517; --yta:#171f22; --text:#e8eeec; --svag:#9aaaae; --linje:#2c383c; --accent:#e08374; --skugga:0 8px 30px rgba(0,0,0,.45);
+  --varning:#f0b43c; --webb:#9887ef; --erik:#e76624; --swen:#338ced; --petter:#00a888; --johan:#d28e05; --mstad:#e24d8b; --stam:#6f7d82; color-scheme:dark;}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--text);font:16px/1.5 var(--bread);display:flex;flex-direction:column}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--yta);border:1px solid var(--linje);border-radius:6px;padding:5px 12px}
+button:hover{border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a{color:var(--accent)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:12px 20px;border-bottom:3px double var(--linje)}
+h1{font:400 30px/1.1 var(--rubrik);margin:0}
+h1 small{display:block;font:600 13px var(--bread);color:var(--svag);margin-top:2px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{border:0;background:none;border-radius:0;border-bottom:3px solid transparent;padding:6px 10px;font-weight:600;color:var(--svag)}
+nav button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--accent)}
+.saknas{margin-left:auto}
+.sok{position:relative;flex:1 1 220px;max-width:340px}
+.sok input{width:100%;padding:8px 12px;border:1px solid var(--linje);border-radius:6px;background:var(--yta)}
+#traffar{position:absolute;z-index:30;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--yta);border:1px solid var(--linje);border-radius:8px;box-shadow:var(--skugga);max-height:60vh;overflow:auto}
+#traffar:empty{display:none}
+#traffar button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;text-align:left}
+#traffar button.vald,#traffar button:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+#traffar span{color:var(--svag);white-space:nowrap}
+.kropp{position:relative;flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 7px var(--panel,380px)}
+.kropp.utan-panel{grid-template-columns:minmax(0,1fr)}
+.kropp.utan-panel aside,.kropp.utan-panel #dela{display:none}
+.kropp.utan-panel main{padding-right:44px}
+#dela{cursor:col-resize;touch-action:none;background:var(--yta);border-left:1px solid var(--linje);display:flex;align-items:center;justify-content:center}
+#dela::after{content:"";width:3px;height:44px;border-radius:2px;background:var(--linje)}
+#dela:hover,#dela.drar,#dela:focus-visible{background:color-mix(in srgb,var(--accent) 14%,var(--yta))}
+#dela:hover::after,#dela.drar::after{background:var(--accent)}
+#oppna-kort{display:none;position:absolute;right:0;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;padding:14px 7px;border-radius:8px 0 0 8px;z-index:15}
+.kropp.utan-panel #oppna-kort{display:block}
+main{overflow:auto;min-height:0;padding:14px 20px 24px}
+aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13px}
+.rad{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.forklaring{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;margin:0 0 8px;padding:0;list-style:none}
+.forklaring button{display:flex;align-items:center;gap:6px;border:0;background:none;padding:2px 4px}
+.forklaring button[aria-pressed="false"]{opacity:.4;text-decoration:line-through}
+.forklaring li.info{display:flex;align-items:center;gap:6px;color:var(--svag)}
+.forklaring i.tonar{width:28px;height:8px;border-radius:3px;background:linear-gradient(90deg,var(--svag),transparent)}
+.val+.forklaring{margin-top:8px}
+.prick{width:11px;height:11px;border-radius:3px;background:var(--c);flex:none}
+.hjalp{color:var(--svag);font-size:14px;margin:4px 0}
+/* solfjädern */
+#fjader{display:block;width:100%;height:calc(100vh - 185px);min-height:420px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;box-shadow:inset 0 2px 14px color-mix(in srgb,var(--text) 9%,transparent)}
+#fjader.drar,#fjader.drar path{cursor:grabbing}
+#fjader path{vector-effect:non-scaling-stroke}
+.zoom button{min-width:40px}
+.zoom button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+/* knapparna ligger inne i den zoombara ytan, uppe till höger */
+.zoomyta{position:relative}
+.val+.zoomyta{margin-top:8px}
+.zoomyta>.kalla{position:absolute;right:10px;bottom:8px;font-size:11px;color:var(--svag);background:color-mix(in srgb,var(--yta) 85%,transparent);padding:1px 6px;border-radius:4px;pointer-events:none}
+.zoomyta>.rad.zoom{position:absolute;z-index:3;top:10px;right:10px;max-width:calc(100% - 20px);justify-content:flex-end;gap:6px;pointer-events:none}
+.zoomyta>.rad.zoom>*{pointer-events:auto}
+.zoomyta>.rad.zoom button{background:var(--yta);box-shadow:var(--skugga);padding:4px 10px;font-size:14px;min-height:32px}
+.zoomyta>.rad.zoom button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+/* texten om direkt släkt ligger nere till höger, så bred som ytan medger och utan ensamma ord på sista raden */
+.zoomyta>.lyser{position:absolute;z-index:3;right:10px;bottom:10px;width:max-content;max-width:calc(100% - 20px);text-wrap:balance;text-align:right;font-size:14px;color:var(--svag);background:color-mix(in srgb,var(--yta) 92%,transparent);border-radius:6px;padding:3px 8px;pointer-events:none}
+.tidyta>.lyser{right:24px;bottom:16px;max-width:calc(100% - 34px)}
+.tidyta>.rad.zoom{top:32px;right:24px;max-width:calc(100% - 34px)}
+#fjader path.ljus{fill:color-mix(in srgb,var(--c) 72%,var(--yta))}
+#fjader .dov{opacity:.13}
+#fjader path.dov:hover{opacity:.5}
+#tid g.liv.dov{opacity:.13}
+#tid g.liv.dov:hover{opacity:.6}
+#tid g.liv.ljus text{font-weight:700}
+#fjader path{fill:color-mix(in srgb,var(--c) 34%,var(--yta));stroke:var(--ruta);stroke-width:1.5;cursor:pointer}
+#fjader path:hover{fill:color-mix(in srgb,var(--c) 70%,var(--yta))}
+#fjader path.linjen{fill:color-mix(in srgb,var(--c) 66%,var(--yta))}
+#fjader path.vald{stroke:var(--text);stroke-width:2.5}
+#fjader path.kant{fill:var(--c);stroke:none;pointer-events:none}
+#fjader text{fill:var(--text);pointer-events:none;font-family:var(--namn)}
+#fjader .mitt{cursor:pointer}
+#fjader .mitt circle{fill:var(--yta);stroke:var(--accent);stroke-width:2}
+/* familjen */
+#familj{position:relative;display:flex;flex-direction:column;gap:44px;align-items:center;padding:8px 0}
+#familj svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#familj svg path{fill:none;stroke:var(--svag);stroke-width:1.2;opacity:.55}
+.led{position:relative;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%}
+.led h3{flex-basis:100%;margin:0;text-align:center;font:600 13px var(--bread);color:var(--svag)}
+.kort{position:relative;z-index:1;width:166px;text-align:left;padding:8px 10px 8px 13px;border-radius:8px;border-left:5px solid var(--c);line-height:1.3;background:var(--yta)}
+.kort b{display:block;font:700 15px var(--namn)}
+.kort span{display:block;font-size:13px;color:var(--svag)}
+.kort.fokus{width:230px;padding:14px 16px;box-shadow:var(--skugga);border-color:var(--c)}
+.kort.fokus b{font-size:21px}
+.kort.gift{border-left-style:double;border-left-width:6px}
+.kort.tom{border-style:dashed;border-width:1px;color:var(--svag);font-size:13px;background:var(--bg)}
+.par{display:flex;gap:6px;align-items:center}
+.syskon{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-size:14px;align-items:center;color:var(--svag)}
+.bricka{display:inline-block;border:1px solid var(--linje);border-left:4px solid var(--c);border-radius:5px;padding:2px 9px;background:var(--yta);font-size:14px;color:var(--text);text-align:left}
+span.bricka{border-style:dashed}
+/* forskningsloggen */
+.logg{max-width:760px;margin:0 auto;line-height:1.6;overflow-wrap:break-word}
+.logg h2{font:400 30px/1.2 var(--rubrik);margin:6px 0 8px}
+.logg h3.dag{position:sticky;top:-14px;z-index:2;background:var(--bg);border-bottom:1px solid var(--linje);margin:26px 0 8px;padding:8px 0 6px;font:700 19px var(--namn)}
+.logg article{background:var(--yta);border:1px solid var(--linje);border-radius:10px;padding:12px 18px;margin:12px 0}
+.logg h4{margin:0 0 6px;font:700 17px var(--namn)}
+.logg h5{margin:12px 0 4px;font-size:15px}
+.logg p,.logg ul,.logg blockquote{margin:8px 0}
+.logg ul{padding-left:22px}
+.logg a{color:var(--accent)}
+.logg blockquote{border-left:3px solid var(--linje);padding-left:12px;color:var(--svag)}
+.logg .tabell{overflow-x:auto}
+.logg table{border-collapse:collapse;font-size:14px;width:100%}
+.logg th,.logg td{border:1px solid var(--linje);padding:4px 8px;text-align:left;vertical-align:top}
+.amnen{display:grid;gap:12px}
+.amnen button{text-align:left;padding:14px 18px;border-radius:10px;background:var(--yta)}
+.amnen b{display:block;font:700 18px var(--namn)}
+.amnen span{display:block;color:var(--svag);font-size:14px}
+.logg h2+h3{margin-top:12px}
+.logg h3{margin:22px 0 6px;font:700 19px var(--namn)}
+/* hela trädet */
+.val button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
+.val{gap:6px;margin-bottom:4px}
+#trad{display:block;width:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px}
+#trad.drar,#trad.drar g{cursor:grabbing}
+#trad .gren{fill:none;stroke:var(--svag);stroke-width:1.2;opacity:.6}
+#trad g.nod{cursor:pointer}
+#trad g.nod>rect.bak{fill:color-mix(in srgb,var(--c) 24%,var(--yta));stroke:var(--linje)}
+#trad g.nod>rect.strimma{fill:var(--c)}
+#trad g.nod:hover>rect.bak{fill:color-mix(in srgb,var(--c) 46%,var(--yta))}
+#trad g.nod.vald>rect.bak{stroke:var(--text);stroke-width:2.5}
+#trad rect.flaggad{fill:none;stroke:var(--varning);stroke-width:2;stroke-dasharray:6 3;pointer-events:none}
+#trad rect.flaggad.mojlig{stroke-dasharray:2 3}
+#trad rect.flaggad.webb{stroke:var(--webb);stroke-dasharray:11 3 2 3}
+#trad text{fill:var(--text);font:14px var(--namn)}
+#trad text.ar,#trad text.gift{fill:var(--svag);font:12px var(--bread)}
+#trad text.gift.vald{fill:var(--accent);font-weight:700}
+#trad text.rubrik{fill:var(--svag);font:600 22px var(--bread)}
+#trad .dov{opacity:.13}
+#trad g.nod.dov:hover{opacity:.6}
+#trad g.nod:not(.dov) text.gift.dov{opacity:.35}
+/* tidslinje och karta */
+.tidruta{--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));overflow:auto;scrollbar-gutter:stable;background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.tidruta.drar,.tidruta.drar g.liv{cursor:grabbing}
+#tid{display:block}
+#tid text{font:12px var(--bread);fill:var(--text)}
+#tid .skala{fill:var(--svag)}
+#tid line{stroke:var(--linje)}
+#tid g.liv{cursor:pointer}
+#tid g.liv:hover text,#tid g.liv.vald text{font-weight:700;fill:var(--accent)}
+.axel{display:block;position:sticky;top:0;z-index:2;background:var(--ruta);border-bottom:1px solid var(--linje)}
+.axel text{font:12px var(--bread);fill:var(--svag)}
+#karta{display:block;width:100%;height:min(68vh,640px);min-height:320px;background:color-mix(in srgb,var(--swen) 9%,var(--bg));border:1px solid var(--linje);border-radius:10px;touch-action:none;cursor:grab}
+#karta path{fill:var(--yta);stroke:var(--linje);vector-effect:non-scaling-stroke}
+#karta path.se{stroke:var(--svag)}
+#karta path.sjo{fill:color-mix(in srgb,var(--swen) 9%,var(--bg));stroke:var(--linje)}
+#karta circle{fill:var(--accent);fill-opacity:.8;stroke:var(--yta);vector-effect:non-scaling-stroke;stroke-width:2;cursor:pointer}
+#karta circle.vald{fill:var(--text)}
+#karta text{fill:var(--text);font-family:var(--namn);cursor:pointer;paint-order:stroke;stroke:var(--yta);stroke-linejoin:round}
+.lista{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+/* personkortet */
+aside h2{font:400 30px/1.15 var(--rubrik);margin:2px 0;text-wrap:balance}
+aside h3{font:700 15px var(--namn);margin:18px 0 6px;border-bottom:1px solid var(--linje);padding-bottom:3px}
+aside h4{font:700 14px var(--bread);margin:10px 0 4px}
+aside p{margin:6px 0;max-width:65ch}
+aside ul{padding-left:18px;margin:6px 0}
+aside a[data-p]{cursor:pointer}
+.ar{font:italic 17px var(--namn);color:var(--svag)}
+.marke{font-size:13px;border:1px solid var(--linje);border-radius:99px;padding:1px 10px;display:inline-flex;align-items:center;gap:6px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:10px 0}
+dt{color:var(--svag)} dd{margin:0}
+.kallor{font-size:14px;color:var(--svag)}
+ol.kallor{padding-left:24px}
+ol.kallor li{margin:4px 0;overflow-wrap:break-word}
+.kallor li.hit{background:color-mix(in srgb,var(--accent) 18%,transparent);border-radius:4px}
+li:has(> img[data-bild]){list-style:none;margin:10px 0}
+.utankalla{font-size:11px;font-style:italic;font-weight:400;color:var(--svag);white-space:nowrap}
+sup.ref{line-height:0;margin-left:1px}
+sup.ref button{border:0;background:none;padding:0 2px;color:var(--accent);font-size:11px;font-weight:700;text-decoration:underline;line-height:16px;min-width:14px}
+.bilder{display:grid;gap:12px}
+.bilder figure{margin:0}
+.bilder figcaption{font-size:13px;color:var(--svag);margin-top:3px}
+img[data-bild]{display:block;max-width:100%;height:auto;border:1px solid var(--linje);border-radius:6px;background:var(--bg);cursor:zoom-in}
+.bilder img[data-bild]{width:100%;max-height:260px;object-fit:contain}
+.knapplank{border:0;background:none;padding:0;text-align:left;color:var(--accent);text-decoration:underline}
+dialog#visare{width:min(1200px,calc(100vw - 16px));max-width:none;padding:12px}
+#visare .rad{justify-content:space-between;margin-bottom:8px;font-size:14px}
+#visare .yta{overflow:auto;max-height:calc(92vh - 90px);border-radius:6px;background:var(--bg)}
+#visare img{display:block;max-width:100%;margin:0 auto;cursor:zoom-in}
+#visare .yta.full img{max-width:none;width:200%;cursor:zoom-out}
+#slakt{width:100%;padding:6px 10px;border:1px solid var(--linje);border-radius:6px;background:var(--bg)}
+.kedja{list-style:none;padding:0!important}
+.kedja li{display:flex;gap:8px;align-items:baseline;margin:3px 0}
+.kedja em{color:var(--svag);font-size:13px;min-width:64px;text-align:right}
+#stang{display:block;float:right;margin:0 0 6px 8px}
+/* granskning: streckad = osäker, prickad = möjlig, dubbel linje = från nätkälla */
+.kort.osaker,.bricka.osaker,.kort.mojlig,.bricka.mojlig{border-top:2px dashed var(--varning);border-right:2px dashed var(--varning);border-bottom:2px dashed var(--varning)}
+.kort.mojlig,.bricka.mojlig{border-top-style:dotted;border-right-style:dotted;border-bottom-style:dotted;background:repeating-linear-gradient(135deg,var(--yta) 0 6px,color-mix(in srgb,var(--varning) 10%,var(--yta)) 6px 12px)}
+.flagga{display:inline-block;font:700 12px/1.5 var(--bread);color:var(--varning);border:1.5px dashed var(--varning);border-radius:99px;padding:0 8px;white-space:nowrap}
+.flagga.mojlig{border-style:dotted}
+.kort.webb,.bricka.webb{border-top:4px double var(--webb);border-right:4px double var(--webb);border-bottom:4px double var(--webb)}
+.flagga.webb,.varsel.webb{color:var(--webb);border:3px double var(--webb)}
+.varsel.webb{color:var(--text)}
+.kort .flagga{display:inline-block;margin-top:3px}
+#fjader path.flaggad{fill:none;stroke:var(--varning);stroke-width:2.5;stroke-dasharray:7 4;pointer-events:none}
+#fjader path.flaggad.mojlig{stroke-dasharray:2 4;stroke-linecap:round}
+#fjader path.flaggad.webb{stroke:var(--webb);stroke-dasharray:11 3 2 3}
+#tid rect.flaggad{stroke:var(--varning);stroke-width:1.5;stroke-dasharray:4 2}
+#tid rect.flaggad.mojlig{stroke-dasharray:1.5 2.5}
+#tid rect.flaggad.webb{stroke:var(--webb);stroke-dasharray:none;stroke-width:2.5}
+.varsel{border:1.5px dashed var(--varning);border-radius:8px;padding:8px 12px;margin:10px 0}
+.varsel.mojlig{border-style:dotted}
+.granskrad{border-bottom:1px solid var(--linje);padding:10px 0;max-width:80ch}
+.granskrad ul{margin:6px 0 0;padding-left:20px}
+.filter button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
+dialog{width:min(520px,calc(100vw - 24px));max-height:92vh;overflow:auto;border:1px solid var(--linje);border-radius:12px;background:var(--yta);color:var(--text);padding:20px 22px;box-shadow:var(--skugga)}
+dialog::backdrop{background:rgba(10,18,20,.55)}
+dialog h2{font:400 26px/1.15 var(--rubrik);margin:0}
+dialog label{display:block;font-weight:600;margin:10px 0}
+dialog small{display:block;font-weight:400;color:var(--svag)}
+dialog input,dialog select,dialog textarea{display:block;width:100%;margin-top:3px;padding:7px 10px;border:1px solid var(--linje);border-radius:6px;background:var(--bg);color:var(--text);font:inherit;font-weight:400}
+dialog [hidden]{display:none}
+#tips{position:fixed;z-index:40;pointer-events:none;background:var(--text);color:var(--bg);font-size:13px;padding:4px 9px;border-radius:5px;max-width:260px}
+#tips[hidden]{display:none}
+@media (max-width:900px){
+  .kropp{grid-template-columns:minmax(0,1fr)}
+  #dela,.kropp #oppna-kort{display:none}
+  .kropp.utan-panel main{padding-right:16px}
+  aside{padding-left:20px;position:fixed;left:0;right:0;bottom:0;max-height:70vh;z-index:20;border-left:0;border-top:3px solid var(--accent);border-radius:14px 14px 0 0;box-shadow:var(--skugga);display:none}
+  aside.oppen{display:block}
+  main{padding:10px 16px 80px}
+  #fjader{height:70vh}
+  .forklaring{font-size:13px;gap:2px 8px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Släkten Birath<small id="under"></small></h1>
+  <nav role="tablist" id="flikar"></nav>
+  <button class="saknas" data-forslag="ny">Saknas någon?</button>
+  <div class="sok">
+    <input id="sok" type="search" placeholder="Sök person eller ort" autocomplete="off" aria-label="Sök person eller ort">
+    <ul id="traffar"></ul>
+  </div>
+</header>
+<div class="kropp">
+  <main id="vy"></main>
+  <div id="dela" role="separator" aria-orientation="vertical" aria-label="Ändra personkortets bredd" tabindex="0" title="Dra för att ändra bredden. Dubbelklicka för att återställa."></div>
+  <aside id="kortet" aria-live="polite"></aside>
+  <button id="oppna-kort">Visa personkortet</button>
+</div>
+<div id="tips" hidden></div>
+<dialog id="visare" aria-label="Bild">
+  <div class="rad"><span id="visare-text"></span><span class="rad"><a id="visare-original" target="_blank" rel="noopener">Originalet</a><button id="visare-stang">Stäng</button></span></div>
+  <div class="yta"><img id="visare-bild" alt=""></div>
+</dialog>
+<dialog id="forslag" aria-labelledby="forslag-rubrik">
+  <form id="forslag-form">
+    <h2 id="forslag-rubrik">Rätta eller lägg till</h2>
+    <p class="hjalp" id="forslag-om"></p>
+    <label>Vad vill du göra?
+      <select id="f-typ" name="typ"><option>Rätta ett fel</option><option>Lägga till uppgifter</option><option>Berätta om en person som saknas</option><option>Ta bort uppgifter om mig själv</option></select></label>
+    <label>Vad gäller det?
+      <select id="f-falt" name="falt"><option>Namn</option><option>Födelsedatum eller födelseort</option><option>Dödsdatum</option><option>Föräldrar</option><option>Make eller maka</option><option>Barn</option><option>Yrke eller bostadsort</option><option>Berättelse eller minne</option><option>Annat</option></select></label>
+    <label>Vad ska det stå?<textarea id="f-text" name="text" rows="5" required maxlength="4000"></textarea></label>
+    <label>Hur vet du det? <small>Till exempel kyrkbok, familjebibel, eget minne eller en länk.</small><textarea id="f-kalla" name="kalla" rows="2" maxlength="1000"></textarea></label>
+    <label>Ditt namn, om du vill<input id="f-namn" name="namn" maxlength="100" autocomplete="name"></label>
+    <p class="hjalp">Förslaget öppnas som ett ärende på GitHub, där du själv skickar in det. Du behöver ett GitHub-konto. <strong>Ärendet kan läsas av alla</strong>, så skriv inget som inte får synas. Vill du få uppgifter om dig själv borttagna kan du hellre höra av dig direkt till Anders. Trädet ändras först när förslaget är kontrollerat.</p>
+    <div class="rad"><button type="submit" id="f-skicka">Öppna ärendet på GitHub</button><button type="button" id="f-stang">Stäng</button></div>
+    <p id="f-status" role="status"></p>
+    <textarea id="f-kopia" rows="8" readonly hidden aria-label="Förslaget som text"></textarea>
+  </form>
+</dialog>
+<script>
+const DATA = /*DATA*/null;
+const P = DATA.personer, ALLA = Object.values(P), NS = "http://www.w3.org/2000/svg", NU = new Date().getFullYear();
+const $ = s => document.querySelector(s);
+const ROM = "I II III IV V VI VII VIII IX X XI XII XIII XIV".split(" ");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fornamn = p => p.namn.split(" ")[0];
+const norm = s => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const ar = p => {
+  if (!p.fy && !p.dy) return "";
+  if (p.fy && p.dy) return p.fy + "–" + p.dy;
+  return p.fy ? "f. " + p.fy : "d. " + p.dy;
+};
+const GRENAR = {
+  stam:["Stamfäderna","stam"], erik:["Erik Erssons gren","erik"], swen:["Swen Erssons gren","swen"],
+  petter:["Petter Erssons gren","petter"], johan:["Johan Erssons gren","johan"], mstad:["Mariestadsgrenen","mstad"], ovrig:["Ingen känd gren","stam"]
+};
+
+/* ---------- trädet: varje person får en huvudförälder ---------- */
+const birathnamn = p => /\b(Bir|Byr|Bier)/.test(p.namn);
+const huvud = {}, tradbarn = {};
+// stamfaderns ättlingar går före andra föräldrar, så att ingiftas förfäder inte tar över grenen
+const stamfar = (ALLA.find(p => p.namn === "Johan Byraat") || ALLA[0]).id;
+const attlingar = new Set([stamfar]);
+for (const i of attlingar) P[i].barn.forEach(b => attlingar.add(b));
+for (const p of ALLA) {
+  const f = p.foraldrar.map(i => P[i]);
+  const h = f.find(x => attlingar.has(x.id)) || f.find(x => x.foraldrar.length && birathnamn(x)) || f.find(birathnamn) || f.find(x => x.foraldrar.length) || f[0];
+  if (h) { huvud[p.id] = h.id; (tradbarn[h.id] ||= []).push(p.id); }
+}
+for (const l of Object.values(tradbarn)) l.sort((a, b) => (P[a].fy || 9999) - (P[b].fy || 9999));
+const antalAttlingar = (id, sett = new Set()) => { for (const b of P[id].barn) if (!sett.has(b)) { sett.add(b); antalAttlingar(b, sett); } return sett.size; };
+const rotter = ALLA.filter(p => !huvud[p.id] && tradbarn[p.id]).sort((a, b) => antalAttlingar(b.id) - antalAttlingar(a.id)).map(p => p.id);
+const gren = {};
+{
+  const sprid = (id, g) => { if (gren[id]) return; gren[id] = g; (tradbarn[id] || []).forEach(b => sprid(b, g)); };
+  const hitta = (namn, fy) => ALLA.find(p => p.namn === namn && (!fy || p.fy === fy));
+  for (const [g, namn, fy] of [["erik","Erik Ersson Birat"],["swen","Swen Ersson Birath"],["petter","Petter Birath",1684],["johan","Johan Ersson Birat"],["mstad",DATA.mstad]]) {
+    const p = hitta(namn, fy); if (p) sprid(p.id, g);
+  }
+  const s = [stamfar, ...(tradbarn[stamfar] || []).flatMap(i => [i, ...(tradbarn[i] || [])])];
+  for (const i of s) gren[i] ||= "stam";
+  for (let varv = 0; varv < 2; varv++) for (const p of ALLA) if (!gren[p.id] && !huvud[p.id]) {
+    const via = [...p.make, ...p.barn.flatMap(b => P[b].foraldrar)].find(i => i !== p.id && gren[i]);
+    if (via) gren[p.id] = gren[via];
+  }
+  for (const p of ALLA) gren[p.id] ||= "ovrig";
+}
+const farg = id => `var(--${GRENAR[gren[id]][1]})`;
+const MARKNING = {osaker: ["Osäker", "Finns i släktens dokument, men något är osäkert."], mojlig: ["Möjlig", "Möjlig person eller koppling som inte är bekräftad."],
+  webb: ["Från nätet", "Tillagd från en nätkälla som hänvisar till kyrkböcker. Originalen har vi inte sett."]};
+const tecken = m => m === "webb" ? "◇" : m ? "?" : "";
+const forst = p => p.gransk ? tecken(p.gransk) + " " : "";
+const flagga = p => p.gransk ? `<span class="flagga ${p.gransk}">${tecken(p.gransk)} ${MARKNING[p.gransk][0]}</span>` : "";
+const attGranska = ALLA.filter(p => p.gransk || p.granska.length).sort((a, b) => (a.fy || 9999) - (b.fy || 9999) || a.namn.localeCompare(b.namn, "sv"));
+let granskFilter = "";
+const partners = id => [...new Set([...P[id].make, ...P[id].barn.flatMap(b => P[b].foraldrar)])].filter(i => i !== id && !P[id].foraldrar.includes(i));
+const syskon = id => [...new Set(P[id].foraldrar.flatMap(f => P[f].barn))].filter(i => i !== id);
+const harstamning = id => { const k = [id]; while (huvud[k[0]] && !k.includes(huvud[k[0]])) k.unshift(huvud[k[0]]); return k; };
+// direkt släkt: alla anor (föräldrar bakåt) och alla ättlingar (barn framåt) till en person
+const led = (id, hall) => { const sett = new Set(), ga = i => P[i][hall].forEach(n => { if (n !== id && !sett.has(n)) sett.add(n), ga(n); }); ga(id); return sett; };
+let lys = false;
+const direkta = () => lys ? new Set([vald, ...led(vald, "foraldrar"), ...led(vald, "barn")]) : null;
+function lysKnapp() {
+  const anor = led(vald, "foraldrar"), att = led(vald, "barn"), alla = [vald, ...anor, ...att];
+  // säg till när inte alla går att visa i den här vyn
+  const syns = alla.filter(i => vy === "solfjadern" ? iFjadern(i) : vy !== "tidslinje" || (P[i].fy && !dolda.has(gren[i]))).length;
+  const rest = syns === alla.length ? "" : vy === "solfjadern" ? `. ${syns} av ${alla.length} finns i den här solfjädern, inklusive personen` : `. ${syns} av ${alla.length} visas här, inklusive personen`;
+  return `<button data-lys aria-pressed="${lys}">Bara direkt släkt</button>${lys ? `<span class="lyser">${esc(P[vald].namn)}: ${anor.size} ${anor.size === 1 ? "ana" : "anor"} och ${att.size} ${att.size === 1 ? "ättling" : "ättlingar"}${rest}</span>` : ""}`;
+}
+
+/* ---------- tillstånd ---------- */
+const VYER = [["solfjadern","Solfjädern"],["familj","Familjen"],["tidslinje","Tidslinjen"],["kartan","Kartan"]];
+if (attGranska.length) VYER.push(["granska", `Att granska (${attGranska.length})`]);
+if (DATA.amnen.length) VYER.push(["fordjupning", "Fördjupning"]);
+if (DATA.logg) VYER.push(["logg", "Loggen"]);
+let vy = "solfjadern", vald = stamfar, mitt = stamfar, ort = null, jamfor = "";
+const dolda = new Set();
+
+function valj(id, {fran, oppna = true} = {}) {
+  vald = id;
+  if (vy === "solfjadern" && fran !== "fjader" && !iFjadern(id)) mitt = harstamning(id)[0];
+  ritaKort(); if (oppna) panel(true);
+  $("#kortet").scrollTop = 0;
+  const y = $("#vy").scrollTop; ritaVy(); $("#vy").scrollTop = vy === "familj" ? 0 : y;
+}
+// flytta solfjäderns mitt om ingen i den valda personens direkta släkt finns i den
+function visaDirekta() {
+  const s = [...direkta()];
+  if (!s.some(iFjadern)) mitt = s.some(i => nedstigande(stamfar, i)) ? stamfar : harstamning(vald)[0];
+}
+function visa(v) {
+  vy = v;
+  if (v === "solfjadern" && lys) visaDirekta();
+  if (v === "tidslinje" && lys) tidlage.visaVald = true;
+  if (v === "familj") tradlage.visaVald = true, linjeRot = vald, linjelage.lada = null, linjelage.visaVald = true;
+  if (location.hash.slice(1) !== v) try { history.replaceState(null, "", "#" + v); } catch {}
+  document.querySelectorAll("#flikar button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
+  ritaVy(); $("#vy").scrollTop = 0;
+}
+function ritaVy() {
+  $("#tips").hidden = true;
+  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, granska: ritaGranska, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
+}
+// vad färgerna och kantlinjerna betyder; i tidslinjen filtrerar grenarna, annars hoppar de till grenen
+function forklaring(filter, extra = "") {
+  return `<ul class="forklaring">` + Object.entries(GRENAR).filter(([g]) => ALLA.some(p => gren[p.id] === g)).map(([g, [n, c]]) =>
+    `<li><button ${filter ? `data-filter="${g}" aria-pressed="${!dolda.has(g)}"` : `data-gren="${g}"`} style="--c:var(--${c})"><i class="prick"></i>${n}</button></li>`).join("") +
+    Object.keys(MARKNING).filter(m => ALLA.some(p => p.gransk === m)).map(m => `<li><span class="flagga ${m}" title="${MARKNING[m][1]}">${tecken(m)} ${MARKNING[m][0]}</span></li>`).join("") + extra + `</ul>`;
+}
+// bilderna ligger en gång var i DATA och sätts in där de visas
+const fyllBilder = el => el.querySelectorAll("img[data-bild]").forEach(i => { i.src = DATA.bilder[i.dataset.bild]; i.tabIndex = 0; });
+function visaBild(nyckel, text, original) {
+  const d = $("#visare"), a = $("#visare-original");
+  $("#visare-bild").src = DATA.bilder[nyckel];
+  $("#visare-bild").alt = $("#visare-text").textContent = text || "";
+  a.hidden = !original; if (original) a.href = original;
+  d.querySelector(".yta").classList.remove("full");
+  d.showModal();
+}
+$("#visare-stang").onclick = () => $("#visare").close();
+$("#visare-bild").onclick = () => $("#visare .yta").classList.toggle("full");
+document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches?.("img[data-bild]")) e.target.click(); });
+// flyttar vyns zoomknappar in i den zoombara ytan
+function knapparIYtan(el, yta, extra = "") {
+  const omslag = document.createElement("div");
+  omslag.className = "zoomyta " + extra;
+  yta.before(omslag);
+  omslag.append(yta, el.querySelector(".rad.zoom"));
+  const text = omslag.querySelector(".lyser");
+  if (text) omslag.append(text);
+  // solfjäderns underkant ska synas också när raderna ovanför tar mer plats, annars hamnar texten utanför fönstret
+  if (yta.id === "fjader") yta.style.height = `calc(100vh - ${Math.round(yta.getBoundingClientRect().top + scrollY + $("#vy").scrollTop) + 31}px)`;
+}
+const svg = (tag, attr = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attr) e.setAttribute(k, attr[k]); if (text != null) e.textContent = text; return e; };
+
+/* ---------- solfjädern ---------- */
+const nedstigande = (rot, id) => { let x = id; const s = new Set(); while (x && !s.has(x)) { if (x === rot) return true; s.add(x); x = huvud[x]; } return false; };
+const iFjadern = id => nedstigande(mitt, id);
+function ritaFjader(el) {
+  const vikt = {}, djup = id => 1 + Math.max(0, ...(tradbarn[id] || []).map(djup));
+  const vag = id => vikt[id] ||= (tradbarn[id] || []).reduce((s, b) => s + vag(b), 0) || 1;
+  const nivaer = Math.max(1, djup(mitt) - 1), R = 560, r0 = nivaer > 6 ? 78 : 105, w = Math.min(150, (R - r0) / nivaer);
+  const linje = new Set(harstamning(vald));
+  el.innerHTML = `${forklaring(false)}<div class="rad zoom"><button data-fz="in" aria-label="Zooma in">+</button><button data-fz="ut" aria-label="Zooma ut">−</button><button data-fz="hela">Visa hela</button>${lysKnapp()}</div>`;
+  if (fjaderRot !== mitt) fjaderLada = null, fjaderRot = mitt;
+  fjaderLada ||= [...HELA];
+  const bagar = [], direkt = direkta();
+  const ton = id => !direkt ? "" : direkt.has(id) ? "ljus" : "dov";
+  const s = svg("svg", {id: "fjader", viewBox: fjaderLada.join(" "), role: "img", "aria-label": "Ättlingar till " + P[mitt].namn});
+  const pt = (r, a) => [(r * Math.sin(a)).toFixed(2), (-r * Math.cos(a)).toFixed(2)];
+  const bage = (r1, r2, a1, a2) => {
+    if (a2 - a1 > 6.2831) a2 = a1 + 6.2831;
+    const l = a2 - a1 > Math.PI ? 1 : 0;
+    return `M${pt(r2, a1)}A${r2} ${r2} 0 ${l} 1 ${pt(r2, a2)}L${pt(r1, a2)}A${r1} ${r1} 0 ${l} 0 ${pt(r1, a1)}Z`;
+  };
+  const rita = (id, d, a1, a2) => {
+    const p = P[id];
+    if (d > 0) {
+      const r1 = r0 + (d - 1) * w, r2 = r1 + w;
+      const b = svg("path", {d: bage(r1, r2, a1, a2), "data-id": id, class: [id === vald && "vald", !direkt && linje.has(id) && "linjen", ton(id)].filter(Boolean).join(" "), style: "--c:" + farg(id)});
+      s.append(b, svg("path", {d: bage(r2 - 3.5, r2 - 1, a1 + .002, a2 - .002), class: "kant " + ton(id), style: "--c:" + farg(id)}));
+      bagar.push({p, r1, r2, a1, a2});
+    }
+    let a = a1;
+    for (const b of tradbarn[id] || []) { const n = a + (a2 - a1) * vag(b) / vag(id); rita(b, d + 1, a, n); a = n; }
+  };
+  rita(mitt, 0, 0, Math.PI * 2);
+  // konturerna läggs sist så att grannarna inte målar över dem
+  for (const b of [...s.querySelectorAll("path[data-id]")]) {
+    const m = P[b.dataset.id].gransk;
+    if (m) s.append(svg("path", {d: b.getAttribute("d"), class: "flaggad " + m + " " + ton(b.dataset.id)}));
+  }
+  const c = svg("g", {class: "mitt " + ton(mitt), "data-upp": huvud[mitt] || "", "data-id": mitt});
+  c.append(svg("circle", {r: r0 - 4}));
+  const delar = P[mitt].namn.replace(/\s*\(.*\)/, "").split(" "), rader = delar.length > 1 ? [delar.slice(0, -1).join(" "), delar.at(-1)] : delar;
+  rader.forEach((t, i) => c.append(svg("text", {"text-anchor": "middle", y: (i - rader.length / 2) * 22 + 12, "font-size": Math.min(19, (r0 - 14) * 3.4 / t.length)}, t)));
+  c.append(svg("text", {"text-anchor": "middle", y: rader.length * 11 + 16, "font-size": 13, opacity: .7}, ar(P[mitt])));
+  s.append(c);
+  const etiketter = svg("g"); s.append(etiketter); el.append(s);
+  knapparIYtan(el, s);
+  const ritaEtiketter = () => {
+    const ruta = s.getBoundingClientRect(), [vx, vy, vb, vh] = fjaderLada, k = Math.min(ruta.width / vb, ruta.height / vh); // bildpunkter per enhet
+    if (!k) return;
+    const cx = vx + vb / 2, cy = vy + vh / 2, halvB = ruta.width / k / 2 - 24 / k, halvH = ruta.height / k / 2 - 12 / k;
+    const synlig = ([x, y]) => Math.abs(x - cx) < halvB && Math.abs(y - cy) < halvH;
+    etiketter.replaceChildren();
+    for (const {p, r1, r2, a1, a2} of bagar) {
+      const am = (a1 + a2) / 2, rm = (r1 + r2) / 2, bredd = (a2 - a1) * r1 * k; // bågens bredd på skärmen
+      if (bredd <= 11) continue;
+      // en stor båge kan vara synlig fast dess mitt inte är det, så namnet flyttas dit man tittar
+      let plats_a = null, plats_r = rm;
+      const steg = Math.max(2, Math.min(60, Math.ceil((a2 - a1) * r2 * k / 90)));
+      for (const rr of [rm, r1 + w * .25, r1 + w * .75]) {
+        let narmast = 9;
+        for (let n = 0; n <= steg; n++) {
+          const a = a1 + (a2 - a1) * (n ? (n - .5) / steg : .5);
+          if (Math.abs(a - am) < narmast && synlig(pt(rr, a).map(Number))) narmast = Math.abs(a - am), plats_a = a, plats_r = rr;
+        }
+        if (plats_a !== null) break;
+      }
+      if (plats_a === null) continue;
+      const [x, y] = pt(plats_r - 2 / k, plats_a).map(Number);
+      const grader = plats_a * 180 / Math.PI, langs = (a2 - a1) * rm * k, tvars = w * k, tang = langs > tvars * 1.7;
+      const vrid = tang ? (grader > 90 && grader < 270 ? grader + 180 : grader) : (grader < 180 ? grader - 90 : grader + 90);
+      const plats = (tang ? langs : tvars) - 8, hojd = tang ? tvars : bredd;
+      const fs = Math.max(9, Math.min(15, bredd * .8, tvars / 4.2));
+      const ryms = t => t.length * fs * .52 <= plats;
+      let namn = forst(p) + p.namn;
+      if (!ryms(namn)) namn = forst(p) + fornamn(p);
+      const max = Math.max(3, Math.floor(plats / (fs * .52)));
+      if (namn.length > max) namn = namn.slice(0, max - 1) + "…";
+      const g = svg("g", {class: ton(p.id), transform: `translate(${x} ${y}) rotate(${vrid}) scale(${1 / k})`});
+      const rad = {"text-anchor": "middle", "dominant-baseline": "central", "font-size": fs};
+      g.append(svg("text", rad, namn));
+      if (ar(p) && hojd > fs * 2.4 && ryms(ar(p))) {
+        g.firstChild.setAttribute("dy", "-.55em");
+        g.append(svg("text", {...rad, "font-size": fs * .8, dy: "1.05em", opacity: .75}, ar(p)));
+      }
+      etiketter.append(g);
+    }
+  };
+  zoombar(s, el, ritaEtiketter);
+  const andra = rotter.filter(r => r !== harstamning(mitt)[0]);
+  const utan = ALLA.filter(p => !p.foraldrar.length && !p.barn.length && !p.make.length);
+  el.insertAdjacentHTML("beforeend",
+    (andra.length ? `<p class="hjalp">Andra träd i materialet, till exempel ingiftas förfäder och grenar utan känd koppling:</p><div class="lista">${andra.map(r => `<button class="bricka" data-mitt="${r}" style="--c:${farg(r)}">${esc(P[r].namn)} med ${antalAttlingar(r)} ättlingar</button>`).join("")}</div>` : "") +
+    (utan.length ? `<p class="hjalp">Personer utan kända släktband:</p><div class="lista">${utan.map(p => bricka(p.id)).join("")}</div>` : ""));
+}
+
+/* hjul, drag och nyp, gemensamt för solfjädern och tidslinjen.
+   hjul(f, x, y) får f > 1 när man zoomar ut, flytta(från, till) får punkter på skärmen. */
+function dragbar(el, {hjul, flytta, ejHar = () => false}) {
+  el.addEventListener("wheel", e => {
+    e.preventDefault();
+    // ctrlKey betyder nypning på styrplatta, där stegen är små
+    const steg = e.deltaY * (e.deltaMode === 1 ? 30 : 1);
+    hjul(Math.exp(Math.max(-.5, Math.min(.5, steg * (e.ctrlKey ? .01 : .0022)))), e.clientX, e.clientY);
+  }, {passive: false});
+  const fingrar = new Map();
+  let start = null, dragit = false;
+  el.addEventListener("pointerdown", e => {
+    if (ejHar(e)) return;
+    fingrar.set(e.pointerId, [e.clientX, e.clientY]);
+    if (fingrar.size === 1) start = [e.clientX, e.clientY], dragit = false;
+  });
+  el.addEventListener("pointermove", e => {
+    const forra = fingrar.get(e.pointerId); if (!forra) return;
+    const nu = [e.clientX, e.clientY];
+    if (!dragit && fingrar.size === 1 && Math.hypot(nu[0] - start[0], nu[1] - start[1]) < 6) return;
+    if (!dragit) { dragit = true; el.classList.add("drar"); $("#tips").hidden = true; }
+    // fånga pekaren först när det är ett drag, annars försvinner klicket på personen
+    if (!el.hasPointerCapture(e.pointerId)) el.setPointerCapture(e.pointerId);
+    fingrar.set(e.pointerId, nu);
+    if (fingrar.size === 2) {
+      const andra = [...fingrar].find(([id]) => id !== e.pointerId)[1];
+      const fore = Math.hypot(forra[0] - andra[0], forra[1] - andra[1]), efter = Math.hypot(nu[0] - andra[0], nu[1] - andra[1]);
+      const mittFore = [(forra[0] + andra[0]) / 2, (forra[1] + andra[1]) / 2], mittEfter = [(nu[0] + andra[0]) / 2, (nu[1] + andra[1]) / 2];
+      flytta(mittFore, mittEfter);
+      if (fore && efter) hjul(fore / efter, ...mittEfter);
+    } else flytta(forra, nu);
+  });
+  const slapp = e => { fingrar.delete(e.pointerId); if (!fingrar.size) el.classList.remove("drar"); };
+  el.addEventListener("pointerup", slapp);
+  el.addEventListener("pointercancel", slapp);
+  // ett drag ska inte räknas som klick
+  el.addEventListener("click", e => { if (dragit) e.stopPropagation(), dragit = false; }, true);
+}
+
+/* zoom och panorering i solfjädern */
+const HELA = [-575, -575, 1150, 1150];
+let fjaderLada = null, fjaderRot = null, ritaOm = () => {};
+function zoombar(s, el, etiketter) {
+  let vantar = 0;
+  const visaLada = () => {
+    s.setAttribute("viewBox", fjaderLada.join(" "));
+    vantar ||= requestAnimationFrame(() => { vantar = 0; etiketter(); });
+  };
+  const punkt = (x, y) => new DOMPoint(x, y).matrixTransform(s.getScreenCTM().inverse());
+  const zooma = (f, q) => {
+    const [x, y, b, h] = fjaderLada, c = q || {x: x + b / 2, y: y + h / 2};
+    f = Math.min(1600 / b, Math.max(130 / b, f));
+    fjaderLada = [c.x - (c.x - x) * f, c.y - (c.y - y) * f, b * f, h * f]; visaLada();
+  };
+  dragbar(s, {
+    hjul: (f, x, y) => zooma(f, punkt(x, y)),
+    flytta: (fran, till) => {
+      const a = punkt(...fran), b = punkt(...till);
+      fjaderLada = [fjaderLada[0] + a.x - b.x, fjaderLada[1] + a.y - b.y, fjaderLada[2], fjaderLada[3]]; visaLada();
+    }
+  });
+  el.querySelectorAll("[data-fz]").forEach(b => b.onclick = () => {
+    if (b.dataset.fz === "hela") fjaderLada = [...HELA], visaLada();
+    else zooma(b.dataset.fz === "in" ? .65 : 1 / .65);
+  });
+  ritaOm = etiketter;
+  etiketter();
+}
+
+/* ---------- familjen ---------- */
+const bricka = id => `<button class="bricka ${P[id].gransk}" data-p="${id}" style="--c:${farg(id)}"${P[id].gransk ? ` title="${MARKNING[P[id].gransk][1]}"` : ""}>${forst(P[id])}${esc(P[id].namn)}${ar(P[id]) ? " · " + ar(P[id]) : ""}</button>`;
+function kort(id, extra = "") {
+  const p = P[id], n = p.barn.length;
+  return `<button class="kort ${extra} ${p.gransk}" data-p="${id}" data-k="${id}" style="--c:${farg(id)}"><b>${esc(p.namn)}</b><span>${ar(p) || "årtal saknas"}</span>${n && !extra.includes("fokus") ? `<span>${n} barn</span>` : p.fort && extra.includes("fokus") ? `<span>född i ${esc(p.fort)}</span>` : ""}${flagga(p)}</button>`;
+}
+function barnled(p) {
+  const grupper = new Map();
+  for (const b of p.barn) {
+    const andra = P[b].foraldrar.filter(f => f !== p.id).map(f => P[f].namn).join(" och ");
+    grupper.set(andra, [...(grupper.get(andra) || []), b]);
+  }
+  const rubrik = andra => grupper.size > 1 || andra ? (andra ? "Barn med " + andra : "Barn, andra föräldern okänd") : "Barn";
+  let ut = [...grupper].map(([andra, ids]) => `<div class="led barn"><h3>${esc(rubrik(andra))}</h3>${ids.map(i => kort(i)).join("")}</div>`).join("");
+  if (p.barnFri.length) ut += `<div class="led barn"><h3>${ut ? "Fler barn utan egen sida" : "Barn"}</h3>${p.barnFri.map(n => `<div class="kort tom">${esc(n)}</div>`).join("")}</div>`;
+  return ut || `<div class="led"><h3>Inga kända barn</h3></div>`;
+}
+let familjLage = "nara";
+const familjVal = () => `<div class="rad val">${[["nara", "Närmaste familjen"], ["linje", "Hela släktlinjen"], ["hela", "Hela trädet"]].map(([v, n]) => `<button data-fl="${v}" aria-pressed="${familjLage === v}">${n}</button>`).join("")}</div>`;
+function ritaFamilj(el) {
+  if (familjLage !== "nara") return ritaTrad(el);
+  const p = P[vald], far = p.foraldrar, ff = [...new Set(far.flatMap(f => P[f].foraldrar))], gifta = partners(vald), sys = syskon(vald);
+  const led = (rubrik, inneh) => `<div class="led"><h3>${rubrik}</h3>${inneh}</div>`;
+  el.innerHTML = `${familjVal()}<div id="familj">
+    ${ff.length ? led("Far- och morföräldrar", ff.map(i => kort(i)).join("")) : ""}
+    ${led("Föräldrar", far.length ? far.map(i => kort(i)).join("") : `<div class="kort tom">Inga föräldrar är kända. Det är så långt materialet når.</div>`)}
+    <div class="led"><div class="par">${kort(vald, "fokus")}</div>${gifta.map(i => kort(i, "gift")).join("")}</div>
+    ${sys.length ? `<div class="syskon">Syskon: ${sys.map(bricka).join("")}</div>` : ""}
+    ${barnled(p)}
+  </div>`;
+  dragLinjer();
+}
+function dragLinjer() {
+  const f = $("#familj"); if (!f) return;
+  f.querySelector("svg")?.remove();
+  const s = svg("svg"), bas = f.getBoundingClientRect(), k = id => f.querySelector(`[data-k="${id}"]`);
+  const barnkort = [...f.querySelectorAll("[data-k]")];
+  const fokus = f.querySelector(".fokus"), forsta = f.querySelector(".led.barn h3");
+  if (fokus && forsta) {
+    const r1 = fokus.getBoundingClientRect(), r2 = forsta.getBoundingClientRect(), x1 = r1.left + r1.width / 2 - bas.left;
+    s.append(svg("path", {d: `M${x1} ${r1.bottom - bas.top}C${x1} ${r2.top - bas.top - 8} ${bas.width / 2} ${r1.bottom - bas.top + 8} ${bas.width / 2} ${r2.top - bas.top - 2}`}));
+  }
+  for (const b of barnkort) for (const fid of P[b.dataset.k].foraldrar) {
+    const a = k(fid); if (!a || b.closest(".barn")) continue;
+    const r1 = a.getBoundingClientRect(), r2 = b.getBoundingClientRect();
+    if (r2.top <= r1.bottom) continue;
+    const x1 = r1.left + r1.width / 2 - bas.left, y1 = r1.bottom - bas.top, x2 = r2.left + r2.width / 2 - bas.left, y2 = r2.top - bas.top, m = y2 - 22;
+    s.append(svg("path", {d: `M${x1} ${y1}C${x1} ${m} ${x2} ${m - 14} ${x2} ${y2}`}));
+  }
+  f.prepend(s);
+}
+
+/* ---------- fördjupningar ---------- */
+let amne = "";
+function ritaFordjupning(el) {
+  const a = DATA.amnen.find(x => x.id === amne);
+  el.innerHTML = a
+    ? `<div class="logg"><button class="knapplank" data-amne="">← Alla ämnen</button><h2>${esc(a.titel)}</h2>${a.html}</div>`
+    : `<div class="logg"><h2>Fördjupning</h2><div class="amnen">${DATA.amnen.map(x => `<button data-amne="${esc(x.id)}"><b>${esc(x.titel)}</b>${x.kort ? `<span>${esc(x.kort)}</span>` : ""}</button>`).join("")}</div></div>`;
+  fyllBilder(el);
+  if (location.protocol === "file:") el.querySelectorAll("a[data-fil]").forEach(x => { x.href = DATA.rot + "/" + x.dataset.fil; x.target = "_blank"; });
+}
+
+/* ---------- forskningsloggen ---------- */
+function ritaLogg(el) {
+  el.innerHTML = `<div class="logg">${DATA.logg}</div>`;
+  fyllBilder(el);
+  if (location.protocol === "file:") el.querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
+}
+
+/* ---------- hela trädet ----------
+   Varje släktled blir en kolumn. Make eller maka utan egen plats i trädet står under sin partner. */
+const NODB = 250, KOL = 296;
+let tradPlan = null;
+const tradlage = {lada: null, visaVald: true};
+const giftaMed = id => [...partners(id).map(i => ({id: i, namn: P[i].namn})), ...(P[id].makeFri || []).map(n => ({namn: n}))];
+function planeraTrad() {
+  const iTrad = new Set(ALLA.filter(p => huvud[p.id] || tradbarn[p.id]).map(p => p.id));
+  // de som varken har föräldrar eller barn och inte står hos någon partner får en egen ruta
+  const ensamma = [];
+  for (const p of ALLA) if (!iTrad.has(p.id) && !partners(p.id).some(i => iTrad.has(i))) iTrad.add(p.id), ensamma.push(p.id);
+  const nodHojd = id => 30 + giftaMed(id).length * 17;
+  const bygg = rot => {
+    const noder = []; let ny = 0;
+    const lagg = (id, d) => {
+      const h = nodHojd(id), start = ny, barn = (tradbarn[id] || []).map(b => lagg(b, d + 1));
+      // föräldern står i höjd med sitt första barn, så att man ser fortsättningen direkt bredvid
+      const n = {id, x: d * KOL, y: Math.max(start + h / 2, barn.length ? barn[0].y : 0), h, barn};
+      ny = Math.max(ny, n.y + h / 2 + 7);
+      noder.push(n);
+      return n;
+    };
+    lagg(rot, 0);
+    return {noder, hojd: ny, bredd: Math.max(...noder.map(n => n.x)) + NODB};
+  };
+  const trad = [...rotter, ...ensamma].map(bygg), [stora, ...ovriga] = trad;
+  const noder = [...stora.noder];
+  // övriga släktträd packas i spalter till höger, så att helheten inte blir en smal remsa
+  const tak = Math.max(stora.hojd, 2000), RUBRIK = 60;
+  let x = stora.bredd + 140, y = RUBRIK, spaltB = 0;
+  const rubrikX = x;
+  for (const t of ovriga.sort((a, b) => b.noder.length - a.noder.length)) {
+    if (y > RUBRIK && y + t.hojd > tak) x += spaltB + 60, y = RUBRIK, spaltB = 0;
+    for (const n of t.noder) n.x += x, n.y += y, noder.push(n);
+    y += t.hojd + 24; spaltB = Math.max(spaltB, t.bredd);
+  }
+  return {noder, rubrikX, bredd: x + spaltB, hojd: Math.max(stora.hojd, ...noder.map(n => n.y + n.h / 2))};
+}
+/* hela släktlinjen: alla anor genom båda föräldrarna till vänster, alla ättlingar till höger.
+   En anfader som man stammar från på två vägar ritas två gånger. */
+let linjeRot = null;
+const linjelage = {lada: null, visaVald: true};
+function planeraLinje(rot) {
+  const noder = [], nodHojd = id => 30 + giftaMed(id).length * 17;
+  let ya = 0;
+  const anor = (id, d) => {
+    const n = {id, x: -d * KOL, h: d ? 30 : nodHojd(id), barn: [], utanGift: d > 0};
+    const start = ya, foraldrar = d < 30 ? P[id].foraldrar.map(f => { const fn = anor(f, d + 1); fn.barn = [n]; return fn; }) : [];
+    n.y = foraldrar.length ? (foraldrar[0].y + foraldrar.at(-1).y) / 2 : start + n.h / 2;
+    ya = Math.max(ya, n.y + n.h / 2 + 7);
+    noder.push(n);
+    return n;
+  };
+  const mitten = anor(rot, 0), nya = [];
+  let yd = 0;
+  const attling = (id, d) => {
+    const h = nodHojd(id), start = yd, barn = d < 30 ? P[id].barn.map(b => attling(b, d + 1)) : [];
+    const n = {id, x: d * KOL, h, barn, y: Math.max(start + h / 2, barn.length ? (barn[0].y + barn.at(-1).y) / 2 : 0)};
+    yd = Math.max(yd, n.y + h / 2 + 7);
+    if (d) nya.push(n);
+    return n;
+  };
+  const ned = attling(rot, 0);
+  for (const n of nya) n.y += mitten.y - ned.y, noder.push(n);
+  mitten.barn = ned.barn;
+  const x0 = Math.min(...noder.map(n => n.x)), y0 = Math.min(...noder.map(n => n.y - n.h / 2)) - 10;
+  for (const n of noder) n.x -= x0, n.y -= y0;
+  return {noder, mitten, bredd: Math.max(...noder.map(n => n.x)) + NODB, hojd: Math.max(...noder.map(n => n.y + n.h / 2)) + 10};
+}
+function ritaTrad(el) {
+  const linje = familjLage === "linje";
+  if (linje) linjeRot ||= vald;
+  const {noder, bredd, hojd, rubrikX, mitten} = linje ? planeraLinje(linjeRot) : (tradPlan ||= planeraTrad());
+  const lage = linje ? linjelage : tradlage, direkt = linje ? null : direkta();
+  const antal = hall => led(linjeRot, hall).size;
+  const info = linje
+    ? `<li class="info">Linjen för ${esc(P[linjeRot].namn)}: ${antal("foraldrar")} ${antal("foraldrar") === 1 ? "ana" : "anor"} och ${antal("barn")} ${antal("barn") === 1 ? "ättling" : "ättlingar"}. Klicka två gånger på en person för att följa den personens linje.</li>`
+    : `<li class="info">Varje person är ritad under en förälder. ”Hela släktlinjen” visar båda föräldrarnas led.</li>`;
+  el.innerHTML = `${familjVal()}${forklaring(false, info)}
+    <div class="rad zoom"><button data-hz="in" aria-label="Zooma in">+</button><button data-hz="ut" aria-label="Zooma ut">−</button><button data-hz="hela">Visa hela</button><button data-hz="vald">Gå till vald person</button>${linje ? "" : lysKnapp()}</div>`;
+  const s = svg("svg", {id: "trad", role: "img", "aria-label": "Hela släktträdet"});
+  el.append(s);
+  knapparIYtan(el, s);
+  const ovanfor = s.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
+  s.style.height = Math.max(340, el.clientHeight - ovanfor - 26) + "px";
+  const kort = (t, max) => t.length > max ? t.slice(0, max - 1) + "…" : t;
+  const ton = id => !direkt ? "" : direkt.has(id) ? "ljus" : "dov";
+  const linjer = svg("g"), rutor = svg("g");
+  s.append(linjer, rutor);
+  if (!linje) rutor.append(svg("text", {class: "rubrik", x: rubrikX, y: 30}, "Ingiftas släkter och personer utan känd koppling"));
+  let valdNod = null;
+  for (const n of noder) {
+    const p = P[n.id], x = n.x, y = n.y - n.h / 2, gifta = n.utanGift ? [] : giftaMed(n.id);
+    if (n.id === vald) valdNod = n;
+    else if (!valdNod && gifta.some(g => g.id === vald)) valdNod = n;
+    for (const b of n.barn) {
+      const m = x + NODB + (KOL - NODB) / 2;
+      linjer.append(svg("path", {class: "gren" + (direkt && !(direkt.has(n.id) && direkt.has(b.id)) ? " dov" : ""), d: `M${x + NODB} ${n.y}H${m}V${b.y}H${b.x}`}));
+    }
+    // en ruta lyser om personen eller någon partner i den hör till den direkta släkten
+    const lyser = !direkt || direkt.has(n.id) || gifta.some(g => direkt.has(g.id));
+    const g = svg("g", {class: "nod" + (n.id === vald ? " vald" : "") + (lyser ? "" : " dov"), "data-p": n.id, "data-tips": p.titel + (ar(p) ? " · " + ar(p) : ""), style: "--c:" + farg(n.id)});
+    g.append(svg("rect", {class: "bak", x, y, width: NODB, height: n.h, rx: 6}), svg("rect", {class: "strimma", x: x + 1, y: y + 4, width: 4, height: n.h - 8, rx: 2}));
+    if (p.gransk) g.append(svg("rect", {class: "flaggad " + p.gransk, x, y, width: NODB, height: n.h, rx: 6}));
+    const arText = ar(p);
+    g.append(svg("text", {class: ton(n.id) === "dov" ? "dov" : "", x: x + 12, y: y + 20}, kort(forst(p) + p.namn, arText.length > 6 ? 22 : 28)));
+    g.append(svg("text", {class: "ar", "text-anchor": "end", x: x + NODB - 8, y: y + 20}, arText));
+    gifta.forEach((m, i) => {
+      const a = {class: "gift" + (m.id === vald ? " vald" : "") + (m.id && direkt && !direkt.has(m.id) ? " dov" : ""), x: x + 20, y: y + 37 + i * 17};
+      if (m.id) a["data-p"] = m.id;
+      g.append(svg("text", a, "g.m. " + kort((m.id ? forst(P[m.id]) : "") + m.namn, 32)));
+    });
+    rutor.append(g);
+  }
+
+  const satt = () => s.setAttribute("viewBox", lage.lada.join(" "));
+  const matt = () => [s.clientWidth || 800, s.clientHeight || 500];
+  // hur många trädenheter rutan rymmer per bildpunkt när allt syns
+  const allt = () => Math.max((bredd + 80) / matt()[0], (hojd + 80) / matt()[1]);
+  const visaAllt = () => { const [b, h] = matt(), k = allt(); lage.lada = [(bredd - b * k) / 2, (hojd - h * k) / 2, b * k, h * k]; satt(); };
+  const centrera = (n, k = 1) => { const [b, h] = matt(); lage.lada = [n.x + NODB / 2 - b * k * (linje && n === mitten ? .68 : .4), n.y - h * k * (linje ? .5 : .35), b * k, h * k]; satt(); };
+  const [mb, mh] = matt();
+  if (!lage.lada) lage.visaVald = true;
+  else {
+    // behåll mitten och zoomnivån om rutan har ändrat storlek
+    const [x, y, b, h] = lage.lada, k = b / lage.matt[0];
+    lage.lada = [x + b / 2 - mb * k / 2, y + h / 2 - mh * k / 2, mb * k, mh * k];
+  }
+  lage.matt = [mb, mh];
+  // en liten släktlinje syns hel, annars börjar man vid personen
+  if (linje && lage.visaVald && allt() <= 1.6) visaAllt();
+  else if (lage.visaVald && valdNod) centrera(linje ? mitten : valdNod, linje ? 1.35 : lage.lada ? Math.min(1.3, lage.lada[2] / mb) : 1);
+  else if (!lage.lada) visaAllt();
+  else satt();
+  lage.visaVald = false;
+
+  const punkt = (x, y) => new DOMPoint(x, y).matrixTransform(s.getScreenCTM().inverse());
+  const zooma = (f, q) => {
+    const [x, y, b, h] = lage.lada, c = q || {x: x + b / 2, y: y + h / 2};
+    f = Math.min(Math.max(1, allt()) * matt()[0] / b, Math.max(.35 * matt()[0] / b, f));
+    lage.lada = [c.x - (c.x - x) * f, c.y - (c.y - y) * f, b * f, h * f]; satt();
+  };
+  dragbar(s, {
+    hjul: (f, x, y) => zooma(f, punkt(x, y)),
+    flytta: (fran, till) => {
+      const a = punkt(...fran), b = punkt(...till), [x, y, w, h] = lage.lada;
+      lage.lada = [x + a.x - b.x, y + a.y - b.y, w, h]; satt();
+    }
+  });
+  el.querySelectorAll("[data-hz]").forEach(knapp => knapp.onclick = () => {
+    const v = knapp.dataset.hz;
+    if (v === "hela") visaAllt();
+    else if (v === "vald") { if (valdNod) centrera(valdNod, linje ? 1.35 : 1); }
+    else zooma(v === "in" ? .65 : 1 / .65);
+  });
+}
+
+/* ---------- tidslinjen ---------- */
+const tidlage = {z: 1, x: 0, y: 0};
+function ritaTid(el) {
+  const folk = ALLA.filter(p => p.fy && !dolda.has(gren[p.id])).sort((a, b) => a.fy - b.fy || a.namn.localeCompare(b.namn, "sv"));
+  const min = Math.floor(Math.min(1600, ...folk.map(p => p.fy)) / 50) * 50, max = 2050, AXEL = 24;
+  el.innerHTML = `${forklaring(true, '<li class="info"><i class="tonar"></i>Tonar bort: dödsåret saknas</li>')}<div class="rad zoom"><button data-tz="in" aria-label="Zooma in">+</button><button data-tz="ut" aria-label="Zooma ut">−</button><button data-tz="hela">Visa hela</button>${lysKnapp()}</div>
+    <div class="tidruta" id="tidruta"></div>`;
+  const ruta = el.querySelector("#tidruta");
+  knapparIYtan(el, ruta, "tidyta");
+  const ovanfor = ruta.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
+  ruta.style.height = Math.max(320, el.clientHeight - ovanfor - 26) + "px";
+  const n = folk.length || 1, W = ruta.clientWidth, minH = Math.min(19, (ruta.clientHeight - AXEL - 6) / n), zmin = minH / 19, zmax = 6;
+  const direkt = direkta();
+  let B = W, h = 19;
+  const rita = () => {
+    tidlage.z = Math.min(zmax, Math.max(zmin, tidlage.z));
+    const hela = tidlage.z <= zmin * 1.001;
+    B = hela ? W : Math.max(W, 820) * Math.max(1, tidlage.z);
+    h = Math.max(minH, Math.min(60, 19 * tidlage.z));
+    const x = y => (y - min) / (max - min) * B, hojd = n * h + 6, namnges = h >= 8;
+    const prAr = B / (max - min), steg = prAr * 10 > 48 ? 10 : prAr * 25 > 48 ? 25 : 50;
+    const axel = svg("svg", {class: "axel", width: B, height: AXEL}), s = svg("svg", {id: "tid", width: B, height: hojd});
+    for (let y = min; y < max; y += steg) {
+      axel.append(svg("text", {x: x(y) + (y === min ? 4 : 0), y: 16, "text-anchor": y === min ? "start" : "middle"}, y));
+      s.append(svg("line", {x1: x(y), x2: x(y), y1: 0, y2: hojd}));
+    }
+    const defs = svg("defs"); s.append(defs);
+    for (const g in GRENAR) {
+      const l = svg("linearGradient", {id: "ton-" + g});
+      l.append(svg("stop", {offset: "0", style: `stop-color:var(--${GRENAR[g][1]})`}), svg("stop", {offset: "1", style: `stop-color:var(--${GRENAR[g][1]});stop-opacity:0`}));
+      defs.append(l);
+    }
+    const stapel = Math.max(1, Math.min(h * .55, 16)), fs = Math.max(9, Math.min(14, h * .7));
+    folk.forEach((p, i) => {
+      const slut = p.dy || Math.min(NU, p.fy + 55), y = i * h + 3;
+      const ljus = direkt && direkt.has(p.id);
+      const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : "") + (!direkt ? "" : ljus ? " ljus" : " dov"), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
+      g.append(svg("rect", {x: x(p.fy), y, width: B - x(p.fy), height: h, fill: "transparent"}));
+      const tjock = ljus ? Math.max(3, stapel) : stapel;
+      g.append(svg("rect", {x: x(p.fy), y: y + (h - tjock) / 2, width: Math.max(2, x(slut) - x(p.fy)), height: tjock, rx: Math.min(4, tjock / 2), class: p.gransk && namnges ? "flaggad " + p.gransk : "", style: p.dy ? `fill:${farg(p.id)}` : `fill:url(#ton-${gren[p.id]})`}));
+      if (namnges) {
+        const langst = x(slut) + 190 > B;
+        g.append(svg("text", {x: langst ? x(p.fy) - 6 : x(slut) + 6, y: y + h / 2, "dominant-baseline": "central", "text-anchor": langst ? "end" : "start", style: `font-size:${fs}px`}, forst(p) + p.namn + (h >= 26 ? " · " + ar(p) : "")));
+      }
+      s.append(g);
+    });
+    ruta.replaceChildren(axel, s);
+  };
+  // zoomen håller kvar det år och den rad som ligger under pekaren
+  const zooma = (f, mx = ruta.clientWidth / 2, my = ruta.clientHeight / 2) => {
+    const ax = (ruta.scrollLeft + mx) / B, rad = (ruta.scrollTop + my - AXEL) / h;
+    tidlage.z *= f; rita();
+    ruta.scrollLeft = ax * B - mx; ruta.scrollTop = rad * h + AXEL - my;
+  };
+  const i = (cx, cy) => { const r = ruta.getBoundingClientRect(); return [cx - r.left, cy - r.top]; };
+  rita();
+  ruta.scrollLeft = tidlage.x; ruta.scrollTop = tidlage.y;
+  if (tidlage.visaVald) {
+    tidlage.visaVald = false;
+    const i = folk.findIndex(p => p.id === vald), y = i * h + AXEL;
+    if (i >= 0 && (y < ruta.scrollTop + AXEL || y > ruta.scrollTop + ruta.clientHeight - h)) ruta.scrollTop = y - ruta.clientHeight / 2;
+    if (i >= 0) { const x = (P[vald].fy - min) / (max - min) * B; if (x < ruta.scrollLeft || x > ruta.scrollLeft + ruta.clientWidth - 200) ruta.scrollLeft = x - ruta.clientWidth / 3; }
+    tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop;
+  }
+  ruta.addEventListener("scroll", () => { tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop; });
+  dragbar(ruta, {
+    hjul: (f, cx, cy) => zooma(1 / f, ...i(cx, cy)),
+    flytta: (fran, till) => { ruta.scrollLeft += fran[0] - till[0]; ruta.scrollTop += fran[1] - till[1]; },
+    // rullningslisten ska gå att dra i som vanligt
+    ejHar: e => { const [x, y] = i(e.clientX, e.clientY); return x > ruta.clientWidth || y > ruta.clientHeight; }
+  });
+  el.querySelectorAll("[data-tz]").forEach(b => b.onclick = () => {
+    if (b.dataset.tz === "hela") tidlage.z = zmin, rita(), ruta.scrollTo(0, 0);
+    else zooma(b.dataset.tz === "in" ? 1 / .65 : .65);
+  });
+}
+
+/* ---------- kartan ---------- */
+const K = Math.cos(59.3 * Math.PI / 180), px = lon => lon * K * 100, py = lat => -lat * 100;
+const UTSNITT = {alla: [11, 19.2, 57.4, 60.7], trakten: [13.5, 15.5, 58.05, 59.45]};
+let lada = null;
+const tillLada = ([w, e, s, n]) => [px(w), py(n), px(e) - px(w), py(s) - py(n)];
+const personerPa = o => ALLA.filter(p => p.orter.includes(o)).sort((a, b) => (a.fy || 9999) - (b.fy || 9999));
+function ritaKarta(el) {
+  const antal = {}; for (const p of ALLA) for (const o of p.orter) antal[o] = (antal[o] || 0) + 1;
+  lada ||= tillLada(UTSNITT.alla);
+  el.innerHTML = `<ul class="forklaring"><li class="info">Cirkelns storlek visar hur många personer som har orten noterad. Lägena är ungefärliga.</li></ul><div class="rad zoom"><button data-utsnitt="alla">Mellansverige</button><button data-utsnitt="trakten">Trakten kring Kvistbro</button><button data-zoom="0.7">Zooma in</button><button data-zoom="1.4">Zooma ut</button></div>`;
+  const s = svg("svg", {id: "karta", role: "img", "aria-label": "Karta över orter i släkten"});
+  for (const [land, ringar] of Object.entries(DATA.karta))
+    s.append(svg("path", {class: land === "Sweden" ? "se" : land === "Sjoar" ? "sjo" : "", d: ringar.map(r => "M" + r.map(([a, b]) => px(a).toFixed(1) + " " + py(b).toFixed(1)).join("L") + "Z").join("")}));
+  const lager = svg("g"); s.append(lager); el.append(s);
+  knapparIYtan(el, s);
+  s.parentNode.insertAdjacentHTML("beforeend", `<small class="kalla">Sjödata © OpenStreetMap-bidragsgivare</small>`);
+  const rita = () => {
+    s.setAttribute("viewBox", lada.join(" "));
+    const r = s.getBoundingClientRect(), skala = Math.max(lada[2] / r.width, lada[3] / r.height);
+    lager.replaceChildren();
+    const upptaget = [];
+    for (const [o, n] of Object.entries(antal).sort((a, b) => b[1] - a[1])) {
+      const k = DATA.platser[o]; if (!k) continue;
+      const x = px(k[1]), y = py(k[0]), rad = (4 + Math.sqrt(n) * 3) * skala, fs = 14 * skala, b = (o.length * 7.6 + 6) * skala;
+      lager.append(svg("circle", {cx: x, cy: y, r: rad, "data-ort": o, "data-tips": `${o}: ${n} personer`, class: o === ort ? "vald" : ""}));
+      for (const [tx, ty, ank] of [[x + rad + 3 * skala, y, "start"], [x - rad - 3 * skala, y, "end"], [x, y - rad - fs * .7, "middle"], [x, y + rad + fs * .7, "middle"]]) {
+        const v = ank === "start" ? tx : ank === "end" ? tx - b : tx - b / 2, box = [v, ty - fs * .6, v + b, ty + fs * .6];
+        if (upptaget.some(u => box[0] < u[2] && box[2] > u[0] && box[1] < u[3] && box[3] > u[1])) continue;
+        upptaget.push(box);
+        lager.append(svg("text", {x: tx, y: ty, "text-anchor": ank, "dominant-baseline": "central", "font-size": fs, "stroke-width": 3 * skala, "data-ort": o}, o));
+        break;
+      }
+      upptaget.push([x - rad, y - rad, x + rad, y + rad]);
+    }
+  };
+  rita();
+  const zooma = (f, cx = lada[0] + lada[2] / 2, cy = lada[1] + lada[3] / 2) => {
+    f = Math.min(1100 / lada[2], Math.max(40 / lada[2], f));
+    lada = [cx - (cx - lada[0]) * f, cy - (cy - lada[1]) * f, lada[2] * f, lada[3] * f]; rita();
+  };
+  const punkt = e => new DOMPoint(e.clientX, e.clientY).matrixTransform(s.getScreenCTM().inverse());
+  s.addEventListener("wheel", e => { e.preventDefault(); const q = punkt(e); zooma(e.deltaY > 0 ? 1.15 : .87, q.x, q.y); }, {passive: false});
+  let drag = null;
+  s.addEventListener("pointerdown", e => { if (!e.target.dataset.ort) { drag = punkt(e); s.setPointerCapture(e.pointerId); } });
+  s.addEventListener("pointermove", e => { if (drag) { const q = punkt(e); lada = [lada[0] + drag.x - q.x, lada[1] + drag.y - q.y, lada[2], lada[3]]; s.setAttribute("viewBox", lada.join(" ")); } });
+  s.addEventListener("pointerup", () => drag = null);
+  el.querySelectorAll("[data-utsnitt]").forEach(b => b.onclick = () => { lada = tillLada(UTSNITT[b.dataset.utsnitt]); rita(); });
+  el.querySelectorAll("[data-zoom]").forEach(b => b.onclick = () => zooma(+b.dataset.zoom));
+  const ovriga = Object.keys(antal).filter(o => !DATA.platser[o]).sort((a, b) => a.localeCompare(b, "sv"));
+  el.insertAdjacentHTML("beforeend",
+    (ort ? `<h3>${esc(ort)}</h3><div class="lista">${personerPa(ort).map(p => bricka(p.id)).join("")}</div>` : "") +
+    `<p class="hjalp">Utan punkt på kartan:</p><div class="lista">${ovriga.map(o => `<button data-ort="${esc(o)}">${esc(o)} (${antal[o]})</button>`).join("")}</div>`);
+}
+
+/* ---------- att granska ---------- */
+function ritaGranska(el) {
+  const val = [["", "Alla"], ["osaker", "Osäkra"], ["mojlig", "Möjliga"], ["webb", "Från nätet"]];
+  const antal = m => attGranska.filter(p => !m || p.gransk === m).length;
+  el.innerHTML = `<div class="rad filter">${val.map(([m, n]) => `<button data-gransk="${m}" aria-pressed="${granskFilter === m}">${n} (${antal(m)})</button>`).join("")}</div>
+    <p class="hjalp">Uppgifter som behöver gås igenom.</p>
+    ${Object.entries(MARKNING).map(([m, [n, t]]) => `<p class="hjalp"><span class="flagga ${m}">${tecken(m)} ${n}</span> ${t}</p>`).join("")}` +
+    (attGranska.filter(p => !granskFilter || p.gransk === granskFilter).map(p =>
+      `<div class="granskrad">${bricka(p.id)} ${flagga(p)}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>`).join("") || `<p>Inga sådana just nu.</p>`);
+}
+
+/* ---------- personkortet ---------- */
+function vagMellan(a, b) {
+  const fore = {[a]: null}, ko = [a];
+  for (let i = 0; i < ko.length; i++) {
+    const p = P[ko[i]];
+    for (const [l, typ] of [[p.foraldrar, "förälder"], [p.barn, "barn"], [p.make, "make/maka"]])
+      for (const n of l) if (!(n in fore)) { fore[n] = [p.id, typ]; ko.push(n); }
+  }
+  if (!(b in fore)) return null;
+  const v = []; for (let x = b; x !== a; x = fore[x][0]) v.unshift([fore[x][1], x]);
+  return [["", a], ...v];
+}
+const kedja = v => `<ul class="kedja">${v.map(([t, i]) => `<li><em>${t}</em>${bricka(i)}</li>`).join("")}</ul>`;
+function ritaKort() {
+  const p = P[vald], g = GRENAR[gren[vald]], h = harstamning(vald);
+  const not = (...falt) => [...new Set(falt.flatMap(f => p.ref?.[f] || []))].sort((a, b) => a - b).map(n => `<sup class="ref"><button data-ref="${n}">${n}</button></sup>`).join("");
+  const saknas = (...falt) => falt.some(f => p.utan?.includes(f)) ? ' <span class="utankalla">källa saknas</span>' : "";
+  const rel = (rubrik, ids, fri = [], falt = "") => ids.length || fri.length ? `<h3>${rubrik}${not(falt)}${saknas(falt)}</h3><div class="lista">${ids.map(bricka).join("")}${fri.map(n => `<span class="bricka" style="--c:var(--stam)">${esc(n)}</span>`).join("")}</div>` : "";
+  let slaktskap = "";
+  const mal = ALLA.find(x => x.titel === jamfor);
+  if (mal && mal.id !== vald) { const v = vagMellan(vald, mal.id); slaktskap = v ? kedja(v) : "<p>Materialet visar ingen koppling mellan de två.</p>"; }
+  $("#kortet").innerHTML = `<button id="stang" aria-label="Stäng personkortet">Stäng</button>
+    <span class="marke" style="--c:var(--${g[1]})"><i class="prick"></i>${g[0]}</span> ${p.gen ? `<span class="marke">Generation ${ROM[p.gen - 1]}</span>` : ""}
+    <h2>${esc(p.namn)}</h2><div class="ar">${ar(p) || "Årtal saknas"}</div>
+    ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>` : ""}
+    <dl>${p.fodd ? `<dt>Född</dt><dd>${esc(p.fodd)}${p.fort ? ", " + esc(p.fort) : ""}${p.fort ? not("fodd", "fort") + saknas("fodd", "fort") : not("fodd") + saknas("fodd")}</dd>` : p.fort ? `<dt>Födelseort</dt><dd>${esc(p.fort)}${not("fort")}${saknas("fort")}</dd>` : ""}
+    ${p.dod ? `<dt>Död</dt><dd>${esc(p.dod)}${not("dod")}${saknas("dod")}</dd>` : ""}${p.yrke ? `<dt>Yrke</dt><dd>${esc(p.yrke)}</dd>` : ""}
+    ${p.orter.length ? `<dt>Orter</dt><dd>${p.orter.map(o => `<a href="#" data-ort="${esc(o)}">${esc(o)}</a>${p.utanOrt?.includes(o) ? ' <span class="utankalla">källa saknas</span>' : ""}`).join(", ")}</dd>` : ""}</dl>
+    <div class="rad"><button data-ga="familj">Visa familjen</button><button data-ga="solfjadern">Visa i solfjädern</button><button data-forslag="person">Rätta eller lägg till</button></div>
+    ${p.bilder.length ? `<h3>Bilder</h3><div class="bilder">${p.bilder.map(b => `<figure><img data-bild="${esc(b.b)}" alt="${esc(b.t)}" data-original="${esc(b.u)}"><figcaption>${esc(b.t)}${b.u ? ` <a href="${esc(b.u)}" target="_blank" rel="noopener">Originalet</a>` : ""}</figcaption></figure>`).join("")}</div>` : ""}
+    ${rel("Föräldrar", p.foraldrar, [], "foraldrar")}${rel("Make eller maka", partners(vald), p.makeFri, "make")}${rel("Barn", p.barn, p.barnFri, "barn")}${rel("Syskon", syskon(vald))}
+    ${p.texter.map(([r, t]) => `<h3>${esc(r)}</h3>${t}`).join("")}
+    <h3>Linjen bakåt</h3>
+    ${h.length > 1 ? kedja(h.map((i, n) => [n === 0 ? "äldst" : "", i])) : ""}
+    <p class="hjalp">${h.includes(stamfar) ? (h.at(-1) === stamfar ? "Släktens äldsta säkert kända stamfader." : "Går hela vägen till stamfadern." + (h.some(i => P[i].gransk) ? " Led märkta med ? eller ◇ är inte säkra." : "")) : "Materialet visar ingen dokumenterad linje från " + esc(P[h[0]].namn) + " till stamfadern."}</p>
+    <h3>Hur är de släkt?</h3>
+    <input id="slakt" list="namnlista" placeholder="Välj en annan person" aria-label="Jämför med person" value="${esc(jamfor)}">
+    <datalist id="namnlista">${ALLA.map(x => `<option value="${esc(x.titel)}">`).join("")}</datalist>${slaktskap}
+    <h3>Källor</h3>
+    ${p.kallor.length ? `<ol class="kallor">${p.kallor.map((k, i) => `<li data-not="${i + 1}">${k.h ? k.h : k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ol>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
+  fyllBilder($("#kortet"));
+  if (location.protocol === "file:") $("#kortet").querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
+}
+
+/* ---------- rättelser och tillägg ---------- */
+let forslagOm = null;
+function oppnaForslag(typ) {
+  const forra = forslagOm;
+  forslagOm = typ === "person" ? P[vald] : null;
+  // en påbörjad text hör till den person den skrevs om
+  if (forra !== forslagOm) $("#f-text").value = $("#f-kalla").value = "";
+  $("#forslag-om").textContent = forslagOm ? "Gäller " + forslagOm.titel : "Skriv vem det gäller och hur personen hör ihop med släkten.";
+  $("#f-typ").selectedIndex = forslagOm ? 0 : 2;
+  $("#f-status").textContent = ""; $("#f-kopia").hidden = true;
+  $("#forslag").showModal();
+}
+$("#f-stang").onclick = () => $("#forslag").close();
+$("#forslag-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(e.target));
+  const vem = forslagOm ? forslagOm.titel : "ny person";
+  const titel = `${d.typ}: ${vem}` + (forslagOm ? ` (${d.falt.toLowerCase()})` : "");
+  const text = [["Person", forslagOm ? forslagOm.titel : "(saknas i trädet)"], ["Personens sida", forslagOm ? forslagOm.id : ""], ["Typ", d.typ], ["Gäller", d.falt], ["Förslag", d.text], ["Källa", d.kalla], ["Från", d.namn]]
+    .filter(([, v]) => v).map(([k, v]) => `**${k}:** ${v}`).join("\n\n");
+  const adress = brod => DATA.arenden + "?" + new URLSearchParams({title: titel, body: brod});
+  let url = adress(text);
+  // för långa adresser avvisas av GitHub, då får texten klistras in för hand
+  const lang = url.length > 7000;
+  if (lang) {
+    url = adress("Klistra in förslaget här.");
+    const ruta = $("#f-kopia"); ruta.value = text; ruta.hidden = false; ruta.select();
+    navigator.clipboard?.writeText(text).catch(() => {});
+  }
+  window.open(url, "_blank", "noopener");
+  $("#f-status").innerHTML = (lang ? "Texten är för lång att skicka med. Den är kopierad, klistra in den i ärendet. " : "Skicka in ärendet på GitHub för att förslaget ska komma fram. ") + `<a href="${esc(url)}" target="_blank" rel="noopener">Öppnades inget? Öppna ärendet här.</a>`;
+});
+
+/* ---------- sök ---------- */
+let markerad = 0;
+function sok() {
+  const q = norm($("#sok").value.trim()), ul = $("#traffar");
+  if (!q) { ul.innerHTML = ""; return; }
+  const ord = q.split(/\s+/);
+  const t = ALLA.filter(p => ord.every(o => norm(p.titel + " " + p.orter.join(" ") + " " + (p.fy || "")).includes(o)))
+    .sort((a, b) => norm(b.titel).startsWith(q) - norm(a.titel).startsWith(q) || (a.fy || 9999) - (b.fy || 9999)).slice(0, 20);
+  markerad = 0;
+  ul.innerHTML = t.map((p, i) => `<li><button data-sok="${p.id}" class="${i ? "" : "vald"}">${esc(p.namn)}<span>${ar(p)}</span></button></li>`).join("") || `<li class="hjalp">Ingen träff. Prova en del av namnet.</li>`;
+}
+function valjTraff(id) { $("#sok").value = ""; $("#traffar").innerHTML = ""; tidlage.visaVald = tradlage.visaVald = true; linjeRot = id; linjelage.lada = null; linjelage.visaVald = true; if (vy === "kartan") vy = "familj", visa("familj"); valj(id); }
+$("#sok").addEventListener("input", sok);
+$("#sok").addEventListener("keydown", e => {
+  const b = [...document.querySelectorAll("#traffar button")];
+  if (e.key === "Escape") { $("#sok").value = ""; sok(); }
+  if (!b.length) return;
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault(); b[markerad].classList.remove("vald");
+    markerad = (markerad + (e.key === "ArrowDown" ? 1 : b.length - 1)) % b.length;
+    b[markerad].classList.add("vald"); b[markerad].scrollIntoView({block: "nearest"});
+  }
+  if (e.key === "Enter") valjTraff(b[markerad].dataset.sok);
+});
+
+/* ---------- klick ---------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-ref],#stang,#oppna-kort");
+  if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
+  if (!t) return;
+  const d = t.dataset;
+  if (t.tagName === "A") e.preventDefault();
+  if (t.id === "stang") return panel(false);
+  if (d.amne !== undefined) { amne = d.amne; if (vy !== "fordjupning") return visa("fordjupning"); ritaVy(); return void ($("#vy").scrollTop = 0); }
+  if (d.ref !== undefined) {
+    // hoppa till källan i samma ruta som siffran står i
+    const li = t.closest("#kortet,#vy").querySelector(`[data-not="${d.ref}"]`);
+    if (li) { li.scrollIntoView({block: "center"}); li.classList.add("hit"); setTimeout(() => li.classList.remove("hit"), 1800); }
+    return;
+  }
+  if (d.bild !== undefined) return visaBild(d.bild, d.text || t.alt, d.original);
+  if (t.id === "oppna-kort") return panel(true);
+  if (d.fl) { familjLage = d.fl; return visa("familj"); }
+  if (d.forslag) return oppnaForslag(d.forslag);
+  if (d.lys !== undefined) {
+    lys = !lys;
+    // se till att något av det upplysta syns i den vy man står i
+    if (lys && vy === "solfjadern") visaDirekta();
+    if (lys) tidlage.visaVald = true;
+    const y = $("#vy").scrollTop; ritaVy(); return void ($("#vy").scrollTop = y);
+  }
+  if (d.sok) return valjTraff(d.sok);
+  if (d.v) return visa(d.v);
+  if (d.mitt) { mitt = d.mitt; return valj(d.mitt, {fran: "fjader", oppna: false}); }
+  if (d.upp !== undefined) { if (d.upp) mitt = d.upp; return valj(d.upp || d.id, {fran: "fjader", oppna: !d.upp}); }
+  if (d.id) { if (d.id === vald && tradbarn[d.id]) mitt = d.id; return valj(d.id, {fran: "fjader"}); }
+  if (d.p) {
+    // andra klicket på en person i släktlinjen följer den personens linje
+    if (vy === "familj" && familjLage === "linje" && d.p === vald && linjeRot !== d.p) linjeRot = d.p, linjelage.lada = null, linjelage.visaVald = true;
+    return valj(d.p);
+  }
+  if (d.ga) {
+    if (d.ga === "solfjadern") mitt = tradbarn[vald] ? vald : (huvud[vald] || vald), fjaderLada = null;
+    if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
+    return visa(d.ga);
+  }
+  if (d.ort) { ort = d.ort; const k = DATA.platser[ort]; if (vy !== "kartan") { if (k) lada = tillLada([k[1] - 2, k[1] + 2, k[0] - 1, k[0] + 1]); $("#kortet").classList.remove("oppen"); return visa("kartan"); } return ritaVy(); }
+  if (d.gransk !== undefined) { granskFilter = d.gransk; return ritaVy(); }
+  if (d.filter) { dolda.has(d.filter) ? dolda.delete(d.filter) : dolda.add(d.filter); return ritaVy(); }
+  if (d.gren) {
+    const forsta = ALLA.filter(p => gren[p.id] === d.gren && tradbarn[p.id]).sort((a, b) => antalAttlingar(b.id) - antalAttlingar(a.id))[0];
+    if (forsta) { tradlage.visaVald = true; linjeRot = null; linjelage.lada = null; linjelage.visaVald = true; mitt = d.gren === "stam" ? stamfar : forsta.id; valj(mitt, {fran: "fjader", oppna: false}); }
+  }
+});
+document.addEventListener("change", e => { if (e.target.id === "slakt") { jamfor = e.target.value; const y = $("#kortet").scrollTop; ritaKort(); $("#kortet").scrollTop = y; } });
+document.addEventListener("pointermove", e => {
+  const tips = $("#tips"), t = e.target.closest?.("[data-tips],#fjader path[data-id]");
+  if (!t || e.pointerType === "touch") return void (tips.hidden = true);
+  const p = t.dataset.id && P[t.dataset.id];
+  tips.textContent = p ? p.namn + (ar(p) ? " · " + ar(p) : "") + (p.barn.length ? " · " + p.barn.length + " barn" : "") : t.dataset.tips;
+  tips.hidden = false;
+  tips.style.left = Math.min(e.clientX + 12, innerWidth - tips.offsetWidth - 8) + "px";
+  tips.style.top = e.clientY + 16 + "px";
+});
+const panel = oppen => { $("#kortet").classList.toggle("oppen", oppen); $(".kropp").classList.toggle("utan-panel", !oppen); };
+{
+  const dela = $("#dela"), kropp = $(".kropp"), STD = 380;
+  const sattBredd = (b, spara = true) => {
+    b = Math.round(Math.max(260, Math.min(b, kropp.clientWidth - 380)));
+    kropp.style.setProperty("--panel", b + "px"); dela.setAttribute("aria-valuenow", b);
+    if (spara) try { localStorage.setItem("birath-panel", b); } catch {}
+  };
+  try { const b = +localStorage.getItem("birath-panel"); if (b) sattBredd(b, false); } catch {}
+  dela.addEventListener("pointerdown", e => { dela.setPointerCapture(e.pointerId); dela.classList.add("drar"); e.preventDefault(); });
+  dela.addEventListener("pointermove", e => { if (dela.classList.contains("drar")) sattBredd(kropp.getBoundingClientRect().right - e.clientX - 3); });
+  for (const t of ["pointerup", "pointercancel"]) dela.addEventListener(t, () => dela.classList.remove("drar"));
+  dela.addEventListener("dblclick", () => sattBredd(STD));
+  dela.addEventListener("keydown", e => {
+    const steg = e.key === "ArrowLeft" ? 40 : e.key === "ArrowRight" ? -40 : 0;
+    if (steg) e.preventDefault(), sattBredd($("#kortet").offsetWidth + steg);
+  });
+}
+// rita om när vyns ruta ändrar storlek, av fönstret eller av personkortet
+let forraStorlek = "", omritning = 0;
+new ResizeObserver(() => {
+  const el = $("#vy"), nu = el.offsetWidth + "x" + el.offsetHeight;
+  if (nu === forraStorlek) return;
+  const forsta = !forraStorlek; forraStorlek = nu;
+  if (forsta) return;
+  cancelAnimationFrame(omritning);
+  omritning = requestAnimationFrame(() => {
+    if (vy === "solfjadern") ritaOm();
+    else if (vy === "tidslinje" || (vy === "familj" && familjLage !== "nara")) ritaVy();
+    else dragLinjer();
+  });
+}).observe($("#vy"));
+addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VYER.some(x => x[0] === v) && v !== vy) visa(v); });
+document.fonts?.ready.then(dragLinjer);
+
+$("#flikar").innerHTML = VYER.map(([v, n]) => `<button role="tab" data-v="${v}">${n}</button>`).join("");
+const forstaAr = Math.min(...ALLA.filter(p => p.fy).map(p => p.fy));
+$("#under").textContent = DATA.dolda ? `${ALLA.length} personer. Levande visas inte.` : `${ALLA.length} personer från ${forstaAr} till idag`;
+ritaKort();
+visa(VYER.some(x => x[0] === location.hash.slice(1)) ? location.hash.slice(1) : "solfjadern");
+</script>
+</body>
+</html>

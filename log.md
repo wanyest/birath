@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000029 Webbsida**: Lade till `webb/` med en interaktiv sida över släkten som byggs från personfilerna, och `docs/` med den publika versionen för GitHub Pages. Förslag om rättelser lämnas som ärenden i repot.
 * **000028 Sju fördjupningar**: Nya artiklar i [fördjupningar](fordjupning/index.md) om Marie Sophie Schwartz, Jean Piras kontrakt, smederna, Jacob Biraths lösöre, baptisterna, Fredrika i Salt Lake City och emigranterna, med bilder ur släktens dokument.
 * **000027 Joseph Biraths föräldrar**: Födelseboken 1765 i Bällefors bekräftar att [Joseph](personer/joseph-birath-1765.md) var son till smeden Anders Birath och Hedvig Westman. Två personer och en bild är tillagda.
 * **000026 Gösta Biraths gren kopplad**: Grevbäcks husförhörslängd visar att trädgårdsmästaren Jacob Birath är [Jacob född 1796](personer/jacob-birath-1796.md). Posterna är sammanslagna, nya personer är tillagda och två bilder ur kyrkböckerna ligger i `bilder/`.
