@@ -109,6 +109,6 @@ Släktforskarna på 1990-talet hade med ”Maria Sophia Birath, sambo med Gustaf
 [^slaktdata]: [Släktdata, Kvistbro födelsebok 1796](https://slaktdata.org/sokfri.php?term=Carolina+Birath&rtypff=1), avskrift.
 [^anor-sydow]: [Anbytarforum: antavla av Bo Persson, 2004](https://forum.rotter.se/index.php?topic=76875.0).
 [^anor-stolpe]: [Anbytarforum: antavla för Sven Stolpe](https://forum.rotter.se/index.php?topic=77235.0).
-[^pbf5]: [På Birath-fronten nr 5, september 1994](../dokument/pa-birath-fronten-nr5.pdf).
-[^pbf7]: [På Birath-fronten nr 7, mars 1995](../dokument/pa-birath-fronten-nr7.pdf), tillägg till sid. 81, tabell 67.
+[^pbf5]: [På Birath-fronten nr 5, september 1994](../dokument/pa-birath-fronten-nr5.pdf#page=5).
+[^pbf7]: [På Birath-fronten nr 7, mars 1995](../dokument/pa-birath-fronten-nr7.pdf#page=2), tillägg till sid. 81, tabell 67.
 [^gata]: [FamilySearch, katalogpost](https://www.familysearch.org/search/catalog/4109436).

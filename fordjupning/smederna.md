@@ -93,10 +93,10 @@ Smältsmeden [Gustaf Adolf Birath](../personer/gustaf-adolf-birath-1880.md), fö
 ## Källor
 
 [^godegard]: [Godegård C:1 b, bild 114](https://sok.riksarkivet.se/bildvisning/C0015737_00114), läst i original.
-[^pbf7]: [På Birath-fronten nr 7, mars 1995](../dokument/pa-birath-fronten-nr7.pdf).
-[^pbf6]: [På Birath-fronten nr 6, december 1994](../dokument/pa-birath-fronten-nr6.pdf), ”Kubben”.
-[^pbf5]: [På Birath-fronten nr 5, september 1994](../dokument/pa-birath-fronten-nr5.pdf).
-[^pbf4]: [På Birath-fronten nr 4, juni 1994](../dokument/pa-birath-fronten-nr4.pdf).
+[^pbf7]: [På Birath-fronten nr 7, mars 1995](../dokument/pa-birath-fronten-nr7.pdf#page=4).
+[^pbf6]: [På Birath-fronten nr 6, december 1994](../dokument/pa-birath-fronten-nr6.pdf#page=5), ”Kubben”.
+[^pbf5]: [På Birath-fronten nr 5, september 1994](../dokument/pa-birath-fronten-nr5.pdf#page=7).
+[^pbf4]: [På Birath-fronten nr 4, juni 1994](../dokument/pa-birath-fronten-nr4.pdf#page=6).
 [^blad2]: [Släkten Birath (1988), blad 2](../dokument/slakten-birath-boken-1988.pdf#page=5).
 [^blad6]: [Släkten Birath (1988), blad 6](../dokument/slakten-birath-boken-1988.pdf#page=9).
 [^blad13]: [Släkten Birath (1988), blad 13](../dokument/slakten-birath-boken-1988.pdf#page=16).
