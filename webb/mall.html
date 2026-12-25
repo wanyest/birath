@@ -105,6 +105,20 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 .syskon{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-size:14px;align-items:center;color:var(--svag)}
 .bricka{display:inline-block;border:1px solid var(--linje);border-left:4px solid var(--c);border-radius:5px;padding:2px 9px;background:var(--yta);font-size:14px;color:var(--text);text-align:left}
 span.bricka{border-style:dashed}
+/* forskningsloggen */
+.logg{max-width:760px;margin:0 auto;line-height:1.6;overflow-wrap:break-word}
+.logg h2{font:400 30px/1.2 var(--rubrik);margin:6px 0 8px}
+.logg h3.dag{position:sticky;top:-14px;z-index:2;background:var(--bg);border-bottom:1px solid var(--linje);margin:26px 0 8px;padding:8px 0 6px;font:700 19px var(--namn)}
+.logg article{background:var(--yta);border:1px solid var(--linje);border-radius:10px;padding:12px 18px;margin:12px 0}
+.logg h4{margin:0 0 6px;font:700 17px var(--namn)}
+.logg h5{margin:12px 0 4px;font-size:15px}
+.logg p,.logg ul,.logg blockquote{margin:8px 0}
+.logg ul{padding-left:22px}
+.logg a{color:var(--accent)}
+.logg blockquote{border-left:3px solid var(--linje);padding-left:12px;color:var(--svag)}
+.logg .tabell{overflow-x:auto}
+.logg table{border-collapse:collapse;font-size:14px;width:100%}
+.logg th,.logg td{border:1px solid var(--linje);padding:4px 8px;text-align:left;vertical-align:top}
 /* hela trädet */
 .val button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
 .val{gap:6px;margin-bottom:4px}
@@ -313,6 +327,7 @@ function lysKnapp() {
 /* ---------- tillstånd ---------- */
 const VYER = [["solfjadern","Solfjädern"],["familj","Familjen"],["tidslinje","Tidslinjen"],["kartan","Kartan"]];
 if (attGranska.length) VYER.push(["granska", `Att granska (${attGranska.length})`]);
+if (DATA.logg) VYER.push(["logg", "Loggen"]);
 let vy = "solfjadern", vald = stamfar, mitt = stamfar, ort = null, jamfor = "";
 
 function valj(id, {fran, oppna = true} = {}) {
@@ -338,7 +353,7 @@ function visa(v) {
 }
 function ritaVy() {
   $("#tips").hidden = true;
-  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, granska: ritaGranska})[vy]($("#vy"));
+  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, granska: ritaGranska, logg: ritaLogg})[vy]($("#vy"));
 }
 // flyttar vyns zoomknappar in i den zoombara ytan
 function knapparIYtan(el, yta, extra = "") {
@@ -562,6 +577,12 @@ function dragLinjer() {
     s.append(svg("path", {d: `M${x1} ${y1}C${x1} ${m} ${x2} ${m - 14} ${x2} ${y2}`}));
   }
   f.prepend(s);
+}
+
+/* ---------- forskningsloggen ---------- */
+function ritaLogg(el) {
+  el.innerHTML = `<div class="logg">${DATA.logg}</div>`;
+  if (location.protocol === "file:") el.querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
 }
 
 /* ---------- hela trädet ----------

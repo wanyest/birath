@@ -46,7 +46,13 @@ ALIAS = {
 }
 ROMERSKA = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"]
 RELATIONSRUBRIKER = {"Grunddata", "Beskrivning", "Maka/Make", "Make", "Maka", "Makor", "Barn", "Platser"}
+# anteckningarna som visas under fliken Loggen, relativt valvets rot
+LOGGFIL = "oversikter/forskningslogg.md"
 LANK = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
+
+
+MANADER = ["januari", "februari", "mars", "april", "maj", "juni", "juli",
+           "augusti", "september", "oktober", "november", "december"]
 
 
 def frontmatter(text):
@@ -193,6 +199,98 @@ class Valv:
                     toms()
                 stycke.append(r.lstrip("> "))
         toms()
+        return "".join(ut)
+
+    def logg(self, fran, text):
+        """Forskningsloggen som HTML. Varje "##" är en dag och varje "###" en anteckning."""
+        ut, lista, stycke, tabell, citat = [], [], [], [], []
+        oppen = False  # en anteckning som ska stängas
+
+        def rad_html(t):
+            return re.sub(r"`([^`]+)`", r"<code>\1</code>", self.inline(fran, t))
+
+        def toms():
+            if stycke:
+                ut.append(f"<p>{rad_html(' '.join(stycke))}</p>")
+                stycke.clear()
+            if citat:
+                ut.append(f"<blockquote>{rad_html(' '.join(citat))}</blockquote>")
+                citat.clear()
+            if lista:
+                djup = 0
+                for niva, punkt in lista:
+                    niva = min(niva, djup + 1)
+                    if niva > djup:
+                        # en underlista hör hemma inuti punkten före
+                        if djup:
+                            ut[-1] = ut[-1].removesuffix("</li>")
+                        ut.append("<ul>")
+                    while djup > niva:
+                        ut.append("</ul></li>")
+                        djup -= 1
+                    djup = niva
+                    ut.append(f"<li>{rad_html(punkt)}</li>")
+                ut.append("</ul>" + "</li></ul>" * (djup - 1))
+                lista.clear()
+            if tabell:
+                rader = [[c.strip() for c in r.strip("|").split("|")] for r in tabell
+                         if not re.fullmatch(r"[|\s:-]+", r)]
+                huvud, *resten = rader or [[]]
+                ut.append('<div class="tabell"><table><tr>' + "".join(f"<th>{rad_html(c)}</th>" for c in huvud) + "</tr>"
+                          + "".join("<tr>" + "".join(f"<td>{rad_html(c)}</td>" for c in r) + "</tr>" for r in resten)
+                          + "</table></div>")
+                tabell.clear()
+
+        def stang():
+            nonlocal oppen
+            toms()
+            if oppen:
+                ut.append("</article>")
+                oppen = False
+
+        for rad in text.replace("\r", "").split("\n"):
+            r = rad.strip()
+            rubrik = re.match(r"(#{1,6})\s+(.*)", r)
+            punkt = re.match(r"(\s*)(?:[-*]|\d+\.)\s+(.*)", rad)
+            if not r or r == "---":
+                # en tom rad mellan två punkter bryter inte listan
+                if not lista:
+                    toms()
+            elif rubrik:
+                niva, titel = len(rubrik.group(1)), rubrik.group(2)
+                if niva <= 2:
+                    stang()
+                    datum = re.match(r"(\d{4})-(\d\d)-(\d\d)\b(.*)", titel)
+                    if datum and 1 <= int(datum.group(2)) <= 12:
+                        titel = f"{int(datum.group(3))} {MANADER[int(datum.group(2)) - 1]} {datum.group(1)}{datum.group(4)}"
+                    klass = ' class="dag"' if niva == 2 else ""
+                    ut.append(f"<h{niva + 1}{klass}>{rad_html(titel)}</h{niva + 1}>")
+                elif niva == 3:
+                    stang()
+                    ut.append(f"<article><h4>{rad_html(titel)}</h4>")
+                    oppen = True
+                else:
+                    toms()
+                    ut.append(f"<h5>{rad_html(titel)}</h5>")
+            elif punkt:
+                if stycke or tabell or citat:
+                    toms()
+                lista.append([1 + len(punkt.group(1).expandtabs()) // 2, punkt.group(2)])
+            elif r.startswith("|"):
+                if stycke or lista or citat:
+                    toms()
+                tabell.append(r)
+            elif r.startswith(">"):
+                if stycke or lista or tabell:
+                    toms()
+                citat.append(r.lstrip("> "))
+            elif lista and rad[:1].isspace():
+                lista[-1][1] += " " + r  # fortsättningsrad i en punkt
+            else:
+                if lista or tabell or citat:
+                    toms()
+                stycke.append(r)
+        stang()
         return "".join(ut)
 
     def bygg(self):
@@ -360,8 +458,14 @@ def main():
     if args.publik:
         for p in personer.values():
             p["kallor"] = [{k: v for k, v in s.items() if k != "f"} for s in p["kallor"]]
+    loggfil = valv.rot / LOGGFIL
+    # loggen är fri text som kan nämna levande
+    logg = ""
+    if loggfil.exists() and not args.utan_levande:
+        logg = valv.logg(LOGGFIL, frontmatter(loggfil.read_text(encoding="utf-8-sig"))[1])
     data = {
         "personer": personer,
+        "logg": logg,
         "publik": args.publik,
         "dolda": dolda,
         # webbadress dit rättelser skickas, se webb/rattelser.md
