@@ -50,7 +50,7 @@ Sonen Fredrik, eller Frederick Peterson, var född 2 januari 1848 i Brevik. År 
 
 ## Källor
 
-[^pbf5]: [På Birath-fronten nr 5, september 1994](../dokument/pa-birath-fronten-nr5.pdf), ”En kraftfull kvinna av Birathsläktet”.
+[^pbf5]: [På Birath-fronten nr 5, september 1994](../dokument/pa-birath-fronten-nr5.pdf#page=2), ”En kraftfull kvinna av Birathsläktet”.
 [^passagerare]: [Saints by Sea: Athenia 1862, passagerare](https://saintsbysea.byu.edu/mii/voyage/51).
 [^liljenquist]: [Scandinavian Voyage Narratives](https://user.xmission.com/~nelsonb/voyage_desc.htm), Ola N. Liljenquists självbiografi.
 [^fredrik]: [Church History Biographical Database: Frederick Peterson](https://history.churchofjesuschrist.org/chd/individual/frederick-peterson-1848?lang=eng).

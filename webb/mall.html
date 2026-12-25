@@ -420,6 +420,9 @@ function knapparIYtan(el, yta, extra = "") {
   // solfjäderns underkant ska synas också när raderna ovanför tar mer plats, annars hamnar texten utanför fönstret
   if (yta.id === "fjader") yta.style.height = `calc(100vh - ${Math.round(yta.getBoundingClientRect().top + scrollY + $("#vy").scrollTop) + 31}px)`;
 }
+// dokumenten: från filerna bredvid när sidan öppnas därifrån, annars från webben
+const filUrl = f => DATA.rot && location.protocol === "file:" ? DATA.rot + "/" + f : DATA.dokbas + f;
+const lankaDokument = el => el.querySelectorAll("a[data-fil]").forEach(a => { a.href = filUrl(a.dataset.fil); a.target = "_blank"; a.rel = "noopener"; });
 const svg = (tag, attr = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attr) e.setAttribute(k, attr[k]); if (text != null) e.textContent = text; return e; };
 
 /* ---------- solfjädern ---------- */
@@ -645,14 +648,14 @@ function ritaFordjupning(el) {
     ? `<div class="logg"><button class="knapplank" data-amne="">← Alla ämnen</button><h2>${esc(a.titel)}</h2>${a.html}</div>`
     : `<div class="logg"><h2>Fördjupning</h2><div class="amnen">${DATA.amnen.map(x => `<button data-amne="${esc(x.id)}"><b>${esc(x.titel)}</b>${x.kort ? `<span>${esc(x.kort)}</span>` : ""}</button>`).join("")}</div></div>`;
   fyllBilder(el);
-  if (location.protocol === "file:") el.querySelectorAll("a[data-fil]").forEach(x => { x.href = DATA.rot + "/" + x.dataset.fil; x.target = "_blank"; });
+  lankaDokument(el);
 }
 
 /* ---------- forskningsloggen ---------- */
 function ritaLogg(el) {
   el.innerHTML = `<div class="logg">${DATA.logg}</div>`;
   fyllBilder(el);
-  if (location.protocol === "file:") el.querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
+  lankaDokument(el);
 }
 
 /* ---------- hela trädet ----------
@@ -993,9 +996,9 @@ function ritaKort() {
     <input id="slakt" list="namnlista" placeholder="Välj en annan person" aria-label="Jämför med person" value="${esc(jamfor)}">
     <datalist id="namnlista">${ALLA.map(x => `<option value="${esc(x.titel)}">`).join("")}</datalist>${slaktskap}
     <h3>Källor</h3>
-    ${p.kallor.length ? `<ol class="kallor">${p.kallor.map((k, i) => `<li data-not="${i + 1}">${k.h ? k.h : k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f && location.protocol === "file:" ? `<a href="${DATA.rot}/${k.f}" target="_blank">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ol>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
+    ${p.kallor.length ? `<ol class="kallor">${p.kallor.map((k, i) => `<li data-not="${i + 1}">${k.h ? k.h : k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f ? `<a href="${esc(filUrl(k.f))}" target="_blank" rel="noopener">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ol>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
   fyllBilder($("#kortet"));
-  if (location.protocol === "file:") $("#kortet").querySelectorAll("a[data-fil]").forEach(a => { a.href = DATA.rot + "/" + a.dataset.fil; a.target = "_blank"; });
+  lankaDokument($("#kortet"));
 }
 
 /* ---------- rättelser och tillägg ---------- */
