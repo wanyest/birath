@@ -239,7 +239,8 @@ class Valv:
             kallor = []
             for s in sources:
                 res = s.get("resource", "")
-                mal = malet(rel, res) if re.search(r"\.(pdf|md)$", res, re.I) else ""
+                lokal = not re.match(r"https?://", res) and re.search(r"\.(pdf|md)$", res, re.I)
+                mal = malet(rel, res) if lokal else ""
                 k = {"t": s.get("title") or res}
                 if re.match(r"https?://", res):
                     k["u"] = res
