@@ -1,0 +1,55 @@
+---
+type: Person
+title: "Gustaf Wilhelm Birath (1846 - 1921)"
+description: "Son till Conrad Birath. Gift med Johanna Lovisa Karlsson. 7 kända barn."
+sources:
+  - id: blad-27
+    resource: "../dokument/slakten-birath-boken-1988.pdf#page=30"
+    title: "Släkten Birath (1988), blad 27 (PDF-sida 30)"
+  - id: geneanet-svarta-2
+    resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 2"
+  - id: geneanet-svarta-1
+    resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 1"
+  - id: geneanet-svarta-3
+    resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 3"
+generation: "VIII"
+fodd: "1846-05-04"
+dod: "1921-03-25"
+---
+
+## Grunddata
+
+- **Generation:** VIII
+- **Född:** 1846-05-04[^geneanet-svarta-2][^blad-27]
+- **Död:** 1921-03-25[^blad-27]
+- **Föräldrar:** [Conrad Birath (1817 - 1902)](conrad-birath-1817-1902.md)[^blad-27]
+- **Make/Maka:** [Johanna Lovisa Karlsson (1848 - 1930)](johanna-louise-karlsson.md)[^blad-27]
+- **Barn:** [Gustaf Wilhelm Birath (1874 - 1875)](gustaf-wilhelm-birath-1874-1875.md)[^geneanet-svarta-1], [Gustaf Adolf Birath (1876 - 1944)](gustaf-adolf-birath-1876-1944.md)[^geneanet-svarta-2], [Johanna Emilia Birath (1879 - 1919)](johanna-emilia-birath-1879-1919.md)[^geneanet-svarta-2], [Karl Hjalmar Birath (1881 - 1945)](karl-hjalmar-birath-1881-1945.md)[^geneanet-svarta-1], [Anna Hildegard Birath (1883 - )](anna-hildegard-birath-1883.md)[^geneanet-svarta-3], [Hilda Charlotta Birath (1886 - )](hilda-charlotta-birath-1886.md)[^geneanet-svarta-3], [Wilhelm Gideon Birath (1889 - 1904)](wilhelm-gideon-birath-1889-1904.md)[^geneanet-svarta-1]
+- **Födelseort:** —
+
+## Beskrivning
+
+Son till Conrad Birath. Gift med Johanna Lovisa Karlsson. 7 kända barn.[^blad-27][^geneanet-svarta-1][^geneanet-svarta-2][^geneanet-svarta-3]
+
+Yrke: Smed vid Svartå bruk.[^blad-27]
+
+## Maka/Make
+
+- [Johanna Lovisa Karlsson (1848 - 1930)](johanna-louise-karlsson.md)[^blad-27]
+
+## Barn
+
+1. [Gustaf Wilhelm Birath (1874 - 1875)](gustaf-wilhelm-birath-1874-1875.md)[^geneanet-svarta-1]
+2. [Gustaf Adolf Birath (1876 - 1944)](gustaf-adolf-birath-1876-1944.md)[^geneanet-svarta-2]
+3. [Johanna Emilia Birath (1879 - 1919)](johanna-emilia-birath-1879-1919.md)[^geneanet-svarta-2]
+4. [Karl Hjalmar Birath (1881 - 1945)](karl-hjalmar-birath-1881-1945.md)[^geneanet-svarta-1]
+5. [Anna Hildegard Birath (1883 - )](anna-hildegard-birath-1883.md)[^geneanet-svarta-3]
+6. [Hilda Charlotta Birath (1886 - )](hilda-charlotta-birath-1886.md)[^geneanet-svarta-3]
+7. [Wilhelm Gideon Birath (1889 - 1904)](wilhelm-gideon-birath-1889-1904.md)[^geneanet-svarta-1]
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 4/5 1846).[^geneanet-svarta-2]

@@ -20,10 +20,10 @@ Min förhoppning är att alla som ser det minsta fel, eller har något ytterliga
 Jag saknar främst data om nutida Birath:are (även nyfödda bör ju vara med).
 
 - Sidorna 1-44: bildar en sammanhängande släkt.
-- Sidorna 45-48: innehåller den mystiske [Carl Johan Ludwig Birath (1855 - 1925)](../personer/carl-johan-ludwig-birath-1855-1925.md) och hans efterkommande.
+- Sidorna 45-48: innehåller den mystiske [Carl Johan Ludwig Birath (1859 - 1913)](../personer/carl-johan-ludwig-birath-1859-1913.md) och hans efterkommande.
 - Sidan 49: innehåller en Upplands-gren av släkten som nog inte ska vara så svår att "koppla på" så småningom.
 - Sidan 50: är även det en lös gren som borde kunna kopplas på granska lätt.
-- Sidan 51: behandlar den mystiske [Joseph Birath](../personer/joseph-birath.md). Frågan är om han ens är en "äkta" Birath?
+- Sidan 51: behandlar den mystiske [Joseph Birath](../personer/joseph-birath-1765.md). Frågan är om han ens är en "äkta" Birath?
 
 Om ni hör av er inom någon månad efter att ni fått den här sammanställningen, kanske jag kan komplettera ytterligare, beroende på vad jag fått in.
 

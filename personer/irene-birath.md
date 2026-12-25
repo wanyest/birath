@@ -1,34 +1,34 @@
 ---
 type: Person
 title: "Irene Birath"
-description: "Irene Birath är maka till Sven-Erik Birath och mor till Maria Birath Westman."
-generation: ""
+description: "Gift med Sven-Erik Birath. Ett känt barn."
+sources:
+  - id: anders
+    resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman"
+generation: "IX"
 fodd: ""
 dod: ""
 ---
 
 ## Grunddata
 
-- **Generation:** —
+- **Generation:** IX
 - **Född:** —
 - **Död:** —
 - **Föräldrar:** —
-- **Make/Maka:** [Sven-Erik Birath](sven-erik-birath.md)
-- **Barn:** [Maria Birath Westman](maria-birath-westman.md)
+- **Make/Maka:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^anders]
+- **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^anders]
 - **Födelseort:** —
 
 ## Beskrivning
 
-Irene Birath är maka till [Sven-Erik Birath](sven-erik-birath.md) och mor till [Maria Birath Westman](maria-birath-westman.md).
+Gift med Sven-Erik Birath. Ett känt barn.[^anders]
 
 ## Maka/Make
 
-- [Sven-Erik Birath](sven-erik-birath.md)
+- [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^anders]
 
 ## Barn
 
-1. [Maria Birath Westman](maria-birath-westman.md)
-
-## Källor
-
-Inga källor registrerade ännu.
+1. [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^anders]

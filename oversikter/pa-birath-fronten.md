@@ -102,7 +102,7 @@ Släkttidning med [Johan Birath](../personer/johan-birath.md) (Boxholm) som reda
 
 - **Ledare** — redaktören efterlyser nytt material från släkten.
 - **Stockholms-träff** — Birath-möte planerat hos Hans Hanner, Östermalmsgatan 30, lördag 8 april 1995.
-- **Tillägg och rättelser (1) till Släktsammanställning nr 5** — kompletteringar till flera tabeller: Erich Birath (f. ca 1655), Johan Birath (f. ca 1675, Längstorps hammar), Erik Birath (f. ca 1683, mästersven vid Lidefors/Håkansbol/Degerfors), Carl Elmer Birath (McKeesport, PA), Maria Sophia Birath (sambo med professor Gustaf Magnus Schwartz), Albert Karl Erik Birath (Järvsö), Erik Birath (f. 1861 i Kvistbro), Johan Alfred Birath (utvandrare till New York 1881), [Beata Stina Birat (1770 - )](../personer/beata-stina-birat-1770.md), samt personer utan känt samband.
+- **Tillägg och rättelser (1) till Släktsammanställning nr 5** — kompletteringar till flera tabeller: Erich Birath (f. ca 1655), Johan Birath (f. ca 1675, Längstorps hammar), Erik Birath (f. ca 1683, mästersven vid Lidefors/Håkansbol/Degerfors), Carl Elmer Birath (McKeesport, PA), Maria Sophia Birath (sambo med professor Gustaf Magnus Schwartz), Albert Karl Erik Birath (Järvsö), Erik Birath (f. 1861 i Kvistbro), Johan Alfred Birath (utvandrare till New York 1881), [Beata Stina Birat (1763 - 1799)](../personer/beata-stina-birat-1763-1799.md), samt personer utan känt samband.
 - **Olika yrkesgrupper i släkten** — essä om "den stora bruksdöden" på 1800-talet och hur hammarsmeder blev mjölnare eller trädgårdsmästare. Med Bengt Cromstedts och Hans Hanners funderingar kring vattenkraften som gemensam nämnare. Fallstudie: redaktörens egen gren från Eric Birath (f. 1768, hammarsmed i Svartå) → Erik (f. 1802, klensmed) → Johan (Bofors/Boxholm, lancashiresmed) → Elis → Jörgen, Nils m.fl. — de sista hammarsmederna i Sverige.
 - **Foto** — gruppbild från Johans (f. 1852) 90-årsdag 1942 med fem av sex barn: Hanna, Gustav, Johan, Elis, Anna, Gerda.
 - **Tidningsurklipp** — DN 2 februari 1995 med Evalisa Birath Lindvall (s, Göteborg) i Bryssel.
@@ -117,8 +117,8 @@ Släkttidning med [Johan Birath](../personer/johan-birath.md) (Boxholm) som reda
 ### Nya Birath-grenar som tillkom via tidningen
 
 - **Pedher Bijrhath** (1645, Kumla) — möjligt tidigare led före [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md); osäkert. (nr 2)
-- **Adam Birath** (f. ca 1775, Västergötland) — undersökt av Hans Hanner; ej säkert ansluten till huvudstammen. (nr 2) Skiljer sig från [Adam Birath (1820 - )](../personer/adam-birath-1820.md) i Ramundeboda.
-- **Jan Erland Birath** (1817 Nysund – 1901) + Gustava Seljat (1819 Valåsen – 1914) — gren i Värmland; skiljer sig från [Johan Erland Birath (1789 - 1866)](../personer/johan-erland-birath-1789-1866.md). (nr 5)
+- **Adam Birath** (f. ca 1775, Västergötland) — undersökt av Hans Hanner; ej säkert ansluten till huvudstammen. (nr 2) Se [personsidan](../personer/adam-birath-1775.md).
+- **Jan Erland Birath** (1817 Nysund – 1901) + Gustava Seljat (1819 Valåsen – 1914) — gren i Värmland. Se [personsidan](../personer/jan-erland-birath-1817-1901.md). (nr 5)
 - **Karl Birath** (f. 1882 Karlberg Solna) — Stockholmsgren. (nr 5)
 - **Albert Karl Erik Birath** (f. 1882, Järvsö-bagaren) — övertog sin bror Knut Fredriks bageri 1925; gift med Anna från Rättvik; barn Erik (1908), Märta (1910), Inga, Knut (1919); dog 1942. (nr 6 & 7)
 - **Fredrika Birath-Tiderman** (1804 Årebergs bruk Kyrkefalla – ca 1901 Salt Lake City) — Kyrkefallagren som emigrerade till USA 1862 och nådde mormonsamhället i Utah; nådde 97 år. (nr 5)
@@ -135,7 +135,7 @@ Släkttidning med [Johan Birath](../personer/johan-birath.md) (Boxholm) som reda
 ### Tillägg till existerande profiler i valvet
 
 - [Jacob Birat (1730 - 1804)](../personer/jacob-birat-1730-1804.md) — bouppteckning 12/2 1794 publicerad (nr 3).
-- [Beata Stina Birat (1770 - )](../personer/beata-stina-birat-1770.md) — gift 2/11 1783 med Anders Spongberg (nr 7).
+- [Beata Stina Birat (1763 - 1799)](../personer/beata-stina-birat-1763-1799.md) — gift 2/11 1783 med Anders Spongberg (nr 7).
 - [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md) — Pedher Bijrhath och Pira-teorierna (nr 2).
 
 ### Bidragsgivare och medforskare
