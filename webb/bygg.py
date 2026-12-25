@@ -633,6 +633,10 @@ def main():
         "dolda": dolda,
         # adressen för nytt ärende på GitHub, dit förslagen går, se webb/rattelser.md
         "arenden": installningar["arenden"],
+        # mellantjänsten som tar emot förslag utan GitHub-konto, se webb/cloudflare.md
+        "mottagare": installningar.get("mottagare", ""),
+        "turnstile": installningar.get("turnstile", ""),
+        "sida": installningar.get("webbadress", ""),
         # namnet tas bara med om personen själv finns med i sidan
         "mstad": next((p["namn"] for p in personer.values() if p["namn"] == "Sven-Erik Birath"), ""),
         "platser": PLATSER,
