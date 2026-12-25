@@ -13,7 +13,6 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 
 - [Erik Birat (1650 - )](../personer/erik-birat-1661.md): Födelseåret är osäkert: släktregistret 1988 anger ”ca 1650 (eventuellt i utlandet)”, boken blad 1 anger ”1661?”. Han är inte återfunnen i något arkiv; namnet sluts av sönernas patronymikon Ersson. Nyare forskning (Släktsammanställning nr 5, rättad i *På Birath-fronten* nr 7) räknar med en Erich Birath född ca 1655, änkan Catharina i Hova 1700–1702 och sönerna Johan (född ca 1675) och Erik (född ca 1683). Sammanställningen finns inte i mappen.
 - [Erik Ersson Birat (1683 - 1757)](../personer/erik-ersson-birat-1683-1757.md): Födelseår 1683 eller 1684. Brevet 1987 anger ”1684 eller 1685”.
-- [Johan Birat (1726 - 1800)](../personer/johan-birat-1726-1800.md): Boken blad 2 har ”1617” överstruket/felskrivet framför 1726; brevet och registret anger 1726.
 - [Erik Ivar Birath (1887 - 1965)](../personer/erik-ivar-birath-1887.md): Dopboken 1887 säger att han var Karl Gustafs och Johannas åttonde barn. Vi känner sju, så ett syskon saknas.
 - [Anders Olsson (Kolaretorp)](../personer/anders-olsson-kolaretorp.md): Ny person ur vigselboken 1829, bror till Maria Olsdotter. Att de har samma far är en slutsats av efternamnet.
 - [Inga Birath (Erik Ivars dotter) (1918 - )](../personer/inga-birath-erik-ivars-dotter.md): Att bokens Inga är Ingegerd Vaielit (född 27/5 1918) är en slutsats. Stämmer det?
