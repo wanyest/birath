@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000046 Abraham Biraat 1690**: ny, osäker person: [Abraham](personer/abraham-biraat-1690.md), döpt i Finnerödja och troligen son till Erik Birat.
 * **000045 Abrahams far**: Finnerödjas dopkladd 1690 (räkenskapsboken, bild 34) har ”Erik Birats barn Abraham”. [Namnartikeln](fordjupning/namnet-birath.md) är kompletterad.
 * **000044 Johan Birats dop 1726**: [Johan Birat](personer/johan-birat-1726-1800.md) är belagd i Nysunds dopbok och inte längre markerad som osäker.
 * **000043 Äldre original**: [Namnartikeln](fordjupning/namnet-birath.md) har fått två belägg till ur originalen: Abraham Biraat döpt i Finnerödja 1690 och Johan Birats dop i Nysund 1726 (Nysund C:2, bild 127).
