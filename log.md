@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-25
+* **000026 Sju fördjupningar**: Nya artiklar i [fördjupningar](fordjupning/index.md) om Marie Sophie Schwartz, Jean Piras kontrakt, smederna, Jacob Biraths lösöre, baptisterna, Fredrika i Salt Lake City och emigranterna, med bilder ur släktens dokument.
 * **000025 Källhänvisningar**: Alla källposter i personfilerna har fått id och [^id] efter uppgifterna, PDF-källorna länkar till rätt sida. Uppgifter utan belägg är märkta (källa saknas).
 * **000024 Fördjupning och bilder**: Ny mapp [fördjupningar](fordjupning/index.md) och ny mapp `bilder/`. Fotnoter på Pira- och Byraat-sidorna.
 * **000023 Forskningslogg**: Ny sida, [forskningsloggen](oversikter/forskningslogg.md), med läsbara anteckningar om efterforskningen.
