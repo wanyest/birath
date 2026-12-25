@@ -47,7 +47,7 @@ Här är den direkta linjen så som den står i kyrkböckerna, utan omvägen öv
 
 ## 1690: en hammarsmed begravs
 
-I Godegård begravs ”hammarsmeden Johan Bierhatt”, 70 år gammal. Det är stamfadern [Johan Byraat](../personer/johan-byraat-1620-1690.md), och stavningen är prästens egen.[^godegard] Mer om namnet finns i [Pira, Byraat och Birath](namnet-birath.md).
+I Godegård begravs ”hammarsmeden Johan Bierhatt”, 70 år gammal. Det är stamfadern [Johan Byraat](../personer/johan-byraat-1620-1690.md), och stavningen är prästens egen.[^godegard] Mer om namnet finns i [Namnet Birath genom tiden](namnet-birath.md).
 
 ![Begravningen 1690. Godegård C:1 b, bild 114.](../bilder/godegard-1690-johan-bierhatt.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0015737_00114)
 
