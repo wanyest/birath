@@ -24,6 +24,9 @@ sources:
   - id: pension1928
     resource: "https://data.riksdagen.se/dokument/DPK0354"
     title: "Riksdagens skrivelse 1928 nr 354"
+  - id: folk1890
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birat&Folk1890=true&AvanceradSok=False&postid=Folk_101393519&tab=post#tab"
+    title: "Folkräkningen 1890, familjen i Dörarp"
   - id: blad45
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=48"
     title: "Släkten Birath (1988), blad 45"
@@ -58,7 +61,7 @@ I november 1944 utsågs B. K. Birath, då titulerad tygverkmästare, till en sta
 
 ## Släkten bakom
 
-Bror var son till snickaren [Carl Johan Ludwig Birath](../personer/carl-johan-ludwig-birath-1859-1913.md) och Johanna Matilda Westerberg. Farfadern [Carl Ludwig](../personer/carl-ludwig-birath-1830.md) var trädgårdsdräng i Stockholm.[^blad45] Carl Ludwig-grenen är fortfarande inte kopplad till huvudsläkten.
+Bror var son till snickaren [Carl Johan Ludwig Birath](../personer/carl-johan-ludwig-birath-1859-1913.md) och Johanna Matilda Westerberg. Farfadern [Carl Ludwig](../personer/carl-ludwig-birath-1830.md) var trädgårdsdräng i Stockholm.[^blad45] I folkräkningen 1890 bor familjen i Dörarp, där Bror föddes, och fadern skrivs Birat.[^folk1890] Carl Ludwig-grenen är fortfarande inte kopplad till huvudsläkten.
 
 ## Källor
 
@@ -69,5 +72,6 @@ Bror var son till snickaren [Carl Johan Ludwig Birath](../personer/carl-johan-lu
 [^styrelse1945]: [Berättelse om vad i rikets styrelse sig tilldragit, 1945](https://data.riksdagen.se/dokument/E640Rber), försvarsdepartementet, utredning 35.
 [^bageri1895]: [Motion 1895 nr 88 i andra kammaren](https://data.riksdagen.se/dokument/CS2O88), bilaga B.
 [^pension1928]: [Riksdagens skrivelse 1928 nr 354](https://data.riksdagen.se/dokument/DPK0354).
+[^folk1890]: [Folkräkningen 1890](https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birat&Folk1890=true&AvanceradSok=False&postid=Folk_101393519&tab=post#tab).
 [^blad45]: [Släkten Birath (1988), blad 45](../dokument/slakten-birath-boken-1988.pdf#page=48).
 [^portratt]: [Porträttet på Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bror_Birath_SPA_%28cropped%29.jpg), ur Porträttarkiv.se, CC BY 4.0.
