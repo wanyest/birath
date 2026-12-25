@@ -63,12 +63,20 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 .stig{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;font-size:14px;color:var(--svag)}
 .stig button{border:0;background:none;padding:1px 3px;text-decoration:underline;text-underline-offset:3px}
 /* solfjädern */
-#fjader{display:block;width:100%;height:calc(100vh - 285px);min-height:420px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;box-shadow:inset 0 2px 14px color-mix(in srgb,var(--text) 9%,transparent)}
+#fjader{display:block;width:100%;height:calc(100vh - 235px);min-height:420px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;box-shadow:inset 0 2px 14px color-mix(in srgb,var(--text) 9%,transparent)}
 #fjader.drar,#fjader.drar path{cursor:grabbing}
 #fjader path{vector-effect:non-scaling-stroke}
 .zoom button{min-width:40px}
 .zoom button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 .zoom .lyser{font-size:14px;color:var(--svag)}
+/* knapparna ligger inne i den zoombara ytan, uppe till höger */
+.zoomyta{position:relative;margin-top:8px}
+.zoomyta>.rad.zoom{position:absolute;z-index:3;top:10px;right:10px;max-width:calc(100% - 20px);justify-content:flex-end;gap:6px;pointer-events:none}
+.zoomyta>.rad.zoom>*{pointer-events:auto}
+.zoomyta>.rad.zoom button{background:var(--yta);box-shadow:var(--skugga);padding:4px 10px;font-size:14px;min-height:32px}
+.zoomyta>.rad.zoom button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.zoomyta>.rad.zoom .lyser{background:color-mix(in srgb,var(--yta) 92%,transparent);border-radius:6px;padding:3px 8px;text-align:right}
+.tidyta>.rad.zoom{top:32px;right:24px;max-width:calc(100% - 34px)}
 #fjader path.ljus{fill:color-mix(in srgb,var(--c) 72%,var(--yta))}
 #fjader .dov{opacity:.13}
 #fjader path.dov:hover{opacity:.5}
@@ -344,6 +352,13 @@ function forklaring(filter) {
     `<li><button ${filter ? `data-filter="${g}" aria-pressed="${!dolda.has(g)}"` : `data-gren="${g}"`} style="--c:var(--${c})"><i class="prick"></i>${n}</button></li>`).join("") +
     Object.keys(MARKNING).filter(m => ALLA.some(p => p.gransk === m)).map(m => `<li><span class="flagga ${m}">${tecken(m)} ${MARKNING[m][0]}</span></li>`).join("") + `</ul>`;
 }
+// flyttar vyns zoomknappar in i den zoombara ytan
+function knapparIYtan(el, yta, extra = "") {
+  const omslag = document.createElement("div");
+  omslag.className = "zoomyta " + extra;
+  yta.before(omslag);
+  omslag.append(yta, el.querySelector(".rad.zoom"));
+}
 const svg = (tag, attr = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attr) e.setAttribute(k, attr[k]); if (text != null) e.textContent = text; return e; };
 
 /* ---------- solfjädern ---------- */
@@ -393,6 +408,7 @@ function ritaFjader(el) {
   c.append(svg("text", {"text-anchor": "middle", y: rader.length * 11 + 16, "font-size": 13, opacity: .7}, ar(P[mitt])));
   s.append(c);
   const etiketter = svg("g"); s.append(etiketter); el.append(s);
+  knapparIYtan(el, s);
   const ritaEtiketter = () => {
     const ruta = s.getBoundingClientRect(), [vx, vy, vb, vh] = fjaderLada, k = Math.min(ruta.width / vb, ruta.height / vh); // bildpunkter per enhet
     if (!k) return;
@@ -609,6 +625,7 @@ function ritaTrad(el) {
     <p class="hjalp">Äldsta ledet står till vänster och barnen till höger. Zooma med mushjulet eller genom att nypa, och dra för att flytta. Klicka på en person för att se uppgifterna.</p>`;
   const s = svg("svg", {id: "trad", role: "img", "aria-label": "Hela släktträdet"});
   el.append(s);
+  knapparIYtan(el, s);
   const ovanfor = s.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
   s.style.height = Math.max(340, el.clientHeight - ovanfor - 26) + "px";
   const kort = (t, max) => t.length > max ? t.slice(0, max - 1) + "…" : t;
@@ -692,6 +709,7 @@ function ritaTid(el) {
     <p class="hjalp">${folk.length} personer med känt födelseår, ${utan} utan årtal visas inte. Zooma med mushjulet eller genom att nypa, och dra för att flytta. Ett streck som tonar bort betyder att dödsåret saknas.</p></div>
     <div class="tidruta" id="tidruta"></div>`;
   const ruta = el.querySelector("#tidruta");
+  knapparIYtan(el, ruta, "tidyta");
   const ovanfor = ruta.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
   ruta.style.height = Math.max(320, el.clientHeight - ovanfor - 26) + "px";
   const n = folk.length || 1, W = ruta.clientWidth, minH = Math.min(19, (ruta.clientHeight - AXEL - 6) / n), zmin = minH / 19, zmax = 6;
@@ -769,12 +787,13 @@ const personerPa = o => ALLA.filter(p => p.orter.includes(o)).sort((a, b) => (a.
 function ritaKarta(el) {
   const antal = {}; for (const p of ALLA) for (const o of p.orter) antal[o] = (antal[o] || 0) + 1;
   lada ||= tillLada(UTSNITT.alla);
-  el.innerHTML = `<div class="rad"><button data-utsnitt="alla">Mellansverige</button><button data-utsnitt="trakten">Trakten kring Kvistbro</button><button data-zoom="0.7">Zooma in</button><button data-zoom="1.4">Zooma ut</button></div>
+  el.innerHTML = `<div class="rad zoom"><button data-utsnitt="alla">Mellansverige</button><button data-utsnitt="trakten">Trakten kring Kvistbro</button><button data-zoom="0.7">Zooma in</button><button data-zoom="1.4">Zooma ut</button></div>
     <p class="hjalp">Cirkelns storlek visar hur många personer som har orten noterad. Klicka på en ort. Lägena är ungefärliga. Sjödata © OpenStreetMap-bidragsgivare.</p>`;
   const s = svg("svg", {id: "karta", role: "img", "aria-label": "Karta över orter i släkten"});
   for (const [land, ringar] of Object.entries(DATA.karta))
     s.append(svg("path", {class: land === "Sweden" ? "se" : land === "Sjoar" ? "sjo" : "", d: ringar.map(r => "M" + r.map(([a, b]) => px(a).toFixed(1) + " " + py(b).toFixed(1)).join("L") + "Z").join("")}));
   const lager = svg("g"); s.append(lager); el.append(s);
+  knapparIYtan(el, s);
   const rita = () => {
     s.setAttribute("viewBox", lada.join(" "));
     const r = s.getBoundingClientRect(), skala = Math.max(lada[2] / r.width, lada[3] / r.height);
