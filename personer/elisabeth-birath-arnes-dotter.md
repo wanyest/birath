@@ -15,7 +15,7 @@ dod: ""
 - **Generation:** X
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Arne Birath](arne-birath.md)
+- **Föräldrar:** [Arne Birath (1930 - )](arne-birath.md)
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —

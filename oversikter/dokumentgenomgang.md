@@ -42,7 +42,7 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Anna Söderlund | ingen |
 | Anna Stina Persdotter (1823 - 1900) | [Anna Stina Persdotter (1822 - 1900)](../personer/anna-stina-persdotter-1822-1900.md) |
 | Annet Sofia Birath (1838 - ) | ingen |
-| Arne Birath (1907 - ) | [Arne Birath](../personer/arne-birath.md) |
+| Arne Birath (1907 - ) | [Arne Birath (1930 - )](../personer/arne-birath.md) |
 | August Birath (Kyrkefalla) (1857 - ) | [August Birath (1824 - )](../personer/august-birath-1824.md) |
 | Augusta Mathilda Birath (1842 - ) | ingen |
 | Beata Stina Birat (1770 - ) | ingen |

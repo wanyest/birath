@@ -19,6 +19,8 @@ sources:
     title: "Riksarkivet: Kvistbro C:8 (SE/ULA/10675/C/8), bild 9"
   - resource: "https://sok.riksarkivet.se/bildvisning/C0050766_00075"
     title: "Riksarkivet: Hova E I:4 (SE/GLA/13222/E I/4), bild 75"
+  - resource: "https://sok.riksarkivet.se/bildvisning/00101997_00048"
+    title: "Riksarkivet: Hova F:5 (SE/GLA/13222/F/5), bild 48"
 generation: "VII"
 fodd: "1842-01-06"
 dod: "1924-10-22"
@@ -69,3 +71,4 @@ Smed. Enligt boken hade Erik Ivar flera syskon, varav ett hade tio eller elva ba
 - Tillägg: när sonen Erik Ivar föddes 1887 bodde paret i Västerhemtorp. Dopboken anger att de var baptister och vägrade dopet, och att barnet var deras åttonde (original: Hova C:8, [bild 110](https://sok.riksarkivet.se/bildvisning/A0017851_00110)).
 - Bekräftar: född 6/1 1842 och döpt 8/1, Högstena ägor, son till smeden Erik Birath och Maja Olsdotter (original: Kvistbro C:8, [bild 9](https://sok.riksarkivet.se/bildvisning/C0001550_00009)).
 - Bekräftar: vigsel 2/12 1865 i Hova, nr 33 (lysning 8/10). Drängen Karl Gustaf Birath, född 6/1 1842, och pigan Johanna Johansdotter, född 1/3 1843, i Västerhemtorp (original: Hova E I:4, [bild 75](https://sok.riksarkivet.se/bildvisning/C0050766_00075)).
+- Bekräftar: död 22/10 1924, smed, av slag, begravd 2/11 (original: Hova F:5, [bild 48](https://sok.riksarkivet.se/bildvisning/00101997_00048)).

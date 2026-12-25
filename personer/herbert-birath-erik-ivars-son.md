@@ -9,6 +9,8 @@ sources:
     title: "cashol.se (Stefan Holmström): Håkan Birath, med hänvisning till kyrkböcker"
   - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
+  - resource: "https://sok.riksarkivet.se/bildvisning/00074680_00194"
+    title: "Riksarkivet: Mariestad A II a:12 (SE/GLA/13361/A II a/12), bild 194 (sida 822a)"
 generation: "IX"
 fodd: "1921-02-12"
 dod: "1953-09-28"
@@ -41,3 +43,4 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Birgit Elisabet
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1810&tree=3) anger född 12/2 1921, död 28/9 1953, med hänvisning till kyrkböcker. Sidan heter Yngve Herbert. Han gifte sig 24/5 1947 och hade sonen Håkan, vilket stämmer med bokens ”Herbert, 2 barn Kristina, Håkan”.
 - Bekräftar: Sveriges dödbok har födelsedatum 12/2 1921 och födelseförsamling Hova (Sveriges dödbok via Släktdata).
+- Bekräftar: Yngve Herbert, son till Erik Ivar och Märta, född 12/2 1921 i Hova (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).

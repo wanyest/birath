@@ -9,6 +9,8 @@ sources:
     title: "cashol.se (Stefan Holmström): Erik Gilbert Birath, med hänvisning till kyrkböcker"
   - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
+  - resource: "https://sok.riksarkivet.se/bildvisning/00074680_00194"
+    title: "Riksarkivet: Mariestad A II a:12 (SE/GLA/13361/A II a/12), bild 194 (sida 822a)"
 generation: "IX"
 fodd: "1916-11-08"
 dod: "1993-06-28"
@@ -34,3 +36,4 @@ Ogift, Mariestad.
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1808&tree=3) anger född 8/11 1916, död 28/6 1993, med hänvisning till kyrkböcker. Han var ogift, vilket stämmer med boken.
 - Bekräftar: Sveriges dödbok har födelsedatum 8/11 1916 och födelseförsamling Hova (Sveriges dödbok via Släktdata).
+- Bekräftar: son till Erik Ivar och Märta, född 8/11 1916 i Hova (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).

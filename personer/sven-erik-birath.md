@@ -13,10 +13,11 @@ sources:
     title: "Uppgift från Anders Westman"
   - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
+  - resource: "https://sok.riksarkivet.se/bildvisning/00074719_00134"
+    title: "Riksarkivet: Mariestad C:14 (SE/GLA/13361/C/14), bild 134"
 generation: "IX"
 fodd: "1924-09-23"
 dod: ""
-granskning: "osaker"
 ---
 
 ## Grunddata
@@ -48,9 +49,5 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2
 
 ## Uppgifter från nätet
 
+- Bekräftar: född 23/9 1924, son till vaktmästaren Erik Ivar Birath (född 31/7 1887) och Märta Eugenia Johansson (född 26/7 1893) i Tingshuset. Döpt 2/12 (original: Mariestad C:14, [bild 134](https://sok.riksarkivet.se/bildvisning/00074719_00134)).
 - Bekräftar: Sveriges dödbok har Sven Erik Birath, född 23/9 1924 i Mariestad, och Anders Westman har bekräftat att det är han (Sveriges dödbok via Släktdata).
-
-## Att granska
-
-- Kopplingen uppåt vilar på bokens blad 29: ”Sven-Erik Birath, 2 barn: Mia och Kent”. Att det är denne Sven-Erik stöds av att Maria Birath Westman kallas Mia och står som ”Mia Birath Westman, Mariestad” bland tidningens abonnenter 1994 (*På Birath-fronten* nr 5). Bekräfta gärna.
-- Att Märta Eugenia Johansson är mor är en slutsats: Erik Ivar gifte sig med henne 1915, men cashol.se tar inte upp detta barn.

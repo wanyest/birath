@@ -9,6 +9,8 @@ sources:
     title: "cashol.se (Stefan Holmström): Ann Marie Lisbet Birath, med hänvisning till kyrkböcker"
   - resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
+  - resource: "https://sok.riksarkivet.se/bildvisning/00074680_00194"
+    title: "Riksarkivet: Mariestad A II a:12 (SE/GLA/13361/A II a/12), bild 194 (sida 822a)"
 generation: "IX"
 fodd: "1922-12-25"
 dod: "1975-10-17"
@@ -44,3 +46,4 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Ulla Kristina M
 
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I424&tree=3) anger född 25/12 1922, död 17/10 1975, med hänvisning till kyrkböcker. Sidan heter Anders Robert.
 - Bekräftar: Sveriges dödbok har födelsedatum 25/12 1922 och födelseförsamling Hova (Sveriges dödbok via Släktdata).
+- Bekräftar: Anders Robert, son till Erik Ivar och Märta, född 25/12 1922 i Hova (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).

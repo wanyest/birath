@@ -403,7 +403,7 @@
 * [Anna Hildegard Birath (1883 - )](anna-hildegard-birath-1883.md) - Dotter till Gustaf Wilhelm Birath.
 * [Anna Jäderlund (1880 - 1958)](anna-jaderlund-1880-1958.md) - Gift med Gustaf Adolf Birath. 7 kända barn.
 * [Anna Lovisa Birath (Gustaf Adolfs dotter)](anna-lovisa-birath-gustaf-adolfs-dotter.md) - Dotter till Gustaf Adolf Birath och Lovisa Edgren.
-* [Arne Birath](arne-birath.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson. 2 kända barn.
+* [Arne Birath (1930 - )](arne-birath.md) - Son till Erik Ivar Birath och Märta Eugenia Johansson. 2 kända barn.
 * [Artur Birath (1877 - )](artur-birath-1877.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson. Gift med Ragnhild Maria Molin. 2 kända barn.
 * [Axel Birath (1883 - )](axel-birath-1883.md) - Son till Frans Gustaf Birath och Johanna Kristina Sjögren.
 * [Axel Hjalmar Birath (1919 - )](axel-hjalmar-birath-1919.md) - Son till Frans Oskar Birath och Johanna Espman. Gift med Märta Fredriksson.
@@ -454,9 +454,9 @@
 * [Hildur Eriksson (1897 - 1978)](hildur-eriksson-1897-1978.md) - Gift med Sven Birath. 2 kända barn.
 * [Hugo Birath (1893 - )](hugo-birath-1893.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson.
 * [Inga Birath](inga-birath.md) - Dotter till Albert Karl Erik Birath och Anna (från Rättvik).
-* [Inga Birath (Erik Ivars dotter)](inga-birath-erik-ivars-dotter.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
+* [Inga Birath (Erik Ivars dotter) (1918 - )](inga-birath-erik-ivars-dotter.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Inga Wallin](inga-wallin.md) - Gift med Bror Birath. 2 kända barn.
-* [Ingrid Birath](ingrid-birath.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
+* [Ingrid Birath (1929 - )](ingrid-birath.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Ingrid Johanna Birath (1912 - )](ingrid-johanna-birath-1912.md) - Dotter till Frans Oskar Birath och Johanna Espman.
 * [Irene Birath](irene-birath.md) - Gift med Sven-Erik Birath. Ett känt barn.
 * [Johanna Emilia Birath (1879 - 1919)](johanna-emilia-birath-1879-1919.md) - Dotter till Gustaf Wilhelm Birath.
@@ -473,7 +473,7 @@
 * [Lisa Birath (1898 - )](lisa-birath-1898.md) - Dotter till Johan Fritjof Birath och Jenny Matilda Edlund.
 * [Margareta Eliasson](margareta-eliasson.md) - Gift med Nils Elis Birath. 4 kända barn.
 * [Margit Gren (1921 - )](margit-gren-1921.md) - Gift med Elis Jörgen Birath. Ett känt barn.
-* [Marie Birath](marie-birath.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
+* [Marie Birath (1933 - )](marie-birath.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Märta Birath (1910 - )](marta-birath-1910.md) - Dotter till Albert Karl Erik Birath och Anna (från Rättvik).
 * [Märta Fredriksson (1920 - )](marta-fredriksson-1920.md) - Gift med Axel Hjalmar Birath.
 * [Märta Maria Birath (1922 - )](marta-maria-birath-1922.md) - Dotter till Frans Oskar Birath och Johanna Espman.

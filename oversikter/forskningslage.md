@@ -18,9 +18,7 @@ Osäkra uppgifter och motsägelser mellan källorna finns samlade i [gransknings
 
 ## Att kontrollera i arkiven
 
-- Kräver inloggning hos Riksarkivet (gratis konto, material yngre än 110 år): Mariestad C:14 (1916–1937) för Sven-Erik Biraths föräldrar (född 23/9 1924).
-- Kräver inloggning: Hova E I:6 (1895–1921) för Erik Ivars och Märtas vigsel 22/8 1915.
-- Troligen också inloggning: Hovas dödböcker för Johanna Johansdotter (1920) och Karl Gustaf Birath (1924).
+- Material yngre än 110 år hos Riksarkivet kräver inloggning (gratis konto).
 - Ännu inte lästa i original: Nysund C:2 för Johan Birat (född 1726), Kvistbro C:7 för Conrad Biraths födelsedag 1836 och Kvistbro C:5 för familjen Forsberg.
 - Släktsajten adolfssons.se har personakter för Kvistbro och Svartå bruk, men gick inte att läsa vid sökningen 2026-12-25.
 - Vallonforumets tråd om Birath (forum.vallon.se) gick inte heller att läsa.
