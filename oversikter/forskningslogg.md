@@ -12,6 +12,18 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-25
 
+### Joseph Birath född 1765 i Lagerfors
+
+Jag har läst Josephs födelse i original. Han föddes den 17 januari 1765 och döptes två dagar senare. Fadern var **Anders Birath, smed vid Lagerfors** i Bällefors, och modern **Hedvig Westman**.[^bf] Det bekräftar släktbokens föräldrar, som boken själv var osäker på.
+
+![Födelseboken 1765: Joseph, son till Anders Birath och Hedvig Westman. Bällefors C:4, bild 27.](../bilder/ballefors-1765-joseph-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0049790_00027)
+
+**Nya personer:** [Anders Birath](../personer/anders-birath-lagerfors.md) och [Hedvig Westman](../personer/hedvig-westman.md).
+
+**Fortfarande öppet:** vem Anders far var. Grenen är alltså ännu inte kopplad till huvudsläkten.
+
+[^bf]: [Bällefors, födelsebok C:4, bild 27](https://sok.riksarkivet.se/bildvisning/C0049790_00027), Riksarkivet.
+
 ### Gösta Biraths gren hör ihop med huvudsläkten
 
 Gösta Biraths gren har hängt löst. Släktboken börjar den med en trädgårdsmästare Jacob Birath, och Johan Birath gissade att han kunde höra ihop med någon Jacob längre upp i släkten. Det stämmer.

@@ -98,8 +98,10 @@ En gren vid bruken i Uppland som ännu inte kunnat kopplas till stamträdet (bla
 
 ### Joseph Biraths gren
 
-Boken ifrågasätter om Joseph är en ”äkta” Birath (blad 51). Börjar med [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md). 4 personer.
+Boken ifrågasätter om Joseph är en ”äkta” Birath (blad 51). Börjar med [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md). 6 personer.
 
+- [Anders Birath (smed i Lagerfors)](../personer/anders-birath-lagerfors.md)
+- [Hedvig Westman](../personer/hedvig-westman.md)
 - [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md)
 - [Anders Birath (1795 - )](../personer/anders-birath-1795.md)
 - [Carl Birath (1800 - )](../personer/carl-birath-1800.md)

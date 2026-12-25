@@ -57,7 +57,7 @@ Här listas allt som vi behöver gå igenom tillsammans. Personsidorna har fält
 - [Enock Birath (1898 - 1954)](../personer/enock-birath-1898-1954.md): Födelseåret anges med frågetecken.
 - [Erik Birath (1861 - )](../personer/erik-birath-1861.md): Föräldrarna framgår inte.
 - [Jennie Birath (1903 - 1992)](../personer/jennie-birath-1903-1992.md): Ur Social Security Death Index; kopplingen framgår inte.
-- [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md): Boken anger föräldrarna som Anders (Birath?) och Hedvig Westman och säger att en generation saknas någonstans. Han kan alltså inte kopplas till huvudstammen.
+- [Joseph Birath (1765 - )](../personer/joseph-birath-1765.md): Föräldrarna är belagda i födelseboken 1765, men det är okänt hur fadern, smeden Anders Birath i Lagerfors, hör ihop med huvudstammen.
 - [Lisbeth Birath (1963 - )](../personer/lisbeth-birath-1963.md): Födelseåret anges med frågetecken.
 - [Maria Sophia Birath](../personer/maria-sophia-birath.md): Vilka föräldrar hon har framgår inte. Hon ska inte förväxlas med Maria Sofia (f. 1829), dotter till Eric Adolph, utan att det kontrolleras.
 - [N.N. Birath (Brevens bruk)](../personer/nn-birath-brevens-bruk.md): Förnamnet är okänt (”? Birath” i boken).

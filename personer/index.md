@@ -722,3 +722,5 @@
 * [Valfrid Birath](valfrid-birath.md) - Dotter till N.N. Birath (Brevens bruk).
 * [Verner Birath (1887 - 1931)](verner-birath-1887-1931.md) - Son till Carl Johan Ludwig Birath och Johanna Matilda Westerberg.
 * [Victor Carlsson (1843 - )](victor-carlsson-1843.md) - Son till Adam Tiderman.
+* [Anders Birath (smed i Lagerfors)](anders-birath-lagerfors.md) - Smed vid Lagerfors i Bällefors. Far till Joseph Birath.
+* [Hedvig Westman](hedvig-westman.md) - Mor till Joseph Birath.
