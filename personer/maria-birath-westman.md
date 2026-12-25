@@ -5,15 +5,17 @@ description: "Maria Birath Westman (kallas Mia) är dotter till Sven-Erik Birath
 sources:
   - resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev 1987-04-26 — brev som kopplar ihop Mariestads- och Boxholmsgrenarna"
+  - resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman, 2026-12-25: född 19 juni 1956"
 generation: ""
-fodd: ""
+fodd: "1956-06-19"
 dod: ""
 ---
 
 ## Grunddata
 
 - **Generation:** —
-- **Född:** —
+- **Född:** 1956-06-19
 - **Död:** —
 - **Föräldrar:** [Sven-Erik Birath](sven-erik-birath.md), [Irene Birath](irene-birath.md)
 - **Make/Maka:** [Jan Westman](jan-westman.md)

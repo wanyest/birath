@@ -1,7 +1,8 @@
 # Aktivitetslogg
 
 ## 2026-12-25
-* **000015 Webbsida**: Lade till `webb/` med en interaktiv sida över släkten (solfjäder, familjevy, tidslinje, karta) som byggs från personfilerna. Inga släktuppgifter eller källor har ändrats. Kartans ortlägen är ungefärliga.
+* **000016 Webbsida**: Lade till `webb/` med en interaktiv sida över släkten (solfjäder, familjevy, tidslinje, karta) som byggs från personfilerna. Inga släktuppgifter eller källor har ändrats. Kartans ortlägen är ungefärliga.
+* **000015 Födelsedatum för Maria Birath Westman**: Född 1956-06-19, uppgift från Anders Westman. Infört på [personsidan](personer/maria-birath-westman.md).
 
 ## 2026-12-24
 * **000014 Ny filstruktur**: Obsidian används inte längre. Filnamnen är nu korta ASCII-namn, källdokumenten ligger i `dokument/`, översikterna i `oversikter/` och instruktionerna i `underhall/`. `start.md`, `notes/Generationer.md`, `notes/Valvöversikt.md`, Obsidian-vyerna och den tomma journalmappen är borttagna; deras unika innehåll finns i [översikterna](oversikter/index.md). Rubrikerna för make/maka är enhetliga. Källhänvisningar till boken pekar nu på skanningen. Inga släktuppgifter eller källor har ändrats. Länkar till fyra personer som saknade mål pekar nu på deras sidor (Johan Erik, Swen Ersson, Petter Ersson och Cherstin II), där motsatt relation redan bekräftar dem.
