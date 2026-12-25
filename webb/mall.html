@@ -58,6 +58,14 @@ aside{overflow:auto;min-height:0;border-left:1px solid var(--linje);background:v
 #fjader.drar,#fjader.drar path{cursor:grabbing}
 #fjader path{vector-effect:non-scaling-stroke}
 .zoom button{min-width:40px}
+.zoom button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.zoom .lyser{font-size:14px;color:var(--svag)}
+#fjader path.ljus{fill:color-mix(in srgb,var(--c) 72%,var(--yta))}
+#fjader .dov{opacity:.13}
+#fjader path.dov:hover{opacity:.5}
+#tid g.liv.dov{opacity:.13}
+#tid g.liv.dov:hover{opacity:.6}
+#tid g.liv.ljus text{font-weight:700}
 #fjader path{fill:color-mix(in srgb,var(--c) 34%,var(--yta));stroke:var(--ruta);stroke-width:1.5;cursor:pointer}
 #fjader path:hover{fill:color-mix(in srgb,var(--c) 70%,var(--yta))}
 #fjader path.linjen{fill:color-mix(in srgb,var(--c) 66%,var(--yta))}
@@ -84,16 +92,16 @@ aside{overflow:auto;min-height:0;border-left:1px solid var(--linje);background:v
 .bricka{display:inline-block;border:1px solid var(--linje);border-left:4px solid var(--c);border-radius:5px;padding:2px 9px;background:var(--yta);font-size:14px;color:var(--text);text-align:left}
 span.bricka{border-style:dashed}
 /* tidslinje och karta */
-.rulla{overflow-x:auto}
-#tid{display:block;min-width:820px;width:100%}
+.tidruta{--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));overflow:auto;scrollbar-gutter:stable;background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.tidruta.drar,.tidruta.drar g.liv{cursor:grabbing}
+#tid{display:block}
 #tid text{font:12px var(--bread);fill:var(--text)}
 #tid .skala{fill:var(--svag)}
 #tid line{stroke:var(--linje)}
 #tid g.liv{cursor:pointer}
 #tid g.liv:hover text,#tid g.liv.vald text{font-weight:700;fill:var(--accent)}
-.axel{display:block;min-width:820px}
-.tidhuvud{position:sticky;top:-14px;z-index:2;background:var(--bg);margin-top:-14px;padding-top:14px;border-bottom:1px solid var(--linje);min-width:820px}
-.tidtext{position:sticky;left:0;width:fit-content;max-width:100%}
+.axel{display:block;position:sticky;top:0;z-index:2;background:var(--ruta);border-bottom:1px solid var(--linje)}
+.axel text{font:12px var(--bread);fill:var(--svag)}
 #karta{display:block;width:100%;height:min(68vh,640px);min-height:320px;background:color-mix(in srgb,var(--swen) 9%,var(--bg));border:1px solid var(--linje);border-radius:10px;touch-action:none;cursor:grab}
 #karta path{fill:var(--yta);stroke:var(--linje);vector-effect:non-scaling-stroke}
 #karta path.se{stroke:var(--svag)}
@@ -156,10 +164,9 @@ dialog [hidden]{display:none}
   #stang{display:block;float:right}
   main{padding:10px 16px 80px}
   #fjader{height:70vh}
-  .tidhuvud{top:-10px;margin-top:-10px;padding-top:10px}
-  .tidtext{max-width:calc(100vw - 32px)}
+  .tidruta+.hjalp{display:none}
   .tidtext .forklaring{margin:0 0 2px;font-size:13px}
-  .tidtext .hjalp{font-size:12px;margin:0}
+  .tidtext .hjalp{font-size:12px;margin:2px 0}
 }
 </style>
 </head>
@@ -256,6 +263,17 @@ let granskFilter = "";
 const partners = id => [...new Set([...P[id].make, ...P[id].barn.flatMap(b => P[b].foraldrar)])].filter(i => i !== id && !P[id].foraldrar.includes(i));
 const syskon = id => [...new Set(P[id].foraldrar.flatMap(f => P[f].barn))].filter(i => i !== id);
 const harstamning = id => { const k = [id]; while (huvud[k[0]] && !k.includes(huvud[k[0]])) k.unshift(huvud[k[0]]); return k; };
+// direkt släkt: alla anor (föräldrar bakåt) och alla ättlingar (barn framåt) till en person
+const led = (id, hall) => { const sett = new Set(), ga = i => P[i][hall].forEach(n => { if (n !== id && !sett.has(n)) sett.add(n), ga(n); }); ga(id); return sett; };
+let lys = false;
+const direkta = () => lys ? new Set([vald, ...led(vald, "foraldrar"), ...led(vald, "barn")]) : null;
+function lysKnapp() {
+  const anor = led(vald, "foraldrar"), att = led(vald, "barn"), alla = [vald, ...anor, ...att];
+  // säg till när inte alla går att visa i den här vyn
+  const syns = alla.filter(i => vy === "solfjadern" ? iFjadern(i) : P[i].fy && !dolda.has(gren[i])).length;
+  const rest = syns === alla.length ? "" : vy === "solfjadern" ? `. ${syns} av ${alla.length} finns i den här solfjädern, inklusive personen` : `. ${syns} av ${alla.length} visas här, inklusive personen`;
+  return `<button data-lys aria-pressed="${lys}">Bara direkt släkt</button>${lys ? `<span class="lyser">${esc(P[vald].namn)}: ${anor.size} ${anor.size === 1 ? "ana" : "anor"} och ${att.size} ${att.size === 1 ? "ättling" : "ättlingar"}${rest}</span>` : ""}`;
+}
 
 /* ---------- tillstånd ---------- */
 const VYER = [["solfjadern","Solfjädern"],["familj","Familjen"],["tidslinje","Tidslinjen"],["kartan","Kartan"]];
@@ -270,8 +288,15 @@ function valj(id, {fran, oppna = true} = {}) {
   $("#kortet").scrollTop = 0;
   const y = $("#vy").scrollTop; ritaVy(); $("#vy").scrollTop = vy === "familj" ? 0 : y;
 }
+// flytta solfjäderns mitt om ingen i den valda personens direkta släkt finns i den
+function visaDirekta() {
+  const s = [...direkta()];
+  if (!s.some(iFjadern)) mitt = s.some(i => nedstigande(stamfar, i)) ? stamfar : harstamning(vald)[0];
+}
 function visa(v) {
   vy = v;
+  if (v === "solfjadern" && lys) visaDirekta();
+  if (v === "tidslinje" && lys) tidlage.visaVald = true;
   if (location.hash.slice(1) !== v) try { history.replaceState(null, "", "#" + v); } catch {}
   document.querySelectorAll("#flikar button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
   ritaVy(); $("#vy").scrollTop = 0;
@@ -297,11 +322,12 @@ function ritaFjader(el) {
   const linje = new Set(harstamning(vald));
   el.innerHTML = `<div class="stig">${harstamning(mitt).map(i => `<button data-mitt="${i}">${esc(P[i].namn)}</button>`).join("›")}</div>
     ${forklaring(false)}
-    <div class="rad zoom"><button data-fz="in" aria-label="Zooma in">+</button><button data-fz="ut" aria-label="Zooma ut">−</button><button data-fz="hela">Visa hela</button></div>
+    <div class="rad zoom"><button data-fz="in" aria-label="Zooma in">+</button><button data-fz="ut" aria-label="Zooma ut">−</button><button data-fz="hela">Visa hela</button>${lysKnapp()}</div>
     <p class="hjalp">Zooma med mushjulet eller genom att nypa, och dra för att flytta. Klicka på en person för att se uppgifterna, och klicka en gång till för att sätta personen i mitten. Klicka i mitten för att backa ett led.</p>`;
   if (fjaderRot !== mitt) fjaderLada = null, fjaderRot = mitt;
   fjaderLada ||= [...HELA];
-  const bagar = [];
+  const bagar = [], direkt = direkta();
+  const ton = id => !direkt ? "" : direkt.has(id) ? "ljus" : "dov";
   const s = svg("svg", {id: "fjader", viewBox: fjaderLada.join(" "), role: "img", "aria-label": "Ättlingar till " + P[mitt].namn});
   const pt = (r, a) => [(r * Math.sin(a)).toFixed(2), (-r * Math.cos(a)).toFixed(2)];
   const bage = (r1, r2, a1, a2) => {
@@ -313,8 +339,8 @@ function ritaFjader(el) {
     const p = P[id];
     if (d > 0) {
       const r1 = r0 + (d - 1) * w, r2 = r1 + w;
-      const b = svg("path", {d: bage(r1, r2, a1, a2), "data-id": id, class: [id === vald && "vald", linje.has(id) && "linjen"].filter(Boolean).join(" "), style: "--c:" + farg(id)});
-      s.append(b, svg("path", {d: bage(r2 - 3.5, r2 - 1, a1 + .002, a2 - .002), class: "kant", style: "--c:" + farg(id)}));
+      const b = svg("path", {d: bage(r1, r2, a1, a2), "data-id": id, class: [id === vald && "vald", !direkt && linje.has(id) && "linjen", ton(id)].filter(Boolean).join(" "), style: "--c:" + farg(id)});
+      s.append(b, svg("path", {d: bage(r2 - 3.5, r2 - 1, a1 + .002, a2 - .002), class: "kant " + ton(id), style: "--c:" + farg(id)}));
       bagar.push({p, r1, r2, a1, a2});
     }
     let a = a1;
@@ -324,9 +350,9 @@ function ritaFjader(el) {
   // konturerna läggs sist så att grannarna inte målar över dem
   for (const b of [...s.querySelectorAll("path[data-id]")]) {
     const m = P[b.dataset.id].gransk;
-    if (m) s.append(svg("path", {d: b.getAttribute("d"), class: "flaggad " + m}));
+    if (m) s.append(svg("path", {d: b.getAttribute("d"), class: "flaggad " + m + " " + ton(b.dataset.id)}));
   }
-  const c = svg("g", {class: "mitt", "data-upp": huvud[mitt] || "", "data-id": mitt});
+  const c = svg("g", {class: "mitt " + ton(mitt), "data-upp": huvud[mitt] || "", "data-id": mitt});
   c.append(svg("circle", {r: r0 - 4}));
   const delar = P[mitt].namn.replace(/\s*\(.*\)/, "").split(" "), rader = delar.length > 1 ? [delar.slice(0, -1).join(" "), delar.at(-1)] : delar;
   rader.forEach((t, i) => c.append(svg("text", {"text-anchor": "middle", y: (i - rader.length / 2) * 22 + 12, "font-size": Math.min(19, (r0 - 14) * 3.4 / t.length)}, t)));
@@ -364,7 +390,7 @@ function ritaFjader(el) {
       if (!ryms(namn)) namn = forst(p) + fornamn(p);
       const max = Math.max(3, Math.floor(plats / (fs * .52)));
       if (namn.length > max) namn = namn.slice(0, max - 1) + "…";
-      const g = svg("g", {transform: `translate(${x} ${y}) rotate(${vrid}) scale(${1 / k})`});
+      const g = svg("g", {class: ton(p.id), transform: `translate(${x} ${y}) rotate(${vrid}) scale(${1 / k})`});
       const rad = {"text-anchor": "middle", "dominant-baseline": "central", "font-size": fs};
       g.append(svg("text", rad, namn));
       if (ar(p) && hojd > fs * 2.4 && ryms(ar(p))) {
@@ -382,6 +408,45 @@ function ritaFjader(el) {
     (utan.length ? `<p class="hjalp">Personer utan kända släktband:</p><div class="lista">${utan.map(p => bricka(p.id)).join("")}</div>` : ""));
 }
 
+/* hjul, drag och nyp, gemensamt för solfjädern och tidslinjen.
+   hjul(f, x, y) får f > 1 när man zoomar ut, flytta(från, till) får punkter på skärmen. */
+function dragbar(el, {hjul, flytta, ejHar = () => false}) {
+  el.addEventListener("wheel", e => {
+    e.preventDefault();
+    // ctrlKey betyder nypning på styrplatta, där stegen är små
+    const steg = e.deltaY * (e.deltaMode === 1 ? 30 : 1);
+    hjul(Math.exp(Math.max(-.5, Math.min(.5, steg * (e.ctrlKey ? .01 : .0022)))), e.clientX, e.clientY);
+  }, {passive: false});
+  const fingrar = new Map();
+  let start = null, dragit = false;
+  el.addEventListener("pointerdown", e => {
+    if (ejHar(e)) return;
+    fingrar.set(e.pointerId, [e.clientX, e.clientY]);
+    if (fingrar.size === 1) start = [e.clientX, e.clientY], dragit = false;
+  });
+  el.addEventListener("pointermove", e => {
+    const forra = fingrar.get(e.pointerId); if (!forra) return;
+    const nu = [e.clientX, e.clientY];
+    if (!dragit && fingrar.size === 1 && Math.hypot(nu[0] - start[0], nu[1] - start[1]) < 6) return;
+    if (!dragit) { dragit = true; el.classList.add("drar"); $("#tips").hidden = true; }
+    // fånga pekaren först när det är ett drag, annars försvinner klicket på personen
+    if (!el.hasPointerCapture(e.pointerId)) el.setPointerCapture(e.pointerId);
+    fingrar.set(e.pointerId, nu);
+    if (fingrar.size === 2) {
+      const andra = [...fingrar].find(([id]) => id !== e.pointerId)[1];
+      const fore = Math.hypot(forra[0] - andra[0], forra[1] - andra[1]), efter = Math.hypot(nu[0] - andra[0], nu[1] - andra[1]);
+      const mittFore = [(forra[0] + andra[0]) / 2, (forra[1] + andra[1]) / 2], mittEfter = [(nu[0] + andra[0]) / 2, (nu[1] + andra[1]) / 2];
+      flytta(mittFore, mittEfter);
+      if (fore && efter) hjul(fore / efter, ...mittEfter);
+    } else flytta(forra, nu);
+  });
+  const slapp = e => { fingrar.delete(e.pointerId); if (!fingrar.size) el.classList.remove("drar"); };
+  el.addEventListener("pointerup", slapp);
+  el.addEventListener("pointercancel", slapp);
+  // ett drag ska inte räknas som klick
+  el.addEventListener("click", e => { if (dragit) e.stopPropagation(), dragit = false; }, true);
+}
+
 /* zoom och panorering i solfjädern */
 const HELA = [-575, -575, 1150, 1150];
 let fjaderLada = null, fjaderRot = null, ritaOm = () => {};
@@ -397,43 +462,13 @@ function zoombar(s, el, etiketter) {
     f = Math.min(1600 / b, Math.max(130 / b, f));
     fjaderLada = [c.x - (c.x - x) * f, c.y - (c.y - y) * f, b * f, h * f]; visaLada();
   };
-  const flytta = (fran, till) => {
-    const a = punkt(...fran), b = punkt(...till);
-    fjaderLada = [fjaderLada[0] + a.x - b.x, fjaderLada[1] + a.y - b.y, fjaderLada[2], fjaderLada[3]]; visaLada();
-  };
-  s.addEventListener("wheel", e => {
-    e.preventDefault();
-    // ctrlKey betyder nypning på styrplatta, där stegen är små
-    const steg = e.deltaY * (e.deltaMode === 1 ? 30 : 1);
-    zooma(Math.exp(Math.max(-.5, Math.min(.5, steg * (e.ctrlKey ? .01 : .0022)))), punkt(e.clientX, e.clientY));
-  }, {passive: false});
-  const fingrar = new Map();
-  let start = null, dragit = false;
-  s.addEventListener("pointerdown", e => {
-    fingrar.set(e.pointerId, [e.clientX, e.clientY]);
-    if (fingrar.size === 1) start = [e.clientX, e.clientY], dragit = false;
+  dragbar(s, {
+    hjul: (f, x, y) => zooma(f, punkt(x, y)),
+    flytta: (fran, till) => {
+      const a = punkt(...fran), b = punkt(...till);
+      fjaderLada = [fjaderLada[0] + a.x - b.x, fjaderLada[1] + a.y - b.y, fjaderLada[2], fjaderLada[3]]; visaLada();
+    }
   });
-  s.addEventListener("pointermove", e => {
-    const forra = fingrar.get(e.pointerId); if (!forra) return;
-    const nu = [e.clientX, e.clientY];
-    if (!dragit && fingrar.size === 1 && Math.hypot(nu[0] - start[0], nu[1] - start[1]) < 6) return;
-    if (!dragit) { dragit = true; s.classList.add("drar"); $("#tips").hidden = true; }
-    // fånga pekaren först när det är ett drag, annars försvinner klicket på personen
-    if (!s.hasPointerCapture(e.pointerId)) s.setPointerCapture(e.pointerId);
-    if (fingrar.size === 2) {
-      const andra = [...fingrar].find(([id]) => id !== e.pointerId)[1];
-      const fore = Math.hypot(forra[0] - andra[0], forra[1] - andra[1]), efter = Math.hypot(nu[0] - andra[0], nu[1] - andra[1]);
-      const mittFore = [(forra[0] + andra[0]) / 2, (forra[1] + andra[1]) / 2], mittEfter = [(nu[0] + andra[0]) / 2, (nu[1] + andra[1]) / 2];
-      flytta(mittFore, mittEfter);
-      if (fore && efter) zooma(fore / efter, punkt(...mittEfter));
-    } else flytta(forra, nu);
-    fingrar.set(e.pointerId, nu);
-  });
-  const slapp = e => { fingrar.delete(e.pointerId); if (!fingrar.size) s.classList.remove("drar"); };
-  s.addEventListener("pointerup", slapp);
-  s.addEventListener("pointercancel", slapp);
-  // ett drag ska inte räknas som klick
-  s.addEventListener("click", e => { if (dragit) e.stopPropagation(), dragit = false; }, true);
   el.querySelectorAll("[data-fz]").forEach(b => b.onclick = () => {
     if (b.dataset.fz === "hela") fjaderLada = [...HELA], visaLada();
     else zooma(b.dataset.fz === "in" ? .65 : 1 / .65);
@@ -492,33 +527,82 @@ function dragLinjer() {
 }
 
 /* ---------- tidslinjen ---------- */
+const tidlage = {z: 1, x: 0, y: 0};
 function ritaTid(el) {
   const folk = ALLA.filter(p => p.fy && !dolda.has(gren[p.id])).sort((a, b) => a.fy - b.fy || a.namn.localeCompare(b.namn, "sv"));
   const utan = ALLA.filter(p => !p.fy).length;
-  const B = 1100, min = 1600, max = 2050, x = y => (y - min) / (max - min) * B, h = 19;
-  el.innerHTML = `<div class="tidhuvud"><div class="tidtext">${forklaring(true)}<p class="hjalp">${folk.length} personer med känt födelseår. ${utan} saknar årtal och visas inte. Ett streck som tonar bort betyder att dödsåret saknas.</p></div></div>`;
-  const axel = svg("svg", {viewBox: `0 0 ${B} 22`, class: "axel", width: "100%"});
-  const s = svg("svg", {id: "tid", viewBox: `0 0 ${B} ${folk.length * h + 10}`});
-  for (let y = 1600; y <= 2000; y += 50) {
-    const t = svg("text", {x: x(y), y: 15, "text-anchor": y === 1600 ? "start" : "middle", style: "font:12px var(--bread);fill:var(--svag)"}, y); axel.append(t);
-    s.append(svg("line", {x1: x(y), x2: x(y), y1: 0, y2: folk.length * h + 10}));
+  const min = Math.floor(Math.min(1600, ...folk.map(p => p.fy)) / 50) * 50, max = 2050, AXEL = 24;
+  el.innerHTML = `<div class="tidtext">${forklaring(true)}
+    <div class="rad zoom"><button data-tz="in" aria-label="Zooma in">+</button><button data-tz="ut" aria-label="Zooma ut">−</button><button data-tz="hela">Visa hela</button>${lysKnapp()}</div>
+    <p class="hjalp">${folk.length} personer med känt födelseår, ${utan} utan årtal visas inte. Zooma med mushjulet eller genom att nypa, och dra för att flytta. Ett streck som tonar bort betyder att dödsåret saknas.</p></div>
+    <div class="tidruta" id="tidruta"></div>`;
+  const ruta = el.querySelector("#tidruta");
+  const ovanfor = ruta.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
+  ruta.style.height = Math.max(320, el.clientHeight - ovanfor - 26) + "px";
+  const n = folk.length || 1, W = ruta.clientWidth, minH = Math.min(19, (ruta.clientHeight - AXEL - 6) / n), zmin = minH / 19, zmax = 6;
+  const direkt = direkta();
+  let B = W, h = 19;
+  const rita = () => {
+    tidlage.z = Math.min(zmax, Math.max(zmin, tidlage.z));
+    const hela = tidlage.z <= zmin * 1.001;
+    B = hela ? W : Math.max(W, 820) * Math.max(1, tidlage.z);
+    h = Math.max(minH, Math.min(60, 19 * tidlage.z));
+    const x = y => (y - min) / (max - min) * B, hojd = n * h + 6, namnges = h >= 8;
+    const prAr = B / (max - min), steg = prAr * 10 > 48 ? 10 : prAr * 25 > 48 ? 25 : 50;
+    const axel = svg("svg", {class: "axel", width: B, height: AXEL}), s = svg("svg", {id: "tid", width: B, height: hojd});
+    for (let y = min; y < max; y += steg) {
+      axel.append(svg("text", {x: x(y) + (y === min ? 4 : 0), y: 16, "text-anchor": y === min ? "start" : "middle"}, y));
+      s.append(svg("line", {x1: x(y), x2: x(y), y1: 0, y2: hojd}));
+    }
+    const defs = svg("defs"); s.append(defs);
+    for (const g in GRENAR) {
+      const l = svg("linearGradient", {id: "ton-" + g});
+      l.append(svg("stop", {offset: "0", style: `stop-color:var(--${GRENAR[g][1]})`}), svg("stop", {offset: "1", style: `stop-color:var(--${GRENAR[g][1]});stop-opacity:0`}));
+      defs.append(l);
+    }
+    const stapel = Math.max(1, Math.min(h * .55, 16)), fs = Math.max(9, Math.min(14, h * .7));
+    folk.forEach((p, i) => {
+      const slut = p.dy || Math.min(NU, p.fy + 55), y = i * h + 3;
+      const ljus = direkt && direkt.has(p.id);
+      const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : "") + (!direkt ? "" : ljus ? " ljus" : " dov"), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
+      g.append(svg("rect", {x: x(p.fy), y, width: B - x(p.fy), height: h, fill: "transparent"}));
+      const tjock = ljus ? Math.max(3, stapel) : stapel;
+      g.append(svg("rect", {x: x(p.fy), y: y + (h - tjock) / 2, width: Math.max(2, x(slut) - x(p.fy)), height: tjock, rx: Math.min(4, tjock / 2), class: p.gransk && namnges ? "flaggad " + p.gransk : "", style: p.dy ? `fill:${farg(p.id)}` : `fill:url(#ton-${gren[p.id]})`}));
+      if (namnges) {
+        const langst = x(slut) + 190 > B;
+        g.append(svg("text", {x: langst ? x(p.fy) - 6 : x(slut) + 6, y: y + h / 2, "dominant-baseline": "central", "text-anchor": langst ? "end" : "start", style: `font-size:${fs}px`}, forst(p) + p.namn + (h >= 26 ? " · " + ar(p) : "")));
+      }
+      s.append(g);
+    });
+    ruta.replaceChildren(axel, s);
+  };
+  // zoomen håller kvar det år och den rad som ligger under pekaren
+  const zooma = (f, mx = ruta.clientWidth / 2, my = ruta.clientHeight / 2) => {
+    const ax = (ruta.scrollLeft + mx) / B, rad = (ruta.scrollTop + my - AXEL) / h;
+    tidlage.z *= f; rita();
+    ruta.scrollLeft = ax * B - mx; ruta.scrollTop = rad * h + AXEL - my;
+  };
+  const i = (cx, cy) => { const r = ruta.getBoundingClientRect(); return [cx - r.left, cy - r.top]; };
+  rita();
+  ruta.scrollLeft = tidlage.x; ruta.scrollTop = tidlage.y;
+  if (tidlage.visaVald) {
+    tidlage.visaVald = false;
+    const i = folk.findIndex(p => p.id === vald), y = i * h + AXEL;
+    if (i >= 0 && (y < ruta.scrollTop + AXEL || y > ruta.scrollTop + ruta.clientHeight - h)) ruta.scrollTop = y - ruta.clientHeight / 2;
+    if (i >= 0) { const x = (P[vald].fy - min) / (max - min) * B; if (x < ruta.scrollLeft || x > ruta.scrollLeft + ruta.clientWidth - 200) ruta.scrollLeft = x - ruta.clientWidth / 3; }
+    tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop;
   }
-  const defs = svg("defs"); s.append(defs);
-  for (const g in GRENAR) {
-    const l = svg("linearGradient", {id: "ton-" + g});
-    l.append(svg("stop", {offset: "0", style: `stop-color:var(--${GRENAR[g][1]})`}), svg("stop", {offset: "1", style: `stop-color:var(--${GRENAR[g][1]});stop-opacity:0`}));
-    defs.append(l);
-  }
-  folk.forEach((p, i) => {
-    const slut = p.dy || Math.min(NU, p.fy + 55), y = i * h + 6;
-    const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : ""), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
-    g.append(svg("rect", {x: x(p.fy), y: y - 3, width: B - x(p.fy), height: h, fill: "transparent"}));
-    g.append(svg("rect", {x: x(p.fy), y: y + 2, width: Math.max(4, x(slut) - x(p.fy)), height: 9, rx: 4, class: p.gransk ? "flaggad " + p.gransk : "", style: p.dy ? `fill:${farg(p.id)}` : `fill:url(#ton-${gren[p.id]})`}));
-    const langst = x(slut) + 180 > B;
-    g.append(svg("text", {x: langst ? x(p.fy) - 6 : x(slut) + 6, y: y + 11, "text-anchor": langst ? "end" : "start"}, forst(p) + p.namn));
-    s.append(g);
+  ruta.addEventListener("scroll", () => { tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop; });
+  dragbar(ruta, {
+    hjul: (f, cx, cy) => zooma(1 / f, ...i(cx, cy)),
+    flytta: (fran, till) => { ruta.scrollLeft += fran[0] - till[0]; ruta.scrollTop += fran[1] - till[1]; },
+    // rullningslisten ska gå att dra i som vanligt
+    ejHar: e => { const [x, y] = i(e.clientX, e.clientY); return x > ruta.clientWidth || y > ruta.clientHeight; }
   });
-  el.firstChild.append(axel); el.append(s);
+  el.querySelectorAll("[data-tz]").forEach(b => b.onclick = () => {
+    if (b.dataset.tz === "hela") tidlage.z = zmin, rita(), ruta.scrollTo(0, 0);
+    else zooma(b.dataset.tz === "in" ? 1 / .65 : .65);
+  });
 }
 
 /* ---------- kartan ---------- */
@@ -674,7 +758,7 @@ function sok() {
   markerad = 0;
   ul.innerHTML = t.map((p, i) => `<li><button data-sok="${p.id}" class="${i ? "" : "vald"}">${esc(p.namn)}<span>${ar(p)}</span></button></li>`).join("") || `<li class="hjalp">Ingen träff. Prova en del av namnet.</li>`;
 }
-function valjTraff(id) { $("#sok").value = ""; $("#traffar").innerHTML = ""; if (vy === "kartan") vy = "familj", visa("familj"); valj(id); }
+function valjTraff(id) { $("#sok").value = ""; $("#traffar").innerHTML = ""; tidlage.visaVald = true; if (vy === "kartan") vy = "familj", visa("familj"); valj(id); }
 $("#sok").addEventListener("input", sok);
 $("#sok").addEventListener("keydown", e => {
   const b = [...document.querySelectorAll("#traffar button")];
@@ -690,13 +774,20 @@ $("#sok").addEventListener("keydown", e => {
 
 /* ---------- klick ---------- */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-id],#stang");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-id],#stang");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!t) return;
   const d = t.dataset;
   if (t.tagName === "A") e.preventDefault();
   if (t.id === "stang") return $("#kortet").classList.remove("oppen");
   if (d.forslag) return oppnaForslag(d.forslag);
+  if (d.lys !== undefined) {
+    lys = !lys;
+    // se till att något av det upplysta syns i den vy man står i
+    if (lys && vy === "solfjadern") visaDirekta();
+    if (lys) tidlage.visaVald = true;
+    const y = $("#vy").scrollTop; ritaVy(); return void ($("#vy").scrollTop = y);
+  }
   if (d.sok) return valjTraff(d.sok);
   if (d.v) return visa(d.v);
   if (d.mitt) { mitt = d.mitt; return valj(d.mitt, {fran: "fjader", oppna: false}); }
@@ -726,7 +817,7 @@ document.addEventListener("pointermove", e => {
   tips.style.left = Math.min(e.clientX + 12, innerWidth - tips.offsetWidth - 8) + "px";
   tips.style.top = e.clientY + 16 + "px";
 });
-addEventListener("resize", () => { dragLinjer(); if (vy === "solfjadern") ritaOm(); });
+addEventListener("resize", () => { dragLinjer(); if (vy === "solfjadern") ritaOm(); if (vy === "tidslinje") ritaVy(); });
 addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VYER.some(x => x[0] === v) && v !== vy) visa(v); });
 document.fonts?.ready.then(dragLinjer);
 
