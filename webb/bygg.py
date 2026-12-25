@@ -507,6 +507,8 @@ class Valv:
                 "bilder": self.bildrader(rel, sek.get("Bilder", "")),
                 "ref": ref, "utan": utan, "utanOrt": utan_ort,
                 # tomt = belagd, annars "osaker", "mojlig" eller "webb" (se underhall/okf.md)
+                # ärendet på GitHub där uppgiften diskuteras
+                "arende": nr if (nr := meta.get("arende", "").strip().strip('"')).isdigit() else "",
                 "gransk": meta.get("granskning") if meta.get("granskning") in ("osaker", "mojlig", "webb") else "",
                 "granska": [self.inline(rel, x) for x in re.findall(r"^[-*] (.+)$", sek.get("Att granska", ""), re.M)],
             }
