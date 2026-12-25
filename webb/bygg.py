@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""Bygger webbsidan för släkten Birath (en enda HTML-fil) från personfilerna.
+
+    python webb/bygg.py
+
+Alla .md-filer med `type: Person` i frontmatter tas med, oavsett var i mappen
+de ligger. Inga filer utöver den byggda sidan ändras. Kräver bara Python 3.
+"""
+import argparse
+import html
+import json
+import posixpath
+import re
+import sys
+import unicodedata
+from pathlib import Path
+from urllib.parse import quote, unquote
+
+HERE = Path(__file__).resolve().parent
+
+# Ungefärliga koordinater (lat, lon) för orter som nämns i personfilerna.
+PLATSER = {
+    "Kvistbro": (59.15, 14.72), "Nysund": (59.20, 14.42), "Ramundeboda": (58.98, 14.62),
+    "Svartå bruk": (59.13, 14.52), "Kyrkefalla": (58.44, 14.17), "Hova": (58.86, 14.22),
+    "Mariestad": (58.71, 13.82), "Boxholm": (58.20, 15.05), "Godegård": (58.73, 15.17),
+    "Åkerby bruk": (60.36, 17.53), "Tierp": (60.34, 17.51), "Stockholm": (59.33, 18.07),
+    "Göteborg": (57.71, 11.97), "Eskilstuna": (59.37, 16.51),
+}
+# Delplatser och stavningar som räknas till en av orterna ovan.
+ALIAS = {
+    "Gothenburg": "Göteborg", "Svartå": "Svartå bruk", "Svartå bruk, Kvistbro": "Svartå bruk",
+    "Nyövre, Kvistbro": "Kvistbro", "Toppedo, Kvistbro": "Kvistbro",
+    "Bodilsbergs masugn": "Kvistbro", "Lidefors bruk, Ramundeboda": "Ramundeboda",
+    "Vedevågs bruk, Nysund": "Nysund", "Godegård, Östra Götland": "Godegård",
+    "Åkerby bruk, Uppland": "Åkerby bruk",
+}
+ROMERSKA = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"]
+RELATIONSRUBRIKER = {"Grunddata", "Beskrivning", "Maka/Make", "Make", "Maka", "Makor", "Barn", "Platser"}
+LANK = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
+
+
+def frontmatter(text):
+    m = re.match(r"---\r?\n(.*?)\r?\n---\r?\n(.*)", text, re.S)
+    if not m:
+        return {}, text, []
+    meta, sources, in_sources = {}, [], False
+    for line in m.group(1).splitlines():
+        if in_sources:
+            s = re.match(r"\s+(?:- )?(resource|title|id):\s*(.*)", line)
+            if s:
+                if line.lstrip().startswith("- "):
+                    sources.append({})
+                sources[-1][s.group(1)] = avcitera(s.group(2))
+                continue
+            in_sources = False
+        k = re.match(r"([A-Za-z_]+):\s*(.*)", line)
+        if k:
+            if k.group(1) == "sources":
+                in_sources = True
+            else:
+                meta[k.group(1)] = avcitera(k.group(2))
+    return meta, m.group(2), sources
+
+
+def avcitera(v):
+    v = v.strip()
+    if len(v) > 1 and v[0] == v[-1] == '"':
+        return v[1:-1].replace('\\"', '"')
+    if len(v) > 1 and v[0] == v[-1] == "'":
+        return v[1:-1].replace("''", "'")
+    return v
+
+
+def slug(namn, tagna):
+    s = unicodedata.normalize("NFKD", namn).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-") or "person"
+    bas, n = s, 2
+    while s in tagna:
+        s, n = f"{bas}-{n}", n + 1
+    tagna.add(s)
+    return s
+
+
+def sektioner(body):
+    delar = re.split(r"^## +(.+?)\s*$", body.replace("\r", ""), flags=re.M)
+    return {delar[i]: delar[i + 1].strip() for i in range(1, len(delar), 2)}
+
+
+def grunddata(sek):
+    return dict(re.findall(r"^- \*\*([^*]+):\*\*[ \t]*(.*)$", sek.get("Grunddata", ""), re.M))
+
+
+def malet(fran, url):
+    """Sökväg (relativt valvets rot) som en markdownlänk pekar på."""
+    url = unquote(url.split("#")[0].strip())
+    return posixpath.normpath(posixpath.join(posixpath.dirname(fran), url))
+
+
+class Valv:
+    def __init__(self, rot):
+        self.rot = rot
+        self.personer = {}  # sökväg -> rådata
+        for f in sorted(rot.rglob("*.md")):
+            rel = f.relative_to(rot).as_posix()
+            if any(d.startswith(".") for d in rel.split("/")):
+                continue
+            meta, body, sources = frontmatter(f.read_text(encoding="utf-8-sig"))
+            if meta.get("type", "").lower() == "person":
+                self.personer[rel] = (meta, body, sources)
+        tagna = set()
+        self.id = {p: slug(Path(p).stem, tagna) for p in self.personer}
+        self.brutna = []
+
+    def lankar(self, fran, text):
+        """(personer som länkas, övriga namn i en kommaseparerad relationsrad)."""
+        ids, fritext = [], []
+        for namn, url in LANK.findall(text):
+            mal = malet(fran, url)
+            if mal in self.id:
+                ids.append(self.id[mal])
+            elif url.endswith(".md"):
+                fritext.append(namn)
+                self.brutna.append((fran, namn))
+        rest = LANK.sub("", text)
+        rest = re.sub(r"\([^)]*\)", "", rest)
+        fritext += [r.strip() for r in rest.split(",") if r.strip(" —-.*")]
+        return ids, fritext
+
+    def inline(self, fran, text):
+        lankar = []
+
+        def lank(m):
+            namn, url = m.group(1), m.group(2)
+            etikett = self.enkel(namn)
+            if re.match(r"https?://", url):
+                ut = f'<a href="{html.escape(url)}" target="_blank" rel="noopener">{etikett}</a>'
+            else:
+                mal = malet(fran, url)
+                if mal in self.id:
+                    ut = f'<a href="#" data-p="{self.id[mal]}">{etikett}</a>'
+                elif mal.lower().endswith(".pdf"):
+                    ut = f'<a data-fil="{html.escape(quote(mal))}">{etikett}</a>'
+                else:
+                    ut = etikett
+            lankar.append(ut)
+            return f"\x00{len(lankar) - 1}\x00"
+
+        # länkarna lyfts ut först så att fetstil och kursiv kan omsluta dem
+        rest = self.enkel(LANK.sub(lank, text))
+        return re.sub("\x00(\\d+)\x00", lambda m: lankar[int(m.group(1))], rest)
+
+    @staticmethod
+    def enkel(t):
+        t = html.escape(t, quote=False)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+        return re.sub(r"(?<!\*)\*([^*]+?)\*(?!\*)", r"<em>\1</em>", t)
+
+    def block(self, fran, text):
+        ut, lista, stycke = [], [], []
+
+        def toms():
+            if stycke:
+                ut.append(f"<p>{self.inline(fran, ' '.join(stycke))}</p>")
+                stycke.clear()
+            if lista:
+                ut.append("<ul>" + "".join(f"<li>{self.inline(fran, x)}</li>" for x in lista) + "</ul>")
+                lista.clear()
+
+        for rad in text.split("\n"):
+            r = rad.strip()
+            punkt = re.match(r"(?:[-*]|\d+\.)\s+(.*)", r)
+            if not r or r == "---":
+                toms()
+            elif r.startswith("#"):
+                toms()
+                ut.append(f"<h4>{self.inline(fran, r.lstrip('# '))}</h4>")
+            elif punkt:
+                if stycke:
+                    toms()
+                lista.append(punkt.group(1))
+            else:
+                if lista:
+                    toms()
+                stycke.append(r.lstrip("> "))
+        toms()
+        return "".join(ut)
+
+    def bygg(self):
+        ut = {}
+        for rel, (meta, body, sources) in self.personer.items():
+            sek, pid = sektioner(body), self.id[rel]
+            gd = grunddata(sek)
+            titel = meta.get("title") or Path(rel).stem
+            namn = re.sub(r"\s*\((?:\d{4})?\s*-\s*(?:\d{4})?\)\s*$", "", titel)
+            fodd = meta.get("fodd") or rensa(gd.get("Född", ""))
+            dod = meta.get("dod") or rensa(gd.get("Död", ""))
+            orter = []
+            fo = rensa(gd.get("Födelseort", ""))
+            for o in [fo] + re.findall(r"^- (.+)$", sek.get("Platser", ""), re.M):
+                o = LANK.sub(r"\1", o).strip()
+                o = re.sub(r"\s*\(.*\)$", "", o)
+                o = ALIAS.get(o, o)
+                if o and o not in orter:
+                    orter.append(o)
+            foraldrar, _ = self.lankar(rel, gd.get("Föräldrar", ""))
+            make, make_fri = self.lankar(rel, gd.get("Make/Maka", ""))
+            for rubrik in ("Maka/Make", "Make", "Maka", "Makor"):
+                for rad in re.findall(r"^(?:-|\d+\.) (.+)$", sek.get(rubrik, ""), re.M):
+                    make += self.lankar(rel, rad.split("—")[0])[0]
+            barn, barn_fri = self.lankar(rel, gd.get("Barn", ""))
+            yrke = re.search(r"^Yrke:\s*\**([^*\n.]+)", body, re.M)
+            texter = []
+            for rubrik, inneh in sek.items():
+                if rubrik == "Grunddata" or (rubrik in RELATIONSRUBRIKER and rubrik != "Beskrivning"):
+                    continue
+                if rubrik == "Källor" and "Inga källor registrerade" in inneh:
+                    continue
+                texter.append([rubrik, self.block(rel, inneh)])
+            # Rader i Barn/Make-sektioner med egna uppgifter (inte bara ett namn) tas med.
+            for rubrik in ("Maka/Make", "Make", "Maka", "Makor", "Barn"):
+                inneh = sek.get(rubrik, "")
+                extra = LANK.sub("", inneh)
+                if len(re.sub(r"[\s\d.\-—–*]|f\.|d\.", "", extra)) > 25:
+                    texter.append([rubrik, self.block(rel, inneh)])
+            kallor = []
+            for s in sources:
+                res = s.get("resource", "")
+                mal = malet(rel, res) if re.search(r"\.(pdf|md)$", res, re.I) else ""
+                k = {"t": s.get("title") or res}
+                if mal.lower().endswith(".pdf"):
+                    k["f"] = quote(mal)
+                kallor.append(k)
+            romersk = (meta.get("generation") or "").strip()
+            ut[pid] = {
+                "id": pid, "namn": namn, "titel": titel, "fodd": fodd, "dod": dod,
+                "fy": artal(fodd), "dy": artal(dod),
+                "gen": ROMERSKA.index(romersk) + 1 if romersk in ROMERSKA else None,
+                "orter": orter, "fort": fo, "yrke": yrke.group(1).strip() if yrke else "",
+                "foraldrar": unika(foraldrar), "make": unika(make), "barn": unika(barn),
+                "makeFri": make_fri, "barnFri": barn_fri, "texter": texter, "kallor": kallor,
+                "kort": meta.get("description", ""),
+            }
+        # Gör relationerna ömsesidiga, oavsett vilken sida uppgiften står på.
+        for pid, p in ut.items():
+            for f in p["foraldrar"]:
+                if pid not in ut[f]["barn"]:
+                    ut[f]["barn"].append(pid)
+            for b in p["barn"]:
+                if pid not in ut[b]["foraldrar"]:
+                    ut[b]["foraldrar"].append(pid)
+            for m in p["make"]:
+                if pid not in ut[m]["make"]:
+                    ut[m]["make"].append(pid)
+        def ord_i(namn):
+            n = re.sub(r"\(.*?\)", "", namn).replace("\u00ad", "").lower().replace("birath", "birat")
+            return set(re.findall(r"\w+", n)) - {"ersson"}
+
+        for p in ut.values():
+            for fri, lankade in (("barnFri", "barn"), ("makeFri", "make")):
+                p[fri] = [n for n in unika(p[fri]) if n[:1].isupper() and not any(ord_i(n) <= ord_i(ut[i]["titel"]) for i in p[lankade])]
+            p["barn"].sort(key=lambda i: (ut[i]["fy"] or 9999, ut[i]["namn"]))
+        return ut
+
+
+def rensa(v):
+    v = v.strip()
+    return "" if v in ("—", "-") else v
+
+
+def artal(v):
+    m = re.search(r"\b(1[5-9]\d\d|20\d\d)\b", v or "")
+    return int(m.group(1)) if m else None
+
+
+def unika(lista):
+    return list(dict.fromkeys(lista))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--valv", type=Path, default=HERE.parent, help="mappen med släktmaterialet")
+    ap.add_argument("--ut", type=Path, default=HERE / "slakten-birath.html", help="filen som byggs")
+    args = ap.parse_args()
+
+    valv = Valv(args.valv.resolve())
+    if not valv.personer:
+        sys.exit(f"Hittade inga personfiler (type: Person) under {valv.rot}")
+    personer = valv.bygg()
+    data = {
+        "personer": personer,
+        "platser": PLATSER,
+        "karta": json.loads((HERE / "karta.json").read_text(encoding="utf-8")),
+        # sökväg från den byggda filen till valvets rot, för länkar till PDF:erna
+        "rot": posixpath.relpath(valv.rot.as_posix(), args.ut.resolve().parent.as_posix()),
+    }
+    mall = (HERE / "mall.html").read_text(encoding="utf-8")
+    js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    args.ut.write_text(mall.replace("/*DATA*/null", js), encoding="utf-8", newline="\n")
+    print(f"Byggde {args.ut} med {len(personer)} personer ({args.ut.stat().st_size // 1024} kB).")
+    if valv.brutna:
+        print(f"{len(valv.brutna)} länkar pekar på personfiler som inte finns:")
+        for fran, namn in unika(valv.brutna):
+            print(f"  {fran}: {namn}")
+
+
+if __name__ == "__main__":
+    main()

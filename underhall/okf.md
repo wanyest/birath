@@ -14,6 +14,7 @@ This repository is an [Open Knowledge Format](https://github.com/open-knowledge-
 - `dokument/` has the scanned source documents and the page about the book.
 - `oversikter/` has pages that summarise across persons.
 - `underhall/` has these instructions.
+- `webb/` has the website built from the person files. Run `python webb/bygg.py` after changing them. The page contains living people, so do not publish it openly.
 
 ## File names
 
