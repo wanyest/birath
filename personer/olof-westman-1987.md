@@ -1,34 +1,26 @@
 ---
 type: Person
 title: "Olof Westman (1987 - )"
-description: "Olof Westman är son till Jan Westman och Maria Birath Westman, bror till Anders Westman (1984 - )."
-generation: ""
+description: "Son till Jan Westman och Maria Birath Westman."
+sources:
+  - id: anders
+    resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman"
+generation: "XI"
 fodd: "1987"
 dod: ""
 ---
 
 ## Grunddata
 
-- **Generation:** —
-- **Född:** 1987
+- **Generation:** XI
+- **Född:** 1987[^anders]
 - **Död:** —
-- **Föräldrar:** [Jan Westman](jan-westman.md), [Maria Birath Westman](maria-birath-westman.md)
+- **Föräldrar:** [Jan Westman](jan-westman.md)[^anders], [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^anders]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Olof Westman är son till [Jan Westman](jan-westman.md) och [Maria Birath Westman](maria-birath-westman.md), bror till [Anders Westman (1984 - )](anders-westman-1984.md).
-
-## Maka/Make
-
-—
-
-## Barn
-
-Inga kända.
-
-## Källor
-
-Inga källor registrerade ännu.
+Son till Jan Westman och Maria Birath Westman.[^anders]

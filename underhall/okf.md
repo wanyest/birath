@@ -14,6 +14,8 @@ This repository is an [Open Knowledge Format](https://github.com/open-knowledge-
 - `dokument/` has the scanned source documents and the page about the book.
 - `oversikter/` has pages that summarise across persons.
 - `underhall/` has these instructions.
+- `fordjupning/` has one page per research topic, written in Swedish, with footnotes and a final `Källor` heading.
+- `bilder/` has pictures used on person and topic pages.
 
 ## File names
 
@@ -21,7 +23,41 @@ Lowercase ASCII with hyphens, for example `jacob-birath-kyrkefalla-1822-1894.md`
 
 ## Person files
 
-Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`, `fodd` and `dod`. The body uses these headings, in this order, where there is something to say: `Grunddata`, `Beskrivning`, `Maka/Make`, `Barn`, `Platser`, `Källor`. `Grunddata` lists `Generation`, `Född`, `Död`, `Föräldrar`, `Make/Maka`, `Barn` and `Födelseort`, with links to other person files.
+Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`, `fodd` and `dod`. The body uses these headings, in this order, where there is something to say: `Grunddata`, `Beskrivning`, `Maka/Make`, `Barn`, `Platser`, `Uppgifter från nätet`, `Att granska`, `Källor`. `Grunddata` lists `Generation`, `Född`, `Död`, `Föräldrar`, `Make/Maka`, `Barn` and `Födelseort`, with links to other person files.
+
+## Review marking
+
+`granskning` is an optional frontmatter field. Leave it out when the facts are backed by the family documents, by a family member, or by an original church book page that has been read.
+
+- `granskning: "osaker"`: the person is in the family documents or an original church book, but a fact or a link is uncertain, contradicted or inferred.
+- `granskning: "mojlig"`: a possible new person or link found outside the family documents and not confirmed.
+- `granskning: "webb"`: a person added from an online source that cites parish records. The originals have not been checked.
+
+`Att granska` lists, as bullets, what needs review. `Uppgifter från nätet` lists web findings as bullets that start with `Bekräftar:`, `Tillägg:` or `Obekräftat:` and link to the page. Add the page to `sources` as well. A web finding never overwrites a fact from the documents. `oversikter/granskning.md` collects everything that is open.
+
+## How a finding was checked
+
+A finding from a church book or a state register ends with how it was checked, in parentheses:
+
+- `(original: <volume>, bild N)`, with the image number linked: the page itself was read in Riksarkivet's image viewer. An original may settle a reading that the family documents leave open.
+- `(avskrift: <volume>, Släktdata)`: read in a transcription of the church book, not in the original.
+- `(Sveriges dödbok via Släktdata)`: the state death index, 1947–2006.
+
+A finding without any of these rests on what others say.
+
+## Research log
+
+`oversikter/forskningslogg.md` is written for the family to read, in Swedish. Whenever research adds or changes something about a person or a relationship, add an entry there: what was searched, what was found, what changed and what is still open. It has one `## YYYY-MM-DD` heading per day, newest first, and one `###` heading per entry. Link persons with relative links to their files. Changes to files or the website belong in `log.md`, not here.
+
+## Pictures
+
+A person or topic page shows pictures under a `Bilder` heading, one bullet each: a Markdown image with a caption that says what it shows, volume and image, followed by a link with the text `Originalet`. Keep files under 300 kB and at most 1600 px wide. End the bullet with `(endast familjen)` if the picture may not be shown publicly, for example when it concerns living people or the right to show it is unclear. Riksarkivet marks most older records as public domain; books that need a login there are family only.
+
+## Citations
+
+Every entry in a person file's `sources` has an `id` (a to z, digits and hyphens) and a `resource` that points as close to the fact as possible, such as a page in a PDF or an image in a church book. Put `[^id]` after each fact in the body. No footnote definitions are needed in person files.
+
+Cite a source only for what it says. A fact that no listed source supports is marked `*(källa saknas)*`. Topic pages and the research log use ordinary footnotes with definitions at the bottom.
 
 ## Rules
 

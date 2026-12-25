@@ -1,10 +1,23 @@
 ---
 type: Person
 title: "Erik Birat (1721 - 1772)"
-description: "Erik Birat tillhör Generation IV och var äldste sonen till Erik Ersson Birat (1683 - 1757) och Maria Larsdotter Långström."
+description: "Son till Erik Ersson Birat och Maria Larsdotter. Gift med Maria Jönsdotter Långström. 5 kända barn."
 sources:
-  - resource: "../dokument/slakten-birath-boken-1988.pdf"
-    title: "Släkten Birath, sid 5, 9, 13 (Generation IV)"
+  - id: blad-2
+    resource: "../dokument/slakten-birath-boken-1988.pdf#page=5"
+    title: "Släkten Birath (1988), blad 2 (PDF-sida 5)"
+  - id: blad-6
+    resource: "../dokument/slakten-birath-boken-1988.pdf#page=9"
+    title: "Släkten Birath (1988), blad 6 (PDF-sida 9)"
+  - id: register
+    resource: "../dokument/slaktregister-1988.pdf"
+    title: "Släktregister 1988"
+  - id: brev
+    resource: "../dokument/brev-1987-04-26.pdf"
+    title: "Brev från Johan Birath 1987-04-26"
+  - id: geneanet-svarta-1
+    resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
+    title: "Geneanet, sökning BIRATH i Svartå, sida 1"
 generation: "IV"
 fodd: "1721-11-29"
 dod: "1772-07-21"
@@ -13,29 +26,40 @@ dod: "1772-07-21"
 ## Grunddata
 
 - **Generation:** IV
-- **Född:** 1721-11-29
-- **Död:** 1772-07-21
-- **Föräldrar:** [Erik Ersson Birat (1683 - 1757)](erik-ersson-birat-1683-1757.md), [Maria Larsdotter Långström](maria-larsdotter-langstrom.md)
-- **Make/Maka:** [Lisa Andersdotter (1734 - 1785)](lisa-andersdotter-1734-1785.md) (g1), [Anna Maria Fagerten](anna-maria-fagerten.md) (g2)
-- **Barn:** [Erik Birath (1753 - 1811)](erik-birath-1753-1811.md), [Johan Erland Birath](johan-erland-birath.md), [Lars Fredrik Birath (1781 - )](lars-fredrik-birath-1781.md), [Erik Adolph Birath (1784 - 1855)](erik-adolph-birath-1784-1855.md)
-- **Födelseort:** Svartå bruk, Kvistbro
+- **Född:** 1721-11-29[^geneanet-svarta-1][^register][^brev][^blad-2]
+- **Död:** 1772-07-21[^register][^blad-2]
+- **Föräldrar:** [Erik Ersson Birat (1683 - 1757)](erik-ersson-birat-1683-1757.md)[^brev][^blad-2][^register], [Maria Larsdotter (1689 - 1775)](maria-larsdotter-1689-1775.md)[^brev][^blad-2][^register]
+- **Make/Maka:** [Maria Jönsdotter Långström](maria-jonsdotter-langstrom.md)[^register][^blad-6]
+- **Barn:** [Carl Birat (1754 - 1771)](carl-birat-1754-1771.md)[^blad-6], [Johan Erland Birat (1756 - 1759)](johan-erland-birat-1756-1759.md)[^blad-6], [Eric Birat (1759 - 1845)](eric-birat-1759-1845.md)[^register][^blad-6], [Ulrica Birat (1761 - 1830)](ulrica-birat-1761.md)[^blad-6], [Beata Maria Birat (1764 - 1831)](beata-maria-birat.md)[^blad-6]
+- **Födelseort:** Nysund[^blad-2]
 
 ## Beskrivning
 
-Erik Birat tillhör Generation IV och var äldste sonen till [Erik Ersson Birat (1683 - 1757)](erik-ersson-birat-1683-1757.md) och [Maria Larsdotter Långström](maria-larsdotter-langstrom.md). Han var masmästare vid Svartå bruk i Kvistbro, där barnen föddes.
+Son till Erik Ersson Birat och Maria Larsdotter. Gift med Maria Jönsdotter Långström. 5 kända barn.[^brev][^blad-2][^register][^blad-6]
+
+Yrke: Mästersmed.[^blad-2]
+
+Mästersmed i Ölsboda, Degerfors, vid Kråkfors hammare och Svartå bruk, där han dog. Stamfar till ”Svartågrenen I”.[^blad-2][^blad-6][^register]
 
 ## Maka/Make
 
-- g1: [Lisa Andersdotter (1734 - 1785)](lisa-andersdotter-1734-1785.md)
-- g2: [Anna Maria Fagerten](anna-maria-fagerten.md)
+- [Maria Jönsdotter Långström](maria-jonsdotter-langstrom.md)[^register][^blad-6]
 
 ## Barn
 
-1. [Erik Birath (1753 - 1811)](erik-birath-1753-1811.md) — son med Lisa Andersdotter
-2. [Johan Erland Birath](johan-erland-birath.md)
-3. [Lars Fredrik Birath (1781 - )](lars-fredrik-birath-1781.md) — f. 1781-11-14 i Kvistbro
-4. [Erik Adolph Birath (1784 - 1855)](erik-adolph-birath-1784-1855.md) — 1784-05-06 – 1855-12-06
+1. [Carl Birat (1754 - 1771)](carl-birat-1754-1771.md)[^blad-6]
+2. [Johan Erland Birat (1756 - 1759)](johan-erland-birat-1756-1759.md)[^blad-6]
+3. [Eric Birat (1759 - 1845)](eric-birat-1759-1845.md)[^register][^blad-6]
+4. [Ulrica Birat (1761 - 1830)](ulrica-birat-1761.md)[^blad-6]
+5. [Beata Maria Birat (1764 - 1831)](beata-maria-birat.md)[^blad-6]
 
 ## Platser
 
-- Svartå bruk, Kvistbro
+- Nysund[^blad-2][^blad-6][^register]
+- Ölsboda[^blad-2][^blad-6][^register]
+- Degerfors[^blad-2][^blad-6][^register]
+- Svartå bruk[^blad-2][^blad-6][^register]
+
+## Uppgifter från nätet
+
+- Bekräftar: [Geneanet, trädet bozzecj](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 29/11 1721).[^geneanet-svarta-1]
