@@ -21,4 +21,6 @@ Utan adress visar formuläret texten så att den kan kopieras och skickas för h
 
 ## Publik version
 
-`python webb/bygg.py --publik` bygger `webb/publik/index.html`. Den utelämnar alla som inte säkert är döda, all löpande text, namn utan egen sida och länkar till dokumenten. Titta igenom resultatet innan det publiceras.
+`python webb/bygg.py --publik` bygger `webb/publik/index.html` med alla personer, även levande. Länkarna till dokumenten tas bort. Publiceringen väntar tills Anders säger till.
+
+Vill man i stället utelämna alla som inte säkert är döda går det att lägga till `--utan-levande`. Då försvinner också all löpande text och namn utan egen sida.

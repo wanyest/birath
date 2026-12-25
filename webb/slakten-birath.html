@@ -628,7 +628,7 @@ document.fonts?.ready.then(dragLinjer);
 
 $("#flikar").innerHTML = VYER.map(([v, n]) => `<button role="tab" data-v="${v}">${n}</button>`).join("");
 const forstaAr = Math.min(...ALLA.filter(p => p.fy).map(p => p.fy));
-$("#under").textContent = DATA.publik ? `${ALLA.length} personer. Levande visas inte.` : `${ALLA.length} personer från ${forstaAr} till idag`;
+$("#under").textContent = DATA.dolda ? `${ALLA.length} personer. Levande visas inte.` : `${ALLA.length} personer från ${forstaAr} till idag`;
 ritaKort();
 visa(VYER.some(x => x[0] === location.hash.slice(1)) ? location.hash.slice(1) : "solfjadern");
 </script>

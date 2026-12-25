@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Bygger webbsidan för släkten Birath (en enda HTML-fil) från personfilerna.
 
-    python webb/bygg.py           # hela släkten, för eget bruk
-    python webb/bygg.py --publik  # utan levande och möjligen levande personer
+    python webb/bygg.py           # för eget bruk, med länkar till dokumenten
+    python webb/bygg.py --publik  # för webben: samma innehåll utan dokumentlänkar
+
+Lägg till --utan-levande för att utelämna levande och möjligen levande personer.
 
 Alla .md-filer med `type: Person` i frontmatter tas med, oavsett var i mappen
 de ligger. Inga filer utöver den byggda sidan ändras. Kräver bara Python 3.
@@ -315,7 +317,7 @@ def mojligen_levande(personer):
     return {i for i, p in personer.items() if not p["dy"] and senast[i] >= grans}
 
 
-def publikt_urval(personer):
+def utan_levande(personer):
     """Tar bort levande personer och all fri text ur sidans data."""
     dolda = mojligen_levande(personer)
 
@@ -332,8 +334,7 @@ def publikt_urval(personer):
             p[k] = [x for x in p[k] if x not in dolda]
         # Fri text och namn utan egen sida kan nämna levande och tas därför inte med.
         p.update(texter=[], granska=[], makeFri=[], barnFri=[], kort="", yrke="")
-        p["kallor"] = [{k: v for k, v in s.items() if k != "f"} for s in p["kallor"]
-                       if not any(n in s["t"].lower() for n in dolda_namn)]
+        p["kallor"] = [s for s in p["kallor"] if not any(n in s["t"].lower() for n in dolda_namn)]
         kvar[i] = p
     return kvar, len(dolda)
 
@@ -342,7 +343,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--valv", type=Path, default=HERE.parent, help="mappen med släktmaterialet")
     ap.add_argument("--ut", type=Path, help="filen som byggs")
-    ap.add_argument("--publik", action="store_true", help="utelämna levande personer och fri text")
+    ap.add_argument("--publik", action="store_true", help="bygg för webben, utan länkar till dokumenten")
+    ap.add_argument("--utan-levande", action="store_true", help="utelämna levande personer och fri text")
     args = ap.parse_args()
     args.ut = args.ut or (HERE / "publik" / "index.html" if args.publik else HERE / "slakten-birath.html")
     installningar = json.loads((HERE / "installningar.json").read_text(encoding="utf-8"))
@@ -352,8 +354,11 @@ def main():
         sys.exit(f"Hittade inga personfiler (type: Person) under {valv.rot}")
     personer = valv.bygg()
     dolda = 0
+    if args.utan_levande:
+        personer, dolda = utan_levande(personer)
     if args.publik:
-        personer, dolda = publikt_urval(personer)
+        for p in personer.values():
+            p["kallor"] = [{k: v for k, v in s.items() if k != "f"} for s in p["kallor"]]
     data = {
         "personer": personer,
         "publik": args.publik,
@@ -372,8 +377,8 @@ def main():
     args.ut.parent.mkdir(parents=True, exist_ok=True)
     args.ut.write_text(mall.replace("/*DATA*/null", js), encoding="utf-8", newline="\n")
     print(f"Byggde {args.ut} med {len(personer)} personer ({args.ut.stat().st_size // 1024} kB).")
-    if args.publik:
-        print(f"Publik version: {dolda} levande eller möjligen levande personer är utelämnade.")
+    if args.utan_levande:
+        print(f"{dolda} levande eller möjligen levande personer är utelämnade.")
     if valv.brutna:
         print(f"{len(valv.brutna)} länkar pekar på personfiler som inte finns:")
         for fran, namn in unika(valv.brutna):
