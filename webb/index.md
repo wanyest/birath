@@ -16,8 +16,8 @@ punkt under `## Bilder` i personfilen:
 
     - ![Vad bilden visar, bok och sida](../bilder/namn.jpg) [Originalet](https://…)
 
-Bilderna bäddas in i sidan. En punkt som slutar med `(endast familjen)` tas inte
-med i bygget för webben.
+Bilderna bäddas in i sidan. Alla visas, även i bygget för webben (Anders
+2026-12-26), också punkter märkta `(endast familjen)`.
 
 # Fördjupningar
 

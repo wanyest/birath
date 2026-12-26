@@ -55,8 +55,6 @@ AMNESMAPP = "fordjupning"
 BILD = re.compile(r"!\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
 # bildfiler som bäddas in i sidan, så att de syns var HTML-filen än öppnas
 BILDTYPER = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
-# punkter som slutar så här utelämnas ur bygget för webben
-FAMILJEN = re.compile(r"^[ \t]*(?:[-*]|\d+\.) .*\(endast familjen\)[ \t\r]*$\n?", re.M | re.I)
 # källhänvisning som fotnot, [^id], och raden som förklarar den, [^id]: text
 NOT = re.compile(r"\[\^([A-Za-z0-9_.-]+)\](?![(:])")
 NOTRAD = re.compile(r"^\[\^([A-Za-z0-9_.-]+)\]:[ \t]*(.*?)[ \t\r]*$\n?", re.M)
@@ -133,23 +131,11 @@ def malet(fran, url):
     return posixpath.normpath(posixpath.join(posixpath.dirname(fran), url))
 
 
-def publikt_urval(text, utelamna):
-    """Tar bort det som inte ska ut på webben: familjens egna rader samt de meningar och
-    avsnitt som räknas upp under utelamna_publikt i installningar.json."""
-    text = FAMILJEN.sub("", text)
-    for mening in utelamna.get("meningar", []):
-        text = re.sub(re.escape(mening) + r"(?:\[\^[^\]]+\])*[ \t]*", "", text)
-    for rubrik in utelamna.get("rubriker", []):
-        text = re.sub(r"^(#{2,}) " + re.escape(rubrik) + r"[ \t\r]*$.*?(?=^#{2,} |\Z)", "", text, flags=re.M | re.S)
-    return text
-
-
 class Valv:
-    def __init__(self, rot, publik=False, utelamna=None, repo=""):
+    def __init__(self, rot, repo=""):
         self.rot = rot
         self.repo = repo
         self.filer = set()  # dokument (PDF) som sidan länkar till
-        self.utelamna = utelamna or {}
         self.personer = {}  # sökväg -> rådata
         for f in sorted(rot.rglob("*.md")):
             rel = f.relative_to(rot).as_posix()
@@ -157,9 +143,6 @@ class Valv:
                 continue
             meta, body, sources = frontmatter(f.read_text(encoding="utf-8-sig"))
             if meta.get("type", "").lower() == "person":
-                if publik:
-                    body = publikt_urval(body, self.utelamna)
-                    sources = [s for s in sources if not s.get("title", "").rstrip().lower().endswith("(endast familjen)")]
                 self.personer[rel] = (meta, body, sources)
         tagna = set()
         self.id = {p: slug(Path(p).stem, tagna) for p in self.personer}
@@ -178,12 +161,10 @@ class Valv:
             return ""
         return f"{self.repo}/blob/main/{quote(mal)}"
 
-    def fordjupningar(self, publik):
+    def fordjupningar(self):
         ut = []
         for rel, nyckel in self.amnen.items():
             meta, body, _ = frontmatter((self.rot / rel).read_text(encoding="utf-8-sig"))
-            if publik:
-                body = publikt_urval(body, self.utelamna)
             rubrik = re.match(r"\s*# +(.+)\n", body)
             if rubrik:
                 body = body[rubrik.end():]
@@ -603,7 +584,7 @@ def main():
     args.ut = args.ut or (HERE / "publik" / "index.html" if args.publik else HERE / "slakten-birath.html")
     installningar = json.loads((HERE / "installningar.json").read_text(encoding="utf-8"))
 
-    valv = Valv(args.valv.resolve(), args.publik, installningar.get("utelamna_publikt"), installningar.get("repo", ""))
+    valv = Valv(args.valv.resolve(), installningar.get("repo", ""))
     if not valv.personer:
         sys.exit(f"Hittade inga personfiler (type: Person) under {valv.rot}")
     personer = valv.bygg()
@@ -619,9 +600,9 @@ def main():
     logg = ""
     if loggfil.exists() and not args.utan_levande:
         text = frontmatter(loggfil.read_text(encoding="utf-8-sig"))[1]
-        logg = valv.logg(LOGGFIL, publikt_urval(text, valv.utelamna) if args.publik else text)
+        logg = valv.logg(LOGGFIL, text)
     # fri text som kan nämna levande, precis som loggen
-    amnen = [] if args.utan_levande else valv.fordjupningar(args.publik)
+    amnen = [] if args.utan_levande else valv.fordjupningar()
     bilder = {} if args.utan_levande else valv.bilder
     if args.utan_levande:
         for p in personer.values():
