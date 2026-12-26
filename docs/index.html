@@ -1131,7 +1131,7 @@ function ritaArenden(el) {
   const val = [["open", "Öppna", iSlag.filter(a => a.oppet).length], ["closed", "Stängda", iSlag.filter(a => !a.oppet).length], ["", "Alla", iSlag.length]];
   const visade = iSlag.filter(a => !arendeStatus || a.oppet === (arendeStatus === "open")).sort((a, b) => b.oppet - a.oppet || b.andrat.localeCompare(a.andrat));
   el.innerHTML = `${KNAPP}<div class="arendelista"><h2>Ärenden</h2>
-    <p class="hjalp">Det som behöver gås igenom och förslag som har kommit in. Vill du svara på ett ärende trycker du på pratbubblan vid det. Du behöver inget konto.</p>
+    <p class="hjalp">Att gå igenom och inkomna förslag. Svara med pratbubblan vid ärendet, utan konto.</p>
     <p class="hjalp marken">${Object.entries(MARKNING).map(([m, [n, t]]) => `<span><span class="flagga ${m}">${tecken(m)} ${n}</span> ${t}</span>`).join(" ")}</p>
     <div class="rad filter"><span class="val">${val.map(([v, n, antal]) => `<button data-arfilter="${v}" aria-pressed="${arendeStatus === v}">${n}${arenden ? ` (${antal})` : ""}</button>`).join("")}</span>
     <span class="val">${ETIKETTER.map(([v, n]) => `<button data-artyp="${v}" aria-pressed="${arendeSlag === v}">${n}</button>`).join("")}</span>
