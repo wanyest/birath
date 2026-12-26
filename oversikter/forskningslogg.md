@@ -10,6 +10,14 @@ Här skriver jag vad jag undersöker, vad jag hittar och vad jag ändrar om pers
 
 När jag säger att något är läst **i original** har jag själv läst sidan i kyrkboken. En **avskrift** är någon annans avskrivna version av kyrkboken. **Dödboken** är Sveriges dödbok, ett register över avlidna 1947–2006.
 
+## 2026-12-27
+
+### Syskonen Forsberg: originalet gick inte att läsa
+
+Jag försökte läsa Kvistbros kyrkbok C:5 i original hos Riksarkivet, för att kontrollera vigseln 1788 mellan [Per Forsberg](../personer/per-forsberg.md) och [Beata Maria Birat](../personer/beata-maria-birat.md) och dopen av deras sex barn. Riksarkivets webbplats nekade åtkomst, så ingen av sidorna är läst.
+
+Inget är ändrat om personerna. Uppgifterna bygger fortfarande bara på Släktdatas avskrift, och frågan är öppen i [ärende #24](https://github.com/wanyest/birath/issues/24).
+
 ## 2026-12-26
 
 ### Dödsdatumen för Karl Gustafs barn

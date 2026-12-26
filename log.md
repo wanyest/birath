@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-27
+* **000056 Syskonen Forsberg**: [forskningsloggen](oversikter/forskningslogg.md) har en post om att Kvistbro C:5 inte gick att läsa i original (ärende #24). Inga personfiler har ändrats.
 * **000055 Forskarteam**: `CLAUDE.md` och `.claude/` med fyra roller för Claude Code (arkivforskare, dokumentläsare, granskare och redaktör). Teamet startas med `/slaktteam` och följer [formatreglerna](underhall/okf.md). Inga släktuppgifter har ändrats.
 
 ## 2026-12-26
