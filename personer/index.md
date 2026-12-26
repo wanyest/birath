@@ -577,7 +577,7 @@
 * [Karl Birath (1907 - )](karl-birath-1907.md) - Son till Carl Johan Birath och Kristina Vilhelmina Eriksson.
 * [Karl E. Birath (1908 - )](karl-e-birath-1908.md) - Son till Karl Valdemar Birath.
 * [Karl Tomas Birath (1908 - 1960)](karl-tomas-birath-1908-1960.md) - Son till Karl Hjalmar Birath.
-* [Kent Birath](kent-birath.md) - Son till Sven-Erik Birath.
+* [Kent Birath (1945 - )](kent-birath.md) - Son till Sven-Erik Birath.
 * [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md) - Dotter till Herbert Birath (Erik Ivars son) och Birgit Elisabet Åkerstedt.
 * [Linnea Bergström (1960 - )](linnea-bergstrom-1960.md) - Gift med Johan Birath. Ett känt barn.
 * [Margareta Birath (1932 - )](margareta-birath-1932.md) - Dotter till Sven Birath och Hildur Eriksson.

@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Kent Birath"
+title: "Kent Birath (1945 - )"
 description: "Son till Sven-Erik Birath."
 sources:
   - id: blad-29
@@ -10,19 +10,19 @@ sources:
     resource: "Uppgift från Anders Westman"
     title: "Uppgift från Anders Westman"
 generation: "X"
-fodd: ""
+fodd: "1945"
 dod: ""
 ---
 
 ## Grunddata
 
 - **Generation:** X
-- **Född:** —
+- **Född:** 1945[^anders]
 - **Död:** —
 - **Föräldrar:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29]
 - **Make/Maka:** —
 - **Barn:** —
-- **Födelseort:** —
+- **Födelseort:** Mariestad[^anders]
 
 ## Beskrivning
 
