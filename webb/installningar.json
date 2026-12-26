@@ -3,13 +3,5 @@
   "repo": "https://github.com/wanyest/birath",
   "webbadress": "https://wanyest.github.io/birath/",
   "mottagare": "https://birath-forslag.vmxd4t7mry.workers.dev/",
-  "turnstile": "0x4AAAAAAHBSo9PmIURqEXam",
-  "utelamna_publikt": {
-    "meningar": [
-      "Irene Birath är inte hans mor."
-    ],
-    "rubriker": [
-      "Rättelse om Kent Birath"
-    ]
-  }
+  "turnstile": "0x4AAAAAAHBSo9PmIURqEXam"
 }

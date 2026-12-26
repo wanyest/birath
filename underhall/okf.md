@@ -62,7 +62,7 @@ A finding without any of these rests on what others say.
 
 ## Pictures
 
-A person or topic page shows pictures under a `Bilder` heading, one bullet each: a Markdown image with a caption that says what it shows, volume and image, followed by a link with the text `Originalet`. Keep files under 300 kB and at most 1600 px wide. End the bullet with `(endast familjen)` if the picture may not be shown publicly, for example when it concerns living people or the right to show it is unclear. Riksarkivet marks most older records as public domain; books that need a login there are family only.
+A person or topic page shows pictures under a `Bilder` heading, one bullet each: a Markdown image with a caption that says what it shows, volume and image, followed by a link with the text `Originalet`. Keep files under 300 kB and at most 1600 px wide. End the bullet with `(endast familjen)` if the picture concerns living people or the right to show it is unclear. The mark is a note to readers only: the website shows every picture (Anders 2026-12-26). Riksarkivet marks most older records as public domain; books that need a login there get the mark.
 
 ## Citations
 
