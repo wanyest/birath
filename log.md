@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-26
+* **000049 Inga Birath**: troligen Ingegerd Vaielit (f. 1918), enligt församlingsboken och Anders. Punkten är avbockad i ärende #37.
 * **000048 Kent Birath**: född 1945 i Mariestad, uppgift från Anders (ärende #45). Inga Biraths yrke hänvisar nu till brevet 1987.
 * **000047 Ärendena är facit**: det som ska granskas finns nu bara i [ärendena på GitHub](https://github.com/wanyest/birath/issues?q=label%3Agranskning). Raderna anger om uppgiften är osäker, möjlig eller från nätet, och två nya ärenden (#48, #49) tar in punkter som bara stod i [granskningslistan](oversikter/granskning.md). Fliken Att granska på webbsidan är sammanslagen med Ärenden. `underhall/kontrollera_arenden.py` jämför personfilerna med ärendena.
 

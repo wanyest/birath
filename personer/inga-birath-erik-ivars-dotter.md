@@ -15,11 +15,12 @@ sources:
   - id: brev
     resource: "../dokument/brev-1987-04-26.pdf"
     title: "Brev från Johan Birath 1987-04-26"
+  - id: anders
+    resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman"
 generation: "IX"
 fodd: "1918-05-27"
 dod: ""
-granskning: "osaker"
-arende: "37"
 ---
 
 ## Grunddata
@@ -46,8 +47,4 @@ Sjuksköterska enligt brevet 1987.[^brev]
 ## Uppgifter från nätet
 
 - Tillägg: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1809&tree=3) anger namnet Ingegerd Violet och död 29/4 1991 i Borås. Dödsdatumet är inte kontrollerat mot original.[^cashol-1809]
-- Tillägg: dottern Ingegerd Vaielit, född 27/5 1918 i Hova. Att hon är bokens Inga är en slutsats, eftersom familjen inte har någon annan dotter som passar (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).[^mariestadaiia12-bild-194]
-
-## Att granska
-
-- Att bokens Inga är Ingegerd Vaielit (född 27/5 1918) är en slutsats. Stämmer det?[^blad-29]
+- Tillägg: dottern Ingegerd Vaielit, född 27/5 1918 i Hova. Hon är troligen bokens Inga. Familjen har ingen annan dotter som passar, och Anders tror att Inga var syster till Sven-Erik. Ingen källa säger det uttryckligen (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).[^mariestadaiia12-bild-194][^anders]
