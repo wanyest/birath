@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-26
 
+### Inga är troligen Ingegerd, född 1918
+
+[Inga](../personer/inga-birath-erik-ivars-dotter.md) i släktboken är troligen Ingegerd Vaielit, född 27/5 1918 i Hova. Församlingsboken har ingen annan dotter som passar, och Anders tror att Inga var syster till Sven-Erik. Ingen källa säger det uttryckligen.
+
 ### Kent Birath född 1945 i Mariestad
 
 Efter besked från Anders: [Kent](../personer/kent-birath.md) är född 1945 i Mariestad. Uppgiften kom först in via formuläret på släktsidan.
