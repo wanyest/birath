@@ -95,7 +95,7 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 #fjader path.kant{fill:var(--c);stroke:none;pointer-events:none}
 #fjader text{fill:var(--text);pointer-events:none;font-family:var(--namn)}
 #fjader .mitt{cursor:pointer}
-#fjader .mitt circle{fill:var(--yta);stroke:var(--accent);stroke-width:2}
+#fjader .mitt circle{fill:var(--yta);stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke}
 #fjader .mitt circle.flaggad{stroke:var(--varning);stroke-width:2.5;stroke-dasharray:7 4}
 #fjader .mitt circle.mojlig{stroke-dasharray:2 4;stroke-linecap:round}
 #fjader .mitt circle.webb{stroke:var(--webb);stroke-dasharray:11 3 2 3}
@@ -560,18 +560,29 @@ function ritaFjader(el) {
       const grader = plats_a * 180 / Math.PI, langs = (a2 - a1) * rm * k, tvars = w * k, tang = langs > tvars * 1.7;
       const vrid = tang ? (grader > 90 && grader < 270 ? grader + 180 : grader) : (grader < 180 ? grader - 90 : grader + 90);
       const plats = (tang ? langs : tvars) - 8, hojd = tang ? tvars : bredd;
-      const fs = Math.max(9, Math.min(storst, bredd * .8, tvars / 4.2));
-      const ryms = t => t.length * fs * .52 <= plats;
-      let namn = forst(p) + p.namn;
-      if (!ryms(namn)) namn = forst(p) + fornamn(p);
+      let fs = Math.max(9, Math.min(storst, bredd * .8, tvars / 4.2));
+      const tecknen = (t, storlek = fs) => t.length * storlek * .52, ryms = t => tecknen(t) <= plats;
+      const hela = forst(p) + p.namn, kort = forst(p) + fornamn(p), artal = ar(p);
+      // årtalen går före hela namnet: på en egen rad om höjden räcker, annars efter namnet
+      let namn = ryms(hela) ? hela : kort, rad2 = "", efter = "";
+      if (artal) {
+        const tvaRader = Math.min(fs, hojd / 2.2), bredd2 = t => tecknen(t, tvaRader) <= plats && tecknen(artal, tvaRader * .8) <= plats;
+        const enRad = t => tecknen(t) + tecknen(" " + artal, fs * .8) <= plats;
+        if (tvaRader >= 9 && bredd2(hela)) namn = hela, rad2 = artal, fs = tvaRader;
+        else if (enRad(hela)) namn = hela, efter = artal;
+        else if (tvaRader >= 9 && bredd2(kort)) namn = kort, rad2 = artal, fs = tvaRader;
+        else if (enRad(kort)) namn = kort, efter = artal;
+      }
       const max = Math.max(3, Math.floor(plats / (fs * .52)));
       if (namn.length > max) namn = namn.slice(0, max - 1) + "…";
       const g = svg("g", {class: ton(p.id), transform: `translate(${x} ${y}) rotate(${vrid}) scale(${1 / k})`});
       const rad = {"text-anchor": "middle", "dominant-baseline": "central", "font-size": fs};
-      g.append(svg("text", rad, namn));
-      if (ar(p) && hojd > fs * 2.4 && ryms(ar(p))) {
-        g.firstChild.setAttribute("dy", "-.55em");
-        g.append(svg("text", {...rad, "font-size": fs * .8, dy: "1.05em", opacity: .75}, ar(p)));
+      const namnrad = svg("text", rad, namn);
+      g.append(namnrad);
+      if (efter) namnrad.append(svg("tspan", {"font-size": fs * .8, dx: ".4em", opacity: .75}, efter));
+      if (rad2) {
+        namnrad.setAttribute("dy", "-.55em");
+        g.append(svg("text", {...rad, "font-size": fs * .8, dy: "1.05em", opacity: .75}, rad2));
       }
       etiketter.append(g);
     }
