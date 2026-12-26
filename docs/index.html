@@ -102,9 +102,10 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 /* familjen */
 #familj{position:relative;display:flex;flex-direction:column;gap:44px;align-items:center;padding:8px 0}
 #familj svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#familj svg path{fill:none;stroke:var(--svag);stroke-width:1.2;opacity:.55}
+#familj svg path{fill:none;stroke:color-mix(in srgb,var(--svag) 60%,var(--bg));stroke-width:1.6;stroke-linecap:round}
 .led{position:relative;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%}
-.led h3{flex-basis:100%;margin:0;text-align:center;font:600 13px var(--bread);color:var(--svag)}
+.led h3 span{background:var(--bg);padding:0 8px}
+.led h3{position:relative;z-index:1;pointer-events:none;flex-basis:100%;margin:0;text-align:center;font:600 13px var(--bread);color:var(--svag)}
 .kort{position:relative;z-index:1;width:166px;text-align:left;padding:8px 10px 8px 13px;border-radius:8px;border-left:5px solid var(--c);line-height:1.3;background:var(--yta)}
 .kort b{display:block;font:700 15px var(--namn)}
 .kort span{display:block;font-size:13px;color:var(--svag)}
@@ -143,11 +144,12 @@ span.bricka{border-style:dashed}
 #trad.drar,#trad.drar .kort{cursor:grabbing}
 #trad .duk{position:absolute;left:0;top:0;transform-origin:0 0}
 #trad svg{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
-#trad svg path{fill:none;stroke:var(--svag);stroke-width:1.2;opacity:.55}
+#trad svg path{fill:none;stroke:color-mix(in srgb,var(--svag) 60%,var(--ruta));stroke-width:1.6;stroke-linecap:round}
 #trad .enhet{position:absolute;width:166px;display:flex;flex-direction:column;gap:4px}
 #trad .kort.vald{outline:3px solid var(--text);outline-offset:1px}
 #trad h3{position:absolute;left:0;margin:0;font:600 22px var(--bread);color:var(--svag);white-space:nowrap}
 #trad .dov{opacity:.13}
+#trad g.dov{opacity:.25}
 #trad button.kort.dov:hover{opacity:.6}
 /* tidslinje och karta */
 .tidruta{overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;background:var(--ruta);border:1px solid var(--linje);border-radius:12px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
@@ -507,8 +509,9 @@ function ritaFjader(el) {
     if (d > 0) {
       const r1 = r0 + (d - 1) * w, r2 = r1 + w;
       const b = svg("path", {d: bage(r1, r2, a1, a2), "data-id": id, class: [id === vald && "vald", !direkt && linje.has(id) && "linjen", ton(id)].filter(Boolean).join(" "), style: "--c:" + farg(id)});
-      s.append(b, svg("path", {d: bage(r2 - 3.5, r2 - 1, a1 + .002, a2 - .002), class: "kant " + ton(id), style: "--c:" + farg(id)}));
-      bagar.push({p, r1, r2, a1, a2});
+      const kant = svg("path", {d: bage(r2 - 3.5, r2 - 1, a1 + .002, a2 - .002), class: "kant " + ton(id), style: "--c:" + farg(id)});
+      s.append(b, kant);
+      bagar.push({p, r1, r2, a1, a2, kant});
     }
     let a = a1;
     for (const b of tradbarn[id] || []) { const n = a + (a2 - a1) * vag(b) / vag(id); rita(b, d + 1, a, n); a = n; }
@@ -534,12 +537,16 @@ function ritaFjader(el) {
     const cx = vx + vb / 2, cy = vy + vh / 2, halvB = ruta.width / k / 2 - 24 / k, halvH = ruta.height / k / 2 - 12 / k;
     const synlig = ([x, y]) => Math.abs(x - cx) < halvB && Math.abs(y - cy) < halvH;
     etiketter.replaceChildren();
-    for (const {p, r1, r2, a1, a2} of bagar) {
+    // grenfärgens kant: som mest 8 bildpunkter bred, hur långt man än zoomar in
+    const tjock = Math.min(2.5, 8 / k), luft = Math.min(1, 3 / k), storst = Math.max(15, Math.min(22, k * 2.5));
+    for (const {p, r1, r2, a1, a2, kant} of bagar) {
+      const spalt = Math.min(.002, 2 / (r2 * k));
+      kant.setAttribute("d", bage(r2 - luft - tjock, r2 - luft, a1 + spalt, a2 - spalt));
       const am = (a1 + a2) / 2, rm = (r1 + r2) / 2, bredd = (a2 - a1) * r1 * k; // bågens bredd på skärmen
       if (bredd <= 11) continue;
       // en stor båge kan vara synlig fast dess mitt inte är det, så namnet flyttas dit man tittar
       let plats_a = null, plats_r = rm;
-      const steg = Math.max(2, Math.min(60, Math.ceil((a2 - a1) * r2 * k / 90)));
+      const steg = Math.max(2, Math.min(240, Math.ceil((a2 - a1) * r2 * k / 90)));
       for (const rr of [rm, r1 + w * .25, r1 + w * .75]) {
         let narmast = 9;
         for (let n = 0; n <= steg; n++) {
@@ -553,7 +560,7 @@ function ritaFjader(el) {
       const grader = plats_a * 180 / Math.PI, langs = (a2 - a1) * rm * k, tvars = w * k, tang = langs > tvars * 1.7;
       const vrid = tang ? (grader > 90 && grader < 270 ? grader + 180 : grader) : (grader < 180 ? grader - 90 : grader + 90);
       const plats = (tang ? langs : tvars) - 8, hojd = tang ? tvars : bredd;
-      const fs = Math.max(9, Math.min(15, bredd * .8, tvars / 4.2));
+      const fs = Math.max(9, Math.min(storst, bredd * .8, tvars / 4.2));
       const ryms = t => t.length * fs * .52 <= plats;
       let namn = forst(p) + p.namn;
       if (!ryms(namn)) namn = forst(p) + fornamn(p);
@@ -640,7 +647,7 @@ function zoombar(s, el, etiketter) {
   const punkt = (x, y) => new DOMPoint(x, y).matrixTransform(s.getScreenCTM().inverse());
   const zooma = (f, q) => {
     const [x, y, b, h] = fjaderLada, c = q || {x: x + b / 2, y: y + h / 2};
-    f = Math.min(1600 / b, Math.max(130 / b, f));
+    f = Math.min(1600 / b, Math.max(30 / b, f));
     fjaderLada = [c.x - (c.x - x) * f, c.y - (c.y - y) * f, b * f, h * f]; visaLada();
   };
   dragbar(s, {
@@ -680,7 +687,7 @@ const familjVal = () => `<div class="rad val">${[["nara", "Närmaste familjen"],
 function ritaFamilj(el) {
   if (familjLage !== "nara") return ritaTrad(el);
   const p = P[vald], far = p.foraldrar, ff = [...new Set(far.flatMap(f => P[f].foraldrar))], gifta = partners(vald), sys = syskon(vald);
-  const led = (rubrik, inneh) => `<div class="led"><h3>${rubrik}</h3>${inneh}</div>`;
+  const led = (rubrik, inneh) => `<div class="led"><h3><span>${rubrik}</span></h3>${inneh}</div>`;
   el.innerHTML = `${KNAPP}${familjVal()}<div id="familj">
     ${ff.length ? led("Far- och morföräldrar", ff.map(i => kort(i)).join("")) : ""}
     ${led("Föräldrar", far.length ? far.map(i => kort(i)).join("") : `<div class="kort tom">Inga föräldrar är kända. Det är så långt materialet når.</div>`)}
@@ -690,6 +697,12 @@ function ritaFamilj(el) {
   </div>`;
   dragLinjer();
 }
+/* strecket mellan förälder och barn, med mjuka hörn: ner från förälderns ruta, längs raden my och ner till barnet */
+const HORN = 18;
+function bojd(x1, y1, x2, y2, my) {
+  const s = Math.sign(x2 - x1), rx = Math.min(HORN, Math.abs(x2 - x1) / 2), a = Math.min(HORN, Math.max(0, my - y1)), b = Math.min(HORN, y2 - my);
+  return `M${x1} ${y1}V${my - a}Q${x1} ${my} ${x1 + s * rx} ${my}H${x2 - s * rx}Q${x2} ${my} ${x2} ${my + b}V${y2}`;
+}
 function dragLinjer() {
   const f = $("#familj"); if (!f) return;
   f.querySelector("svg")?.remove();
@@ -698,14 +711,16 @@ function dragLinjer() {
   const fokus = f.querySelector(".fokus"), forsta = f.querySelector(".led.barn h3");
   if (fokus && forsta) {
     const r1 = fokus.getBoundingClientRect(), r2 = forsta.getBoundingClientRect(), x1 = r1.left + r1.width / 2 - bas.left;
-    s.append(svg("path", {d: `M${x1} ${r1.bottom - bas.top}C${x1} ${r2.top - bas.top - 8} ${bas.width / 2} ${r1.bottom - bas.top + 8} ${bas.width / 2} ${r2.top - bas.top - 2}`}));
+    const y2 = r2.top - bas.top - 2;
+    s.append(svg("path", {d: bojd(x1, r1.bottom - bas.top, bas.width / 2, y2, y2 - 20)}));
   }
   for (const b of barnkort) for (const fid of P[b.dataset.k].foraldrar) {
     const a = k(fid); if (!a || b.closest(".barn")) continue;
     const r1 = a.getBoundingClientRect(), r2 = b.getBoundingClientRect();
     if (r2.top <= r1.bottom) continue;
-    const x1 = r1.left + r1.width / 2 - bas.left, y1 = r1.bottom - bas.top, x2 = r2.left + r2.width / 2 - bas.left, y2 = r2.top - bas.top, m = y2 - 22;
-    s.append(svg("path", {d: `M${x1} ${y1}C${x1} ${m} ${x2} ${m - 14} ${x2} ${y2}`}));
+    const x1 = r1.left + r1.width / 2 - bas.left, x2 = r2.left + r2.width / 2 - bas.left, y2 = r2.top - bas.top;
+    const rubrik = b.closest(".led")?.querySelector("h3");
+    s.append(svg("path", {d: bojd(x1, r1.bottom - bas.top, x2, y2, rubrik ? rubrik.getBoundingClientRect().top - bas.top - 6 : y2 - 22)}));
   }
   f.prepend(s);
 }
@@ -853,11 +868,19 @@ function ritaTrad(el) {
 
   // strecken går från förälderns ruta ner till barnets
   const linjer = svg("svg", {width: bredd, height: hojd, "aria-hidden": "true"});
+  // de dämpade strecken ligger underst, så att den direkta släktens väg syns obruten
+  const dampade = svg("g", {class: "dov"}), tydliga = svg("g");
+  linjer.append(dampade, tydliga);
   const streck = (ovre, undre, ispalt) => {
     const lyser = !direkt || direkt.has(undre.id) && [ovre, ...ovre.gifta].some(m => direkt.has(m.id));
-    const fran = `M${ovre.x + RUTB / 2} ${ovre.y + ovre.h}V${undre.y - undre.dy - RADGAP / 2}`;
-    const till = ispalt ? `H${undre.x - SIDOGAP / 2}V${undre.y + 20}H${undre.x}` : `H${undre.x + RUTB / 2}V${undre.y}`;
-    linjer.append(svg("path", {class: lyser ? "" : "dov", d: fran + till}));
+    const x1 = ovre.x + RUTB / 2, y1 = ovre.y + ovre.h, my = undre.y - undre.dy - RADGAP / 2;
+    let d;
+    if (ispalt) {
+      // stammen går ner till vänster om spalten och viker in till varje syskon
+      const x = undre.x - SIDOGAP / 2, y = undre.y + 22, r = SIDOGAP / 2;
+      d = bojd(x1, y1, x, y - r, my) + `Q${x} ${y} ${undre.x} ${y}`;
+    } else d = bojd(x1, y1, undre.x + RUTB / 2, undre.y, my);
+    (lyser ? tydliga : dampade).append(svg("path", {d}));
   };
   // i en spalt med bara ett barn går strecket rakt in ovanifrån
   const spalter = new Set(noder.filter(n => n.dy).map(n => `${n.x} ${n.rad}`));
