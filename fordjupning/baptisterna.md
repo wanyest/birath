@@ -33,7 +33,9 @@ I Hovas födelsebok 1887 står det **”Odöpt”** där dopdatumet brukar stå.
 
 [Karl Gustaf](../personer/karl-gustaf-birath-1842.md) och [Johanna](../personer/johanna-johansdotter-1843.md) bodde då i Västerhemtorp. Han var smed. Erik Ivar var deras åttonde barn.[^hova1887]
 
-Själv hade Karl Gustaf blivit döpt två dagar efter födseln, i Kvistbro 1842.[^kvistbro1842] Han och Johanna gifte sig i Hova 1865.[^hova1865] Någon gång därefter blev de baptister. När det hände vet jag inte.
+Själv hade Karl Gustaf blivit döpt två dagar efter födseln, i Kvistbro 1842.[^kvistbro1842] Han och Johanna gifte sig i Hova 1865.[^hova1865] Någon gång därefter blev de baptister. De sex äldsta barnen döptes, det sista av dem i november 1881.[^hova1881] Dottern Ester, född 1883, döptes inte. Vid henne står det att föräldrarna var separatister och vägrade dopet.[^hova1883] Bytet av tro syns alltså mellan de två födslarna.
+
+![Födelseboken 1883: Ester Maria, odöpt. Hova C:8, bild 63.](../bilder/hova-1883-ester-maria-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017851_00063)
 
 - ![Födelseboken 1842: Karl Gustaf, döpt 8 januari. Kvistbro C:8, bild 9.](../bilder/kvistbro-1842-karl-gustaf-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0001550_00009)
 
@@ -43,13 +45,14 @@ Den första svenska baptistförsamlingen bildades 1848. Dåtidens lag förbjöd 
 
 Båda finns senare i Hovas dödbok. De dog av slag, Johanna 1920 och Karl Gustaf 1924.[^hova1920][^hova1924]
 
-## Ett syskon saknas
+## Det saknade syskonet
 
-Vi känner sju av parets barn. Födelseboken säger att Erik Ivar var det åttonde.[^hova1887] Ett barn saknas alltså.
+Födelseboken 1887 säger att Erik Ivar var det åttonde barnet.[^hova1887] Det sjätte var länge okänt. Det var [Hilma Kristina](../personer/hilma-kristina-birath-1881-1882.md), född i november 1881 och död i april 1882.[^hova1881][^hus]
+
+![Husförhörslängden 1870–1884: familjen i Västerhemtorp. Hilma Kristina är struken. Hova A I/8, bild 50.](../bilder/hova-1870-familjen-birath-husforhor.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050754_00050)
 
 ## Nästa steg
 
-- Födelseböckerna för syskonen: blev de äldre döpta? Det skulle visa ungefär när paret bytte tro, och kan ge det saknade syskonet.
 - Medlemsböcker för baptistförsamlingen i trakten.
 
 ## Källor
@@ -60,3 +63,6 @@ Vi känner sju av parets barn. Födelseboken säger att Erik Ivar var det åtton
 [^hova1920]: [Hova F:5, bild 23](https://sok.riksarkivet.se/bildvisning/00101997_00023), läst i original.
 [^hova1924]: [Hova F:5, bild 48](https://sok.riksarkivet.se/bildvisning/00101997_00048), läst i original.
 [^baptist]: [Wikipedia (engelska): Baptist Union of Sweden](https://en.wikipedia.org/wiki/Baptist_Union_of_Sweden).
+[^hova1881]: [Hova C:8, bild 43](https://sok.riksarkivet.se/bildvisning/A0017851_00043), läst i original.
+[^hova1883]: [Hova C:8, bild 63](https://sok.riksarkivet.se/bildvisning/A0017851_00063), läst i original.
+[^hus]: [Hova husförhörslängd A I/8, bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050), läst i original.

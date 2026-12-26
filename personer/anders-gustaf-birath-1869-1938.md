@@ -6,6 +6,12 @@ sources:
   - id: cashol-1814
     resource: "https://www.cashol.se/tng/getperson.php?personID=I1814&tree=3"
     title: "cashol.se (Stefan Holmström): Anders Gustaf Birath, med hänvisning till kyrkböcker"
+  - id: hovac7-bild-55
+    resource: "https://sok.riksarkivet.se/bildvisning/A0017850_00055"
+    title: "Riksarkivet: Hova C:7 (SE/GLA/13222/C/7), bild 55"
+  - id: hovaai8-bild-50
+    resource: "https://sok.riksarkivet.se/bildvisning/C0050754_00050"
+    title: "Riksarkivet: Hova A I/8 (SE/GLA/13222/A I/8), bild 50"
 generation: "VIII"
 fodd: "1869-11-30"
 dod: "1938-10-04"
@@ -16,17 +22,28 @@ arende: "28"
 ## Grunddata
 
 - **Generation:** VIII
-- **Född:** 1869-11-30[^cashol-1814]
+- **Född:** 1869-11-30[^hovac7-bild-55][^hovaai8-bild-50]
 - **Död:** 1938-10-04[^cashol-1814]
-- **Föräldrar:** [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md)[^cashol-1814], [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)[^cashol-1814]
+- **Föräldrar:** [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md)[^hovac7-bild-55][^hovaai8-bild-50], [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)[^hovac7-bild-55][^hovaai8-bild-50]
 - **Make/Maka:** —
 - **Barn:** —
-- **Födelseort:** Hova[^cashol-1814]
+- **Födelseort:** Hova[^hovac7-bild-55][^hovaai8-bild-50]
 
 ## Beskrivning
 
-Son till Karl Gustaf Birath och Johanna Johansdotter.[^cashol-1814]
+Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-55][^hovaai8-bild-50]
+
+## Bilder
+
+- ![Födelseboken 1869: Anders Gustaf, son till inhyses Karl Gustaf Birath och Johanna Johansdotter. Hova C:7, bild 55.](../bilder/hova-1869-anders-gustaf-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017850_00055)
+- ![Husförhörslängden 1870–1884: smeden Karl Gustaf Birath, Johanna Johansdotter och de sju första barnen i Västerhemtorp. Hilma Kristina är struken, död 30/4 1882. Hova A I/8, bild 50.](../bilder/hova-1870-familjen-birath-husforhor.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050754_00050)
 
 ## Uppgifter från nätet
 
-- Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1814&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1814]
+- Bekräftar: född 30/11 1869 och döpt 2/12, son till inhyses Karl Gustaf Birath och Johanna Johansdotter (original: Hova C:7, [bild 55](https://sok.riksarkivet.se/bildvisning/A0017850_00055)).[^hovac7-bild-55]
+- Bekräftar: husförhörslängden har samma födelsedatum, i Hova (original: Hova A I/8, [bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050)).[^hovaai8-bild-50]
+- Obekräftat: dödsdatumet kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1814&tree=3) och är inte kontrollerat i dödboken.[^cashol-1814]
+
+## Att granska
+
+- Födelsen och föräldrarna är bekräftade i Hovas kyrkböcker. Dödsdatumet bygger bara på cashol.se och är inte kontrollerat i dödboken.
