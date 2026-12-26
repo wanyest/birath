@@ -231,6 +231,24 @@ dialog#visare{width:min(1200px,calc(100vw - 16px));max-width:none;padding:12px}
 .granskrad ul{margin:6px 0 0;padding-left:20px}
 .granskrad.hit{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:6px}
 .arendelank{margin:6px 0 0;font-size:14px}
+.arendelista{max-width:820px;margin:0 auto}
+.arendelista h2{font:400 28px/1.15 var(--rubrik);margin:0 0 6px}
+.arendelista .filter{margin-bottom:8px}
+.arende{border:1px solid var(--linje);border-radius:10px;background:var(--yta);padding:12px 14px;margin:12px 0;overflow-wrap:anywhere;clear:right}
+.arende.hit{border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 35%,transparent)}
+.arende h3{margin:0 0 6px;font:700 19px/1.3 var(--namn)}
+.arende .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0 0 8px;font-size:14px;color:var(--svag)}
+.lage{font-weight:700;border:1px solid var(--linje);border-radius:99px;padding:1px 10px;color:var(--svag)}
+.lage.oppet{color:var(--accent);border-color:var(--accent)}
+.framsteg{display:flex;align-items:center;gap:8px;font-size:14px;margin:0 0 8px}
+.framsteg progress{width:140px;accent-color:var(--accent)}
+.arende summary{cursor:pointer;color:var(--accent);font-size:14px}
+.arende details p{margin:8px 0}
+.arende details h4{margin:12px 0 4px}
+.arende .punkt{display:flex;gap:8px;margin:4px 0}
+.arende .klar{color:var(--svag)}
+.arende .citat{white-space:pre-wrap;border-left:3px solid var(--linje);padding-left:10px}
+.arende .rad{margin-top:10px}
 .filter button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
 dialog{width:min(520px,calc(100vw - 24px));max-height:92vh;overflow:auto;border:1px solid var(--linje);border-radius:12px;background:var(--yta);color:var(--text);padding:20px 22px;box-shadow:var(--skugga)}
 dialog::backdrop{background:rgba(10,18,20,.55)}
@@ -355,7 +373,7 @@ const tecken = m => m === "webb" ? "◇" : m ? "?" : "";
 const forst = p => p.gransk ? tecken(p.gransk) + " " : "";
 const flagga = p => p.gransk ? `<span class="flagga ${p.gransk}">${tecken(p.gransk)} ${MARKNING[p.gransk][0]}</span>` : "";
 // länken till ärendet där uppgiften diskuteras
-const arendelank = p => p.arende ? `<p class="arendelank"><a href="${esc(DATA.arenden.replace(/\/new$/, "") + "/" + p.arende)}" target="_blank" rel="noopener">Diskutera i ärende #${p.arende} på GitHub</a></p>` : "";
+const arendelank = p => p.arende ? `<p class="arendelank"><a href="#arenden/${p.arende}">Se diskussionen i ärende #${p.arende}</a></p>` : "";
 // personen vars rad ska visas när sidan öppnas från en länk
 let granskRad = "";
 // en enda knapp uppe till höger i den vy som visas
@@ -385,6 +403,7 @@ const VYER = [["solfjadern","Solfjädern"],["familj","Familjen"],["tidslinje","T
 if (attGranska.length) VYER.push(["granska", `Att granska (${attGranska.length})`]);
 if (DATA.amnen.length) VYER.push(["fordjupning", "Fördjupning"]);
 if (DATA.logg) VYER.push(["logg", "Loggen"]);
+VYER.push(["arenden", "Ärenden"]);
 let vy = "solfjadern", vald = stamfar, mitt = stamfar, ort = null, jamfor = "";
 const dolda = new Set();
 
@@ -411,7 +430,7 @@ function visa(v) {
 }
 function ritaVy() {
   $("#tips").hidden = true;
-  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, granska: ritaGranska, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
+  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, granska: ritaGranska, arenden: ritaArenden, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
 }
 // vad färgerna och kantlinjerna betyder; i tidslinjen filtrerar grenarna, annars hoppar de till grenen
 function forklaring(filter, extra = "") {
@@ -1019,6 +1038,104 @@ function ritaGranska(el) {
   if (rad) rad.classList.add("hit"), requestAnimationFrame(() => rad.scrollIntoView({block: "center"}));
 }
 
+/* ---------- ärenden ---------- */
+// läses direkt från GitHubs öppna sökning i besökarens webbläsare, utan nyckel
+const REPO = DATA.arenden.match(/github\.com\/([^/]+\/[^/]+)\//)?.[1] || "";
+const ARENDESIDA = `https://github.com/${REPO}/issues`;
+const ETIKETTER = [["", "Alla slag"], ["webbförslag", "Förslag från släkten"], ["granskning", "Granskning"]];
+let arenden = null, arendeTid = 0, arendeFel = "", felTid = 0, hamtar = false, arendeStatus = "open", arendeSlag = "", arendeMal = "";
+const utfallda = new Set();
+try { const sparat = JSON.parse(localStorage.getItem("birath-arenden")); if (Array.isArray(sparat?.lista)) arenden = sparat.lista, arendeTid = sparat.tid; } catch {}
+
+async function hamtaArenden(tvinga) {
+  // GitHub släpper bara igenom några frågor i minuten: en färsk lista återanvänds,
+  // och efter ett misslyckande görs inget nytt försök förrän det gått en minut
+  if (hamtar || (!tvinga && (arendeFel ? Date.now() - felTid < 60000 : arenden && Date.now() - arendeTid < 180000))) return;
+  hamtar = true; arendeFel = "";
+  try {
+    const lista = [];
+    for (let sida = 1; sida <= 5; sida++) {
+      const r = await fetch(`https://api.github.com/search/issues?q=${encodeURIComponent(`repo:${REPO} is:issue`)}&sort=updated&per_page=100&page=${sida}`);
+      if (!r.ok) throw new Error(r.status === 403 || r.status === 429 ? "GitHub tar inte emot fler frågor härifrån just nu. Försök igen om en minut." : "GitHub svarade inte som väntat.");
+      const d = await r.json();
+      lista.push(...d.items.map(a => ({nr: a.number, titel: a.title, oppet: a.state === "open", skal: a.state_reason || "", skapat: a.created_at, andrat: a.updated_at, svar: a.comments,
+        etiketter: a.labels.map(l => ({n: l.name, c: l.color})), text: a.body || ""})));
+      if (lista.length >= d.total_count || !d.items.length) break;
+    }
+    arenden = lista; arendeTid = Date.now();
+    try { localStorage.setItem("birath-arenden", JSON.stringify({tid: arendeTid, lista})); } catch {}
+  } catch (fel) {
+    arendeFel = fel instanceof TypeError || fel instanceof SyntaxError ? "Det gick inte att nå GitHub." : fel.message;
+    felTid = Date.now();
+  }
+  hamtar = false;
+  if (vy === "arenden") { const y = $("#vy").scrollTop; ritaVy(); $("#vy").scrollTop = y; }
+}
+
+// Ärendetexterna kan vem som helst skriva. Allt visas därför som ren text;
+// bara länkar tillbaka till den här sidan går att klicka på.
+function arendeRad(t) {
+  return t.split(/(\[[^\]\n]*\]\([^)\s]+\)|https?:\/\/[^\s)\]]+)/).map((del, i) => {
+    if (i % 2 === 0) return esc(del.replace(/\*\*|`/g, ""));
+    const m = del.match(/^\[(.*)\]\((.*)\)$/), namn = m ? m[1] : "", url = m ? m[2] : del;
+    const inre = DATA.sida && url.startsWith(DATA.sida + "#") && url.slice(DATA.sida.length);
+    if (inre && /^#[a-z0-9\/-]+$/.test(inre)) return `<a href="${inre}">${esc(namn || "Visa på sidan")}</a>`;
+    return esc(m ? `${namn} (${url})` : url);
+  }).join("");
+}
+function arendeText(text) {
+  const rader = text.replace(/\r/g, "").replace(/<!--[\s\S]*?-->/g, "").replace(/\n---\s*\n_Generated by [\s\S]*$/, "").trim().split("\n");
+  let ut = "", streck = "", block = [];
+  for (const r of rader) {
+    if (streck) {
+      if (r.startsWith(streck) && !r.replace(/`/g, "").trim()) ut += `<p class="citat">${esc(block.join("\n"))}</p>`, streck = "", block = [];
+      else block.push(r);
+      continue;
+    }
+    const staket = r.match(/^`{3,}/), ruta = r.match(/^\s*[-*] \[([ xX])\] (.*)/), punkt = r.match(/^\s*[-*] (.*)/), rubrik = r.match(/^#{1,6} (.*)/);
+    if (staket) streck = staket[0];
+    else if (ruta) ut += `<p class="punkt${ruta[1] === " " ? "" : " klar"}"><span aria-label="${ruta[1] === " " ? "Inte avklarad" : "Avklarad"}">${ruta[1] === " " ? "☐" : "☑"}</span> <span>${arendeRad(ruta[2])}</span></p>`;
+    else if (punkt) ut += `<p class="punkt"><span>•</span> <span>${arendeRad(punkt[1])}</span></p>`;
+    else if (rubrik) ut += `<h4>${arendeRad(rubrik[1])}</h4>`;
+    else if (r.trim()) ut += `<p>${arendeRad(r)}</p>`;
+  }
+  if (block.length) ut += `<p class="citat">${esc(block.join("\n"))}</p>`;
+  return ut;
+}
+const datum = d => new Date(d).toLocaleDateString("sv-SE", {day: "numeric", month: "short", year: "numeric"});
+function arendeKort(a) {
+  const rutor = a.text.match(/^\s*[-*] \[[ xX]\]/gm) || [], klara = rutor.filter(r => /\[[xX]\]/.test(r)).length;
+  const lage = a.oppet ? "Öppet" : a.skal === "completed" ? "Klart" : a.skal === "not_planned" ? "Stängt utan ändring" : "Stängt";
+  return `<article class="arende" data-arende="${+a.nr}">
+    <h3>${esc(a.titel)}</h3>
+    <p class="meta"><span class="lage${a.oppet ? " oppet" : ""}">${lage}</span> #${+a.nr} ${a.etiketter.map(e => `<span class="marke">${/^[0-9a-f]{6}$/i.test(e.c) ? `<i class="prick" style="--c:#${e.c}"></i>` : ""}${esc(e.n)}</span>`).join(" ")} <span>Skapat ${datum(a.skapat)}</span> <span>${+a.svar ? `${+a.svar} svar` : "Inga svar än"}</span></p>
+    ${rutor.length ? `<p class="framsteg"><progress max="${rutor.length}" value="${klara}"></progress> ${klara} av ${rutor.length} avklarade</p>` : ""}
+    <details${utfallda.has(+a.nr) ? " open" : ""}><summary>Visa texten</summary>${arendeText(a.text) || "<p>Ingen text.</p>"}</details>
+    <div class="rad">${bubbelknapp("arende").replace("<button ", `<button data-nr="${+a.nr}" `)}<a href="${esc(ARENDESIDA)}/${+a.nr}" target="_blank" rel="noopener">Öppna på GitHub</a></div>
+  </article>`;
+}
+function ritaArenden(el) {
+  const alla = arenden || [];
+  const iSlag = alla.filter(a => !arendeSlag || a.etiketter.some(e => e.n === arendeSlag));
+  const val = [["open", "Öppna", iSlag.filter(a => a.oppet).length], ["closed", "Stängda", iSlag.filter(a => !a.oppet).length], ["", "Alla", iSlag.length]];
+  const visade = iSlag.filter(a => !arendeStatus || a.oppet === (arendeStatus === "open")).sort((a, b) => b.oppet - a.oppet || b.andrat.localeCompare(a.andrat));
+  el.innerHTML = `${KNAPP}<div class="arendelista"><h2>Ärenden</h2>
+    <p class="hjalp">Frågor om släkten och förslag som har kommit in. Vill du svara på ett ärende trycker du på pratbubblan vid det. Du behöver inget konto.</p>
+    <div class="rad filter">${val.map(([v, n, antal]) => `<button data-arfilter="${v}" aria-pressed="${arendeStatus === v}">${n}${arenden ? ` (${antal})` : ""}</button>`).join("")}</div>
+    <div class="rad filter">${ETIKETTER.map(([v, n]) => `<button data-artyp="${v}" aria-pressed="${arendeSlag === v}">${n}</button>`).join("")}</div>
+    <p class="hjalp" role="status">${hamtar ? "Hämtar från GitHub …" : arendeFel ? `${esc(arendeFel)}${arenden ? ` Listan nedan hämtades ${datum(arendeTid)}.` : ""} Ärendena finns också <a href="${esc(ARENDESIDA)}" target="_blank" rel="noopener">på GitHub</a>.` : arenden ? `Hämtat från GitHub ${new Date(arendeTid).toLocaleTimeString("sv-SE", {hour: "2-digit", minute: "2-digit"})}.` : ""} ${hamtar ? "" : `<button class="knapplank" data-aruppdatera>Hämta igen</button>`}</p>
+    ${visade.map(arendeKort).join("") || (arenden ? "<p>Inga ärenden här just nu.</p>" : "")}</div>`;
+  for (const d of el.querySelectorAll("article details")) d.ontoggle = () => utfallda[d.open ? "add" : "delete"](+d.closest("article").dataset.arende);
+  const mal = arendeMal && arenden && el.querySelector(`[data-arende="${+arendeMal}"]`);
+  if (mal) {
+    arendeMal = ""; mal.classList.add("hit"); mal.querySelector("details").open = true;
+    requestAnimationFrame(() => mal.scrollIntoView({block: "start"}));
+  }
+  if (!hamtar) hamtaArenden();
+  // medan listan hämtas ritas vyn om, så att raden ovanför stämmer
+  if (hamtar && !el.querySelector("[role=status]").textContent.includes("Hämtar")) el.querySelector("[role=status]").textContent = "Hämtar från GitHub …";
+}
+
 /* ---------- personkortet ---------- */
 function vagMellan(a, b) {
   const fore = {[a]: null}, ko = [a];
@@ -1110,21 +1227,23 @@ const NY_PERSON = "Berätta om en person som saknas";
 function visaOm() {
   const ny = $("#f-typ").value === NY_PERSON;
   const vad = ny ? `Skriv vem som saknas och hur personen hör ihop med ${om.person ? om.personnamn : "släkten"}.` :
-    "Gäller " + [om.person ? om.personnamn : om.artikel ? "artikeln " + om.artikelnamn : "sidan " + VYER.find(x => x[0] === om.vy)[1].replace(/ \(.*/, ""), om.avsnitt && om.avsnitt !== om.personnamn ? "avsnittet " + om.avsnitt : ""].filter(Boolean).join(", ");
+    "Gäller " + [om.person ? om.personnamn : om.artikel ? (om.artikel.startsWith("arende-") ? "" : "artikeln ") + om.artikelnamn : "sidan " + VYER.find(x => x[0] === om.vy)[1].replace(/ \(.*/, ""), om.avsnitt && om.avsnitt !== om.personnamn ? "avsnittet " + om.avsnitt : ""].filter(Boolean).join(", ");
   $("#forslag-om").innerHTML = esc(vad) + (om.markerat ? `<blockquote>${esc(om.markerat)}</blockquote>` : "");
   $("#f-falt-rad").hidden = ny || !om.person;
 }
 $("#f-typ").addEventListener("change", visaOm);
-function oppnaForslag(typ) {
+function oppnaForslag(typ, nr) {
   const m = typ === "markering" ? markering : null;
   const person = typ === "person" || m?.iKortet ? vald : "";
-  const artikel = !person && vy === "fordjupning" ? amne : "";
+  const arende = typ === "arende" && arenden?.find(a => a.nr === +nr);
+  const artikel = arende ? `arende-${arende.nr}` : !person && vy === "fordjupning" ? amne : "";
   const nytt = {vy, person, artikel, avsnitt: m?.avsnitt || "", markerat: m?.text || "",
-    personnamn: person ? [P[person].namn, ar(P[person])].filter(Boolean).join(", ") : "", artikelnamn: artikel ? DATA.amnen.find(a => a.id === artikel)?.titel || "" : ""};
+    personnamn: person ? [P[person].namn, ar(P[person])].filter(Boolean).join(", ") : "",
+    artikelnamn: arende ? `Ärende #${arende.nr}: ${arende.titel}`.slice(0, 150) : artikel ? DATA.amnen.find(a => a.id === artikel)?.titel || "" : ""};
   // en påbörjad text hör till det den skrevs om
   if (om && JSON.stringify(om) !== JSON.stringify(nytt)) $("#f-text").value = $("#f-kalla").value = "";
   om = nytt;
-  $("#f-typ").value = typ === "sida" ? "Annan synpunkt" : "Rätta ett fel";
+  $("#f-typ").value = typ === "sida" || typ === "arende" ? "Annan synpunkt" : "Rätta ett fel";
   const falten = [...$("#f-falt").options].map(o => o.value);
   $("#f-falt").value = falten.includes(om.avsnitt) ? om.avsnitt : m ? "Annat" : "Namn";
   visaOm();
@@ -1150,12 +1269,14 @@ function visaKopia(text) {
   const ruta = $("#f-kopia"); ruta.value = text; ruta.hidden = false; ruta.select();
   navigator.clipboard?.writeText(text).catch(() => {});
 }
+// mottagaren hos Cloudflare känner inte till fliken Ärenden: den räknas dit från Att granska
+const tillTjansten = () => om.vy !== "arenden" && !om.artikel.startsWith("arende-") ? {} : {vy: "granska", avsnitt: om.avsnitt || "Ärenden"};
 async function skicka(d) {
   const status = $("#f-status"), knapp = $("#f-skicka"), token = window.turnstile?.getResponse(kollId);
   if (!token) return void (status.textContent = "Vänta tills kontrollen ovanför är klar och försök igen.");
   knapp.disabled = true; status.textContent = "Skickar …";
   try {
-    const r = await fetch(DATA.mottagare, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({...om, ...d, falt: d.typ === NY_PERSON ? "" : d.falt, token})});
+    const r = await fetch(DATA.mottagare, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({...om, ...d, ...tillTjansten(), falt: d.typ === NY_PERSON ? "" : d.falt, token})});
     const svaret = await r.json();
     if (!r.ok || !svaret.ok) throw new Error(svaret.fel);
     $("#f-text").value = $("#f-kalla").value = "";
@@ -1205,7 +1326,7 @@ $("#sok").addEventListener("keydown", e => {
 
 /* ---------- klick ---------- */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-ref],#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-gransk],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!t) return;
   const d = t.dataset;
@@ -1221,7 +1342,10 @@ document.addEventListener("click", e => {
   if (d.bild !== undefined) return visaBild(d.bild, d.text || t.alt, d.original);
   if (t.id === "oppna-kort") return panel(true);
   if (d.fl) { familjLage = d.fl; return visa("familj"); }
-  if (d.forslag) return oppnaForslag(d.forslag);
+  if (d.forslag) return oppnaForslag(d.forslag, d.nr);
+  if (d.arfilter !== undefined) { arendeStatus = d.arfilter; return ritaVy(); }
+  if (d.artyp !== undefined) { arendeSlag = d.artyp; return ritaVy(); }
+  if (d.aruppdatera !== undefined) { hamtaArenden(true); return ritaVy(); }
   if (d.lys !== undefined) {
     lys = !lys;
     // se till att något av det upplysta syns i den vy man står i
@@ -1297,6 +1421,8 @@ new ResizeObserver(() => {
 // adresser av formen #vy/id öppnar en viss person eller artikel
 function fraAdress() {
   const [v, id] = location.hash.slice(1).split("/"), finns = VYER.some(x => x[0] === v);
+  const nr = id && (v === "arenden" ? /^\d+$/.test(id) && id : id.match(/^arende-(\d+)$/)?.[1]);
+  if (nr) { arendeMal = nr; arendeStatus = arendeSlag = ""; return "arenden"; }
   if (id && v === "fordjupning" && DATA.amnen.some(a => a.id === id)) amne = id;
   else if (finns && P[id]) { vy = v; valjTraff(id); if (v === "granska") granskFilter = "", granskRad = id; }
   return finns ? v : "";
