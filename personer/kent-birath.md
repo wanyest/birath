@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Kent Birath (1945 - )"
-description: "Son till Sven-Erik Birath."
+description: "Son till Sven-Erik Birath. 2 kända barn."
 sources:
   - id: blad-29
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=32"
@@ -21,9 +21,14 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29]
 - **Make/Maka:** —
-- **Barn:** —
+- **Barn:** [Lena Birath (Kents dotter)](lena-birath-kents-dotter.md)[^anders], [Anna-Karin Birath (Kents dotter)](anna-karin-birath-kents-dotter.md)[^anders]
 - **Födelseort:** Mariestad[^anders]
 
 ## Beskrivning
 
-Son till Sven-Erik Birath. Irene Birath är inte hans mor.[^blad-29]
+Son till Sven-Erik Birath. 2 kända barn.[^blad-29][^anders] Irene Birath är inte hans mor.[^anders]
+
+## Barn
+
+1. [Lena Birath (Kents dotter)](lena-birath-kents-dotter.md)[^anders]
+2. [Anna-Karin Birath (Kents dotter)](anna-karin-birath-kents-dotter.md)[^anders]
