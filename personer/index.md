@@ -253,13 +253,13 @@
 * [Johan Fredrik Birath (1849 - 1856)](johan-fredrik-birath-1849-1856.md) - Son till Eric Adolph Birath och Catharina Elisabeth Österberg.
 * [Johanna Andersdotter (1851 - 1929)](johanna-andersdotter-1851-1929.md) - Gift med Johan August Birath. 8 kända barn.
 * [Johanna Blom](johanna-blom.md) - Gift med Conrad Birath.
-* [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md) - Dotter till Johannes Nilsson och Maria Stina Andersdotter. Gift med Karl Gustaf Birath. 7 kända barn.
+* [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md) - Dotter till Johannes Nilsson och Maria Stina Andersdotter. Gift med Karl Gustaf Birath. 8 kända barn.
 * [Johanna Matilda Ersdotter (1865 - )](johanna-matilda-ersdotter-1865.md) - Gift med Eric Johan Birath. 8 kända barn.
 * [Johanna Olsdotter (1846 - 1923)](johanna-olsdotter-1846-1923.md) - Gift med Carl Gustaf Birath. 7 kända barn.
 * [Johannes Birath (1822 - 1853)](johannes-birath-1822-1853.md) - Son till Johan Gustaf Birath och Ingrid Eriksdotter.
 * [Justina Sophia Birath (1835 - )](justina-sophia-birath-1835.md) - Dotter till Olof Birath och Anna Maja Olsdotter.
 * [Justus Birath (1814 - )](justus-birath-1814.md) - Son till Carl Birath och Inga Maja Högberg. 7 kända barn.
-* [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter. Gift med Johanna Johansdotter. 7 kända barn.
+* [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md) - Son till Erik Ersson Birath och Maria (Maja, ”Finn-Maja”) Olsdotter. Gift med Johanna Johansdotter. 8 kända barn.
 * [Knut Ulrik Birath (1846 - 1913)](knut-ulrik-birath-1846-1913.md) - Son till Eric Adolph Birath och Catharina Elisabeth Österberg. Gift med Sophia Albertina Andersson. 3 kända barn.
 * [Lars Peter Birath (1839 - )](lars-peter-birath-1839.md) - Son till Olof Birath och Anna Maja Olsdotter. Gift med Gustafva Christina Persdotter. 3 kända barn.
 * [Lovisa Carolina Hagberg](lovisa-carolina-hagberg.md) - Gift med Jacob August Birath. 7 kända barn.
@@ -346,6 +346,7 @@
 * [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md) - Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Johansson. 8 kända barn.
 * [Erland Gerhard Birath (1861 - 1892)](erland-gerhard-birath-1861-1892.md) - Son till Conrad Birath. Gift med Clara Mathilda Carlsson.
 * [Ernst Alvar Birath (1897 - )](ernst-alvar-birath-1897.md) - Son till Eric Johan Birath och Johanna Matilda Ersdotter.
+* [Hilma Kristina Birath (1881 - 1882)](hilma-kristina-birath-1881-1882.md) - Dotter till Karl Gustaf Birath och Johanna Johansdotter. Död vid fem månader.
 * [Ester Maria Birath (1883 - 1965)](ester-maria-birath-1883-1965.md) - Dotter till Karl Gustaf Birath och Johanna Johansdotter.
 * [Frans Gustaf Birath (1847 - 1884)](frans-gustaf-birath-1847-1884.md) - Son till Justus Birath. Gift med Johanna Kristina Sjögren. Ett känt barn.
 * [Frans Oskar Birath (1877 - 1938)](frans-oskar-birath-1877-1938.md) - Son till Carl Gustaf Birath och Johanna Olsdotter. Gift med Johanna Espman. 6 kända barn.
@@ -629,9 +630,11 @@
 * [Malin Anette Birath (1981 - )](malin-anette-birath-1981.md) - Dotter till Johan Birath.
 * [Maria Birath](maria-birath-anders-dotter.md) - Dotter till Anders Börje Birath och Inger Öhman.
 * [Martina Marianne Birath (1978 - )](martina-marianne-birath-1978.md) - Dotter till Jan Erik Oskar Birath och Helena Zwirner.
-* [Olof Westman (1987 - )](olof-westman-1987.md) - Son till Jan Westman och Maria Birath Westman.
-* [Lena Birath](lena-birath-kents-dotter.md) - Dotter till Kent Birath.
-* [Anna-Karin Birath](anna-karin-birath-kents-dotter.md) - Dotter till Kent Birath.
+* [Olof Westman (1987 - )](olof-westman-1987.md) - Son till Jan Westman och Maria Birath Westman. 2 kända barn.
+* [Lena Alvarsson Birath (1977 - )](lena-birath-kents-dotter.md) - Dotter till Kent Birath, född Birath. Gift med Daniel. 2 kända barn.
+* [Anna-Karin Birgitta Birath (1981 - )](anna-karin-birath-kents-dotter.md) - Dotter till Kent Birath. 3 kända barn.
+* [Daniel (Lenas make)](daniel-lenas-make.md) - Gift med Lena Alvarsson Birath. 2 kända barn.
+* [Jonas (Esters far)](jonas-esters-far.md) - Far till Ester. Bor tillsammans med Anna-Karin Birath.
 
 # Generation XII
 
@@ -644,6 +647,13 @@
 * [Pernilla Birath (1970 - )](pernilla-birath-1970.md) - Dotter till Göran Birath och Christina Hallmans.
 * [Peter Birath (1973 - )](peter-birath-1973.md) - Son till Göran Birath och Christina Hallmans.
 * [Philip Westman](philip-westman.md) - Son till Anders Westman.
+* [Klara](klara-lenas-dotter.md) - Dotter till Lena Alvarsson Birath och Daniel.
+* [Märta](marta-lenas-dotter.md) - Dotter till Lena Alvarsson Birath och Daniel.
+* [Nils](nils-anna-karins-son.md) - Barn till Anna-Karin Birath från ett tidigare förhållande.
+* [Selma](selma-anna-karins-dotter.md) - Barn till Anna-Karin Birath från ett tidigare förhållande.
+* [Ester](ester-anna-karins-dotter.md) - Dotter till Anna-Karin Birath och Jonas.
+* [Hjalmar (2016 - )](hjalmar-olofs-son.md) - Barn till Olof Westman.
+* [Lovisa (2013 - )](lovisa-olofs-dotter.md) - Barn till Olof Westman.
 
 # Utan angiven generation
 

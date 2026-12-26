@@ -12,6 +12,18 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-26
 
+### Familjerna kring Lena, Anna-Karin och Olof
+
+Enligt Anders, delvis med skärmbilder från en personsöktjänst: [Lena](../personer/lena-birath-kents-dotter.md), född 1977, är gift med [Daniel](../personer/daniel-lenas-make.md) och har döttrarna [Klara](../personer/klara-lenas-dotter.md) och [Märta](../personer/marta-lenas-dotter.md). [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md), född 1981, har barnen [Nils](../personer/nils-anna-karins-son.md) och [Selma](../personer/selma-anna-karins-dotter.md) från ett tidigare förhållande och [Ester](../personer/ester-anna-karins-dotter.md) tillsammans med [Jonas](../personer/jonas-esters-far.md). Båda systrarna bor i Skövde. [Olof](../personer/olof-westman-1987.md) har barnen [Lovisa](../personer/lovisa-olofs-dotter.md) och [Hjalmar](../personer/hjalmar-olofs-son.md). Lovisas födelseår 2013 är inte säkert.
+
+### Karl Gustafs och Johannas barn kontrollerade, och det saknade syskonet hittat
+
+Jag har läst i original i Hova: födelsenotiserna för [Lars Johan](../personer/lars-johan-birath-1866-1934.md) (C:7, bild 13), [Anders Gustaf](../personer/anders-gustaf-birath-1869-1938.md) (bild 55), [Karl Henning](../personer/karl-henning-birath-1872-1951.md) (bild 89), [Oskar Herman](../personer/oskar-herman-birath-1875-1951.md) (bild 122), [Per Adolf](../personer/per-adolf-birath-1878-1956.md) (C:8, bild 13) och [Ester Maria](../personer/ester-maria-birath-1883-1965.md) (bild 63), och familjens sida i husförhörslängden (A I/8, bild 50). Alla födelsedatum stämde med cashol.se.
+
+**Ny person:** [Hilma Kristina](../personer/hilma-kristina-birath-1881-1882.md), född 7/11 1881 och död 30/4 1882. Hon var det barn som saknades, så alla åtta är nu kända.
+
+De sex äldsta döptes. Ester döptes inte, och då står föräldrarna som separatister. Dödsdatumen för de sex vuxna syskonen bygger fortfarande bara på cashol.se.
+
 ### Namnen utan ”son till” och ”dotter till”
 
 På Anders begäran står personerna nu bara med sitt namn, till exempel Lena Birath. Vem som är förälder står som förut på personens sida.

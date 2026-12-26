@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29]
 - **Make/Maka:** —
-- **Barn:** [Lena Birath](lena-birath-kents-dotter.md)[^anders], [Anna-Karin Birath](anna-karin-birath-kents-dotter.md)[^anders]
+- **Barn:** [Lena Alvarsson Birath (1977 - )](lena-birath-kents-dotter.md)[^anders], [Anna-Karin Birgitta Birath (1981 - )](anna-karin-birath-kents-dotter.md)[^anders]
 - **Födelseort:** Mariestad[^anders]
 
 ## Beskrivning
@@ -30,5 +30,5 @@ Son till Sven-Erik Birath. 2 kända barn.[^blad-29][^anders] Irene Birath är in
 
 ## Barn
 
-1. [Lena Birath](lena-birath-kents-dotter.md)[^anders]
-2. [Anna-Karin Birath](anna-karin-birath-kents-dotter.md)[^anders]
+1. [Lena Alvarsson Birath (1977 - )](lena-birath-kents-dotter.md)[^anders]
+2. [Anna-Karin Birgitta Birath (1981 - )](anna-karin-birath-kents-dotter.md)[^anders]
