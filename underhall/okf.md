@@ -35,16 +35,25 @@ Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`,
 - `granskning: "mojlig"`: a possible new person or link found outside the family documents and not confirmed.
 - `granskning: "webb"`: a person added from an online source that cites parish records. The originals have not been checked.
 
-`Att granska` lists, as bullets, what needs review. `Uppgifter från nätet` lists web findings as bullets that start with `Bekräftar:`, `Tillägg:` or `Obekräftat:` and link to the page. Add the page to `sources` as well. A web finding never overwrites a fact from the documents. `oversikter/granskning.md` collects everything that is open.
+`Att granska` lists, as bullets, what needs review. `Uppgifter från nätet` lists web findings as bullets that start with `Bekräftar:`, `Tillägg:` or `Obekräftat:` and link to the page. Add the page to `sources` as well. A web finding never overwrites a fact from the documents. What is open is listed in GitHub issues, see below.
 
 ## Issues for open questions
 
-Everything under review is also followed in GitHub issues with the label `granskning`, one issue per question or branch, with a checklist of persons. `arende` is an optional frontmatter field that holds the issue number, for example `arende: "17"`, on each person listed in that issue.
+GitHub issues with the label `granskning` are the master list of everything that is open (Anders, 2026-12-26). There is one issue per question or branch, with a checklist. Do not keep a second list in the repository; `oversikter/granskning.md` only points to the issues. The website shows the issues under `Ärenden`.
 
-- A person who gets `granskning` or `Att granska` is added to the checklist of the issue that fits, or to a new one, and gets `arende`.
-- When a point is settled, remove the marking or bullet and `arende`, and tick the person in the issue. Close the issue when every box is ticked.
+When research turns up a new uncertainty, register it at once:
+
+1. Add a checklist line to the issue that fits, or open a new issue with the label `granskning`.
+2. For a person page the line is `- [ ] [Title](https://wanyest.github.io/birath/#granska/<file name without .md>) (osäker): text`. Use `(möjlig)` or `(från nätet)` to match `granskning`, and leave the marker out if the person has no `granskning`.
+3. Set `granskning`, `arende` (the issue number, for example `arende: "17"`) and an `Att granska` bullet in the person file. Every sentence of the bullet must also be in the line.
+4. Something without a person page, or a web finding about a person who is not under review, is a plain line or uses a `#familj/<file name>` link.
+
+When a point is settled, tick the line in the issue and add the outcome, then remove `granskning`, `arende` and the bullet from the person file. Close the issue when every box is ticked. Anyone can tick a box on GitHub, so start research by running the check below and bring the person files up to date.
+
+Run `python underhall/kontrollera_arenden.py` before every pull request that touches person files or after editing issues, and fix every difference it reports.
+
 - Other labels: `pågår` (someone is working on it), `behöver Anders`, `behöver arkivbesök`, and `webbförslag` for proposals sent from the website.
-- Living persons may be named in the issues (Anders, 2026-12-25). Nothing that the public site leaves out goes into an issue.
+- Living persons may be named in the issues (Anders, 2026-12-25).
 
 ## How a finding was checked
 

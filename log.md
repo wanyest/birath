@@ -1,5 +1,8 @@
 # Aktivitetslogg
 
+## 2026-12-26
+* **000047 Ärendena är facit**: det som ska granskas finns nu bara i [ärendena på GitHub](https://github.com/wanyest/birath/issues?q=label%3Agranskning). Raderna anger om uppgiften är osäker, möjlig eller från nätet, och två nya ärenden (#48, #49) tar in punkter som bara stod i [granskningslistan](oversikter/granskning.md). Fliken Att granska på webbsidan är sammanslagen med Ärenden. `underhall/kontrollera_arenden.py` jämför personfilerna med ärendena.
+
 ## 2026-12-25
 * **000046 Abraham Biraat 1690**: ny, osäker person: [Abraham](personer/abraham-biraat-1690.md), döpt i Finnerödja och troligen son till Erik Birat.
 * **000045 Abrahams far**: Finnerödjas dopkladd 1690 (räkenskapsboken, bild 34) har ”Erik Birats barn Abraham”. [Namnartikeln](fordjupning/namnet-birath.md) är kompletterad.

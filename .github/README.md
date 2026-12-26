@@ -11,18 +11,15 @@ På sidan kan du klicka dig runt bland närmare 700 personer:
 - **Tidslinjen** och **Kartan** visar när och var släkten har levt.
 - **Fördjupning** har artiklar om till exempel smederna, emigranterna och namnet.
 - **Loggen** berättar vad forskningen har kommit fram till och när.
-- **Att granska** samlar uppgifter som inte är säkra.
+- **Ärenden** samlar det som inte är säkert och de förslag som kommit in.
 
 ## Rätta ett fel eller lägg till något
 
-1. Öppna [släktsidan](https://wanyest.github.io/birath/) och sök upp personen.
-2. Tryck **Rätta eller lägg till**. Saknas någon helt, tryck **Saknas någon?**
-3. Fyll i formuläret, gärna med hur du vet det.
-4. Sidan öppnar ett ärende på GitHub. Skicka in det där.
+1. Öppna [släktsidan](https://wanyest.github.io/birath/) och sök upp personen eller ärendet.
+2. Tryck på pratbubblan.
+3. Fyll i formuläret, gärna med hur du vet det, och skicka.
 
-Du kan också [skriva ett ärende direkt](https://github.com/wanyest/birath/issues/new).
-
-Du behöver ett GitHub-konto, och **alla kan läsa ärendet**, så skriv inget som inte får synas. Vill du ha uppgifter om dig själv borttagna kan du hellre höra av dig direkt till Anders. Ett förslag ändrar ingenting förrän det har kontrollerats.
+Du behöver inget konto. **Alla kan läsa förslaget**, så skriv inget som inte får synas. Vill du ha uppgifter om dig själv borttagna kan du hellre höra av dig direkt till Anders. Ett förslag ändrar ingenting förrän det har kontrollerats.
 
 ## Hur säkra är uppgifterna?
 

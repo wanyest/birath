@@ -7,7 +7,7 @@ description: "Öppna frågor, kända luckor och personer som saknar egen sida."
 
 # Forskningsläge
 
-Osäkra uppgifter och motsägelser mellan källorna finns samlade i [granskningslistan](granskning.md). Här står de större frågorna.
+Osäkra uppgifter och motsägelser mellan källorna finns som [ärenden på GitHub](granskning.md). Här står de större frågorna.
 
 ## Öppna frågor
 
