@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-26
 
+### Kents döttrar Lena och Anna-Karin
+
+Efter besked från Anders: [Kent](../personer/kent-birath.md) har två barn, [Lena](../personer/lena-birath-kents-dotter.md) och [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md). Födelseår och den andra föräldern är inte kända. Registret har sedan tidigare en Lena och en Anna-Karin Birath i Carl Ludwig-grenen, med andra föräldrar.
+
 ### Inga är troligen Ingegerd, född 1918
 
 [Inga](../personer/inga-birath-erik-ivars-dotter.md) i släktboken är troligen Ingegerd Vaielit, född 27/5 1918 i Hova. Församlingsboken har ingen annan dotter som passar, och Anders tror att Inga var syster till Sven-Erik. Ingen källa säger det uttryckligen.
