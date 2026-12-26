@@ -14,6 +14,10 @@ Pratbubblan uppe till höger på sidan och i personkortet (”Kommentera”) öp
 
 Med mellantjänsten i [cloudflare.md](cloudflare.md) skickas förslaget direkt från sidan och ingen behöver ett GitHub-konto. Den används när `mottagare` och `turnstile` är ifyllda i [installningar.json](installningar.json). Annars, och när sidan öppnas från en fil, öppnas ett förifyllt ärende som kräver GitHub-inloggning. Adressen för det står som `arenden`.
 
+## Fliken Ärenden
+
+Fliken visar alla ärenden med status, etiketter och avbockade punkter. Sidan läser dem direkt från GitHubs öppna sökning när någon öppnar fliken, så den behöver inte byggas om. Utan inloggning tillåter GitHub tio sökningar i minuten per besökare. Ärendetexterna visas som ren text.
+
 ## Publik version
 
 `python webb/bygg.py --publik --ut docs/index.html` bygger sidan som visas med GitHub Pages, med alla personer, även levande (Anders 2026-12-25). Dokumenten som sidan hänvisar till kopieras till `docs/dokument/` så att de går att öppna på rätt sida. Utelämnas gör punkter och källor märkta `(endast familjen)`, och meningar och avsnitt under `utelamna_publikt` i [installningar.json](installningar.json). Sidan ber sökmotorer att inte ta med den.
