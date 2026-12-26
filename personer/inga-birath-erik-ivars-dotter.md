@@ -12,6 +12,9 @@ sources:
   - id: mariestadaiia12-bild-194
     resource: "https://sok.riksarkivet.se/bildvisning/00074680_00194"
     title: "Riksarkivet: Mariestad A II a:12 (SE/GLA/13361/A II a/12), bild 194 (sida 822a)"
+  - id: brev
+    resource: "../dokument/brev-1987-04-26.pdf"
+    title: "Brev från Johan Birath 1987-04-26"
 generation: "IX"
 fodd: "1918-05-27"
 dod: ""
@@ -33,7 +36,7 @@ arende: "37"
 
 Dotter till Erik Ivar Birath och Märta Eugenia Johansson.[^blad-29][^cashol-1809]
 
-Sjuksköterska enligt brevet 1987.[^blad-29]
+Sjuksköterska enligt brevet 1987.[^brev]
 
 ## Bilder
 

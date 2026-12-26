@@ -10,6 +10,12 @@ Här skriver jag vad jag undersöker, vad jag hittar och vad jag ändrar om pers
 
 När jag säger att något är läst **i original** har jag själv läst sidan i kyrkboken. En **avskrift** är någon annans avskrivna version av kyrkboken. **Dödboken** är Sveriges dödbok, ett register över avlidna 1947–2006.
 
+## 2026-12-26
+
+### Kent Birath född 1945 i Mariestad
+
+Efter besked från Anders: [Kent](../personer/kent-birath.md) är född 1945 i Mariestad. Uppgiften kom först in via formuläret på släktsidan.
+
 ## 2026-12-25
 
 ### Ett barn till för Erik Birat? Abraham, döpt 1690

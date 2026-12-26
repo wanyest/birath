@@ -33,7 +33,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^blad-29][^mariestadc14-bild-134][^slaktdata], [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^mariestadc14-bild-134]
 - **Make/Maka:** [Irene Birath](irene-birath.md)[^blad-29]
-- **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^blad-29], [Kent Birath](kent-birath.md)[^blad-29]
+- **Barn:** [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^blad-29], [Kent Birath (1945 - )](kent-birath.md)[^blad-29]
 - **Födelseort:** Mariestad[^mariestadc14-bild-134][^slaktdata]
 
 ## Beskrivning
@@ -47,7 +47,7 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Irene Birath. 2
 ## Barn
 
 1. [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^blad-29]
-2. [Kent Birath](kent-birath.md)[^blad-29]
+2. [Kent Birath (1945 - )](kent-birath.md)[^blad-29]
 
 ## Platser
 
