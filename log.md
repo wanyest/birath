@@ -1,5 +1,8 @@
 # Aktivitetslogg
 
+## 2026-12-27
+* **000055 Forskarteam**: `CLAUDE.md` och `.claude/` med fyra roller för Claude Code (arkivforskare, dokumentläsare, granskare och redaktör). Teamet startas med `/slaktteam` och följer [formatreglerna](underhall/okf.md). Inga släktuppgifter har ändrats.
+
 ## 2026-12-26
 * **000054 Dödsdatum**: Lars Johan och Anders Gustaf Biraths död bekräftad i Hovas dödbok. Ärende #28 är stängt.
 * **000053 Familjerna**: nio nya personer enligt Anders, bland andra barn till [Lena](personer/lena-birath-kents-dotter.md), [Anna-Karin](personer/anna-karin-birath-kents-dotter.md) och [Olof](personer/olof-westman-1987.md).
