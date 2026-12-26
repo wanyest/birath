@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Johan Birath (Olas son)"
+title: "Johan Birath"
 description: "Son till Ola Birath och Anneli Svernås."
 sources:
   - id: pbf5

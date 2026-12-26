@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Erik Johan Birath (1832 - )](erik-johan-birath-1832.md)[^blad-25]
-- **Barn:** [Johan Erik Birath (1867 - )](johan-erik-birath-1867.md)[^blad-25], [Anna Lovisa Birath (Erik Johans dotter) (1870 - )](anna-lovisa-birath-erik-johans-dotter-1870.md)[^blad-25], [Carl Birath (1875 - 1879)](carl-birath-1875-1879.md)[^blad-25]
+- **Barn:** [Johan Erik Birath (1867 - )](johan-erik-birath-1867.md)[^blad-25], [Anna Lovisa Birath (1870 - )](anna-lovisa-birath-erik-johans-dotter-1870.md)[^blad-25], [Carl Birath (1875 - 1879)](carl-birath-1875-1879.md)[^blad-25]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -35,5 +35,5 @@ Gift med Erik Johan Birath. 3 kända barn.[^blad-25]
 ## Barn
 
 1. [Johan Erik Birath (1867 - )](johan-erik-birath-1867.md)[^blad-25]
-2. [Anna Lovisa Birath (Erik Johans dotter) (1870 - )](anna-lovisa-birath-erik-johans-dotter-1870.md)[^blad-25]
+2. [Anna Lovisa Birath (1870 - )](anna-lovisa-birath-erik-johans-dotter-1870.md)[^blad-25]
 3. [Carl Birath (1875 - 1879)](carl-birath-1875-1879.md)[^blad-25]

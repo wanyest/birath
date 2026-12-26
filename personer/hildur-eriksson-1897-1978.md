@@ -18,7 +18,7 @@ dod: "1978-06-12"
 - **Död:** 1978-06-12[^blad-38]
 - **Föräldrar:** —
 - **Make/Maka:** [Sven Birath (1890 - 1980)](sven-birath-1890-1980.md)[^blad-38]
-- **Barn:** [Ingrid Birath (Svens dotter) (1929 - )](ingrid-birath-svens-dotter-1929.md)[^blad-38], [Margareta Birath (1932 - )](margareta-birath-1932.md)[^blad-38]
+- **Barn:** [Ingrid Birath (1929 - )](ingrid-birath-svens-dotter-1929.md)[^blad-38], [Margareta Birath (1932 - )](margareta-birath-1932.md)[^blad-38]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -31,5 +31,5 @@ Gift med Sven Birath. 2 kända barn.[^blad-38]
 
 ## Barn
 
-1. [Ingrid Birath (Svens dotter) (1929 - )](ingrid-birath-svens-dotter-1929.md)[^blad-38]
+1. [Ingrid Birath (1929 - )](ingrid-birath-svens-dotter-1929.md)[^blad-38]
 2. [Margareta Birath (1932 - )](margareta-birath-1932.md)[^blad-38]

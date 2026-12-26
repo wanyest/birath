@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Eva Birath (Karl Arvids dotter)"
+title: "Eva Birath"
 description: "Dotter till Karl Arvid Birath."
 sources:
   - id: blad-20

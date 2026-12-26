@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Erik Birath (Johans son)"
+title: "Erik Birath"
 description: "Son till Johan Birath och Linnea Bergström."
 sources:
   - id: pbf7

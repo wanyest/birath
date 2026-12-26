@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Birgit Elisabet Åkerstedt (1924 - 2005)"
-description: "Gift med Herbert Birath (Erik Ivars son). 2 kända barn."
+description: "Gift med Herbert Birath. 2 kända barn."
 sources:
   - id: cashol-1810
     resource: "https://www.cashol.se/tng/getperson.php?personID=I1810&tree=3"
@@ -19,22 +19,22 @@ arende: "37"
 - **Född:** 1924-05-03[^cashol-1810]
 - **Död:** 2005-07-08[^cashol-1810]
 - **Föräldrar:** —
-- **Make/Maka:** [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^cashol-1810]
-- **Barn:** [Håkan Birath (1951 - 1996)](hakan-birath.md)[^cashol-1810], [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md)[^cashol-1810]
+- **Make/Maka:** [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^cashol-1810]
+- **Barn:** [Håkan Birath (1951 - 1996)](hakan-birath.md)[^cashol-1810], [Kristina Birath](kristina-birath-herberts-dotter.md)[^cashol-1810]
 - **Födelseort:** Göteborg[^cashol-1810]
 
 ## Beskrivning
 
-Gift med Herbert Birath (Erik Ivars son). 2 kända barn.[^cashol-1810]
+Gift med Herbert Birath. 2 kända barn.[^cashol-1810]
 
 ## Maka/Make
 
-- [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^cashol-1810]
+- [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^cashol-1810]
 
 ## Barn
 
 1. [Håkan Birath (1951 - 1996)](hakan-birath.md)[^cashol-1810]
-2. [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md)[^cashol-1810]
+2. [Kristina Birath](kristina-birath-herberts-dotter.md)[^cashol-1810]
 
 ## Uppgifter från nätet
 

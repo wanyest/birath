@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-26
 
+### Namnen utan ”son till” och ”dotter till”
+
+På Anders begäran står personerna nu bara med sitt namn, till exempel Lena Birath. Vem som är förälder står som förut på personens sida.
+
 ### Kents döttrar Lena och Anna-Karin
 
 Efter besked från Anders: [Kent](../personer/kent-birath.md) har två barn, [Lena](../personer/lena-birath-kents-dotter.md) och [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md). Födelseår och den andra föräldern är inte kända. Registret har sedan tidigare en Lena och en Anna-Karin Birath i Carl Ludwig-grenen, med andra föräldrar.

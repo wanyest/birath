@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Eva Birath (Lennarts dotter)"
+title: "Eva Birath"
 description: "Dotter till Lennart Birath och Brita (Lennarts hustru)."
 sources:
   - id: blad-48

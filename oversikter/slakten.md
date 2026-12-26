@@ -63,7 +63,7 @@ Grenen börjar med trädgårdsmästaren [Jacob Birath](../personer/jacob-birath-
 - [Gustaf Emil Birath (1877 - )](../personer/emil-birath-carls-son.md)
 - [Gustafva Olivia Birath (1878 - )](../personer/oliva-birath.md)
 - [Oscar Birath](../personer/oscar-birath.md)
-- [Gustaf Birath (Gustafs son)](../personer/gustaf-birath-gustafs-son.md)
+- [Gustaf Birath](../personer/gustaf-birath-gustafs-son.md)
 - [Anna Maria Birath (1876 - )](../personer/anna-maria-birath-1876.md)
 - [Aron Natanael Nilsson (1874 - )](../personer/aron-natanael-nilsson-1874.md)
 - [Brita Maria (1901 - )](../personer/brita-maria-1901.md)

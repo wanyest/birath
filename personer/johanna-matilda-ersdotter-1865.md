@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Eric Johan Birath (1864 - )](eric-johan-birath-1864.md)[^blad-32]
-- **Barn:** [Johan Albin Birath (1890 - )](johan-albin-birath-1890.md)[^blad-32], [Johanna Alfrida Birath (1892 - )](johanna-alfrida-birath-1892.md)[^blad-32], [Anna Emilia Birath (1895 - )](anna-emilia-birath-1895.md)[^blad-32], [Ernst Alvar Birath (1897 - )](ernst-alvar-birath-1897.md)[^blad-32], [Agnes Cecilia Birath (1899 - )](agnes-cecilia-birath-1899.md)[^blad-32], [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-32], [Hulda Birath](hulda-birath.md)[^blad-32], [Lisa Birath (Eric Johans dotter)](lisa-birath-eric-johans-dotter.md)[^blad-32]
+- **Barn:** [Johan Albin Birath (1890 - )](johan-albin-birath-1890.md)[^blad-32], [Johanna Alfrida Birath (1892 - )](johanna-alfrida-birath-1892.md)[^blad-32], [Anna Emilia Birath (1895 - )](anna-emilia-birath-1895.md)[^blad-32], [Ernst Alvar Birath (1897 - )](ernst-alvar-birath-1897.md)[^blad-32], [Agnes Cecilia Birath (1899 - )](agnes-cecilia-birath-1899.md)[^blad-32], [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-32], [Hulda Birath](hulda-birath.md)[^blad-32], [Lisa Birath](lisa-birath-eric-johans-dotter.md)[^blad-32]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -41,4 +41,4 @@ Gift med Eric Johan Birath. 8 kända barn.[^blad-32]
 5. [Agnes Cecilia Birath (1899 - )](agnes-cecilia-birath-1899.md)[^blad-32]
 6. [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-32]
 7. [Hulda Birath](hulda-birath.md)[^blad-32]
-8. [Lisa Birath (Eric Johans dotter)](lisa-birath-eric-johans-dotter.md)[^blad-32]
+8. [Lisa Birath](lisa-birath-eric-johans-dotter.md)[^blad-32]

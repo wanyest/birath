@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Beata Birath (Jacob Augusts dotter)"
+title: "Beata Birath"
 description: "Dotter till Jacob August Birath och Lovisa Carolina Hagberg."
 sources:
   - id: blad-20

@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Inga Birath (Lennarts dotter)"
+title: "Inga Birath"
 description: "Dotter till Lennart Birath och Brita (Lennarts hustru)."
 sources:
   - id: blad-48

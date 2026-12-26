@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Inga Birath (Sixtens dotter) (1913 - )"
+title: "Inga Birath (1913 - )"
 description: "Dotter till Sixten Birath och Berta Andersson."
 sources:
   - id: blad-48

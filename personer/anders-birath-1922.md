@@ -27,7 +27,7 @@ dod: "1975-10-17"
 - **Död:** 1975-10-17[^cashol-424]
 - **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^blad-29][^mariestadaiia12-bild-194], [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^cashol-424][^mariestadaiia12-bild-194]
 - **Make/Maka:** [Ulla Kristina Margareta Holmström (1931 - 2022)](ulla-kristina-margareta-holmstrom-1931-2022.md)[^cashol-424]
-- **Barn:** [Ann Marie Lisbet Birath (1956 - 1963)](ann-marie-lisbet-birath-1956-1963.md)[^cashol-424], [Ulf Birath (Anders son)](ulf-birath-anders-son.md)[^blad-29], [Thomas Birath (Anders son)](thomas-birath-anders-son.md)[^blad-29], [Annika Birath](annika-birath.md)[^blad-29], [Helen Birath](helen-birath.md)[^blad-29]
+- **Barn:** [Ann Marie Lisbet Birath (1956 - 1963)](ann-marie-lisbet-birath-1956-1963.md)[^cashol-424], [Ulf Birath](ulf-birath-anders-son.md)[^blad-29], [Thomas Birath](thomas-birath-anders-son.md)[^blad-29], [Annika Birath](annika-birath.md)[^blad-29], [Helen Birath](helen-birath.md)[^blad-29]
 - **Födelseort:** Hova[^slaktdata][^mariestadaiia12-bild-194]
 
 ## Beskrivning
@@ -41,8 +41,8 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Ulla Kristina M
 ## Barn
 
 1. [Ann Marie Lisbet Birath (1956 - 1963)](ann-marie-lisbet-birath-1956-1963.md)[^cashol-424]
-2. [Ulf Birath (Anders son)](ulf-birath-anders-son.md)[^blad-29]
-3. [Thomas Birath (Anders son)](thomas-birath-anders-son.md)[^blad-29]
+2. [Ulf Birath](ulf-birath-anders-son.md)[^blad-29]
+3. [Thomas Birath](thomas-birath-anders-son.md)[^blad-29]
 4. [Annika Birath](annika-birath.md)[^blad-29]
 5. [Helen Birath](helen-birath.md)[^blad-29]
 

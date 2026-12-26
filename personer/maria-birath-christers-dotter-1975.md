@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Maria Birath (Christers dotter) (1975 - )"
+title: "Maria Birath (1975 - )"
 description: "Dotter till Christer Birath."
 sources:
   - id: blad-36

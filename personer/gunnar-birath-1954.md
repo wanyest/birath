@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Nils Elis Birath (1928 - )](nils-elis-birath-1928.md)[^blad-39], [Margareta Eliasson](margareta-eliasson.md)[^blad-39]
 - **Make/Maka:** [Doris (Gunnars hustru)](doris-gunnars-hustru.md)[^blad-39]
-- **Barn:** [Fredrik Birath (Gunnars son)](fredrik-birath-gunnars-son.md)[^blad-39], [Henrik Birath](henrik-birath.md)[^blad-39], [Kristina Birath (Gunnars dotter)](kristina-birath-gunnars-dotter.md)[^blad-39]
+- **Barn:** [Fredrik Birath](fredrik-birath-gunnars-son.md)[^blad-39], [Henrik Birath](henrik-birath.md)[^blad-39], [Kristina Birath](kristina-birath-gunnars-dotter.md)[^blad-39]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -31,6 +31,6 @@ Son till Nils Elis Birath och Margareta Eliasson. Gift med Doris (Gunnars hustru
 
 ## Barn
 
-1. [Fredrik Birath (Gunnars son)](fredrik-birath-gunnars-son.md)[^blad-39]
+1. [Fredrik Birath](fredrik-birath-gunnars-son.md)[^blad-39]
 2. [Henrik Birath](henrik-birath.md)[^blad-39]
-3. [Kristina Birath (Gunnars dotter)](kristina-birath-gunnars-dotter.md)[^blad-39]
+3. [Kristina Birath](kristina-birath-gunnars-dotter.md)[^blad-39]

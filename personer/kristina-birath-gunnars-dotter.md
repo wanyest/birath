@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Kristina Birath (Gunnars dotter)"
+title: "Kristina Birath"
 description: "Dotter till Gunnar Birath och Doris (Gunnars hustru)."
 sources:
   - id: blad-39

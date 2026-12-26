@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Karin Birath (Axels dotter) (1953 - )"
+title: "Karin Birath (1953 - )"
 description: "Dotter till Axel Birath."
 sources:
   - id: blad-23

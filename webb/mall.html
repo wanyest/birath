@@ -42,6 +42,7 @@ nav button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--acc
 #traffar button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;text-align:left}
 #traffar button.vald,#traffar button:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
 #traffar span{color:var(--svag);white-space:nowrap}
+#traffar small{display:block;color:var(--svag);font-size:.82em}
 .kropp{position:relative;flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 7px var(--panel,380px)}
 .kropp.utan-panel{grid-template-columns:minmax(0,1fr)}
 .kropp.utan-panel aside,.kropp.utan-panel #dela{display:none}
@@ -1235,7 +1236,7 @@ function ritaKort() {
   const saknas = (...falt) => falt.some(f => p.utan?.includes(f)) ? ' <span class="utankalla">källa saknas</span>' : "";
   const rel = (rubrik, ids, fri = [], falt = "") => ids.length || fri.length ? `<h3>${rubrik}${not(falt)}${saknas(falt)}</h3><div class="lista">${ids.map(bricka).join("")}${fri.map(n => `<span class="bricka" style="--c:var(--stam)">${esc(n)}</span>`).join("")}</div>` : "";
   let slaktskap = "";
-  const mal = ALLA.find(x => x.titel === jamfor);
+  const mal = ALLA.find(x => valnamn(x) === jamfor);
   if (mal && mal.id !== vald) { const v = vagMellan(vald, mal.id); slaktskap = v ? kedja(v) : "<p>Materialet visar ingen koppling mellan de två.</p>"; }
   $("#kortet").innerHTML = `<div class="kortknappar">${bubbelknapp("person")}<button id="stang" aria-label="Stäng personkortet">Stäng</button></div>
     <span class="marke" style="--c:var(--${g[1]})"><i class="prick"></i>${g[0]}</span> ${p.gen ? `<span class="marke">Generation ${ROM[p.gen - 1]}</span>` : ""}
@@ -1253,7 +1254,7 @@ function ritaKort() {
     <p class="hjalp">${h.includes(stamfar) ? (h.at(-1) === stamfar ? "Släktens äldsta säkert kända stamfader." : "Går hela vägen till stamfadern." + (h.some(i => P[i].gransk) ? " Led märkta med ? eller ◇ är inte säkra." : "")) : forfader.includes(vald) ? "Förfader till stamfadern Johan Byraat." + ([stamfar, ...forfader].some(i => P[i].gransk) ? " Led märkta med ? eller ◇ är inte säkra." : "") : "Materialet visar ingen dokumenterad linje från " + esc(P[h[0]].namn) + " till stamfadern."}</p>
     <h3>Hur är de släkt?</h3>
     <input id="slakt" list="namnlista" placeholder="Välj en annan person" aria-label="Jämför med person" value="${esc(jamfor)}">
-    <datalist id="namnlista">${ALLA.map(x => `<option value="${esc(x.titel)}">`).join("")}</datalist>${slaktskap}
+    <datalist id="namnlista">${ALLA.map(x => `<option value="${esc(valnamn(x))}">`).join("")}</datalist>${slaktskap}
     <h3>Källor</h3>
     ${p.kallor.length ? `<ol class="kallor">${p.kallor.map((k, i) => `<li data-not="${i + 1}">${k.h ? k.h : k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f ? `<a href="${esc(filUrl(k.f))}" target="_blank" rel="noopener">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ol>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
   fyllBilder($("#kortet"));
@@ -1381,6 +1382,10 @@ $("#forslag-form").addEventListener("submit", e => {
 });
 
 /* ---------- sök ---------- */
+// namnar som inte går att skilja åt på årtalen får föräldern utskriven
+const tvetydig = p => ALLA.some(x => x !== p && x.namn === p.namn && (!ar(x) || !ar(p) || ar(x) === ar(p)));
+const foralder = p => tvetydig(p) && P[huvud[p.id] || p.foraldrar[0]]?.namn || "";
+const valnamn = p => p.titel + (foralder(p) ? " · förälder: " + foralder(p) : "");
 let markerad = 0;
 function sok() {
   const q = norm($("#sok").value.trim()), ul = $("#traffar");
@@ -1389,7 +1394,7 @@ function sok() {
   const t = ALLA.filter(p => ord.every(o => norm(p.titel + " " + p.orter.join(" ") + " " + (p.fy || "")).includes(o)))
     .sort((a, b) => norm(b.titel).startsWith(q) - norm(a.titel).startsWith(q) || (a.fy || 9999) - (b.fy || 9999)).slice(0, 20);
   markerad = 0;
-  ul.innerHTML = t.map((p, i) => `<li><button data-sok="${p.id}" class="${i ? "" : "vald"}">${esc(p.namn)}<span>${ar(p)}</span></button></li>`).join("") || `<li class="hjalp">Ingen träff. Prova en del av namnet.</li>`;
+  ul.innerHTML = t.map((p, i) => `<li><button data-sok="${p.id}" class="${i ? "" : "vald"}"><b style="font-weight:inherit">${esc(p.namn)}${foralder(p) ? `<small>Förälder: ${esc(foralder(p))}</small>` : ""}</b><span>${ar(p)}</span></button></li>`).join("") || `<li class="hjalp">Ingen träff. Prova en del av namnet.</li>`;
 }
 function valjTraff(id) { $("#sok").value = ""; $("#traffar").innerHTML = ""; tidlage.visaVald = tradlage.visaVald = true; linjeRot = id; linjelage.lada = null; linjelage.visaVald = true; if (vy === "kartan") vy = "familj", visa("familj"); valj(id); }
 $("#sok").addEventListener("input", sok);

@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Margareta Birat (Petters dotter)"
+title: "Margareta Birat"
 description: "Dotter till Petter Birath och Annika Andersdotter."
 sources:
   - id: blad-5

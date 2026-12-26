@@ -23,6 +23,8 @@ This repository is an [Open Knowledge Format](https://github.com/open-knowledge-
 
 Lowercase ASCII with hyphens, for example `jacob-birath-kyrkefalla-1822-1894.md`. The display name, with å, ä and ö, goes in `title`.
 
+The display name never says whose son or daughter the person is (Anders, 2026-12-26): write `Lena Birath`, not `Lena Birath (Kents dotter)`, in titles and link texts. The parent belongs in `Föräldrar`, and the website's search shows it for namesakes. A file name may keep such a suffix to stay unique. Other additions, such as `(Lennarts hustru)`, stay.
+
 ## Person files
 
 Frontmatter has `type: Person`, `title`, `description`, `sources`, `generation`, `fodd` and `dod`. The body uses these headings, in this order, where there is something to say: `Grunddata`, `Beskrivning`, `Maka/Make`, `Barn`, `Platser`, `Uppgifter från nätet`, `Att granska`, `Källor`. `Grunddata` lists `Generation`, `Född`, `Död`, `Föräldrar`, `Make/Maka`, `Barn` and `Födelseort`, with links to other person files.

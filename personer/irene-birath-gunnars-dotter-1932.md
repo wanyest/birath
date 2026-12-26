@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Irene Birath (Gunnars dotter) (1932 - )"
+title: "Irene Birath (1932 - )"
 description: "Dotter till Gunnar Birath och Wega Käck."
 sources:
   - id: blad-30

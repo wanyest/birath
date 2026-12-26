@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Herbert Birath (Erik Ivars son) (1921 - 1953)"
+title: "Herbert Birath (1921 - 1953)"
 description: "Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Birgit Elisabet Åkerstedt. 2 kända barn."
 sources:
   - id: blad-29
@@ -27,7 +27,7 @@ dod: "1953-09-28"
 - **Död:** 1953-09-28[^cashol-1810]
 - **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^blad-29][^mariestadaiia12-bild-194], [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^cashol-1810][^mariestadaiia12-bild-194]
 - **Make/Maka:** [Birgit Elisabet Åkerstedt (1924 - 2005)](birgit-elisabet-akerstedt-1924-2005.md)[^cashol-1810]
-- **Barn:** [Håkan Birath (1951 - 1996)](hakan-birath.md)[^blad-29][^cashol-1810], [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md)[^blad-29][^cashol-1810]
+- **Barn:** [Håkan Birath (1951 - 1996)](hakan-birath.md)[^blad-29][^cashol-1810], [Kristina Birath](kristina-birath-herberts-dotter.md)[^blad-29][^cashol-1810]
 - **Födelseort:** Hova[^slaktdata][^mariestadaiia12-bild-194]
 
 ## Beskrivning
@@ -41,7 +41,7 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. Gift med Birgit Elisabet
 ## Barn
 
 1. [Håkan Birath (1951 - 1996)](hakan-birath.md)[^blad-29][^cashol-1810]
-2. [Kristina Birath (Herberts dotter)](kristina-birath-herberts-dotter.md)[^blad-29][^cashol-1810]
+2. [Kristina Birath](kristina-birath-herberts-dotter.md)[^blad-29][^cashol-1810]
 
 ## Bilder
 

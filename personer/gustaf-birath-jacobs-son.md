@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Jacob Birath (1796 - )](jacob-birath-1796.md)[^husforhor-grevback][^blad-50], [Brita Larsdotter (1806 - )](brita-larsdotter-1806.md)[^husforhor-grevback]
 - **Make/Maka:** —
-- **Barn:** [Oscar Birath](oscar-birath.md)[^blad-50], [Gustaf Birath (Gustafs son)](gustaf-birath-gustafs-son.md)[^blad-50]
+- **Barn:** [Oscar Birath](oscar-birath.md)[^blad-50], [Gustaf Birath](gustaf-birath-gustafs-son.md)[^blad-50]
 - **Födelseort:** Grevbäck[^husforhor-grevback]
 
 ## Beskrivning
@@ -31,7 +31,7 @@ Son till Jacob Birath och Brita Larsdotter.[^husforhor-grevback][^blad-50]
 ## Barn
 
 1. [Oscar Birath](oscar-birath.md)[^blad-50]
-2. [Gustaf Birath (Gustafs son)](gustaf-birath-gustafs-son.md)[^blad-50]
+2. [Gustaf Birath](gustaf-birath-gustafs-son.md)[^blad-50]
 
 ## Bilder
 

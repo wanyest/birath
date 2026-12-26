@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^blad-29][^mariestadaiia12-bild-194], [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^mariestadaiia12-bild-194]
 - **Make/Maka:** —
-- **Barn:** [Erik Birath (Arnes son)](erik-birath-arnes-son.md)[^blad-29][^mariestadaiia12-bild-194], [Elisabeth Birath (Arnes dotter)](elisabeth-birath-arnes-dotter.md)[^blad-29]
+- **Barn:** [Erik Birath](erik-birath-arnes-son.md)[^blad-29][^mariestadaiia12-bild-194], [Elisabeth Birath](elisabeth-birath-arnes-dotter.md)[^blad-29]
 - **Födelseort:** Mariestad[^mariestadaiia12-bild-194]
 
 ## Beskrivning
@@ -30,8 +30,8 @@ Son till Erik Ivar Birath och Märta Eugenia Johansson. 2 kända barn.[^blad-29]
 
 ## Barn
 
-1. [Erik Birath (Arnes son)](erik-birath-arnes-son.md)[^blad-29][^mariestadaiia12-bild-194]
-2. [Elisabeth Birath (Arnes dotter)](elisabeth-birath-arnes-dotter.md)[^blad-29]
+1. [Erik Birath](erik-birath-arnes-son.md)[^blad-29][^mariestadaiia12-bild-194]
+2. [Elisabeth Birath](elisabeth-birath-arnes-dotter.md)[^blad-29]
 
 ## Bilder
 

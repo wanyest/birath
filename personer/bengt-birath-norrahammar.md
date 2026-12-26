@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-32], [Anna (Karl Ottos hustru)](anna-karl-ottos-hustru.md)[^blad-32]
 - **Make/Maka:** —
-- **Barn:** [Pia Birath (Bengts dotter)](pia-birath-bengts-dotter.md)[^blad-32]
+- **Barn:** [Pia Birath](pia-birath-bengts-dotter.md)[^blad-32]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -29,4 +29,4 @@ Norrahammar.[^blad-32]
 
 ## Barn
 
-1. [Pia Birath (Bengts dotter)](pia-birath-bengts-dotter.md)[^blad-32]
+1. [Pia Birath](pia-birath-bengts-dotter.md)[^blad-32]

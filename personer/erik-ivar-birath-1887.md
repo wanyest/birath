@@ -39,7 +39,7 @@ dod: "1965-11-29"
 - **Död:** 1965-11-29[^cashol-1805]
 - **Föräldrar:** [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md)[^blad-29][^brev][^hovac8-bild-110][^mariestadaiia12-bild-194], [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)[^blad-29][^brev][^hovac8-bild-110]
 - **Make/Maka:** [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^cashol-1805][^hovaei6-bild-63]
-- **Barn:** [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)[^blad-29][^hovaei6-bild-63][^mariestadaiia12-bild-194], [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^blad-29][^mariestadaiia12-bild-194], [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^blad-29][^mariestadaiia12-bild-194], [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29], [Arne Birath (1930 - )](arne-birath.md)[^blad-29][^mariestadaiia12-bild-194], [Inga Birath (Erik Ivars dotter) (1918 - )](inga-birath-erik-ivars-dotter.md)[^blad-29], [Ingrid Birath (1929 - )](ingrid-birath.md)[^blad-29][^mariestadaiia12-bild-194], [Marie Birath (1933 - )](marie-birath.md)[^blad-29][^cashol-1805][^mariestadaiia12-bild-194]
+- **Barn:** [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)[^blad-29][^hovaei6-bild-63][^mariestadaiia12-bild-194], [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^blad-29][^mariestadaiia12-bild-194], [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^blad-29][^mariestadaiia12-bild-194], [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29], [Arne Birath (1930 - )](arne-birath.md)[^blad-29][^mariestadaiia12-bild-194], [Inga Birath (1918 - )](inga-birath-erik-ivars-dotter.md)[^blad-29], [Ingrid Birath (1929 - )](ingrid-birath.md)[^blad-29][^mariestadaiia12-bild-194], [Marie Birath (1933 - )](marie-birath.md)[^blad-29][^cashol-1805][^mariestadaiia12-bild-194]
 - **Födelseort:** Hova[^cashol-1805][^hovac8-bild-110][^slaktdata][^blad-29]
 
 ## Beskrivning
@@ -53,11 +53,11 @@ Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Jo
 ## Barn
 
 1. [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)[^blad-29][^hovaei6-bild-63][^mariestadaiia12-bild-194]
-2. [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^blad-29][^mariestadaiia12-bild-194]
+2. [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^blad-29][^mariestadaiia12-bild-194]
 3. [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^blad-29][^mariestadaiia12-bild-194]
 4. [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29]
 5. [Arne Birath (1930 - )](arne-birath.md)[^blad-29][^mariestadaiia12-bild-194]
-6. [Inga Birath (Erik Ivars dotter) (1918 - )](inga-birath-erik-ivars-dotter.md)[^blad-29]
+6. [Inga Birath (1918 - )](inga-birath-erik-ivars-dotter.md)[^blad-29]
 7. [Ingrid Birath (1929 - )](ingrid-birath.md)[^blad-29][^mariestadaiia12-bild-194]
 8. [Marie Birath (1933 - )](marie-birath.md)[^blad-29][^cashol-1805][^mariestadaiia12-bild-194]
 

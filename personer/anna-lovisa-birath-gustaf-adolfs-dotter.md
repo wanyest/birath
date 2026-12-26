@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Anna Lovisa Birath (Gustaf Adolfs dotter)"
+title: "Anna Lovisa Birath"
 description: "Dotter till Gustaf Adolf Birath och Lovisa Edgren."
 sources:
   - id: blad-35

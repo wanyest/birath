@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Pia Birath (Bengts dotter)"
+title: "Pia Birath"
 description: "Dotter till Bengt Birath."
 sources:
   - id: blad-32

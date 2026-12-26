@@ -20,7 +20,7 @@ arende: "37"
 - **Död:** 2022-06-23[^cashol-424]
 - **Föräldrar:** —
 - **Make/Maka:** [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^cashol-424]
-- **Barn:** [Ann Marie Lisbet Birath (1956 - 1963)](ann-marie-lisbet-birath-1956-1963.md)[^cashol-424], [Ulf Birath (Anders son)](ulf-birath-anders-son.md)[^cashol-424], [Thomas Birath (Anders son)](thomas-birath-anders-son.md)[^cashol-424], [Annika Birath](annika-birath.md)[^cashol-424], [Helen Birath](helen-birath.md)[^cashol-424]
+- **Barn:** [Ann Marie Lisbet Birath (1956 - 1963)](ann-marie-lisbet-birath-1956-1963.md)[^cashol-424], [Ulf Birath](ulf-birath-anders-son.md)[^cashol-424], [Thomas Birath](thomas-birath-anders-son.md)[^cashol-424], [Annika Birath](annika-birath.md)[^cashol-424], [Helen Birath](helen-birath.md)[^cashol-424]
 - **Födelseort:** Vetlanda[^cashol-424]
 
 ## Beskrivning
@@ -34,8 +34,8 @@ Gift med Anders Birath. 5 kända barn.[^cashol-424]
 ## Barn
 
 1. [Ann Marie Lisbet Birath (1956 - 1963)](ann-marie-lisbet-birath-1956-1963.md)[^cashol-424]
-2. [Ulf Birath (Anders son)](ulf-birath-anders-son.md)[^cashol-424]
-3. [Thomas Birath (Anders son)](thomas-birath-anders-son.md)[^cashol-424]
+2. [Ulf Birath](ulf-birath-anders-son.md)[^cashol-424]
+3. [Thomas Birath](thomas-birath-anders-son.md)[^cashol-424]
 4. [Annika Birath](annika-birath.md)[^cashol-424]
 5. [Helen Birath](helen-birath.md)[^cashol-424]
 

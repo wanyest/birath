@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Axel Erland Birath (1912 - )](axel-erland-birath-1912.md)[^blad-36]
 - **Make/Maka:** —
-- **Barn:** [Maria Birath (Christers dotter) (1975 - )](maria-birath-christers-dotter-1975.md)[^blad-36]
+- **Barn:** [Maria Birath (1975 - )](maria-birath-christers-dotter-1975.md)[^blad-36]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -29,4 +29,4 @@ Horndal.[^blad-36]
 
 ## Barn
 
-1. [Maria Birath (Christers dotter) (1975 - )](maria-birath-christers-dotter-1975.md)[^blad-36]
+1. [Maria Birath (1975 - )](maria-birath-christers-dotter-1975.md)[^blad-36]

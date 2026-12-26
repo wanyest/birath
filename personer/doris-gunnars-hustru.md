@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Gunnar Birath (1954 - )](gunnar-birath-1954.md)[^blad-39]
-- **Barn:** [Fredrik Birath (Gunnars son)](fredrik-birath-gunnars-son.md)[^blad-39], [Henrik Birath](henrik-birath.md)[^blad-39], [Kristina Birath (Gunnars dotter)](kristina-birath-gunnars-dotter.md)[^blad-39]
+- **Barn:** [Fredrik Birath](fredrik-birath-gunnars-son.md)[^blad-39], [Henrik Birath](henrik-birath.md)[^blad-39], [Kristina Birath](kristina-birath-gunnars-dotter.md)[^blad-39]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -31,6 +31,6 @@ Gift med Gunnar Birath. 3 kända barn.[^blad-39]
 
 ## Barn
 
-1. [Fredrik Birath (Gunnars son)](fredrik-birath-gunnars-son.md)[^blad-39]
+1. [Fredrik Birath](fredrik-birath-gunnars-son.md)[^blad-39]
 2. [Henrik Birath](henrik-birath.md)[^blad-39]
-3. [Kristina Birath (Gunnars dotter)](kristina-birath-gunnars-dotter.md)[^blad-39]
+3. [Kristina Birath](kristina-birath-gunnars-dotter.md)[^blad-39]

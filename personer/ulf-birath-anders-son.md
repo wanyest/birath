@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Ulf Birath (Anders son)"
+title: "Ulf Birath"
 description: "Son till Anders Birath och Ulla Kristina Margareta Holmström."
 sources:
   - id: blad-29

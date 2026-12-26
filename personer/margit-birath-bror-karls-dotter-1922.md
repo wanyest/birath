@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Margit Birath (Bror Karls dotter) (1922 - )"
+title: "Margit Birath (1922 - )"
 description: "Dotter till Bror Karl Birath och Julia Karlsson."
 sources:
   - id: blad-46

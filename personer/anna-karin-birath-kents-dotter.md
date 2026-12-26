@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Anna-Karin Birath (Kents dotter)"
+title: "Anna-Karin Birath"
 description: "Dotter till Kent Birath."
 sources:
   - id: anders

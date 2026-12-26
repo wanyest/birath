@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Thomas Birath (Anders son)"
+title: "Thomas Birath"
 description: "Son till Anders Birath och Ulla Kristina Margareta Holmström."
 sources:
   - id: blad-29

@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Ingrid Birath (Svens dotter) (1929 - )"
+title: "Ingrid Birath (1929 - )"
 description: "Dotter till Sven Birath och Hildur Eriksson."
 sources:
   - id: blad-38
