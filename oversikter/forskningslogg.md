@@ -12,6 +12,12 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-26
 
+### Dödsdatumen för Karl Gustafs barn
+
+Hovas dödbok bekräftar att [Lars Johan](../personer/lars-johan-birath-1866-1934.md) dog 8/7 1934 (F:5, bild 101) och [Anders Gustaf](../personer/anders-gustaf-birath-1869-1938.md) 4/10 1938 (bild 123). Båda står som gifta, men deras hustrur är inte kända än.
+
+För [Karl Henning](../personer/karl-henning-birath-1872-1951.md), [Oskar Herman](../personer/oskar-herman-birath-1875-1951.md), [Per Adolf](../personer/per-adolf-birath-1878-1956.md) och [Ester Maria](../personer/ester-maria-birath-1883-1965.md) går de digitala dödböckerna för Hova inte så långt. Deras datum kommer enligt cashol.se från Sveriges dödbok.
+
 ### Familjerna kring Lena, Anna-Karin och Olof
 
 Enligt Anders, delvis med skärmbilder från en personsöktjänst: [Lena](../personer/lena-birath-kents-dotter.md), född 1977, är gift med [Daniel](../personer/daniel-lenas-make.md) och har döttrarna [Klara](../personer/klara-lenas-dotter.md) och [Märta](../personer/marta-lenas-dotter.md). [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md), född 1981, har barnen [Nils](../personer/nils-anna-karins-son.md) och [Selma](../personer/selma-anna-karins-dotter.md) från ett tidigare förhållande och [Ester](../personer/ester-anna-karins-dotter.md) tillsammans med [Jonas](../personer/jonas-esters-far.md). Båda systrarna bor i Skövde. [Olof](../personer/olof-westman-1987.md) har barnen [Lovisa](../personer/lovisa-olofs-dotter.md) och [Hjalmar](../personer/hjalmar-olofs-son.md). Lovisas födelseår 2013 är inte säkert.

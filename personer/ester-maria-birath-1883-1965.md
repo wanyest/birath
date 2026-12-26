@@ -15,8 +15,6 @@ sources:
 generation: "VIII"
 fodd: "1883-10-16"
 dod: "1965-01-05"
-granskning: "webb"
-arende: "28"
 ---
 
 ## Grunddata
@@ -44,8 +42,4 @@ Odöpt. Föräldrarna var separatister och vägrade dopet.[^hovac8-bild-63]
 
 - Bekräftar: född 16/10 1883, odöpt, sjunde barnet till smeden Karl Gustaf Birath och Johanna Johansdotter. Boken anger att föräldrarna var separatister och vägrade dopet (original: Hova C:8, [bild 63](https://sok.riksarkivet.se/bildvisning/A0017851_00063)).[^hovac8-bild-63]
 - Bekräftar: husförhörslängden har samma födelsedatum, i Hova (original: Hova A I/8, [bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050)).[^hovaai8-bild-50]
-- Obekräftat: dödsdatumet kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1818&tree=3) och är inte kontrollerat i dödboken.[^cashol-1818]
-
-## Att granska
-
-- Födelsen och föräldrarna är bekräftade i Hovas kyrkböcker. Dödsdatumet bygger bara på cashol.se och är inte kontrollerat i dödboken.
+- Obekräftat: dödsdatumet kommer enligt [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1818&tree=3) från Sveriges dödbok. Vi har inte sett det själva.[^cashol-1818]
