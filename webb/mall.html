@@ -9,6 +9,7 @@
 <style>
 /* layout: rubrikrad med flikar och sök, vyn till vänster, personkortet till höger */
 :root{
+  --ruta:color-mix(in srgb,var(--text) 2.5%,var(--bg));
   --bg:#f7f8f6; --yta:#ffffff; --text:#16272c; --svag:#586a6f; --linje:#d5ddda; --accent:#8e2f24; --skugga:0 8px 30px rgba(22,39,44,.10);
   --varning:#9a5b00; --webb:#6a4ce2; --erik:#f47230; --swen:#257de0; --petter:#00b894; --johan:#f2a600; --mstad:#ee7fac; --stam:#8a979c;
   --rubrik:"Libre Caslon Display","Libre Caslon Text",Georgia,serif; --namn:"Libre Caslon Text",Georgia,serif; --bread:"Source Sans 3",system-ui,sans-serif;
@@ -63,7 +64,7 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 .prick{width:11px;height:11px;border-radius:3px;background:var(--c);flex:none}
 .hjalp{color:var(--svag);font-size:14px;margin:4px 0}
 /* solfjädern */
-#fjader{display:block;width:100%;height:calc(100vh - 185px);min-height:420px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;box-shadow:inset 0 2px 14px color-mix(in srgb,var(--text) 9%,transparent)}
+#fjader{display:block;width:100%;height:calc(100vh - 185px);min-height:420px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;background:var(--ruta);border:1px solid var(--linje);border-radius:12px}
 #fjader.drar,#fjader.drar path{cursor:grabbing}
 #fjader path{vector-effect:non-scaling-stroke}
 .zoom button{min-width:40px}
@@ -137,26 +138,18 @@ span.bricka{border-style:dashed}
 /* hela trädet */
 .val button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
 .val{gap:6px;margin-bottom:4px}
-#trad{display:block;width:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px}
-#trad.drar,#trad.drar g{cursor:grabbing}
-#trad .gren{fill:none;stroke:var(--svag);stroke-width:1.2;opacity:.6}
-#trad g.nod{cursor:pointer}
-#trad g.nod>rect.bak{fill:color-mix(in srgb,var(--c) 24%,var(--yta));stroke:var(--linje)}
-#trad g.nod>rect.strimma{fill:var(--c)}
-#trad g.nod:hover>rect.bak{fill:color-mix(in srgb,var(--c) 46%,var(--yta))}
-#trad g.nod.vald>rect.bak{stroke:var(--text);stroke-width:2.5}
-#trad rect.flaggad{fill:none;stroke:var(--varning);stroke-width:2;stroke-dasharray:6 3;pointer-events:none}
-#trad rect.flaggad.mojlig{stroke-dasharray:2 3}
-#trad rect.flaggad.webb{stroke:var(--webb);stroke-dasharray:11 3 2 3}
-#trad text{fill:var(--text);font:14px var(--namn)}
-#trad text.ar,#trad text.gift{fill:var(--svag);font:12px var(--bread)}
-#trad text.gift.vald{fill:var(--accent);font-weight:700}
-#trad text.rubrik{fill:var(--svag);font:600 22px var(--bread)}
+#trad{position:relative;overflow:hidden;overflow:clip;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;background:var(--ruta);border:1px solid var(--linje);border-radius:12px}
+#trad.drar,#trad.drar .kort{cursor:grabbing}
+#trad .duk{position:absolute;left:0;top:0;transform-origin:0 0}
+#trad svg{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+#trad svg path{fill:none;stroke:var(--svag);stroke-width:1.2;opacity:.55}
+#trad .enhet{position:absolute;width:166px;display:flex;flex-direction:column;gap:4px}
+#trad .kort.vald{outline:3px solid var(--text);outline-offset:1px}
+#trad h3{position:absolute;left:0;margin:0;font:600 22px var(--bread);color:var(--svag);white-space:nowrap}
 #trad .dov{opacity:.13}
-#trad g.nod.dov:hover{opacity:.6}
-#trad g.nod:not(.dov) text.gift.dov{opacity:.35}
+#trad button.kort.dov:hover{opacity:.6}
 /* tidslinje och karta */
-.tidruta{--ruta:color-mix(in srgb,var(--swen) 11%,var(--bg));overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;background:var(--ruta);border:1px solid color-mix(in srgb,var(--swen) 35%,var(--linje));border-radius:12px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.tidruta{overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;background:var(--ruta);border:1px solid var(--linje);border-radius:12px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .tidruta.drar,.tidruta.drar g.liv{cursor:grabbing}
 #tid{display:block}
 #tid text{font:12px var(--bread);fill:var(--text)}
@@ -166,10 +159,10 @@ span.bricka{border-style:dashed}
 #tid g.liv:hover text,#tid g.liv.vald text{font-weight:700;fill:var(--accent)}
 .axel{display:block;position:sticky;top:0;z-index:2;background:var(--ruta);border-bottom:1px solid var(--linje)}
 .axel text{font:12px var(--bread);fill:var(--svag)}
-#karta{display:block;width:100%;height:min(68vh,640px);min-height:320px;background:color-mix(in srgb,var(--swen) 9%,var(--bg));border:1px solid var(--linje);border-radius:10px;touch-action:none;cursor:grab}
+#karta{display:block;width:100%;height:min(68vh,640px);min-height:320px;background:var(--ruta);border:1px solid var(--linje);border-radius:10px;touch-action:none;cursor:grab}
 #karta path{fill:var(--yta);stroke:var(--linje);vector-effect:non-scaling-stroke}
 #karta path.se{stroke:var(--svag)}
-#karta path.sjo{fill:color-mix(in srgb,var(--swen) 9%,var(--bg));stroke:var(--linje)}
+#karta path.sjo{fill:var(--ruta);stroke:var(--linje)}
 #karta circle{fill:var(--accent);fill-opacity:.8;stroke:var(--yta);vector-effect:non-scaling-stroke;stroke-width:2;cursor:pointer}
 #karta circle.vald{fill:var(--text)}
 #karta text{fill:var(--text);font-family:var(--namn);cursor:pointer;paint-order:stroke;stroke:var(--yta);stroke-linejoin:round}
@@ -734,127 +727,160 @@ function ritaLogg(el) {
   lankaDokument(el);
 }
 
-/* ---------- hela trädet ----------
-   Varje släktled blir en kolumn. Make eller maka utan egen plats i trädet står under sin partner. */
-const NODB = 250, KOL = 296;
-let tradPlan = null;
+/* ---------- hela trädet och släktlinjen ----------
+   Samma rutor som i närmaste familjen. Varje släktled är en rad, de äldsta överst.
+   Make eller maka står direkt under sin partner och syskon utan egna barn står i en spalt,
+   så att trädet växer på höjden i stället för på bredden. */
+const RUTB = 166, SIDOGAP = 14, RADGAP = 44, SYSKONGAP = 12, SPALT = 320;
 const tradlage = {lada: null, visaVald: true};
-const giftaMed = id => [...partners(id).map(i => ({id: i, namn: P[i].namn})), ...(P[id].makeFri || []).map(n => ({namn: n}))];
+const giftaMed = id => [...partners(id).map(i => ({id: i})), ...(P[id].makeFri || []).map(n => ({namn: n}))];
+const nod = (id, medGifta, barn) => ({id, gifta: medGifta ? giftaMed(id) : [], barn});
+// syskon utan egna barn, som står efter varandra, delar spalt så länge den ryms på höjden
+function stapla(n) {
+  n.grupp = [];
+  for (const b of n.barn) {
+    stapla(b);
+    const forra = n.grupp.at(-1);
+    if (b.barn.length) n.grupp.push(b);
+    else if (forra?.spalt && forra.h + SYSKONGAP + b.h <= SPALT) b.dy = forra.h + SYSKONGAP, forra.spalt.push(b), forra.h = b.dy + b.h;
+    else b.dy = 0, n.grupp.push({spalt: [b], grupp: [], h: b.h});
+  }
+}
+/* placerar ett träd så tätt det går: grenarna skjuts ihop tills rutorna på någon rad skulle krocka.
+   Ger trädets vänstra och högra kant per rad, räknat från den översta rutans vänsterkant. */
+function packa(n) {
+  const l = [], r = [], x = [];
+  n.grupp.map(packa).forEach((c, i) => {
+    const s = i ? Math.max(...c.l.slice(0, r.length).map((v, d) => r[d] + SIDOGAP - v)) : 0;
+    x.push(s);
+    c.l.forEach((v, d) => { l[d] ??= v + s; r[d] = c.r[d] + s; });
+  });
+  const mitt = x.length ? (x[0] + x.at(-1)) / 2 : 0;
+  n.grupp.forEach((b, i) => b.dx = x[i] - mitt);
+  return {l: [0, ...l.map(v => v - mitt)], r: [RUTB, ...r.map(v => v - mitt)]};
+}
+// alla noder i ett packat träd; riktning -1 för anor, som växer uppåt
+function utspridda(rot, riktning = 1) {
+  const ut = [], ga = (n, x, d) => {
+    for (const m of n.spalt || [n]) m.x = x, m.rad = d * riktning, m.dy ||= 0, ut.push(m);
+    n.grupp.forEach(b => ga(b, x + b.dx, d + 1));
+  };
+  packa(rot);
+  ga(rot, 0, 0);
+  return ut;
+}
 function planeraTrad() {
   const iTrad = new Set(ALLA.filter(p => huvud[p.id] || tradbarn[p.id]).map(p => p.id));
   // de som varken har föräldrar eller barn och inte står hos någon partner får en egen ruta
   const ensamma = [];
   for (const p of ALLA) if (!iTrad.has(p.id) && !partners(p.id).some(i => iTrad.has(i))) iTrad.add(p.id), ensamma.push(p.id);
-  const nodHojd = id => 30 + giftaMed(id).length * 17;
-  const bygg = rot => {
-    const noder = []; let ny = 0;
-    const lagg = (id, d) => {
-      const h = nodHojd(id), start = ny, barn = (tradbarn[id] || []).map(b => lagg(b, d + 1));
-      // föräldern står i höjd med sitt första barn, så att man ser fortsättningen direkt bredvid
-      const n = {id, x: d * KOL, y: Math.max(start + h / 2, barn.length ? barn[0].y : 0), h, barn};
-      ny = Math.max(ny, n.y + h / 2 + 7);
-      noder.push(n);
-      return n;
-    };
-    lagg(rot, 0);
-    return {noder, hojd: ny, bredd: Math.max(...noder.map(n => n.x)) + NODB};
-  };
-  const trad = [...rotter, ...ensamma].map(bygg), [stora, ...ovriga] = trad;
-  const noder = [...stora.noder];
-  // övriga släktträd packas i spalter till höger, så att helheten inte blir en smal remsa
-  const tak = Math.max(stora.hojd, 2000), RUBRIK = 60;
-  let x = stora.bredd + 140, y = RUBRIK, spaltB = 0;
-  const rubrikX = x;
-  for (const t of ovriga.sort((a, b) => b.noder.length - a.noder.length)) {
-    if (y > RUBRIK && y + t.hojd > tak) x += spaltB + 60, y = RUBRIK, spaltB = 0;
-    for (const n of t.noder) n.x += x, n.y += y, noder.push(n);
-    y += t.hojd + 24; spaltB = Math.max(spaltB, t.bredd);
-  }
-  return {noder, rubrikX, bredd: x + spaltB, hojd: Math.max(stora.hojd, ...noder.map(n => n.y + n.h / 2))};
+  const bygg = id => nod(id, true, (tradbarn[id] || []).map(bygg));
+  return {rotnoder: [...rotter, ...ensamma].map(bygg)};
 }
-/* hela släktlinjen: alla anor genom båda föräldrarna till vänster, alla ättlingar till höger.
+/* hela släktlinjen: alla anor genom båda föräldrarna ovanför, alla ättlingar nedanför.
    En anfader som man stammar från på två vägar ritas två gånger. */
 let linjeRot = null;
 const linjelage = {lada: null, visaVald: true};
 function planeraLinje(rot) {
-  const noder = [], nodHojd = id => 30 + giftaMed(id).length * 17;
-  let ya = 0;
-  const anor = (id, d) => {
-    const n = {id, x: -d * KOL, h: d ? 30 : nodHojd(id), barn: [], utanGift: d > 0};
-    const start = ya, foraldrar = d < 30 ? P[id].foraldrar.map(f => { const fn = anor(f, d + 1); fn.barn = [n]; return fn; }) : [];
-    n.y = foraldrar.length ? (foraldrar[0].y + foraldrar.at(-1).y) / 2 : start + n.h / 2;
-    ya = Math.max(ya, n.y + n.h / 2 + 7);
-    noder.push(n);
-    return n;
+  const anor = (id, d) => nod(id, false, d < 30 ? P[id].foraldrar.map(f => anor(f, d + 1)) : []);
+  const attling = (id, d) => nod(id, true, d < 30 ? P[id].barn.map(b => attling(b, d + 1)) : []);
+  const upp = anor(rot, 0), ned = attling(rot, 0);
+  return {rotnoder: [ned], mitten: ned, upp};
+}
+const allaNoder = n => [n, ...n.barn.flatMap(allaNoder)];
+/* sätter rutorna på sina platser. Höjderna måste vara mätta. */
+function placera({rotnoder, mitten, upp}) {
+  let trad;
+  if (mitten) {
+    // anorna växer uppåt och staplas inte: far och mor ska stå bredvid varandra
+    for (const n of allaNoder(upp)) n.grupp = n.barn;
+    stapla(mitten);
+    const [, ...ovanfor] = utspridda(upp, -1);
+    trad = [[...utspridda(mitten), ...ovanfor]];
+  } else trad = rotnoder.map(r => (stapla(r), utspridda(r)));
+  const matt = noder => {
+    const x0 = Math.min(...noder.map(n => n.x)), forsta = Math.min(...noder.map(n => n.rad)), hojd = [], topp = [];
+    for (const n of noder) n.x -= x0, n.rad -= forsta, hojd[n.rad] = Math.max(hojd[n.rad] || 0, n.dy + n.h);
+    let y = 0;
+    for (let d = 0; d < hojd.length; d++) topp[d] = y, y += hojd[d] + RADGAP;
+    for (const n of noder) n.y = topp[n.rad] + n.dy;
+    return {noder, bredd: Math.max(...noder.map(n => n.x)) + RUTB, hojd: y - RADGAP};
   };
-  const mitten = anor(rot, 0), nya = [];
-  let yd = 0;
-  const attling = (id, d) => {
-    const h = nodHojd(id), start = yd, barn = d < 30 ? P[id].barn.map(b => attling(b, d + 1)) : [];
-    const n = {id, x: d * KOL, h, barn, y: Math.max(start + h / 2, barn.length ? (barn[0].y + barn.at(-1).y) / 2 : 0)};
-    yd = Math.max(yd, n.y + h / 2 + 7);
-    if (d) nya.push(n);
-    return n;
-  };
-  const ned = attling(rot, 0);
-  for (const n of nya) n.y += mitten.y - ned.y, noder.push(n);
-  mitten.barn = ned.barn;
-  const x0 = Math.min(...noder.map(n => n.x)), y0 = Math.min(...noder.map(n => n.y - n.h / 2)) - 10;
-  for (const n of noder) n.x -= x0, n.y -= y0;
-  return {noder, mitten, bredd: Math.max(...noder.map(n => n.x)) + NODB, hojd: Math.max(...noder.map(n => n.y + n.h / 2)) + 10};
+  if (mitten) return matt(trad[0]);
+  const [stort, ...ovriga] = trad.map(matt);
+  // övriga släktträd läggs i rader under det stora
+  const bredd = Math.max(stort.bredd, 2400), rubrikY = stort.hojd + 100, noder = [...stort.noder];
+  let x = 0, y = rubrikY + 60, radH = 0;
+  for (const t of ovriga.sort((a, b) => b.noder.length - a.noder.length)) {
+    if (x && x + t.bredd > bredd) y += radH + 60, x = radH = 0;
+    for (const n of t.noder) n.x += x, n.y += y, noder.push(n);
+    x += t.bredd + 50; radH = Math.max(radH, t.hojd);
+  }
+  return {noder, rubrikY, bredd, hojd: y + radH};
 }
 function ritaTrad(el) {
   const linje = familjLage === "linje";
   if (linje) linjeRot ||= vald;
-  const {noder, bredd, hojd, rubrikX, mitten} = linje ? planeraLinje(linjeRot) : (tradPlan ||= planeraTrad());
+  const plan = linje ? planeraLinje(linjeRot) : planeraTrad();
   const lage = linje ? linjelage : tradlage, direkt = linje ? null : direkta();
   const antal = hall => led(linjeRot, hall).size;
   const info = linje
     ? `<li class="info">Linjen för ${esc(P[linjeRot].namn)}: ${antal("foraldrar")} ${antal("foraldrar") === 1 ? "ana" : "anor"} och ${antal("barn")} ${antal("barn") === 1 ? "ättling" : "ättlingar"}. Klicka två gånger på en person för att följa den personens linje.</li>`
     : `<li class="info">Varje person är ritad under en förälder. ”Hela släktlinjen” visar båda föräldrarnas led.</li>`;
   el.innerHTML = `${KNAPP}${familjVal()}${forklaring(false, info)}
-    <div class="rad zoom"><button data-hz="in" aria-label="Zooma in">+</button><button data-hz="ut" aria-label="Zooma ut">−</button><button data-hz="hela">Visa hela</button><button data-hz="vald">Gå till vald person</button>${linje ? "" : lysKnapp()}</div>`;
-  const s = svg("svg", {id: "trad", role: "img", "aria-label": "Hela släktträdet"});
-  el.append(s);
+    <div class="rad zoom"><button data-hz="in" aria-label="Zooma in">+</button><button data-hz="ut" aria-label="Zooma ut">−</button><button data-hz="hela">Visa hela</button><button data-hz="vald">Gå till vald person</button>${linje ? "" : lysKnapp()}</div>
+    <div id="trad" role="group" aria-label="${linje ? "Hela släktlinjen" : "Hela släktträdet"}"><div class="duk"></div></div>`;
+  const s = el.querySelector("#trad"), duk = s.firstElementChild;
   knapparIYtan(el, s);
   const ovanfor = s.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
   s.style.height = Math.max(340, el.clientHeight - ovanfor - 26) + "px";
-  const kort = (t, max) => t.length > max ? t.slice(0, max - 1) + "…" : t;
-  const ton = id => !direkt ? "" : direkt.has(id) ? "ljus" : "dov";
-  const linjer = svg("g"), rutor = svg("g");
-  s.append(linjer, rutor);
-  if (!linje) rutor.append(svg("text", {class: "rubrik", x: rubrikX, y: 30}, "Ingiftas släkter och personer utan känd koppling"));
-  let valdNod = null;
-  for (const n of noder) {
-    const p = P[n.id], x = n.x, y = n.y - n.h / 2, gifta = n.utanGift ? [] : giftaMed(n.id);
-    if (n.id === vald) valdNod = n;
-    else if (!valdNod && gifta.some(g => g.id === vald)) valdNod = n;
-    for (const b of n.barn) {
-      const m = x + NODB + (KOL - NODB) / 2;
-      linjer.append(svg("path", {class: "gren" + (direkt && !(direkt.has(n.id) && direkt.has(b.id)) ? " dov" : ""), d: `M${x + NODB} ${n.y}H${m}V${b.y}H${b.x}`}));
-    }
-    // en ruta lyser om personen eller någon partner i den hör till den direkta släkten
-    const lyser = !direkt || direkt.has(n.id) || gifta.some(g => direkt.has(g.id));
-    const g = svg("g", {class: "nod" + (n.id === vald ? " vald" : "") + (lyser ? "" : " dov"), "data-p": n.id, "data-tips": p.titel + (ar(p) ? " · " + ar(p) : ""), style: "--c:" + farg(n.id)});
-    g.append(svg("rect", {class: "bak", x, y, width: NODB, height: n.h, rx: 6}), svg("rect", {class: "strimma", x: x + 1, y: y + 4, width: 4, height: n.h - 8, rx: 2}));
-    if (p.gransk) g.append(svg("rect", {class: "flaggad " + p.gransk, x, y, width: NODB, height: n.h, rx: 6}));
-    const arText = ar(p);
-    g.append(svg("text", {class: ton(n.id) === "dov" ? "dov" : "", x: x + 12, y: y + 20}, kort(forst(p) + p.namn, arText.length > 6 ? 22 : 28)));
-    g.append(svg("text", {class: "ar", "text-anchor": "end", x: x + NODB - 8, y: y + 20}, arText));
-    gifta.forEach((m, i) => {
-      const a = {class: "gift" + (m.id === vald ? " vald" : "") + (m.id && direkt && !direkt.has(m.id) ? " dov" : ""), x: x + 20, y: y + 37 + i * 17};
-      if (m.id) a["data-p"] = m.id;
-      g.append(svg("text", a, "g.m. " + kort((m.id ? forst(P[m.id]) : "") + m.namn, 32)));
-    });
-    rutor.append(g);
-  }
 
-  const satt = () => s.setAttribute("viewBox", lage.lada.join(" "));
+  // rutorna läggs ut först, så att höjderna kan mätas innan de placeras
+  // roten i släktlinjen finns både bland anorna och ättlingarna, men ritas en gång
+  const alla = [...plan.rotnoder.flatMap(allaNoder), ...(plan.upp ? plan.upp.barn.flatMap(allaNoder) : [])];
+  duk.innerHTML = alla.map(n => `<div class="enhet">${kort(n.id)}${n.gifta.map(g => g.id ? kort(g.id, "gift") : `<div class="kort tom">g.m. ${esc(g.namn)}</div>`).join("")}</div>`).join("");
+  alla.forEach((n, i) => n.el = duk.children[i]);
+  for (const n of alla) n.h = n.el.offsetHeight;
+  const {noder, bredd, hojd, rubrikY} = placera(plan);
+  for (const k of duk.querySelectorAll(".kort")) {
+    const p = P[k.dataset.p];
+    if (p) k.dataset.tips = p.titel + (ar(p) ? " · " + ar(p) : "");
+    if (p && p.id === vald) k.classList.add("vald");
+    if (direkt && !(p && direkt.has(p.id))) k.classList.add("dov");
+  }
+  for (const n of noder) n.el.style.cssText = `left:${n.x}px;top:${n.y}px`;
+
+  // strecken går från förälderns ruta ner till barnets
+  const linjer = svg("svg", {width: bredd, height: hojd, "aria-hidden": "true"});
+  const streck = (ovre, undre, ispalt) => {
+    const lyser = !direkt || direkt.has(undre.id) && [ovre, ...ovre.gifta].some(m => direkt.has(m.id));
+    const fran = `M${ovre.x + RUTB / 2} ${ovre.y + ovre.h}V${undre.y - undre.dy - RADGAP / 2}`;
+    const till = ispalt ? `H${undre.x - SIDOGAP / 2}V${undre.y + 20}H${undre.x}` : `H${undre.x + RUTB / 2}V${undre.y}`;
+    linjer.append(svg("path", {class: lyser ? "" : "dov", d: fran + till}));
+  };
+  // i en spalt med bara ett barn går strecket rakt in ovanifrån
+  const spalter = new Set(noder.filter(n => n.dy).map(n => `${n.x} ${n.rad}`));
+  const nedat = (n, b) => streck(n, b, !b.barn.length && spalter.has(`${b.x} ${b.rad}`));
+  if (linje) {
+    const ner = n => n.barn.forEach(b => { nedat(n, b); ner(b); });
+    ner(plan.mitten);
+    const uppat = (n, undre) => n.barn.forEach(f => { streck(f, undre); uppat(f, f); });
+    uppat(plan.upp, plan.mitten);
+  } else for (const n of noder) n.barn.forEach(b => nedat(n, b));
+  duk.prepend(linjer);
+  if (!linje) duk.insertAdjacentHTML("beforeend", `<h3 style="top:${rubrikY}px">Ingiftas släkter och personer utan känd koppling</h3>`);
+  duk.style.width = bredd + "px"; duk.style.height = hojd + "px";
+
+  // den valdas egen ruta, annars rutan där personen står som make eller maka
+  const valdKort = (linje && linjeRot === vald && plan.mitten.el.firstElementChild)
+    || duk.querySelector(`.kort.vald:not(.gift)`) || duk.querySelector(".kort.vald");
   const matt = () => [s.clientWidth || 800, s.clientHeight || 500];
+  const satt = () => { const [x, y, b] = lage.lada, k = matt()[0] / b; duk.style.transform = `scale(${k}) translate(${-x}px,${-y}px)`; };
   // hur många trädenheter rutan rymmer per bildpunkt när allt syns
   const allt = () => Math.max((bredd + 80) / matt()[0], (hojd + 80) / matt()[1]);
-  const visaAllt = () => { const [b, h] = matt(), k = allt(); lage.lada = [(bredd - b * k) / 2, (hojd - h * k) / 2, b * k, h * k]; satt(); };
-  const centrera = (n, k = 1) => { const [b, h] = matt(); lage.lada = [n.x + NODB / 2 - b * k * (linje && n === mitten ? .68 : .4), n.y - h * k * (linje ? .5 : .35), b * k, h * k]; satt(); };
+  const visaAllt = () => { const [b, h] = matt(), k = Math.max(1, allt()); lage.lada = [(bredd - b * k) / 2, (hojd - h * k) / 2, b * k, h * k]; satt(); };
+  const plats = k => [k.parentElement.offsetLeft + k.offsetLeft, k.parentElement.offsetTop + k.offsetTop];
+  const centrera = (el, k = 1) => { const [b, h] = matt(), [x, y] = plats(el); lage.lada = [x + RUTB / 2 - b * k / 2, y - h * k * (linje ? .45 : .3), b * k, h * k]; satt(); };
   const [mb, mh] = matt();
   if (!lage.lada) lage.visaVald = true;
   else {
@@ -865,12 +891,15 @@ function ritaTrad(el) {
   lage.matt = [mb, mh];
   // en liten släktlinje syns hel, annars börjar man vid personen
   if (linje && lage.visaVald && allt() <= 1.6) visaAllt();
-  else if (lage.visaVald && valdNod) centrera(linje ? mitten : valdNod, linje ? 1.35 : lage.lada ? Math.min(1.3, lage.lada[2] / mb) : 1);
+  else if (lage.visaVald && valdKort) centrera(valdKort, linje ? 1.35 : lage.lada ? Math.min(1.3, lage.lada[2] / mb) : 1);
   else if (!lage.lada) visaAllt();
   else satt();
   lage.visaVald = false;
 
-  const punkt = (x, y) => new DOMPoint(x, y).matrixTransform(s.getScreenCTM().inverse());
+  const punkt = (cx, cy) => {
+    const r = s.getBoundingClientRect(), [x, y, b] = lage.lada, k = b / matt()[0];
+    return {x: x + (cx - r.left - s.clientLeft) * k, y: y + (cy - r.top - s.clientTop) * k};
+  };
   const zooma = (f, q) => {
     const [x, y, b, h] = lage.lada, c = q || {x: x + b / 2, y: y + h / 2};
     f = Math.min(Math.max(1, allt()) * matt()[0] / b, Math.max(.35 * matt()[0] / b, f));
@@ -883,10 +912,16 @@ function ritaTrad(el) {
       lage.lada = [x + a.x - b.x, y + a.y - b.y, w, h]; satt();
     }
   });
+  // den som tabbar till en ruta utanför bilden ska få se den
+  s.addEventListener("focusin", e => {
+    if (!e.target.matches(".kort:focus-visible")) return;
+    const r = e.target.getBoundingClientRect(), y = s.getBoundingClientRect();
+    if (r.left < y.left || r.right > y.right || r.top < y.top || r.bottom > y.bottom) centrera(e.target, lage.lada[2] / matt()[0]);
+  });
   el.querySelectorAll("[data-hz]").forEach(knapp => knapp.onclick = () => {
     const v = knapp.dataset.hz;
     if (v === "hela") visaAllt();
-    else if (v === "vald") { if (valdNod) centrera(valdNod, linje ? 1.35 : 1); }
+    else if (v === "vald") { if (valdKort) centrera(valdKort, linje ? 1.35 : 1); }
     else zooma(v === "in" ? .65 : 1 / .65);
   });
 }
@@ -1464,7 +1499,8 @@ function fraAdress() {
   return finns ? v : "";
 }
 addEventListener("hashchange", () => { const annan = location.hash.includes("/"), v = fraAdress(); if (v && (v !== vy || annan)) visa(v); });
-document.fonts?.ready.then(dragLinjer);
+// rutornas höjder ändras när typsnitten har laddats
+document.fonts?.ready.then(() => vy === "familj" && familjLage !== "nara" ? ritaVy() : dragLinjer());
 
 $("#flikar").innerHTML = VYER.map(([v, n]) => `<button role="tab" data-v="${v}">${n}</button>`).join("");
 const forstaAr = Math.min(...ALLA.filter(p => p.fy).map(p => p.fy));
