@@ -18,8 +18,6 @@ sources:
 generation: "VIII"
 fodd: "1872-12-22"
 dod: "1951-01-12"
-granskning: "webb"
-arende: "28"
 ---
 
 ## Grunddata
@@ -46,8 +44,4 @@ Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-89][^hovaai8-
 - Bekräftar: Sveriges dödbok har födelsedatum 22/12 1872 och födelseförsamling Hova (Sveriges dödbok via Släktdata).[^slaktdata]
 - Bekräftar: född 22/12 1872 och döpt 24/12, son till smeden Karl Gustaf Birath och Johanna Johansdotter (original: Hova C:7, [bild 89](https://sok.riksarkivet.se/bildvisning/A0017850_00089)).[^hovac7-bild-89]
 - Bekräftar: husförhörslängden har samma födelsedatum, i Hova (original: Hova A I/8, [bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050)).[^hovaai8-bild-50]
-- Obekräftat: dödsdatumet kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1815&tree=3) och är inte kontrollerat i dödboken.[^cashol-1815]
-
-## Att granska
-
-- Födelsen och föräldrarna är bekräftade i Hovas kyrkböcker. Dödsdatumet bygger bara på cashol.se och är inte kontrollerat i dödboken.
+- Obekräftat: dödsdatumet kommer enligt [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1815&tree=3) från Sveriges dödbok. Vi har inte sett det själva.[^cashol-1815]

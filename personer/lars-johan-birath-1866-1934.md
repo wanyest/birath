@@ -12,18 +12,19 @@ sources:
   - id: hovaai8-bild-50
     resource: "https://sok.riksarkivet.se/bildvisning/C0050754_00050"
     title: "Riksarkivet: Hova A I/8 (SE/GLA/13222/A I/8), bild 50"
+  - id: hovaf5-bild-101
+    resource: "https://sok.riksarkivet.se/bildvisning/00101997_00101"
+    title: "Riksarkivet: Hova F:5 (SE/GLA/13222/F/5), bild 101"
 generation: "VIII"
 fodd: "1866-08-09"
 dod: "1934-07-08"
-granskning: "webb"
-arende: "28"
 ---
 
 ## Grunddata
 
 - **Generation:** VIII
 - **Född:** 1866-08-09[^hovac7-bild-13][^hovaai8-bild-50]
-- **Död:** 1934-07-08[^cashol-1813]
+- **Död:** 1934-07-08[^hovaf5-bild-101][^cashol-1813]
 - **Föräldrar:** [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md)[^hovac7-bild-13][^hovaai8-bild-50], [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)[^hovac7-bild-13][^hovaai8-bild-50]
 - **Make/Maka:** —
 - **Barn:** —
@@ -37,13 +38,11 @@ Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-13][^hovaai8-
 
 - ![Födelseboken 1866: Lars Johan, son till drängen Karl Gustaf Birath och Johanna Johansdotter. Hova C:7, bild 13.](../bilder/hova-1866-lars-johan-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017850_00013)
 - ![Husförhörslängden 1870–1884: smeden Karl Gustaf Birath, Johanna Johansdotter och de sju första barnen i Västerhemtorp. Hilma Kristina är struken, död 30/4 1882. Hova A I/8, bild 50.](../bilder/hova-1870-familjen-birath-husforhor.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050754_00050)
+- ![Dödboken 1934: Lars Johan Birath, hemmansägare i Bråta. Hova F:5, bild 101.](../bilder/hova-1934-lars-johan-dod.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101997_00101) (endast familjen)
 
 ## Uppgifter från nätet
 
 - Bekräftar: född 9/8 1866 och döpt 10/8, son till drängen Karl Gustaf Birath och Johanna Johansdotter (original: Hova C:7, [bild 13](https://sok.riksarkivet.se/bildvisning/A0017850_00013)).[^hovac7-bild-13]
 - Bekräftar: husförhörslängden har samma födelsedatum, i Hova (original: Hova A I/8, [bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050)).[^hovaai8-bild-50]
-- Obekräftat: dödsdatumet kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1813&tree=3) och är inte kontrollerat i dödboken.[^cashol-1813]
-
-## Att granska
-
-- Födelsen och föräldrarna är bekräftade i Hovas kyrkböcker. Dödsdatumet bygger bara på cashol.se och är inte kontrollerat i dödboken.
+- Bekräftar: död 8/7 1934, hemmansägare i Bråta, av lungsjukdom, begravd 16/7. Dödboken anger honom som gift (original: Hova F:5, [bild 101](https://sok.riksarkivet.se/bildvisning/00101997_00101)).[^hovaf5-bild-101]
+- Obekräftat: hustrun är inte känd.[^hovaf5-bild-101]

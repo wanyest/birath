@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-26
+* **000054 Dödsdatum**: Lars Johan och Anders Gustaf Biraths död bekräftad i Hovas dödbok. Ärende #28 är stängt.
 * **000053 Familjerna**: nio nya personer enligt Anders, bland andra barn till [Lena](personer/lena-birath-kents-dotter.md), [Anna-Karin](personer/anna-karin-birath-kents-dotter.md) och [Olof](personer/olof-westman-1987.md).
 * **000052 Hovasyskonen**: sex födelsenotiser och husförhörslängden lästa i original, och det saknade syskonet [Hilma Kristina](personer/hilma-kristina-birath-1881-1882.md) tillagt (ärende #28).
 * **000051 Namn utan släktskap**: tilläggen ”son” och ”dotter” är borttagna ur 37 personnamn och ur länktexter och ärenden. Filnamnen är oförändrade. Sökningen visar föräldern för namnar, och regeln står i [underhall/okf.md](underhall/okf.md).
