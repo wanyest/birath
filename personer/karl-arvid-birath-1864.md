@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Jacob August Birath (1824 - 1916)](jacob-august-birath-1824-1916.md)[^blad-20], [Lovisa Carolina Hagberg](lovisa-carolina-hagberg.md)[^blad-20]
 - **Make/Maka:** —
-- **Barn:** [Elly Sofia Birath (1898 - 1964)](elly-sofia-birath-1898-1964.md)[^blad-20], [Hilding Birath (1900 - )](hilding-birath-1900.md)[^blad-20], [Helge Birath](helge-birath.md)[^blad-20], [Herbert Birath](herbert-birath.md)[^blad-20], [Helmer Birath](helmer-birath.md)[^blad-20], [Harald Birath](harald-birath.md)[^blad-20], [Eva Birath (Karl Arvids dotter)](eva-birath-karl-arvids-dotter.md)[^blad-20], [Else Birath](else-birath.md)[^blad-20], [Elsie Birath (Karl Arvids dotter)](elsie-birath-karl-arvids-dotter.md)[^blad-20]
+- **Barn:** [Elly Sofia Birath (1898 - 1964)](elly-sofia-birath-1898-1964.md)[^blad-20], [Hilding Birath (1900 - )](hilding-birath-1900.md)[^blad-20], [Helge Birath](helge-birath.md)[^blad-20], [Herbert Birath](herbert-birath.md)[^blad-20], [Helmer Birath](helmer-birath.md)[^blad-20], [Harald Birath](harald-birath.md)[^blad-20], [Eva Birath](eva-birath-karl-arvids-dotter.md)[^blad-20], [Else Birath](else-birath.md)[^blad-20], [Elsie Birath](elsie-birath-karl-arvids-dotter.md)[^blad-20]
 - **Födelseort:** Aspa[^blad-20]
 
 ## Beskrivning
@@ -33,6 +33,6 @@ Son till Jacob August Birath och Lovisa Carolina Hagberg. 9 kända barn.[^blad-2
 4. [Herbert Birath](herbert-birath.md)[^blad-20]
 5. [Helmer Birath](helmer-birath.md)[^blad-20]
 6. [Harald Birath](harald-birath.md)[^blad-20]
-7. [Eva Birath (Karl Arvids dotter)](eva-birath-karl-arvids-dotter.md)[^blad-20]
+7. [Eva Birath](eva-birath-karl-arvids-dotter.md)[^blad-20]
 8. [Else Birath](else-birath.md)[^blad-20]
-9. [Elsie Birath (Karl Arvids dotter)](elsie-birath-karl-arvids-dotter.md)[^blad-20]
+9. [Elsie Birath](elsie-birath-karl-arvids-dotter.md)[^blad-20]

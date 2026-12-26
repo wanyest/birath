@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Sigvard Birath (1931 - )](sigvard-birath-1931.md)[^blad-48], [Ingrid (Sigvards hustru)](ingrid-sigvards-hustru.md)[^blad-48]
 - **Make/Maka:** [Anneli Svernås](anneli-svernas.md)[^pbf5]
-- **Barn:** [Johan Birath (Olas son)](johan-birath-olas-son.md)[^pbf5]
+- **Barn:** [Johan Birath](johan-birath-olas-son.md)[^pbf5]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -36,4 +36,4 @@ Gift 6/8 1994 i Trosa rådstuga med Anneli Svernås.[^pbf5]
 
 ## Barn
 
-1. [Johan Birath (Olas son)](johan-birath-olas-son.md)[^pbf5]
+1. [Johan Birath](johan-birath-olas-son.md)[^pbf5]

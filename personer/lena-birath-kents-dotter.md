@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Lena Birath (Kents dotter)"
+title: "Lena Birath"
 description: "Dotter till Kent Birath."
 sources:
   - id: anders

@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Inga Birath (Erik Ivars dotter) (1918 - )"
+title: "Inga Birath (1918 - )"
 description: "Dotter till Erik Ivar Birath och Märta Eugenia Johansson."
 sources:
   - id: blad-29

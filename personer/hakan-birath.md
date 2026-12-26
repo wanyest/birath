@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Håkan Birath (1951 - 1996)"
-description: "Son till Herbert Birath (Erik Ivars son) och Birgit Elisabet Åkerstedt."
+description: "Son till Herbert Birath och Birgit Elisabet Åkerstedt."
 sources:
   - id: blad-29
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=32"
@@ -22,14 +22,14 @@ dod: "1996-07-23"
 - **Generation:** X
 - **Född:** 1951-12-13[^cashol-1810][^slaktdata]
 - **Död:** 1996-07-23[^cashol-1810]
-- **Föräldrar:** [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^blad-29], [Birgit Elisabet Åkerstedt (1924 - 2005)](birgit-elisabet-akerstedt-1924-2005.md)[^cashol-1810]
+- **Föräldrar:** [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^blad-29], [Birgit Elisabet Åkerstedt (1924 - 2005)](birgit-elisabet-akerstedt-1924-2005.md)[^cashol-1810]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** Mölndal[^slaktdata]
 
 ## Beskrivning
 
-Son till Herbert Birath (Erik Ivars son) och Birgit Elisabet Åkerstedt.[^blad-29][^cashol-1810]
+Son till Herbert Birath och Birgit Elisabet Åkerstedt.[^blad-29][^cashol-1810]
 
 ## Uppgifter från nätet
 

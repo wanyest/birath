@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Fredrik Birath (Gunnars son)"
+title: "Fredrik Birath"
 description: "Son till Gunnar Birath och Doris (Gunnars hustru)."
 sources:
   - id: blad-39

@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Erik Birath (Arnes son)"
+title: "Erik Birath"
 description: "Son till Arne Birath."
 sources:
   - id: blad-29

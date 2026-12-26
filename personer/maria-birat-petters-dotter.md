@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Maria Birat (Petters dotter)"
+title: "Maria Birat"
 description: "Dotter till Petter Birath och Annika Andersdotter."
 sources:
   - id: blad-5

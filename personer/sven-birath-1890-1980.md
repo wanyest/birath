@@ -21,7 +21,7 @@ dod: "1980-07-05"
 - **Död:** 1980-07-05[^blad-38]
 - **Föräldrar:** [Bror Erland Birath (1858 - 1908)](bror-erland-birath-1858-1908.md)[^blad-38], [Nanna Qvarnström (1864 - 1907)](nanna-qvarnstrom-1864-1907.md)[^blad-38]
 - **Make/Maka:** [Hildur Eriksson (1897 - 1978)](hildur-eriksson-1897-1978.md)[^blad-38]
-- **Barn:** [Ingrid Birath (Svens dotter) (1929 - )](ingrid-birath-svens-dotter-1929.md)[^blad-38], [Margareta Birath (1932 - )](margareta-birath-1932.md)[^blad-38]
+- **Barn:** [Ingrid Birath (1929 - )](ingrid-birath-svens-dotter-1929.md)[^blad-38], [Margareta Birath (1932 - )](margareta-birath-1932.md)[^blad-38]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -36,7 +36,7 @@ Yrke: Läroverksadjunkt.[^blad-38]
 
 ## Barn
 
-1. [Ingrid Birath (Svens dotter) (1929 - )](ingrid-birath-svens-dotter-1929.md)[^blad-38]
+1. [Ingrid Birath (1929 - )](ingrid-birath-svens-dotter-1929.md)[^blad-38]
 2. [Margareta Birath (1932 - )](margareta-birath-1932.md)[^blad-38]
 
 ## Uppgifter från nätet

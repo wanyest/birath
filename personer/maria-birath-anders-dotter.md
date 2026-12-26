@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Maria Birath (Anders dotter)"
+title: "Maria Birath"
 description: "Dotter till Anders Börje Birath och Inger Öhman."
 sources:
   - id: blad-39

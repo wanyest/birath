@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Anna Lovisa Birath (Erik Johans dotter) (1870 - )"
+title: "Anna Lovisa Birath (1870 - )"
 description: "Dotter till Erik Johan Birath och Anna Lovisa Bergius."
 sources:
   - id: blad-25

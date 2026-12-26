@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Elisabeth Birath (Arnes dotter)"
+title: "Elisabeth Birath"
 description: "Dotter till Arne Birath."
 sources:
   - id: blad-29

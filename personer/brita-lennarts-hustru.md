@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Lennart Birath (1928 - )](lennart-birath-1928.md)[^blad-48]
-- **Barn:** [Pär Birath](par-birath.md)[^blad-48], [Eva Birath (Lennarts dotter)](eva-birath-lennarts-dotter.md)[^blad-48], [Karin Birath (Lennarts dotter)](karin-birath-lennarts-dotter.md)[^blad-48], [Lena Birath](lena-birath.md)[^blad-48], [Inga Birath (Lennarts dotter)](inga-birath-lennarts-dotter.md)[^blad-48], [Ulla Birath](ulla-birath.md)[^blad-48]
+- **Barn:** [Pär Birath](par-birath.md)[^blad-48], [Eva Birath](eva-birath-lennarts-dotter.md)[^blad-48], [Karin Birath](karin-birath-lennarts-dotter.md)[^blad-48], [Lena Birath](lena-birath.md)[^blad-48], [Inga Birath](inga-birath-lennarts-dotter.md)[^blad-48], [Ulla Birath](ulla-birath.md)[^blad-48]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -32,8 +32,8 @@ Gift med Lennart Birath. 6 kända barn.[^blad-48]
 ## Barn
 
 1. [Pär Birath](par-birath.md)[^blad-48]
-2. [Eva Birath (Lennarts dotter)](eva-birath-lennarts-dotter.md)[^blad-48]
-3. [Karin Birath (Lennarts dotter)](karin-birath-lennarts-dotter.md)[^blad-48]
+2. [Eva Birath](eva-birath-lennarts-dotter.md)[^blad-48]
+3. [Karin Birath](karin-birath-lennarts-dotter.md)[^blad-48]
 4. [Lena Birath](lena-birath.md)[^blad-48]
-5. [Inga Birath (Lennarts dotter)](inga-birath-lennarts-dotter.md)[^blad-48]
+5. [Inga Birath](inga-birath-lennarts-dotter.md)[^blad-48]
 6. [Ulla Birath](ulla-birath.md)[^blad-48]

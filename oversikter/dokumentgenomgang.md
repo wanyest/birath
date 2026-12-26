@@ -22,7 +22,7 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 
 | Tidigare sida | Möjlig motsvarighet nu |
 |---|---|
-| Abraham Birat | [Abraham Birat (Petters son)](../personer/abraham-birat-petters-son.md), [Abraham Birat (1760 - )](../personer/abraham-birat-1760.md) |
+| Abraham Birat | [Abraham Birat](../personer/abraham-birat-petters-son.md), [Abraham Birat (1760 - )](../personer/abraham-birat-1760.md) |
 | Adam Birath (1820 - ) | [Adam Birath (1787 - )](../personer/adam-birath-1787.md), [Adam Birath (1775 - 1834)](../personer/adam-birath-1775.md) |
 | Adam Birath (d.y.) | [Adam Birath (1787 - )](../personer/adam-birath-1787.md), [Adam Birath (1775 - 1834)](../personer/adam-birath-1775.md) |
 | Adolf Fredrik Birath (1878 - 1940) | [Adolf Fredrik Birath (1855 - )](../personer/adolf-fredrik-birath-1855.md) |
@@ -71,7 +71,7 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Conrad Birath | [Conrad Birath (1817 - 1902)](../personer/conrad-birath-1817-1902.md), [Conrad Birath (1836 - )](../personer/conrad-birath-1836.md) |
 | Doris Billberg (1927 - ) | [Doris Forsberg (1927 - )](../personer/doris-forsberg-1927.md) |
 | Elsa Birath (1898 - ) | ingen |
-| Emil Birath (1982 - ) | [Emil Birath](../personer/emil-birath.md), [Emil Birath (Carls son)](../personer/emil-birath-carls-son.md) |
+| Emil Birath (1982 - ) | [Emil Birath](../personer/emil-birath.md), [Gustaf Emil Birath](../personer/emil-birath-carls-son.md) |
 | Emma Birath (J.Axel) (1878 - ) | [Emma Birath](../personer/emma-birath.md) |
 | Emma Karolina Andersson (1858 - ) | ingen |
 | Erik Adolph Birath (1784 - 1855) | [Eric Adolph Birath (1799 - 1858)](../personer/eric-adolph-birath-1799-1858.md), [Eric Adolph Birath (1829 - )](../personer/eric-adolph-birath-1829.md) |
@@ -89,7 +89,7 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Gustaf Adolp Birath II | ingen |
 | Gustaf Adolph Birath (1845 - 1876) | [Gustaf Adolf Birath (1845 - 1931)](../personer/gustaf-adolf-birath-1845-1931.md) |
 | Gustaf Albert Birath (1894 - ) | [Gustaf Albert Birath (1916 - )](../personer/gustaf-albert-birath-1916.md) |
-| Gustaf Birath (USA) (1836 - 1875) | [Gustaf Birath (1835 - 1835)](../personer/gustaf-birath-1835-1835.md), [Gustaf Birath (Jacobs son)](../personer/gustaf-birath-jacobs-son.md), [Gustaf Birath (Gustafs son)](../personer/gustaf-birath-gustafs-son.md) |
+| Gustaf Birath (USA) (1836 - 1875) | [Gustaf Birath (1835 - 1835)](../personer/gustaf-birath-1835-1835.md), [Gustaf Birath](../personer/gustaf-birath-jacobs-son.md), [Gustaf Birath](../personer/gustaf-birath-gustafs-son.md) |
 | Gustaf Wilhelm Birath (1876 - 1942) | [Gustaf Adolf Birath (1876 - 1944)](../personer/gustaf-adolf-birath-1876-1944.md) |
 | Hans Birath (1938 - ) | [Hans Birath (1943 - )](../personer/hans-birath-1943.md), [Hans Birath](../personer/hans-birath.md), [Hans Birath (1931 - )](../personer/hans-birath-1931.md) |
 | Harald Birath (1898 - ) | [Harald Birath](../personer/harald-birath.md) |
@@ -99,7 +99,7 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Helge Birath (1896 - ) | [Helge Birath](../personer/helge-birath.md) |
 | Helmer Birath (1894 - ) | [Helmer Birath](../personer/helmer-birath.md) |
 | Henrik Birath (1890 - ) | [Henrik Birath](../personer/henrik-birath.md) |
-| Herbert Birath (1902 - ) | [Herbert Birath (Erik Ivars son)](../personer/herbert-birath-erik-ivars-son.md), [Herbert Birath](../personer/herbert-birath.md) |
+| Herbert Birath (1902 - ) | [Herbert Birath](../personer/herbert-birath-erik-ivars-son.md), [Herbert Birath](../personer/herbert-birath.md) |
 | Hilda Birath (1872 - ) | ingen |
 | Hildeno Birath (1904 - ) | ingen |
 | Hilma Viktoria Larsson (1888 - ) | ingen |
@@ -126,8 +126,8 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Johannes Birath (Kyrkefalla) (1854 - ) | [Johannes Birath (1822 - 1853)](../personer/johannes-birath-1822-1853.md) |
 | John Birath | [John Birath (1912 - )](../personer/john-birath-1912.md), [John Birath](../personer/john-birath-kumla.md), [John Birath (1892 - 1947)](../personer/john-birath-1892-1947.md) |
 | Jörgen Birath (1961 - ) | ingen |
-| Joseph Birat | [Joseph Birat (Petters son)](../personer/joseph-birat-petters-son.md) |
-| Karin Birath | [Karin Birath (Axels dotter) (1953 - )](../personer/karin-birath-axels-dotter-1953.md), [Karin Birath (1985 - )](../personer/karin-birath-1985.md), [Karin Birath (1901 - )](../personer/karin-birath-1901.md) |
+| Joseph Birat | [Joseph Birat](../personer/joseph-birat-petters-son.md) |
+| Karin Birath | [Karin Birath (1953 - )](../personer/karin-birath-axels-dotter-1953.md), [Karin Birath (1985 - )](../personer/karin-birath-1985.md), [Karin Birath (1901 - )](../personer/karin-birath-1901.md) |
 | Karl Evald Birath (Gustaf son) | ingen |
 | Karl Gustaf Birath (Kvistbro) (1844 - 1935) | [Karl Gustaf Birath (1842 - )](../personer/karl-gustaf-birath-1842.md), [Carl Gustaf Birath (1846 - 1926)](../personer/carl-gustaf-birath-1846-1926.md), [Carl Gustaf Birath (1830 - 1879)](../personer/carl-gustaf-birath-1830-1879.md) |
 | Karl Konrad Birath (1874 - 1914) | [Karl Konrad Birath (1851 - 1919)](../personer/karl-konrad-birath-1851-1919.md) |
@@ -135,8 +135,8 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Kurt Birath (1926 - ) | ingen |
 | Lars Fredrik Birath (1781 - ) | [Lars Fredrik Birath (1818 - )](../personer/lars-fredrik-birath-1818.md) |
 | Lisa Andersdotter (1734 - 1785) | [Lisa Andersdotter (1787 - )](../personer/lisa-andersdotter-1787.md), [Lisa Andersdotter (Adams hustru) (1781 - )](../personer/lisa-andersdotter-adams-hustru-1781.md) |
-| Lisa Birath (1985 - ) | [Lisa Birath (1898 - )](../personer/lisa-birath-1898.md), [Lisa Birath (Eric Johans dotter)](../personer/lisa-birath-eric-johans-dotter.md) |
-| Margareta Birat (1731 - ) | [Margareta Birat (1719 - )](../personer/margareta-birat-1719.md), [Margareta Birat (Petters dotter)](../personer/margareta-birat-petters-dotter.md) |
+| Lisa Birath (1985 - ) | [Lisa Birath (1898 - )](../personer/lisa-birath-1898.md), [Lisa Birath](../personer/lisa-birath-eric-johans-dotter.md) |
+| Margareta Birat (1731 - ) | [Margareta Birat (1719 - )](../personer/margareta-birat-1719.md), [Margareta Birat](../personer/margareta-birat-petters-dotter.md) |
 | Margareta Ohlsson | ingen |
 | Maria Birath (1958 - ) | [Maria Birath (1765 - )](../personer/maria-birath-1765.md), [Maria Birath (1789 - )](../personer/maria-birath-1789.md), [Maria Birath (Järvsö)](../personer/maria-birath-jarvso.md) |
 | Maria Jönsdotter | ingen |

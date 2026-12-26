@@ -45,7 +45,7 @@ dod: "2024-06-24"
 - **Död:** 2024-06-24[^wikipedia-johan]
 - **Föräldrar:** [Elis Börje Birath (1926 - )](elis-borje-birath-1926.md)[^brev][^blad-39][^register], [Doris Forsberg (1927 - )](doris-forsberg-1927.md)[^brev][^blad-39][^register]
 - **Make/Maka:** [Linnea Bergström (1960 - )](linnea-bergstrom-1960.md)[^pbf7]
-- **Barn:** [Malin Anette Birath (1981 - )](malin-anette-birath-1981.md)[^brev][^blad-39][^register], [Erik Birath (Johans son)](erik-birath-johans-son.md)[^pbf7]
+- **Barn:** [Malin Anette Birath (1981 - )](malin-anette-birath-1981.md)[^brev][^blad-39][^register], [Erik Birath](erik-birath-johans-son.md)[^pbf7]
 - **Födelseort:** Boxholm[^blad-39]
 
 ## Beskrivning
@@ -65,7 +65,7 @@ Socialdemokratisk politiker och lärare vid Stenbockskolan. Begravd på Boxholms
 ## Barn
 
 1. [Malin Anette Birath (1981 - )](malin-anette-birath-1981.md)[^brev][^blad-39][^register]
-2. [Erik Birath (Johans son)](erik-birath-johans-son.md)[^pbf7]
+2. [Erik Birath](erik-birath-johans-son.md)[^pbf7]
 
 ## Platser
 

@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Maria Birath (Nils dotter) (1969 - )"
+title: "Maria Birath (1969 - )"
 description: "Dotter till Nils Elis Birath och Margareta Eliasson."
 sources:
   - id: blad-39

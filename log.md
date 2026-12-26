@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-26
+* **000051 Namn utan släktskap**: tilläggen ”son” och ”dotter” är borttagna ur 37 personnamn och ur länktexter och ärenden. Filnamnen är oförändrade. Sökningen visar föräldern för namnar, och regeln står i [underhall/okf.md](underhall/okf.md).
 * **000050 Kents döttrar**: två nya personer enligt Anders, [Lena](personer/lena-birath-kents-dotter.md) och [Anna-Karin](personer/anna-karin-birath-kents-dotter.md). Uppgiften om Kents mor hänvisar nu till Anders.
 * **000049 Inga Birath**: troligen Ingegerd Vaielit (f. 1918), enligt församlingsboken och Anders. Punkten är avbockad i ärende #37.
 * **000048 Kent Birath**: född 1945 i Mariestad, uppgift från Anders (ärende #45). Inga Biraths yrke hänvisar nu till brevet 1987.

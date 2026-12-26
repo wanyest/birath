@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Gunnar Birath (1906 - )](gunnar-birath-1906.md)[^blad-30]
-- **Barn:** [Irene Birath (Gunnars dotter) (1932 - )](irene-birath-gunnars-dotter-1932.md)[^blad-30], [Margit Birath (1935 - )](margit-birath-1935.md)[^blad-30]
+- **Barn:** [Irene Birath (1932 - )](irene-birath-gunnars-dotter-1932.md)[^blad-30], [Margit Birath (1935 - )](margit-birath-1935.md)[^blad-30]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -34,7 +34,7 @@ Gift med Gunnar Birath. 2 kända barn.[^blad-30]
 
 ## Barn
 
-1. [Irene Birath (Gunnars dotter) (1932 - )](irene-birath-gunnars-dotter-1932.md)[^blad-30]
+1. [Irene Birath (1932 - )](irene-birath-gunnars-dotter-1932.md)[^blad-30]
 2. [Margit Birath (1935 - )](margit-birath-1935.md)[^blad-30]
 
 ## Uppgifter från nätet

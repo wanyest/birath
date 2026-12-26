@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Lisa Birath (Eric Johans dotter)"
+title: "Lisa Birath"
 description: "Dotter till Eric Johan Birath och Johanna Matilda Ersdotter."
 sources:
   - id: blad-32

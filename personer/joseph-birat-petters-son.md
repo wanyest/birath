@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Joseph Birat (Petters son)"
+title: "Joseph Birat"
 description: "Son till Petter Birath och Annika Andersdotter."
 sources:
   - id: blad-5

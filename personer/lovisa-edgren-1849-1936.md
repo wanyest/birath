@@ -21,7 +21,7 @@ dod: "1936-01-07"
 - **Död:** 1936-01-07[^blad-28][^blad-35]
 - **Föräldrar:** —
 - **Make/Maka:** [Gustaf Adolf Birath (1845 - 1931)](gustaf-adolf-birath-1845-1931.md)[^blad-35]
-- **Barn:** [Julinda Vilhelmina Birath (1869 - )](julinda-vilhelmina-birath-1869.md)[^blad-35], [Carl Johan Birath (1872 - 1957)](carl-johan-birath-1872-1957.md)[^blad-35], [Axel Vilhelm Birath (1879 - 1958)](axel-vilhelm-birath-1879-1958.md)[^blad-35], [Gustav Adolf Birath (1882 - 1970)](gustav-adolf-birath-1882-1970.md)[^blad-35], [Elin Maria Birath (1886 - )](elin-maria-birath-1886.md)[^blad-35], [Anna Lovisa Birath (Gustaf Adolfs dotter)](anna-lovisa-birath-gustaf-adolfs-dotter.md)[^blad-35]
+- **Barn:** [Julinda Vilhelmina Birath (1869 - )](julinda-vilhelmina-birath-1869.md)[^blad-35], [Carl Johan Birath (1872 - 1957)](carl-johan-birath-1872-1957.md)[^blad-35], [Axel Vilhelm Birath (1879 - 1958)](axel-vilhelm-birath-1879-1958.md)[^blad-35], [Gustav Adolf Birath (1882 - 1970)](gustav-adolf-birath-1882-1970.md)[^blad-35], [Elin Maria Birath (1886 - )](elin-maria-birath-1886.md)[^blad-35], [Anna Lovisa Birath](anna-lovisa-birath-gustaf-adolfs-dotter.md)[^blad-35]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -39,4 +39,4 @@ Gift med Gustaf Adolf Birath. 6 kända barn.[^blad-35]
 3. [Axel Vilhelm Birath (1879 - 1958)](axel-vilhelm-birath-1879-1958.md)[^blad-35]
 4. [Gustav Adolf Birath (1882 - 1970)](gustav-adolf-birath-1882-1970.md)[^blad-35]
 5. [Elin Maria Birath (1886 - )](elin-maria-birath-1886.md)[^blad-35]
-6. [Anna Lovisa Birath (Gustaf Adolfs dotter)](anna-lovisa-birath-gustaf-adolfs-dotter.md)[^blad-35]
+6. [Anna Lovisa Birath](anna-lovisa-birath-gustaf-adolfs-dotter.md)[^blad-35]

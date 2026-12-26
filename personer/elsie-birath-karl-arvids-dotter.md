@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Elsie Birath (Karl Arvids dotter)"
+title: "Elsie Birath"
 description: "Dotter till Karl Arvid Birath."
 sources:
   - id: blad-20

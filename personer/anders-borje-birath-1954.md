@@ -24,7 +24,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Elis Börje Birath (1926 - )](elis-borje-birath-1926.md)[^brev][^blad-39][^register], [Doris Forsberg (1927 - )](doris-forsberg-1927.md)[^brev][^blad-39][^register]
 - **Make/Maka:** [Inger Öhman (1954 - )](inger-ohman-1954.md)[^blad-39]
-- **Barn:** [Fredrik Birath (1976 - )](fredrik-birath-1976.md)[^blad-39], [Maria Birath (Anders dotter)](maria-birath-anders-dotter.md)[^blad-39]
+- **Barn:** [Fredrik Birath (1976 - )](fredrik-birath-1976.md)[^blad-39], [Maria Birath](maria-birath-anders-dotter.md)[^blad-39]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -40,4 +40,4 @@ Yrke: Förman vid Boxholms bruk.[^blad-39]
 ## Barn
 
 1. [Fredrik Birath (1976 - )](fredrik-birath-1976.md)[^blad-39]
-2. [Maria Birath (Anders dotter)](maria-birath-anders-dotter.md)[^blad-39]
+2. [Maria Birath](maria-birath-anders-dotter.md)[^blad-39]

@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Anders Börje Birath (1954 - )](anders-borje-birath-1954.md)[^blad-39]
-- **Barn:** [Fredrik Birath (1976 - )](fredrik-birath-1976.md)[^blad-39], [Maria Birath (Anders dotter)](maria-birath-anders-dotter.md)[^blad-39]
+- **Barn:** [Fredrik Birath (1976 - )](fredrik-birath-1976.md)[^blad-39], [Maria Birath](maria-birath-anders-dotter.md)[^blad-39]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -32,4 +32,4 @@ Gift med Anders Börje Birath. 2 kända barn.[^blad-39]
 ## Barn
 
 1. [Fredrik Birath (1976 - )](fredrik-birath-1976.md)[^blad-39]
-2. [Maria Birath (Anders dotter)](maria-birath-anders-dotter.md)[^blad-39]
+2. [Maria Birath](maria-birath-anders-dotter.md)[^blad-39]

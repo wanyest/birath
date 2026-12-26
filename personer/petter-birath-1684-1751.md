@@ -26,7 +26,7 @@ arende: "19"
 - **Död:** 1751-08-29[^blad-1][^blad-5]
 - **Föräldrar:** [Erik Birat (1650 - )](erik-birat-1661.md)[^blad-1][^register][^blad-5]
 - **Make/Maka:** [Annika Andersdotter](annika-andersdotter.md)[^blad-5]
-- **Barn:** [Johan Birat (1719 - )](johan-birat-1719.md)[^blad-5], [Lena Birat (1721 - )](lena-birat-1721.md)[^blad-5], [Joseph Birat (Petters son)](joseph-birat-petters-son.md)[^blad-5], [Abraham Birat (Petters son)](abraham-birat-petters-son.md)[^blad-5], [Margareta Birat (Petters dotter)](margareta-birat-petters-dotter.md)[^blad-5], [Maria Birat (Petters dotter)](maria-birat-petters-dotter.md)[^blad-5]
+- **Barn:** [Johan Birat (1719 - )](johan-birat-1719.md)[^blad-5], [Lena Birat (1721 - )](lena-birat-1721.md)[^blad-5], [Joseph Birat](joseph-birat-petters-son.md)[^blad-5], [Abraham Birat](abraham-birat-petters-son.md)[^blad-5], [Margareta Birat](margareta-birat-petters-dotter.md)[^blad-5], [Maria Birat](maria-birat-petters-dotter.md)[^blad-5]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -45,10 +45,10 @@ Hammarsmedsmästare vid Årebergs bruk i Kyrkefalla 1737–1751. Död genom drun
 
 1. [Johan Birat (1719 - )](johan-birat-1719.md)[^blad-5]
 2. [Lena Birat (1721 - )](lena-birat-1721.md)[^blad-5]
-3. [Joseph Birat (Petters son)](joseph-birat-petters-son.md)[^blad-5]
-4. [Abraham Birat (Petters son)](abraham-birat-petters-son.md)[^blad-5]
-5. [Margareta Birat (Petters dotter)](margareta-birat-petters-dotter.md)[^blad-5]
-6. [Maria Birat (Petters dotter)](maria-birat-petters-dotter.md)[^blad-5]
+3. [Joseph Birat](joseph-birat-petters-son.md)[^blad-5]
+4. [Abraham Birat](abraham-birat-petters-son.md)[^blad-5]
+5. [Margareta Birat](margareta-birat-petters-dotter.md)[^blad-5]
+6. [Maria Birat](maria-birat-petters-dotter.md)[^blad-5]
 
 ## Platser
 

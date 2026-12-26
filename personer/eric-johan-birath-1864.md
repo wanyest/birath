@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Olof Birath (1804 - 1867)](olof-birath-1804-1867.md)[^blad-19], [Anna Stina Persdotter (1822 - 1900)](anna-stina-persdotter-1822-1900.md)[^blad-19]
 - **Make/Maka:** [Johanna Matilda Ersdotter (1865 - )](johanna-matilda-ersdotter-1865.md)[^blad-19]
-- **Barn:** [Johan Albin Birath (1890 - )](johan-albin-birath-1890.md)[^blad-19], [Johanna Alfrida Birath (1892 - )](johanna-alfrida-birath-1892.md)[^blad-19], [Anna Emilia Birath (1895 - )](anna-emilia-birath-1895.md)[^blad-19], [Ernst Alvar Birath (1897 - )](ernst-alvar-birath-1897.md)[^blad-19], [Agnes Cecilia Birath (1899 - )](agnes-cecilia-birath-1899.md)[^blad-19], [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-19], [Hulda Birath](hulda-birath.md)[^blad-19], [Lisa Birath (Eric Johans dotter)](lisa-birath-eric-johans-dotter.md)[^blad-19]
+- **Barn:** [Johan Albin Birath (1890 - )](johan-albin-birath-1890.md)[^blad-19], [Johanna Alfrida Birath (1892 - )](johanna-alfrida-birath-1892.md)[^blad-19], [Anna Emilia Birath (1895 - )](anna-emilia-birath-1895.md)[^blad-19], [Ernst Alvar Birath (1897 - )](ernst-alvar-birath-1897.md)[^blad-19], [Agnes Cecilia Birath (1899 - )](agnes-cecilia-birath-1899.md)[^blad-19], [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-19], [Hulda Birath](hulda-birath.md)[^blad-19], [Lisa Birath](lisa-birath-eric-johans-dotter.md)[^blad-19]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -40,4 +40,4 @@ Yrke: Arbetare vid Storbjörboda.[^blad-19]
 5. [Agnes Cecilia Birath (1899 - )](agnes-cecilia-birath-1899.md)[^blad-19]
 6. [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-19]
 7. [Hulda Birath](hulda-birath.md)[^blad-19]
-8. [Lisa Birath (Eric Johans dotter)](lisa-birath-eric-johans-dotter.md)[^blad-19]
+8. [Lisa Birath](lisa-birath-eric-johans-dotter.md)[^blad-19]

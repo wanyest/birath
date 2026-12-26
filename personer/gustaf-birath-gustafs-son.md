@@ -1,7 +1,7 @@
 ---
 type: Person
-title: "Gustaf Birath (Gustafs son)"
-description: "Son till Gustaf Birath (Jacobs son)."
+title: "Gustaf Birath"
+description: "Son till Gustaf Birath."
 sources:
   - id: blad-50
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=53"
@@ -16,13 +16,13 @@ dod: ""
 - **Generation:** —
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Gustaf Birath (Jacobs son)](gustaf-birath-jacobs-son.md)[^blad-50]
+- **Föräldrar:** [Gustaf Birath](gustaf-birath-jacobs-son.md)[^blad-50]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —
 
 ## Beskrivning
 
-Son till Gustaf Birath (Jacobs son). Hör till Gösta Biraths gren.[^blad-50]
+Son till Gustaf Birath. Hör till Gösta Biraths gren.[^blad-50]
 
 Emigrerade till USA, tog namnet Lundgren.[^blad-50]

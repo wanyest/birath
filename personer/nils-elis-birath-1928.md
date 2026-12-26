@@ -27,7 +27,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Elis Gottfrid Birath (1893 - 1952)](elis-gottfrid-birath-1893-1952.md)[^brev][^blad-39][^register], [Gunhild Palmqvist (1893 - 1973)](gunhild-palmqvist-1893-1973.md)[^brev][^blad-39][^register]
 - **Make/Maka:** [Margareta Eliasson](margareta-eliasson.md)[^blad-39]
-- **Barn:** [Gunnar Birath (1954 - )](gunnar-birath-1954.md)[^blad-39], [Bengt Birath (1963 - )](bengt-birath-1963.md)[^blad-39], [Monica Birath (1965 - )](monica-birath-1965.md)[^blad-39], [Maria Birath (Nils dotter) (1969 - )](maria-birath-nils-dotter-1969.md)[^blad-39]
+- **Barn:** [Gunnar Birath (1954 - )](gunnar-birath-1954.md)[^blad-39], [Bengt Birath (1963 - )](bengt-birath-1963.md)[^blad-39], [Monica Birath (1965 - )](monica-birath-1965.md)[^blad-39], [Maria Birath (1969 - )](maria-birath-nils-dotter-1969.md)[^blad-39]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -45,7 +45,7 @@ Yrke: Kronojägare.[^blad-39]
 1. [Gunnar Birath (1954 - )](gunnar-birath-1954.md)[^blad-39]
 2. [Bengt Birath (1963 - )](bengt-birath-1963.md)[^blad-39]
 3. [Monica Birath (1965 - )](monica-birath-1965.md)[^blad-39]
-4. [Maria Birath (Nils dotter) (1969 - )](maria-birath-nils-dotter-1969.md)[^blad-39]
+4. [Maria Birath (1969 - )](maria-birath-nils-dotter-1969.md)[^blad-39]
 
 ## Platser
 

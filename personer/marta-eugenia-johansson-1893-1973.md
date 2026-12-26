@@ -35,7 +35,7 @@ arende: "25"
 - **Död:** 1973-04-08[^cashol-1806]
 - **Föräldrar:** [Johan August Johansson (1859 - 1896)](johan-august-johansson-1859-1896.md)[^cashol-1806][^amneharadc8-bild-98][^mariestadaiia12-bild-194], [Selma Maria Gustafsdotter (1863 - 1938)](selma-maria-gustafsdotter-1863-1938.md)[^cashol-1806][^amneharadc8-bild-98]
 - **Make/Maka:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^hovaei6-bild-63]
-- **Barn:** [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md)[^mariestadaiia12-bild-194], [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)[^mariestadaiia12-bild-194][^hovaei6-bild-63], [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^mariestadaiia12-bild-194], [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^mariestadaiia12-bild-194], [Inga Birath (Erik Ivars dotter) (1918 - )](inga-birath-erik-ivars-dotter.md)[^mariestadaiia12-bild-194], [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^mariestadc14-bild-134], [Arne Birath (1930 - )](arne-birath.md)[^mariestadaiia12-bild-194], [Ingrid Birath (1929 - )](ingrid-birath.md)[^mariestadaiia12-bild-194], [Marie Birath (1933 - )](marie-birath.md)[^mariestadaiia12-bild-194]
+- **Barn:** [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md)[^mariestadaiia12-bild-194], [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)[^mariestadaiia12-bild-194][^hovaei6-bild-63], [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^mariestadaiia12-bild-194], [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^mariestadaiia12-bild-194], [Inga Birath (1918 - )](inga-birath-erik-ivars-dotter.md)[^mariestadaiia12-bild-194], [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^mariestadc14-bild-134], [Arne Birath (1930 - )](arne-birath.md)[^mariestadaiia12-bild-194], [Ingrid Birath (1929 - )](ingrid-birath.md)[^mariestadaiia12-bild-194], [Marie Birath (1933 - )](marie-birath.md)[^mariestadaiia12-bild-194]
 - **Födelseort:** Amnehärad[^amneharadc8-bild-98][^slaktdata][^cashol-1806]
 
 ## Beskrivning
@@ -50,9 +50,9 @@ Dotter till Johan August Johansson och Selma Maria Gustafsdotter. Gift med Erik 
 
 1. [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md)[^mariestadaiia12-bild-194]
 2. [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)[^mariestadaiia12-bild-194][^hovaei6-bild-63]
-3. [Herbert Birath (Erik Ivars son) (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^mariestadaiia12-bild-194]
+3. [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^mariestadaiia12-bild-194]
 4. [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^mariestadaiia12-bild-194]
-5. [Inga Birath (Erik Ivars dotter) (1918 - )](inga-birath-erik-ivars-dotter.md)[^mariestadaiia12-bild-194]
+5. [Inga Birath (1918 - )](inga-birath-erik-ivars-dotter.md)[^mariestadaiia12-bild-194]
 6. [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^mariestadc14-bild-134]
 7. [Arne Birath (1930 - )](arne-birath.md)[^mariestadaiia12-bild-194]
 8. [Ingrid Birath (1929 - )](ingrid-birath.md)[^mariestadaiia12-bild-194]

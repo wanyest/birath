@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Karin Birath (Lennarts dotter)"
+title: "Karin Birath"
 description: "Dotter till Lennart Birath och Brita (Lennarts hustru)."
 sources:
   - id: blad-48

@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Mathilda Birath (Jacob Augusts dotter)"
+title: "Mathilda Birath"
 description: "Dotter till Jacob August Birath och Lovisa Carolina Hagberg."
 sources:
   - id: blad-20

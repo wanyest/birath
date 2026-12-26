@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Ola Birath](ola-birath.md)[^pbf5]
-- **Barn:** [Johan Birath (Olas son)](johan-birath-olas-son.md)[^pbf5]
+- **Barn:** [Johan Birath](johan-birath-olas-son.md)[^pbf5]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -31,4 +31,4 @@ Gift med Ola Birath. Ett känt barn.[^pbf5]
 
 ## Barn
 
-1. [Johan Birath (Olas son)](johan-birath-olas-son.md)[^pbf5]
+1. [Johan Birath](johan-birath-olas-son.md)[^pbf5]

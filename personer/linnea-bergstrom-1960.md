@@ -24,7 +24,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Johan Birath (1961 - 2024)](johan-birath.md)[^pbf7]
-- **Barn:** [Erik Birath (Johans son)](erik-birath-johans-son.md)[^pbf7]
+- **Barn:** [Erik Birath](erik-birath-johans-son.md)[^pbf7]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -37,4 +37,4 @@ Gift med Johan Birath. Ett känt barn.[^blad-39][^pbf4][^pbf7]
 
 ## Barn
 
-1. [Erik Birath (Johans son)](erik-birath-johans-son.md)[^pbf7]
+1. [Erik Birath](erik-birath-johans-son.md)[^pbf7]

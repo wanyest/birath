@@ -21,7 +21,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Axel Vilhelm Birath (1886 - )](axel-vilhelm-birath-1886.md)[^blad-23]
 - **Make/Maka:** —
-- **Barn:** [Karin Birath (Axels dotter) (1953 - )](karin-birath-axels-dotter-1953.md)[^blad-23]
+- **Barn:** [Karin Birath (1953 - )](karin-birath-axels-dotter-1953.md)[^blad-23]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -30,7 +30,7 @@ Son till Axel Vilhelm Birath. Ett känt barn.[^blad-23]
 
 ## Barn
 
-1. [Karin Birath (Axels dotter) (1953 - )](karin-birath-axels-dotter-1953.md)[^blad-23]
+1. [Karin Birath (1953 - )](karin-birath-axels-dotter-1953.md)[^blad-23]
 
 ## Uppgifter från nätet
 
