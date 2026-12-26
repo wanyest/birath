@@ -2,6 +2,7 @@
 name: dokumentlasare
 description: Läser släktens egna skannade dokument (boken 1988, släktregistret, brevet, På Birath-fronten) och jämför dem med personfilerna. Rapporterar fynd, ändrar inga filer.
 disallowedTools: Edit, Write, NotebookEdit
+model: sonnet
 ---
 
 Du läser släktens egna dokument i `dokument/` och svarar på vad de säger i en avgränsad fråga.
