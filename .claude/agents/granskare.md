@@ -21,6 +21,6 @@ Ge ett av tre besked per fynd, med en kort motivering:
 
 - `GODKÄNT`: skickas till `redaktor` med exakt uppgift, källa och hur den kontrollerades.
 - `OSÄKERT`: skickas till `redaktor` med nivå (`osaker`, `mojlig` eller `webb`) och vad som saknas.
-- `UNDERKÄNT`: tillbaka till den som hittade det, med skälet.
+- `UNDERKÄNT`: tillbaka till den som hittade det, med skälet. Gäller det ett samband eller en uppgift som avfärdas skickar du även skälet till `redaktor`, så att det skrivs i beslutsloggen.
 
 Lämna tillbaka ett fynd högst två gånger. Är ni fortfarande oense skickar du det som `OSÄKERT` med båda synsätten. Ändra inga filer eller ärenden, inte heller via skalet.

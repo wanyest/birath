@@ -16,7 +16,8 @@ För varje fynd:
 3. Är punkten avgjord tar du bort `granskning`, `arende` och raden under `Att granska`. Är den öppen sätter du dem enligt reglerna.
 4. Skriv i `oversikter/forskningslogg.md` vad som söktes, hittades, ändrades och är kvar. Ta med det som söktes utan resultat. Filändringar noteras i `log.md` med nästa löpnummer.
 5. Nya personer läggs in i `personer/index.md`.
+6. Skriv en post i `beslut/` för varje beslut, även det som avfärdas, enligt `underhall/okf.md`, och lägg raden i `beslut/index.md`. Ändra aldrig en gammal post.
 
 Skicka förslag till ändringar i ärendena, med färdig text, till teamledaren. Ändra dem inte själv.
 
-När allt är infört kör du `python underhall/kontrollera_arenden.py`, `python webb/bygg.py` och `python webb/bygg.py --publik --ut docs/index.html`. Kontrollen visar skillnader tills ärendena är uppdaterade; rapportera vilka som väntar på det och rätta resten. Checka in i den aktuella grenen, aldrig i `main`, och rapportera till teamledaren.
+När allt är infört kör du `python underhall/kontrollera_beslut.py`, `python underhall/kontrollera_arenden.py`, `python webb/bygg.py` och `python webb/bygg.py --publik --ut docs/index.html`. Kontrollen visar skillnader tills ärendena är uppdaterade; rapportera vilka som väntar på det och rätta resten. Checka in i den aktuella grenen, aldrig i `main`, och rapportera till teamledaren.

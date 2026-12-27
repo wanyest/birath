@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-27
+* **000060 Beslutsloggen**: ny mapp [beslut](beslut/index.md) med en post per beslut, 107 poster skrivna i efterhand. Webbsidan har fliken Beslut och visar besluten på varje person. `underhall/kontrollera_beslut.py` varnar för ändringar som saknar beslut. Inga släktuppgifter har ändrats.
 * **000059 Lundins barn**: sex barn till [Anna Lovisa Birath](personer/anna-lovisa-birath-1869.md) ur folkräkningen 1890–1910 (ärende #36).
 * **000058 Uppgifter från nätet**: sju punkter avbockade i ärende #49. [Karl Arvids](personer/karl-arvid-birath-1864.md) barn Elsie, Eva, Harald, Helmer och Herbert har fått födelsedatum ur folkräkningen och dödboken. Gravregistret har gett datum för fyra personer, och sex blad i släktboken är lästa igen där datumen skiljer sig.
 * **000057 Folkräkningen och gravregistret**: fem punkter avbockade i ärende #32 och en i #29. Två söner till [Frans Gustaf](personer/frans-gustaf-birath-1847-1884.md) tillagda. 22 personer ur folkräkningarna tillagda (ärende #69), och [Enock](personer/enock-birath-1898-1954.md) bekräftad (ärende #34).

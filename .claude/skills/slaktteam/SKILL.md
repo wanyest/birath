@@ -54,6 +54,6 @@ Dela upp frågan i uppgifter som var för sig går att avgöra, till exempel en 
 3. Kör `python underhall/kontrollera_arenden.py` igen. Den ska vara utan fel.
 4. Pusha grenen och öppna en PR som utkast. Slå aldrig ihop den själv.
 5. Avsluta teammedlemmarna.
-6. Rapportera till Anders: vad som är avgjort, vad som är osäkert, vad som söktes förgäves och vad Anders behöver göra.
+6. Rapportera till Anders: vilka beslut som tagits (posterna i `beslut/`), vad som är avgjort, vad som är osäkert, vad som söktes förgäves och vad Anders behöver göra.
 
 Avbryts sessionen följer teamet inte med när den återupptas. Checka därför in efter varje avgjord punkt.
