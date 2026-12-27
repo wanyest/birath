@@ -49,8 +49,8 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Beda Sofia Carlsson (1881 - ) | [Beda Sofia Carlsson](../personer/beda-sofia-carlsson.md) |
 | Bengt Birath (1925 - ) | [Bengt Birath (1963 - )](../personer/bengt-birath-1963.md), [Bengt Birath (1919 - )](../personer/bengt-birath-1919.md), [Bengt Birath](../personer/bengt-birath.md) |
 | Berta Johansson (1903 - 1974) | ingen |
-| Bertil Birath (1900 - 1989) | [Bertil Birath](../personer/bertil-birath-boxholm.md) |
-| Bertil Birath (1927 - ) | [Bertil Birath](../personer/bertil-birath-boxholm.md) |
+| Bertil Birath (1900 - 1989) | [Bertil Birath (1901 - )](../personer/bertil-birath-boxholm.md) |
+| Bertil Birath (1927 - ) | [Bertil Birath (1901 - )](../personer/bertil-birath-boxholm.md) |
 | Björn Birath (1929 - ) | [Björn Birath (1937 - )](../personer/bjorn-birath-1937.md), [Björn Birath (1944 - )](../personer/bjorn-birath-1944.md) |
 | Carl Birath (1781 - ) | [Carl Birath (1782 - 1830)](../personer/carl-birath-1782-1830.md), [Carl Birath (1875 - 1879)](../personer/carl-birath-1875-1879.md), [Karl Birath (1907 - )](../personer/karl-birath-1907.md) |
 | Carl Erik Birath (c.Konrad) | [Carl Erik Birath (1835 - )](../personer/carl-erik-birath-1835.md), [Karl Erik Birath (1908 - )](../personer/karl-erik-birath-1908.md) |
