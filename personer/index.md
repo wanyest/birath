@@ -570,6 +570,12 @@
 * [Ragnhild Matilda Birath (1893 - )](ragnhild-matilda-birath-1893.md) - Barn till Per August Birath.
 * [Per Ragnar Birath (1895 - )](per-ragnar-birath-1895.md) - Barn till Per August Birath.
 * [Märta Ingeborg Karlsson (1900 - )](marta-ingeborg-karlsson-1900.md) - Gift 1923 med Bertil Birath.
+* [Carl Axel Lundin (1886 - )](carl-axel-lundin-1886.md) - Barn i Anna Lovisa Biraths hushåll.
+* [Ernst Emil Lundin (1888 - )](ernst-emil-lundin-1888.md) - Barn i Anna Lovisa Biraths hushåll.
+* [Erik Oskar Lundin (1889 - )](erik-oskar-lundin-1889.md) - Barn i Anna Lovisa Biraths hushåll.
+* [Hilda Elisabet Lundin (1892 - )](hilda-elisabet-lundin-1892.md) - Barn i Anna Lovisa Biraths hushåll.
+* [Alma Lovisa Lundin (1894 - )](alma-lovisa-lundin-1894.md) - Barn i Anna Lovisa Biraths hushåll.
+* [Gustaf Fredrik Lundin (1898 - )](gustaf-fredrik-lundin-1898.md) - Barn i Anna Lovisa Biraths hushåll.
 
 # Generation X
 
