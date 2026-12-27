@@ -18,6 +18,9 @@ sources:
   - id: folk-1890
     resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1890=true&AvanceradSok=False&postid=Folk_111746191&tab=post#tab"
     title: "Folkräkningen 1890, Anders Peter Birath"
+  - id: folk-1880-116854201
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1880=true&AvanceradSok=False&postid=Folk_116854201&tab=post#tab"
+    title: "Folkräkningen 1880, Gustafva Birath, Spånga"
 generation: ""
 fodd: "1843-01-14"
 dod: ""
@@ -63,7 +66,11 @@ Född utom äktenskapet. Modern var pigan Gustafva Birath.[^fodelsebok-trastena]
 - ![Födelseboken 1879: Erik Zakeus, son till hammarsmeden Anders Peter Birath och Johanna Sofia Olsdotter vid Brevens bruk. Asker C:8, bild 137.](../bilder/asker-1879-erik-zakeus-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/F0001033_00137)
 - ![Födelseboken 1843: Anders Petter, son till den ogifta pigan Gustafva Birath. Trästena, C:5, bild 25.](../bilder/trastena-1843-anders-petter-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050361_00025)
 
+## Uppgifter från nätet
+
+- Möjligt: folkräkningen 1880 har en Gustafva Birath, född 1819, gift med slaktaren Jakob Leander Löf (f. 1831 i Ekeby) på Jakobsberg i Spånga. Födelseorten saknas i posten. Hon kan vara Gustava, dotter till Jacob Birath, men det bygger bara på namn och födelseår. Stina Gustafva Birath (f. 1819 i Karlskoga), som står i Källaråsen 1910, är i stället Johan Erlands hustru Gustava Seljat och kan därför inte vara pigan som födde Anders Petter ogift 1843 (avskrift: Folkräkningen, Riksarkivet).[^folk-1880-116854201]
+
 ## Att granska
 
 - Att hammarsmeden född 1843 i Fägre är samma person som pojken Anders Petter, född 14/1 1843 i Trästena, bygger på förnamnet, moderns efternamn, födelseåret och pastoratet. Folkräkningen anger Fägre, medan födelseboken skriver pojken i Trästena, som hörde till samma pastorat.[^folk-1880][^fodelsebok-trastena]
-- Modern Gustafva Birath var 24 år. Det kan vara [Gustava Birath](gustava-birath-1819.md), dotter till mästersmeden Jacob Birath och född 1819, men det är inte belagt. Stämmer det hör grenen till huvudsläkten.[^fodelsebok-trastena]
+- Modern Gustafva Birath var 24 år. Det kan vara [Gustava Birath](gustava-birath-1819.md), dotter till mästersmeden Jacob Birath och född 1819, men det är inte belagt. Stämmer det hör grenen till huvudsläkten. Folkräkningen 1880 har en möjlig Gustafva Birath, född 1819, i Spånga, men det bygger bara på namn och födelseår.[^fodelsebok-trastena]
