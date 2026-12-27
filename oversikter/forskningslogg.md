@@ -12,6 +12,12 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-27
 
+### Karl Arvids barn och datum som skiljer sig
+
+Folkräkningen 1910 och 1930 visar att släktbokens [Elsie](../personer/elsie-birath-karl-arvids-dotter.md), [Eva](../personer/eva-birath-karl-arvids-dotter.md), [Harald](../personer/harald-birath.md), [Helmer](../personer/helmer-birath.md) och [Herbert](../personer/herbert-birath.md) är Elise Maria, Eva Viktoria, Karl Harald, Arvid Helmer och Gustaf Herbert. Därmed har de fått födelsedatum.
+
+För nio personer har släktboken ett annat datum än Sveriges dödbok. Jag har läst sex av bladen igen, och datumen i registret var rätt avskrivna. För [Karl Otto](../personer/karl-otto-birath-1904.md) och [Margareta](../personer/margareta-birath-1932.md) håller gravregistret med dödboken.
+
 ### Fyra familjer till och en gren utan känd koppling
 
 Folkräkningarna visar var flera namn från Sveriges dödbok hör hemma. Uppgifterna är avskrifter och ska kontrolleras mot kyrkböckerna ([ärende #69](https://github.com/wanyest/birath/issues/69)).

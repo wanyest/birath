@@ -29,7 +29,7 @@ arende: "69"
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Per August Birath (1865 - )](per-august-birath-1865.md)[^folk-1900-114602038]
-- **Barn:** [August Ruben Birath (1891 - )](august-ruben-birath-1891.md)[^folk-1900-114602038], [Ragnhild Matilda Birath (1893 - )](ragnhild-matilda-birath-1893.md)[^folk-1900-114602038], [Per Ragnar Birath (1895 - )](per-ragnar-birath-1895.md)[^folk-1900-114602038]
+- **Barn:** [August Ruben Birath (1891 - 1970)](august-ruben-birath-1891.md)[^folk-1900-114602038], [Ragnhild Matilda Birath (1893 - )](ragnhild-matilda-birath-1893.md)[^folk-1900-114602038], [Per Ragnar Birath (1895 - )](per-ragnar-birath-1895.md)[^folk-1900-114602038]
 - **Födelseort:** Björskog[^folk-1900-114602038]
 
 ## Beskrivning
@@ -42,7 +42,7 @@ Gift med Per August Birath.[^folk-1900-114602038][^folk-1910-122541249][^folk-19
 
 ## Barn
 
-1. [August Ruben Birath (1891 - )](august-ruben-birath-1891.md)[^folk-1900-114602038]
+1. [August Ruben Birath (1891 - 1970)](august-ruben-birath-1891.md)[^folk-1900-114602038]
 2. [Ragnhild Matilda Birath (1893 - )](ragnhild-matilda-birath-1893.md)[^folk-1900-114602038]
 3. [Per Ragnar Birath (1895 - )](per-ragnar-birath-1895.md)[^folk-1900-114602038]
 
