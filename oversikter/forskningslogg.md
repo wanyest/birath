@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-27
 
+### Anna Lovisas barn
+
+[Anna Lovisa Birath](../personer/anna-lovisa-birath-1869.md) i Eskilstuna hade enligt riksdagstrycket fem levande barn 1927, men namnen var okända. Folkräkningen har sex: [Carl Axel](../personer/carl-axel-lundin-1886.md), [Ernst Emil](../personer/ernst-emil-lundin-1888.md), [Erik Oskar](../personer/erik-oskar-lundin-1889.md), [Hilda Elisabet](../personer/hilda-elisabet-lundin-1892.md), [Alma Lovisa](../personer/alma-lovisa-lundin-1894.md), [Gustaf Fredrik](../personer/gustaf-fredrik-lundin-1898.md) Lundin. Carl Axel föddes när hon var 16 eller 17, så hon kan vara hans styvmor.
+
 ### Karl Arvids barn och datum som skiljer sig
 
 Folkräkningen 1910 och 1930 visar att släktbokens [Elsie](../personer/elsie-birath-karl-arvids-dotter.md), [Eva](../personer/eva-birath-karl-arvids-dotter.md), [Harald](../personer/harald-birath.md), [Helmer](../personer/helmer-birath.md) och [Herbert](../personer/herbert-birath.md) är Elise Maria, Eva Viktoria, Karl Harald, Arvid Helmer och Gustaf Herbert. Därmed har de fått födelsedatum.
