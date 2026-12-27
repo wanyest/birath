@@ -69,7 +69,7 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Christina Lisa Birath (Kvistbro) | [Christina Lisa Birath (1761 - )](../personer/christina-lisa-birath-1761.md), [Christina Lisa Birath (1800 - )](../personer/christina-lisa-birath-1800.md) |
 | Clara Mathilda Carlsson (1874 - 1941) | [Clara Mathilda Carlsson (1858 - )](../personer/clara-mathilda-carlsson-1858.md) |
 | Conrad Birath | [Conrad Birath (1817 - 1902)](../personer/conrad-birath-1817-1902.md), [Conrad Birath (1836 - )](../personer/conrad-birath-1836.md) |
-| Doris Billberg (1927 - ) | [Doris Forsberg (1927 - )](../personer/doris-forsberg-1927.md) |
+| Doris Billberg (1927 - ) | [Doris Forsberg (1927 - 2014)](../personer/doris-forsberg-1927.md) |
 | Elsa Birath (1898 - ) | ingen |
 | Emil Birath (1982 - ) | [Emil Birath](../personer/emil-birath.md), [Gustaf Emil Birath](../personer/emil-birath-carls-son.md) |
 | Emma Birath (J.Axel) (1878 - ) | [Emma Birath](../personer/emma-birath.md) |

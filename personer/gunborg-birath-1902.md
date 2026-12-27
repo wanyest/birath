@@ -16,7 +16,7 @@ dod: ""
 - **Generation:** IX
 - **Född:** 1902-07-28[^blad-30]
 - **Död:** —
-- **Föräldrar:** [Gustaf Adolf Birath (1880 - )](gustaf-adolf-birath-1880.md)[^blad-30], [Hulda Eugenia Edström (1882 - )](hulda-eugenia-edstrom-1882.md)[^blad-30]
+- **Föräldrar:** [Gustaf Adolf Birath (1880 - 1953)](gustaf-adolf-birath-1880.md)[^blad-30], [Hulda Eugenia Edström (1882 - 1952)](hulda-eugenia-edstrom-1882.md)[^blad-30]
 - **Make/Maka:** —
 - **Barn:** —
 - **Födelseort:** —

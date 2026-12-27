@@ -19,7 +19,7 @@ dod: ""
 - **Generation:** IX
 - **Född:** 1906-01-23[^slaktdata][^blad-30]
 - **Död:** —
-- **Föräldrar:** [Gustaf Adolf Birath (1880 - )](gustaf-adolf-birath-1880.md)[^blad-30], [Hulda Eugenia Edström (1882 - )](hulda-eugenia-edstrom-1882.md)[^blad-30]
+- **Föräldrar:** [Gustaf Adolf Birath (1880 - 1953)](gustaf-adolf-birath-1880.md)[^blad-30], [Hulda Eugenia Edström (1882 - 1952)](hulda-eugenia-edstrom-1882.md)[^blad-30]
 - **Make/Maka:** [Wega Käck (1906 - )](wega-kack-1906.md)[^blad-30]
 - **Barn:** [Irene Birath (1932 - )](irene-birath-gunnars-dotter-1932.md)[^blad-30], [Margit Birath (1935 - )](margit-birath-1935.md)[^blad-30]
 - **Födelseort:** —
