@@ -1,0 +1,36 @@
+---
+type: Person
+title: "Gustaf Fredrik Lundin (1898 - )"
+description: "Barn i Anna Lovisa Biraths hushåll."
+sources:
+  - id: folk-1900-111508076
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1900=true&AvanceradSok=False&postid=Folk_111508076&tab=post#tab"
+    title: "Folkräkningen 1900, Anna Lovisa Birath"
+generation: "IX"
+fodd: "1898"
+dod: ""
+granskning: "webb"
+arende: "36"
+---
+
+## Grunddata
+
+- **Generation:** IX
+- **Född:** 1898[^folk-1900-111508076]
+- **Död:** —
+- **Föräldrar:** [Anna Lovisa Birath (1869 - )](anna-lovisa-birath-1869.md)[^folk-1900-111508076], [Carl Teodor Lundin (- 1927)](carl-teodor-lundin.md)[^folk-1900-111508076]
+- **Make/Maka:** —
+- **Barn:** —
+- **Födelseort:** Fors[^folk-1900-111508076]
+
+## Beskrivning
+
+Barn i Anna Lovisa Biraths hushåll.[^folk-1900-111508076]
+
+## Uppgifter från nätet
+
+- Obekräftat: står som barn i Carl Teodor Lundins och Anna Lovisa Biraths hushåll i folkräkningen 1900. Efternamnet följer faderns (avskrift: Folkräkningen, Riksarkivet).[^folk-1900-111508076]
+
+## Att granska
+
+- Uppgifterna kommer från folkräkningen och är inte kontrollerade mot kyrkböckerna. Personen finns inte i släktens dokument.[^folk-1900-111508076]

@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-27
+* **000059 Lundins barn**: sex barn till [Anna Lovisa Birath](personer/anna-lovisa-birath-1869.md) ur folkräkningen 1890–1910 (ärende #36).
 * **000058 Uppgifter från nätet**: sju punkter avbockade i ärende #49. [Karl Arvids](personer/karl-arvid-birath-1864.md) barn Elsie, Eva, Harald, Helmer och Herbert har fått födelsedatum ur folkräkningen och dödboken. Gravregistret har gett datum för fyra personer, och sex blad i släktboken är lästa igen där datumen skiljer sig.
 * **000057 Folkräkningen och gravregistret**: fem punkter avbockade i ärende #32 och en i #29. Två söner till [Frans Gustaf](personer/frans-gustaf-birath-1847-1884.md) tillagda. 22 personer ur folkräkningarna tillagda (ärende #69), och [Enock](personer/enock-birath-1898-1954.md) bekräftad (ärende #34).
 * **000056 Hovafamiljerna**: 31 personer ur folkräkningarna, hustrur, barn och barnbarn till Lars Johan, Anders Gustaf, Karl Henning och Per Adolf. Ärende #65 för kontrollen mot kyrkböckerna.
