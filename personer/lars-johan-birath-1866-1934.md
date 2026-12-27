@@ -15,6 +15,12 @@ sources:
   - id: hovaf5-bild-101
     resource: "https://sok.riksarkivet.se/bildvisning/00101997_00101"
     title: "Riksarkivet: Hova F:5 (SE/GLA/13222/F/5), bild 101"
+  - id: folk-1930-130707904
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130707904&tab=post#tab"
+    title: "Folkräkningen 1930, Lars Johan Birath"
+  - id: folk-1900-110754378
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1900=true&AvanceradSok=False&postid=Folk_110754378&tab=post#tab"
+    title: "Folkräkningen 1900, Elin Maria Birath"
 generation: "VIII"
 fodd: "1866-08-09"
 dod: "1934-07-08"
@@ -26,13 +32,21 @@ dod: "1934-07-08"
 - **Född:** 1866-08-09[^hovac7-bild-13][^hovaai8-bild-50]
 - **Död:** 1934-07-08[^hovaf5-bild-101][^cashol-1813]
 - **Föräldrar:** [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md)[^hovac7-bild-13][^hovaai8-bild-50], [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)[^hovac7-bild-13][^hovaai8-bild-50]
-- **Make/Maka:** —
-- **Barn:** —
+- **Make/Maka:** [Maria Olivia Gustafsdotter (1871 - )](maria-olivia-gustafsdotter-1871.md)[^folk-1930-130707904]
+- **Barn:** [Elin Maria Birath (1891 - )](elin-maria-birath-1891.md)[^folk-1900-110754378]
 - **Födelseort:** Hova[^hovac7-bild-13][^hovaai8-bild-50]
 
 ## Beskrivning
 
 Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-13][^hovaai8-bild-50]
+
+## Maka/Make
+
+- [Maria Olivia Gustafsdotter (1871 - )](maria-olivia-gustafsdotter-1871.md)[^folk-1930-130707904]
+
+## Barn
+
+1. [Elin Maria Birath (1891 - )](elin-maria-birath-1891.md)[^folk-1900-110754378]
 
 ## Bilder
 
@@ -45,4 +59,4 @@ Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-13][^hovaai8-
 - Bekräftar: född 9/8 1866 och döpt 10/8, son till drängen Karl Gustaf Birath och Johanna Johansdotter (original: Hova C:7, [bild 13](https://sok.riksarkivet.se/bildvisning/A0017850_00013)).[^hovac7-bild-13]
 - Bekräftar: husförhörslängden har samma födelsedatum, i Hova (original: Hova A I/8, [bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050)).[^hovaai8-bild-50]
 - Bekräftar: död 8/7 1934, hemmansägare i Bråta, av lungsjukdom, begravd 16/7. Dödboken anger honom som gift (original: Hova F:5, [bild 101](https://sok.riksarkivet.se/bildvisning/00101997_00101)).[^hovaf5-bild-101]
-- Obekräftat: hustrun är inte känd.[^hovaf5-bild-101]
+- Tillägg: gift 1891 med [Maria Olivia Gustafsdotter (1871 - )](maria-olivia-gustafsdotter-1871.md). Barnen i folkräkningen är inte kontrollerade mot kyrkboken. Församlingsbokens sida 617 (avskrift: Folkräkningen 1930, Riksarkivet).[^folk-1930-130707904]

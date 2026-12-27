@@ -15,6 +15,27 @@ sources:
   - id: hovaai8-bild-50
     resource: "https://sok.riksarkivet.se/bildvisning/C0050754_00050"
     title: "Riksarkivet: Hova A I/8 (SE/GLA/13222/A I/8), bild 50"
+  - id: folk-1930-130708040
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130708040&tab=post#tab"
+    title: "Folkräkningen 1930, Karl Henning Birath"
+  - id: folk-1910-126587847
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1910=true&AvanceradSok=False&postid=Folk_126587847&tab=post#tab"
+    title: "Folkräkningen 1910, Karl Vilhelm Birath"
+  - id: folk-1910-126587848
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1910=true&AvanceradSok=False&postid=Folk_126587848&tab=post#tab"
+    title: "Folkräkningen 1910, Ingeborg Lovisa Birath"
+  - id: folk-1910-126587849
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1910=true&AvanceradSok=False&postid=Folk_126587849&tab=post#tab"
+    title: "Folkräkningen 1910, Erik Gustaf Birath"
+  - id: folk-1910-126587850
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1910=true&AvanceradSok=False&postid=Folk_126587850&tab=post#tab"
+    title: "Folkräkningen 1910, Ester Maria Birath"
+  - id: folk-1910-126587851
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1910=true&AvanceradSok=False&postid=Folk_126587851&tab=post#tab"
+    title: "Folkräkningen 1910, Karin Linnéa Birath"
+  - id: folk-1930-130708042
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130708042&tab=post#tab"
+    title: "Folkräkningen 1930, Nils Artur Birath"
 generation: "VIII"
 fodd: "1872-12-22"
 dod: "1951-01-12"
@@ -26,13 +47,26 @@ dod: "1951-01-12"
 - **Född:** 1872-12-22[^slaktdata][^hovac7-bild-89][^hovaai8-bild-50]
 - **Död:** 1951-01-12[^cashol-1815]
 - **Föräldrar:** [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md)[^hovac7-bild-89][^hovaai8-bild-50], [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)[^hovac7-bild-89][^hovaai8-bild-50]
-- **Make/Maka:** —
-- **Barn:** —
+- **Make/Maka:** [Anna Lovisa Augustsson (1873 - )](anna-lovisa-augustsson-1873.md)[^folk-1930-130708040]
+- **Barn:** [Karl Vilhelm Birath (1898 - )](karl-vilhelm-birath-1898.md)[^folk-1910-126587847], [Ingeborg Lovisa Birath (1900 - )](ingeborg-lovisa-birath-1900.md)[^folk-1910-126587848], [Erik Gustaf Birath (1902 - )](erik-gustaf-birath-1902.md)[^folk-1910-126587849], [Ester Maria Birath (1905 - )](ester-maria-birath-1905.md)[^folk-1910-126587850], [Karin Linnéa Birath (1908 - )](karin-linnea-birath-1908.md)[^folk-1910-126587851], [Nils Artur Birath (1918 - )](nils-artur-birath-1918.md)[^folk-1930-130708042]
 - **Födelseort:** Hova[^slaktdata][^hovac7-bild-89][^hovaai8-bild-50]
 
 ## Beskrivning
 
 Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-89][^hovaai8-bild-50]
+
+## Maka/Make
+
+- [Anna Lovisa Augustsson (1873 - )](anna-lovisa-augustsson-1873.md)[^folk-1930-130708040]
+
+## Barn
+
+1. [Karl Vilhelm Birath (1898 - )](karl-vilhelm-birath-1898.md)[^folk-1910-126587847]
+2. [Ingeborg Lovisa Birath (1900 - )](ingeborg-lovisa-birath-1900.md)[^folk-1910-126587848]
+3. [Erik Gustaf Birath (1902 - )](erik-gustaf-birath-1902.md)[^folk-1910-126587849]
+4. [Ester Maria Birath (1905 - )](ester-maria-birath-1905.md)[^folk-1910-126587850]
+5. [Karin Linnéa Birath (1908 - )](karin-linnea-birath-1908.md)[^folk-1910-126587851]
+6. [Nils Artur Birath (1918 - )](nils-artur-birath-1918.md)[^folk-1930-130708042]
 
 ## Bilder
 
@@ -45,3 +79,4 @@ Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-89][^hovaai8-
 - Bekräftar: född 22/12 1872 och döpt 24/12, son till smeden Karl Gustaf Birath och Johanna Johansdotter (original: Hova C:7, [bild 89](https://sok.riksarkivet.se/bildvisning/A0017850_00089)).[^hovac7-bild-89]
 - Bekräftar: husförhörslängden har samma födelsedatum, i Hova (original: Hova A I/8, [bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050)).[^hovaai8-bild-50]
 - Obekräftat: dödsdatumet kommer enligt [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1815&tree=3) från Sveriges dödbok. Vi har inte sett det själva.[^cashol-1815]
+- Tillägg: gift 1896 med [Anna Lovisa Augustsson (1873 - )](anna-lovisa-augustsson-1873.md). Barnen i folkräkningen är inte kontrollerade mot kyrkboken. Församlingsbokens sida 653 (avskrift: Folkräkningen 1930, Riksarkivet).[^folk-1930-130708040]

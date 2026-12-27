@@ -10,6 +10,19 @@ Här skriver jag vad jag undersöker, vad jag hittar och vad jag ändrar om pers
 
 När jag säger att något är läst **i original** har jag själv läst sidan i kyrkboken. En **avskrift** är någon annans avskrivna version av kyrkboken. **Dödboken** är Sveriges dödbok, ett register över avlidna 1947–2006.
 
+## 2026-12-27
+
+### Hustrur och barn till Karl Gustafs söner
+
+Folkräkningarna 1900, 1910 och 1930 i Riksarkivets databas visar familjerna. De är avskrifter, så allt här ska kontrolleras mot Hovas kyrkböcker ([ärende #65](https://github.com/wanyest/birath/issues/65)). Riksarkivets bildserver svarade inte i natt.
+
+- [Lars Johan](../personer/lars-johan-birath-1866-1934.md) gifte sig 1891 med [Maria Olivia Gustafsdotter](../personer/maria-olivia-gustafsdotter-1871.md). Dottern [Elin Maria](../personer/elin-maria-birath-1891.md) gifte sig 1910 med [Per Johan Augustsson](../personer/per-johan-augustsson-1882.md) och de har sex barn i folkräkningarna.
+- [Anders Gustaf](../personer/anders-gustaf-birath-1869-1938.md) gifte sig 1901 med [Hilda Josefina Bjur](../personer/hilda-josefina-bjur-1880.md). Två söner står i hushållet 1910: [Gustav Konrad](../personer/gustav-konrad-birath-1902.md) och [Fritz Einar](../personer/fritz-einar-birath-1904.md).
+- [Karl Henning](../personer/karl-henning-birath-1872-1951.md) gifte sig 1896 med [Anna Lovisa Augustsson](../personer/anna-lovisa-augustsson-1873.md), och sex barn är kända.
+- [Per Adolf](../personer/per-adolf-birath-1878-1956.md) gifte sig 1902 med [Elin Maria Karlsson](../personer/elin-maria-karlsson-1879.md), och sex barn är kända.
+
+Sveriges dödbok ger födelsedatum för fem av barnen. Tre andra som enligt dödboken föddes i Hova har jag inte kunnat koppla: Nils Evert (1912), Astrid Kristina (1913) och Rut Dagmar (1914).
+
 ## 2026-12-26
 
 ### Dödsdatumen för Karl Gustafs barn
