@@ -22,7 +22,7 @@ dod: ""
 - **Generation:** X
 - **Född:** 1954-09-28[^register][^brev][^blad-39]
 - **Död:** —
-- **Föräldrar:** [Elis Börje Birath (1926 - )](elis-borje-birath-1926.md)[^brev][^blad-39][^register], [Doris Forsberg (1927 - )](doris-forsberg-1927.md)[^brev][^blad-39][^register]
+- **Föräldrar:** [Elis Börje Birath (1926 - )](elis-borje-birath-1926.md)[^brev][^blad-39][^register], [Doris Forsberg (1927 - 2014)](doris-forsberg-1927.md)[^brev][^blad-39][^register]
 - **Make/Maka:** [Inger Öhman (1954 - )](inger-ohman-1954.md)[^blad-39]
 - **Barn:** [Fredrik Birath (1976 - )](fredrik-birath-1976.md)[^blad-39], [Maria Birath](maria-birath-anders-dotter.md)[^blad-39]
 - **Födelseort:** —

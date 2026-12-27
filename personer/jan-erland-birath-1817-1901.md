@@ -12,11 +12,15 @@ sources:
   - id: hishistory
     resource: "http://hishistory.se/Morfars%20slakt%20version%203%201%20kort.pdf"
     title: "Hans Ivar Svensson: Min morfars släkt och anor (släktskrift på nätet)"
+  - id: folk-1900-108702390
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1900=true&AvanceradSok=False&postid=Folk_108702390&tab=post#tab"
+    title: "Folkräkningen 1900, Johan Erland Birath"
+  - id: folk-1900-108702391
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1900=true&AvanceradSok=False&postid=Folk_108702391&tab=post#tab"
+    title: "Folkräkningen 1900, Stina Gustafva Selja"
 generation: "VII"
 fodd: "1817-01-04"
 dod: "1901-10-26"
-granskning: "osaker"
-arende: "32"
 ---
 
 ## Grunddata
@@ -54,7 +58,4 @@ Smed vid Frösviksdals bruk och Lidefors. Enligt *På Birath-fronten* nr 5 fick 
 ## Uppgifter från nätet
 
 - Bekräftar: [släktskriften ”Min morfars släkt och anor”](http://hishistory.se/Morfars%20slakt%20version%203%201%20kort.pdf) anger född 4/1 1817 i Nysund och död 26/10 1901.[^hishistory]
-
-## Att granska
-
-- Boken blad 14 anger dödsår 1884 för honom och 1817–1913 för hustrun. *På Birath-fronten* nr 5 anger att han dog 1901 och att hon levde 1819–1914. De senare årtalen (nyare forskning) används här.[^blad-14][^pbf5]
+- Bekräftar: han levde och var gift när folkräkningen 1900 gjordes, så dödsåret 1884 kan inte stämma. Hustrun är född 1819 i Karlskoga (avskrift: Folkräkningen, Riksarkivet).[^folk-1900-108702390][^folk-1900-108702391]
