@@ -15,10 +15,15 @@ sources:
   - id: vem-ar-det
     resource: "https://runeberg.org/vemardet/1969/0114.html"
     title: "Vem är det 1969, s. 114"
+  - id: folk-1910-122250414
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1910=true&AvanceradSok=False&postid=Folk_122250414&tab=post#tab"
+    title: "Folkräkningen 1910, Anna Maria Birath"
+  - id: folk-1930-132585761
+    resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_132585761&tab=post#tab"
+    title: "Folkräkningen 1930, Anna Maria Birath"
 generation: "VIII"
 fodd: "1876"
 dod: ""
-arende: "29"
 ---
 
 ## Grunddata
@@ -45,6 +50,6 @@ Dotter till Carolina Christina Birath och mor till professor Gösta Birath. Bodd
 2. [Margit Elvira (1903 - )](margit-elvira-1903.md)[^folk-1910][^folk-1930]
 3. [Gösta Natanael Birath (1907 - 1998)](gosta-natanael-birath-1907-1998.md)[^folk-1910][^vem-ar-det]
 
-## Att granska
+## Uppgifter från nätet
 
-- I folkräkningen 1880 står dottern hos Karolina Kristina som född 1846. Det kan inte stämma, eftersom modern själv var född 1842, och 1876 enligt de senare räkningarna är rimligt.[^folk-1880-karolina][^folk-1910]
+- Bekräftar: folkräkningarna 1890, 1910 och 1930 har födelseåret 1876, så 1846 i 1880 års räkning är ett fel (avskrift: Folkräkningen, Riksarkivet).[^folk-1910-122250414][^folk-1930-132585761]
