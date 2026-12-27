@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-27
+* **000056 Hovafamiljerna**: 31 personer ur folkräkningarna, hustrur, barn och barnbarn till Lars Johan, Anders Gustaf, Karl Henning och Per Adolf. Ärende #65 för kontrollen mot kyrkböckerna.
 * **000055 Forskarteam**: `CLAUDE.md` och `.claude/` med fyra roller för Claude Code (arkivforskare, dokumentläsare, granskare och redaktör). Teamet startas med `/slaktteam` och följer [formatreglerna](underhall/okf.md). Inga släktuppgifter har ändrats.
 
 ## 2026-12-26
