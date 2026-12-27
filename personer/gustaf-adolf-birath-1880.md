@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Gustaf Adolf Birath (1880 - )"
+title: "Gustaf Adolf Birath (1880 - 1953)"
 description: "Son till Johan August Birath och Johanna Andersdotter. Gift med Hulda Eugenia Edström. 2 kända barn."
 sources:
   - id: blad-30
@@ -18,20 +18,24 @@ sources:
   - id: slaktdata
     resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
+  - id: grav-f1027d7d
+    resource: "https://svenskagravar.se/gravsatt/f1027d7d-849c-4ba9-917a-553e012c47d9"
+    title: "Gravregistret SvenskaGravar: Gustaf Adolf Birath, Boxholm"
+  - id: grav-00df2ccc
+    resource: "https://svenskagravar.se/gravsatt/00df2ccc-4139-47e0-853b-704d2340d244"
+    title: "Gravregistret SvenskaGravar: Hulda Eugenia Birath, Boxholm"
 generation: "VIII"
 fodd: "1880-11-06"
-dod: ""
-granskning: "osaker"
-arende: "32"
+dod: "1953-12-01"
 ---
 
 ## Grunddata
 
 - **Generation:** VIII
 - **Född:** 1880-11-06[^slaktdata][^register][^blad-30]
-- **Död:** —
+- **Död:** 1953-12-01[^grav-f1027d7d]
 - **Föräldrar:** [Johan August Birath (1852 - 1946)](johan-august-birath-1852-1946.md)[^register][^brev][^blad-30], [Johanna Andersdotter (1851 - 1929)](johanna-andersdotter-1851-1929.md)[^register][^brev][^blad-30]
-- **Make/Maka:** [Hulda Eugenia Edström (1882 - )](hulda-eugenia-edstrom-1882.md)[^blad-30]
+- **Make/Maka:** [Hulda Eugenia Edström (1882 - 1952)](hulda-eugenia-edstrom-1882.md)[^blad-30]
 - **Barn:** [Gunborg Birath (1902 - )](gunborg-birath-1902.md)[^blad-30], [Gunnar Birath (1906 - )](gunnar-birath-1906.md)[^blad-30]
 - **Födelseort:** Boxholm[^blad-30]
 
@@ -45,7 +49,7 @@ Enligt *På Birath-fronten* nr 4 sannolikt uppfinnaren av nötknäpparen i dess 
 
 ## Maka/Make
 
-- [Hulda Eugenia Edström (1882 - )](hulda-eugenia-edstrom-1882.md)[^blad-30]
+- [Hulda Eugenia Edström (1882 - 1952)](hulda-eugenia-edstrom-1882.md)[^blad-30]
 
 ## Barn
 
@@ -55,7 +59,4 @@ Enligt *På Birath-fronten* nr 4 sannolikt uppfinnaren av nötknäpparen i dess 
 ## Uppgifter från nätet
 
 - Bekräftar: Sveriges dödbok har födelsedatum 6/11 1880 och födelseförsamling Åsbo (Sveriges dödbok via Släktdata).[^slaktdata]
-
-## Att granska
-
-- Hustruns namn: boken blad 30 anger Hulda Eugenia Edström (f. 1882). *På Birath-fronten* nr 4 kallar hustrun Jenny (f. 1879), vilket i boken är brodern Johan Fritjofs hustru.[^blad-30][^pbf4]
+- Tillägg: död 1/12 1953, gravsatt i Boxholm. Samma grav har Hulda Eugenia Birath, född 3/11 1882 och död 27/4 1952, så hustrun var Hulda och inte Jenny (gravregistret).[^grav-f1027d7d][^grav-00df2ccc]
