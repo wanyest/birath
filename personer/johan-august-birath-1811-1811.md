@@ -9,10 +9,13 @@ sources:
   - id: slaktdata
     resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
+  - id: dodbok-kvistbro
+    resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
+    title: "Kvistbro dödbok, avskrift via Släktdata"
 generation: "VII"
 fodd: "1811-08-26"
 dod: "1811-11-02"
-granskning: "mojlig"
+granskning: "webb"
 arende: "30"
 ---
 
@@ -36,7 +39,8 @@ Föräldrar enligt trädet: Karl Birath och Inga Maja Högberg.[^geneanet-svarta
 
 - Obekräftat: [Geneanet, trädet susannesohlber](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50).[^geneanet-svarta-2]
 - Bekräftar: död 2/11 1811, far Carl Birath (avskrift: Kvistbro C:6, Släktdata).[^slaktdata]
+- Bekräftar: Kvistbros dödbok har Johan August, död 2/11 1811 (död i sängen), far Carl Birath (avskrift: Kvistbro dödbok, Släktdata).[^dodbok-kvistbro]
 
 ## Att granska
 
-- Uppgiften kommer från ett släktträd på Geneanet utan kontrollerbar källa. Personen finns inte i släktens dokument.[^geneanet-svarta-2]
+- Dödsfallet finns i en avskrift av dödboken. Originalet och födelsedatumet är inte kontrollerade.[^dodbok-kvistbro]
