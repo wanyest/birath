@@ -348,7 +348,7 @@
 * [Ernst Alvar Birath (1897 - )](ernst-alvar-birath-1897.md) - Son till Eric Johan Birath och Johanna Matilda Ersdotter.
 * [Hilma Kristina Birath (1881 - 1882)](hilma-kristina-birath-1881-1882.md) - Dotter till Karl Gustaf Birath och Johanna Johansdotter. Död vid fem månader.
 * [Ester Maria Birath (1883 - 1965)](ester-maria-birath-1883-1965.md) - Dotter till Karl Gustaf Birath och Johanna Johansdotter.
-* [Frans Gustaf Birath (1847 - 1884)](frans-gustaf-birath-1847-1884.md) - Son till Justus Birath. Gift med Johanna Kristina Sjögren. Ett känt barn.
+* [Frans Gustaf Birath (1847 - 1884)](frans-gustaf-birath-1847-1884.md) - Son till Justus Birath. Gift med Johanna Kristina Sjögren. Tre kända barn.
 * [Frans Oskar Birath (1877 - 1938)](frans-oskar-birath-1877-1938.md) - Son till Carl Gustaf Birath och Johanna Olsdotter. Gift med Johanna Espman. 6 kända barn.
 * [Frans Pasilius Birath (1870 - )](frans-pasilius-birath-1870.md) - Son till Otto Wilhelm Birath.
 * [Gerda Elisabeth Birath (1882 - )](gerda-elisabeth-birath-1882.md) - Dotter till Johan August Birath och Johanna Andersdotter.

@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Frans Gustaf Birath (1847 - 1884)"
-description: "Son till Justus Birath. Gift med Johanna Kristina Sjögren. Ett känt barn."
+description: "Son till Justus Birath. Gift med Johanna Kristina Sjögren. Tre kända barn."
 sources:
   - id: blad-16
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=19"
@@ -40,7 +40,7 @@ arende: "32"
 
 ## Beskrivning
 
-Son till Justus Birath. Gift med Johanna Kristina Sjögren. Ett känt barn.[^blad-16][^blad-33]
+Son till Justus Birath. Gift med Johanna Kristina Sjögren. Tre kända barn.[^blad-16][^blad-33][^folk-1880-120102877][^folk-1880-120102878]
 
 ## Maka/Make
 
