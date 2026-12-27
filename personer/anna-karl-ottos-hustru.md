@@ -17,7 +17,7 @@ dod: ""
 - **Född:** —
 - **Död:** —
 - **Föräldrar:** —
-- **Make/Maka:** [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-32]
+- **Make/Maka:** [Karl Otto Birath (1904 - 1986)](karl-otto-birath-1904.md)[^blad-32]
 - **Barn:** [Bengt Birath](bengt-birath-norrahammar.md)[^blad-32]
 - **Födelseort:** —
 
@@ -27,7 +27,7 @@ Gift med Karl Otto Birath. Ett känt barn.[^blad-32]
 
 ## Maka/Make
 
-- [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-32]
+- [Karl Otto Birath (1904 - 1986)](karl-otto-birath-1904.md)[^blad-32]
 
 ## Barn
 

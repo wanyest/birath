@@ -29,7 +29,7 @@ arende: "65"
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Karl Vilhelm Birath (1898 - )](karl-vilhelm-birath-1898.md)[^folk-1930-130704395]
-- **Barn:** [Karl Erik Sigvard Birath (1928 - )](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
+- **Barn:** [Karl Erik Sigvard Birath (1928 - 1999)](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
 - **Födelseort:** Amnehärad[^folk-1930-130704396]
 
 ## Beskrivning
@@ -42,7 +42,7 @@ Gift 1926 med Karl Vilhelm Birath.[^folk-1930-130704395]
 
 ## Barn
 
-1. [Karl Erik Sigvard Birath (1928 - )](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
+1. [Karl Erik Sigvard Birath (1928 - 1999)](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
 
 ## Uppgifter från nätet
 
