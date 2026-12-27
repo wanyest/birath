@@ -30,7 +30,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Lars Peter Birath (1839 - )](lars-peter-birath-1839.md)[^kolback-hf], [Gustafva Christina Persdotter (1842 - )](gustafva-christina-persdotter-1842.md)[^kolback-hf]
 - **Make/Maka:** [Matilda Charlotta Lindgren (1861 - )](matilda-charlotta-lindgren-1861.md)[^folk-1900-114602038]
-- **Barn:** [August Ruben Birath (1891 - )](august-ruben-birath-1891.md)[^folk-1900-114602038], [Ragnhild Matilda Birath (1893 - )](ragnhild-matilda-birath-1893.md)[^folk-1900-114602038], [Per Ragnar Birath (1895 - )](per-ragnar-birath-1895.md)[^folk-1900-114602038]
+- **Barn:** [August Ruben Birath (1891 - 1970)](august-ruben-birath-1891.md)[^folk-1900-114602038], [Ragnhild Matilda Birath (1893 - )](ragnhild-matilda-birath-1893.md)[^folk-1900-114602038], [Per Ragnar Birath (1895 - )](per-ragnar-birath-1895.md)[^folk-1900-114602038]
 - **Födelseort:** Kolbäck[^kolback-hf][^fr1880]
 
 ## Beskrivning
@@ -43,7 +43,7 @@ Son till Lars Petter Birath och Gustafva Christina Persdotter. Bodde 1880 i Eski
 
 ## Barn
 
-1. [August Ruben Birath (1891 - )](august-ruben-birath-1891.md)[^folk-1900-114602038]
+1. [August Ruben Birath (1891 - 1970)](august-ruben-birath-1891.md)[^folk-1900-114602038]
 2. [Ragnhild Matilda Birath (1893 - )](ragnhild-matilda-birath-1893.md)[^folk-1900-114602038]
 3. [Per Ragnar Birath (1895 - )](per-ragnar-birath-1895.md)[^folk-1900-114602038]
 

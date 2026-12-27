@@ -29,7 +29,7 @@ arende: "65"
 - **Död:** —
 - **Föräldrar:** [Karl Henning Birath (1872 - 1951)](karl-henning-birath-1872-1951.md)[^folk-1910-126587847], [Anna Lovisa Augustsson (1873 - )](anna-lovisa-augustsson-1873.md)[^folk-1910-126587847]
 - **Make/Maka:** [Klara Maria Andersson (1902 - )](klara-maria-andersson-1902.md)[^folk-1930-130704395]
-- **Barn:** [Karl Erik Sigvard Birath (1928 - )](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
+- **Barn:** [Karl Erik Sigvard Birath (1928 - 1999)](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
 - **Födelseort:** Hova[^folk-1910-126587847][^folk-1930-130704395]
 
 ## Beskrivning
@@ -44,7 +44,7 @@ Gift 1926 med Klara Maria Andersson.[^folk-1930-130704395]
 
 ## Barn
 
-1. [Karl Erik Sigvard Birath (1928 - )](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
+1. [Karl Erik Sigvard Birath (1928 - 1999)](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
 
 ## Uppgifter från nätet
 

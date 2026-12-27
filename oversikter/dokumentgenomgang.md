@@ -92,14 +92,14 @@ Alla 106 sidor i [dokumentmappen](../dokument/index.md) lästes i original. Pers
 | Gustaf Birath (USA) (1836 - 1875) | [Gustaf Birath (1835 - 1835)](../personer/gustaf-birath-1835-1835.md), [Gustaf Birath](../personer/gustaf-birath-jacobs-son.md), [Gustaf Birath](../personer/gustaf-birath-gustafs-son.md) |
 | Gustaf Wilhelm Birath (1876 - 1942) | [Gustaf Adolf Birath (1876 - 1944)](../personer/gustaf-adolf-birath-1876-1944.md) |
 | Hans Birath (1938 - ) | [Hans Birath (1943 - )](../personer/hans-birath-1943.md), [Hans Birath](../personer/hans-birath.md), [Hans Birath (1931 - )](../personer/hans-birath-1931.md) |
-| Harald Birath (1898 - ) | [Harald Birath](../personer/harald-birath.md) |
-| Harald Birath (Boxholm) (1892 - ) | [Harald Birath](../personer/harald-birath.md) |
+| Harald Birath (1898 - ) | [Harald Birath (1905 - )](../personer/harald-birath.md) |
+| Harald Birath (Boxholm) (1892 - ) | [Harald Birath (1905 - )](../personer/harald-birath.md) |
 | Hedvig Charlotta Birath (1787 - ) | ingen |
 | Hedwig Maria Birath (1868 - ) | ingen |
 | Helge Birath (1896 - ) | [Helge Birath](../personer/helge-birath.md) |
-| Helmer Birath (1894 - ) | [Helmer Birath](../personer/helmer-birath.md) |
+| Helmer Birath (1894 - ) | [Helmer Birath (1903 - )](../personer/helmer-birath.md) |
 | Henrik Birath (1890 - ) | [Henrik Birath](../personer/henrik-birath.md) |
-| Herbert Birath (1902 - ) | [Herbert Birath](../personer/herbert-birath-erik-ivars-son.md), [Herbert Birath](../personer/herbert-birath.md) |
+| Herbert Birath (1902 - ) | [Herbert Birath](../personer/herbert-birath-erik-ivars-son.md), [Herbert Birath (1910 - 1980)](../personer/herbert-birath.md) |
 | Hilda Birath (1872 - ) | ingen |
 | Hildeno Birath (1904 - ) | ingen |
 | Hilma Viktoria Larsson (1888 - ) | ingen |

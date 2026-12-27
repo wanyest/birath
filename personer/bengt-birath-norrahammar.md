@@ -16,7 +16,7 @@ dod: ""
 - **Generation:** IX
 - **Född:** —
 - **Död:** —
-- **Föräldrar:** [Karl Otto Birath (1904 - )](karl-otto-birath-1904.md)[^blad-32], [Anna (Karl Ottos hustru)](anna-karl-ottos-hustru.md)[^blad-32]
+- **Föräldrar:** [Karl Otto Birath (1904 - 1986)](karl-otto-birath-1904.md)[^blad-32], [Anna (Karl Ottos hustru)](anna-karl-ottos-hustru.md)[^blad-32]
 - **Make/Maka:** —
 - **Barn:** [Pia Birath](pia-birath-bengts-dotter.md)[^blad-32]
 - **Födelseort:** —
