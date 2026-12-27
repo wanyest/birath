@@ -12,6 +12,21 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-27
 
+### Fyra familjer till och en gren utan känd koppling
+
+Folkräkningarna visar var flera namn från Sveriges dödbok hör hemma. Uppgifterna är avskrifter och ska kontrolleras mot kyrkböckerna ([ärende #69](https://github.com/wanyest/birath/issues/69)).
+
+- [Olof Birath](../personer/olof-birath-1837.md) i Kolbäck hade hustrun [Eva Christina Johansson](../personer/eva-christina-johansson-1846.md) och fem barn, bland dem [Wilhelmina](../personer/wilhelmina-birath-1869.md), senare Rydén Birath.
+- [Per August](../personer/per-august-birath-1865.md) i Eskilstuna var gift med [Matilda Charlotta Lindgren](../personer/matilda-charlotta-lindgren-1861.md) och hade tre barn.
+- [Johan Otto](../personer/johan-otto-birath.md) i Ekeby var gift med [Augusta Sofia Kåhre](../personer/augusta-sofia-kahre-1877.md). Sonen [Bertil](../personer/bertil-birath-boxholm.md) gifte sig 1923 med [Märta Ingeborg Karlsson](../personer/marta-ingeborg-karlsson-1900.md).
+- [Isak Viktor Birath](../personer/isak-viktor-birath-1854.md), född 1854 i Nysund, hade sex barn i Nysund och Degerfors. Vilka hans föräldrar var vet jag inte.
+
+[Enock Birath](../personer/enock-birath-1898-1954.md) i Carl Ludwig-grenen står i folkräkningen 1930 som Klas Enok, född 1898 i Karlsborg. Därmed är frågetecknet för födelseåret löst.
+
+### Två söner till Frans Gustaf och uppgifter ur gravregistret
+
+Folkräkningen 1880 visar att [Frans Gustaf](../personer/frans-gustaf-birath-1847-1884.md) hade sönerna [Carl Gustaf](../personer/carl-gustaf-birath-1875.md) och [Johan Alexius](../personer/johan-alexius-birath-1878.md), trots att släktboken kallar paret barnlöst. Gravregistret på SvenskaGravar avgör några datum i [ärende #32](https://github.com/wanyest/birath/issues/32).
+
 ### Hustrur och barn till Karl Gustafs söner
 
 Folkräkningarna 1900, 1910 och 1930 i Riksarkivets databas visar familjerna. De är avskrifter, så allt här ska kontrolleras mot Hovas kyrkböcker ([ärende #65](https://github.com/wanyest/birath/issues/65)). Riksarkivets bildserver svarade inte i natt.
