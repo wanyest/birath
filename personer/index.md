@@ -424,6 +424,10 @@
 * [Anna Sophia Birath (1868 - 1868)](anna-sophia-birath-1868.md) - Dotter till Lars Peter Birath, död som spädbarn.
 * [Anna Lovisa Birath (1869 - )](anna-lovisa-birath-1869.md) - Dotter till Lars Peter Birath. Gift med Carl Teodor Lundin i Eskilstuna.
 * [Carl Teodor Lundin (- 1927)](carl-teodor-lundin.md) - Förman i Eskilstuna, gift med Anna Lovisa Birath.
+* [Maria Olivia Gustafsdotter (1871 - )](maria-olivia-gustafsdotter-1871.md) - Gift 1891 med Lars Johan Birath.
+* [Hilda Josefina Bjur (1880 - )](hilda-josefina-bjur-1880.md) - Gift 1901 med Anders Gustaf Birath.
+* [Anna Lovisa Augustsson (1873 - )](anna-lovisa-augustsson-1873.md) - Gift 1896 med Karl Henning Birath.
+* [Elin Maria Karlsson (1879 - )](elin-maria-karlsson-1879.md) - Gift 1902 med Per Adolf Birath.
 
 # Generation IX
 
@@ -534,6 +538,24 @@
 * [Edith Gullborg Birath (1884 - )](edith-gullborg-birath-1884.md) - Dotter till Erik Birath och Anna Maria Charlotta Hallberg.
 * [Erik Charles Birath (1885 - )](erik-charles-birath-1885.md) - Son till Erik Birath och Anna Maria Charlotta Hallberg.
 * [Bertha Maria Birath (1887 - )](bertha-maria-birath-1887.md) - Dotter till Erik Birath och Anna Maria Charlotta Hallberg.
+* [Elin Maria Birath (1891 - )](elin-maria-birath-1891.md) - Barn till Lars Johan Birath och Maria Olivia Gustafsdotter. Gift 1910 med Per Johan Augustsson.
+* [Per Johan Augustsson (1882 - )](per-johan-augustsson-1882.md) - Gift 1910 med Elin Maria Birath.
+* [Gustav Konrad Birath (1902 - )](gustav-konrad-birath-1902.md) - Barn till Anders Gustaf Birath och Hilda Josefina Bjur.
+* [Fritz Einar Birath (1904 - )](fritz-einar-birath-1904.md) - Barn till Anders Gustaf Birath och Hilda Josefina Bjur.
+* [Karl Vilhelm Birath (1898 - )](karl-vilhelm-birath-1898.md) - Barn till Karl Henning Birath och Anna Lovisa Augustsson. Gift 1926 med Klara Maria Andersson.
+* [Ingeborg Lovisa Birath (1900 - )](ingeborg-lovisa-birath-1900.md) - Barn till Karl Henning Birath och Anna Lovisa Augustsson.
+* [Erik Gustaf Birath (1902 - )](erik-gustaf-birath-1902.md) - Barn till Karl Henning Birath och Anna Lovisa Augustsson. Gift 1925 med Annie Linnea Andersson.
+* [Ester Maria Birath (1905 - )](ester-maria-birath-1905.md) - Barn till Karl Henning Birath och Anna Lovisa Augustsson.
+* [Karin Linnéa Birath (1908 - )](karin-linnea-birath-1908.md) - Barn till Karl Henning Birath och Anna Lovisa Augustsson.
+* [Nils Artur Birath (1918 - )](nils-artur-birath-1918.md) - Barn till Karl Henning Birath och Anna Lovisa Augustsson.
+* [Klara Maria Andersson (1902 - )](klara-maria-andersson-1902.md) - Gift 1926 med Karl Vilhelm Birath.
+* [Annie Linnea Andersson (1906 - )](annie-linnea-andersson-1906.md) - Gift 1925 med Erik Gustaf Birath.
+* [Gustaf Evert Birath (1903 - )](gustaf-evert-birath-1903.md) - Barn till Per Adolf Birath och Elin Maria Karlsson.
+* [Olga Maria Birath (1905 - )](olga-maria-birath-1905.md) - Barn till Per Adolf Birath och Elin Maria Karlsson.
+* [Gunhild Linnéa Birath (1908 - )](gunhild-linnea-birath-1908.md) - Barn till Per Adolf Birath och Elin Maria Karlsson.
+* [Erik Ivar Birath (1911 - )](erik-ivar-birath-1911.md) - Barn till Per Adolf Birath och Elin Maria Karlsson.
+* [Valborg Viktoria Birath (1915 - )](valborg-viktoria-birath-1915.md) - Barn till Per Adolf Birath och Elin Maria Karlsson.
+* [Karl Sixten Göte Birath (1922 - )](karl-sixten-gote-birath-1922.md) - Barn till Per Adolf Birath och Elin Maria Karlsson.
 
 # Generation X
 
@@ -601,6 +623,15 @@
 * [Tora Larsson (1901 - 1979)](tora-larsson-1901-1979.md) - Gift med Nils Adolf Birath. Ett känt barn.
 * [Ulf Birath](ulf-birath-anders-son.md) - Son till Anders Birath och Ulla Kristina Margareta Holmström.
 * [Åke Birath (1912 - )](ake-birath-1912.md) - Son till Artur Birath och Ragnhild Maria Molin.
+* [Astrid Maria Augustsson (1910 - )](astrid-maria-augustsson-1910.md) - Barn till Elin Maria Birath och Per Johan Augustsson.
+* [Johan Elon Augustsson (1913 - )](johan-elon-augustsson-1913.md) - Barn till Elin Maria Birath och Per Johan Augustsson.
+* [Alice Matilda Augustsson (1914 - )](alice-matilda-augustsson-1914.md) - Barn till Elin Maria Birath och Per Johan Augustsson.
+* [Nils Evert Augustsson (1918 - )](nils-evert-augustsson-1918.md) - Barn till Elin Maria Birath och Per Johan Augustsson.
+* [Lars Erik Augustsson (1926 - )](lars-erik-augustsson-1926.md) - Barn till Elin Maria Birath och Per Johan Augustsson.
+* [Bernt Olof Augustsson (1930 - )](bernt-olof-augustsson-1930.md) - Barn till Elin Maria Birath och Per Johan Augustsson.
+* [Karl Erik Sigvard Birath (1928 - )](karl-erik-sigvard-birath-1928.md) - Barn till Karl Vilhelm Birath och Klara Maria Andersson.
+* [Asta Linnea Erika Birath (1925 - )](asta-linnea-erika-birath-1925.md) - Barn till Erik Gustaf Birath och Annie Linnea Andersson.
+* [Anna Lisa Birath (1930 - )](anna-lisa-birath-1930.md) - Barn till Erik Gustaf Birath och Annie Linnea Andersson.
 
 # Generation XI
 
