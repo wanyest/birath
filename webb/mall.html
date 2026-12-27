@@ -131,6 +131,18 @@ span.bricka{border-style:dashed}
 .logg .tabell{overflow-x:auto}
 .logg table{border-collapse:collapse;font-size:14px;width:100%}
 .logg th,.logg td{border:1px solid var(--linje);padding:4px 8px;text-align:left;vertical-align:top}
+.niva{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--linje);border-radius:999px;padding:0 8px;line-height:18px;white-space:nowrap}
+.niva.bekraftat{background:color-mix(in srgb,#2e7d4f 22%,var(--yta))}
+.niva.troligt{background:color-mix(in srgb,#2b6cb0 20%,var(--yta))}
+.niva.obelagt{background:color-mix(in srgb,#c58a00 24%,var(--yta))}
+.niva.avfardat{background:color-mix(in srgb,#b3402f 24%,var(--yta))}
+.beslut{background:var(--yta);border:1px solid var(--linje);border-radius:10px;padding:10px 16px;margin:8px 0}
+.beslut>summary{cursor:pointer}
+.beslut>summary span:last-child{display:block;color:var(--svag);font-size:14px}
+.beslut .lista{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.personbeslut{list-style:none;padding:0}
+.personbeslut li{margin:8px 0}
+.personbeslut span:last-child{display:block;color:var(--svag);font-size:14px}
 .amnen{display:grid;gap:12px}
 .amnen button{text-align:left;padding:14px 18px;border-radius:10px;background:var(--yta)}
 .amnen b{display:block;font:700 18px var(--namn)}
@@ -420,6 +432,7 @@ function lysKnapp() {
 const VYER = [["solfjadern","Solfjädern"],["familj","Familjen"],["tidslinje","Tidslinjen"],["kartan","Kartan"]];
 if (DATA.amnen.length) VYER.push(["fordjupning", "Fördjupning"]);
 if (DATA.logg) VYER.push(["logg", "Loggen"]);
+if (DATA.beslut.length) VYER.push(["beslut", "Beslut"]);
 VYER.push(["arenden", "Ärenden"]);
 let vy = "solfjadern", vald = stamfar, mitt = urfader, ort = null, jamfor = "";
 const dolda = new Set();
@@ -447,7 +460,7 @@ function visa(v) {
 }
 function ritaVy() {
   $("#tips").hidden = true;
-  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, arenden: ritaArenden, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
+  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, arenden: ritaArenden, beslut: ritaBeslut, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
 }
 // vad färgerna och kantlinjerna betyder; i tidslinjen filtrerar grenarna, annars hoppar de till grenen
 function forklaring(filter, extra = "") {
@@ -745,6 +758,45 @@ function ritaFordjupning(el) {
     : `<div class="logg"><h2>Fördjupning</h2><div class="amnen">${DATA.amnen.map(x => `<button data-amne="${esc(x.id)}"><b>${esc(x.titel)}</b>${x.kort ? `<span>${esc(x.kort)}</span>` : ""}</button>`).join("")}</div></div>`);
   fyllBilder(el);
   lankaDokument(el);
+}
+
+/* ---------- beslutsloggen ---------- */
+const NIVAER = [["bekräftat","Bekräftat"],["troligt","Troligt"],["obelagt","Obelagt"],["avfärdat","Avfärdat"]];
+const nivaklass = n => n.normalize("NFKD").replace(/[^a-z]/g, "");
+const nivamarke = b => `<span class="niva ${nivaklass(b.niva)}">${esc(NIVAER.find(x => x[0] === b.niva)?.[1] || b.niva)}</span>${b.ersatt.length ? ' <span class="niva ersatt">Ersatt</span>' : ""}`;
+let beslutNiva = "", beslutPerson = "", beslutMal = "";
+const kallpost = (k, i) => `<li data-not="${i + 1}">${k.h ? k.h : k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f ? `<a href="${esc(filUrl(k.f))}" target="_blank" rel="noopener">${esc(k.t)}</a>` : esc(k.t)}</li>`;
+function beslutspost(b) {
+  const lankar = (rubrik, idn) => idn.length ? `<p>${rubrik} ${idn.map(i => `<a href="#" data-beslut="${esc(i)}">${esc(DATA.beslut.find(x => x.id === i)?.titel || i)}</a>`).join(", ")}</p>` : "";
+  const personer = b.personer.length ? `<div class="lista">${b.personer.map(bricka).join("")}</div>` : "";
+  return `<details class="beslut" data-post="${esc(b.id)}"${b.id === beslutMal ? " open" : ""}>
+    <summary>${nivamarke(b)} <b>${esc(b.titel)}</b><span>${b.svar}</span></summary>
+    ${lankar("Ersatt av", b.ersatt)}${lankar("Ersätter", b.ersatter)}
+    ${b.html.replace(/^<p>.*?<\/p>/, "")}
+    ${b.personer.length > 12 ? `<details><summary>${b.personer.length} personer</summary>${personer}</details>` : personer}
+    ${b.kallor.length ? `<h4>Källor</h4><ol class="kallor">${b.kallor.map(kallpost).join("")}</ol>` : ""}
+    <p class="hjalp">${esc(b.datum)}, beslutat av ${esc(b.av)}.${b.efterhand ? " Nedskrivet i efterhand." : ""}${b.arende ? ` <a href="${esc(ARENDESIDA)}/${esc(b.arende)}" target="_blank" rel="noopener">Ärende #${esc(b.arende)}</a>` : ""}</p></details>`;
+}
+function ritaBeslut(el) {
+  const namnet = beslutPerson && valnamn(P[beslutPerson]);
+  const omPerson = DATA.beslut.filter(b => !beslutPerson || b.personer.includes(beslutPerson));
+  const visas = omPerson.filter(b => !beslutNiva || b.niva === beslutNiva);
+  el.innerHTML = `${KNAPP}<div class="logg"><h2>Beslut</h2>
+    <p class="hjalp">Vad som har bekräftats eller avfärdats, och varför. Bekräftat är läst i original, i ett statligt register eller besked från familjen. Troligt har goda skäl men är inte kontrollerat. Obelagt går inte att avgöra än. Avfärdat stämmer inte.</p>
+    <input id="beslut-person" list="beslut-namn" placeholder="Visa beslut om en person" aria-label="Visa beslut om en person" value="${esc(namnet || "")}">
+    <datalist id="beslut-namn">${ALLA.filter(p => DATA.beslut.some(b => b.personer.includes(p.id))).map(p => `<option value="${esc(valnamn(p))}">`).join("")}</datalist>
+    ${beslutPerson ? `<button class="knapplank" data-bperson="">Visa alla personer</button>` : ""}
+    <div class="filter rad">${[["", "Alla"], ...NIVAER].map(([v, n]) => `<button data-bniva="${esc(v)}" aria-pressed="${beslutNiva === v}">${n} (${omPerson.filter(b => !v || b.niva === v).length})</button>`).join("")}</div>
+    ${visas.map(beslutspost).join("") || "<p>Inga beslut här än.</p>"}</div>`;
+  fyllBilder(el);
+  lankaDokument(el);
+  const mal = beslutMal && el.querySelector(`[data-post="${beslutMal}"]`);
+  if (mal) requestAnimationFrame(() => mal.scrollIntoView({block: "start"}));
+}
+function visaBeslut(id) {
+  beslutMal = id; beslutNiva = beslutPerson = "";
+  if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
+  visa("beslut");
 }
 
 /* ---------- forskningsloggen ---------- */
@@ -1266,8 +1318,9 @@ function ritaKort() {
     <h3>Hur är de släkt?</h3>
     <input id="slakt" list="namnlista" placeholder="Välj en annan person" aria-label="Jämför med person" value="${esc(jamfor)}">
     <datalist id="namnlista">${ALLA.map(x => `<option value="${esc(valnamn(x))}">`).join("")}</datalist>${slaktskap}
+    ${(egna => egna.length ? `<h3>Beslut</h3><ul class="personbeslut">${egna.map(b => `<li>${nivamarke(b)} <a href="#" data-beslut="${esc(b.id)}">${esc(b.titel)}</a><span>${b.svar}</span></li>`).join("")}</ul>` : "")(DATA.beslut.filter(b => b.personer.includes(vald)))}
     <h3>Källor</h3>
-    ${p.kallor.length ? `<ol class="kallor">${p.kallor.map((k, i) => `<li data-not="${i + 1}">${k.h ? k.h : k.u ? `<a href="${esc(k.u)}" target="_blank" rel="noopener">${esc(k.t)}</a>` : k.b ? `<button class="knapplank" data-bild="${esc(k.b)}" data-text="${esc(k.t)}">${esc(k.t)}</button>` : k.f ? `<a href="${esc(filUrl(k.f))}" target="_blank" rel="noopener">${esc(k.t)}</a>` : esc(k.t)}</li>`).join("")}</ol>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
+    ${p.kallor.length ? `<ol class="kallor">${p.kallor.map(kallpost).join("")}</ol>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
   fyllBilder($("#kortet"));
   lankaDokument($("#kortet"));
   if (p.arende) hamtaArenden();
@@ -1302,7 +1355,7 @@ const markeringen = () => {
   if (!ruta) return null;
   let avsnitt = "";
   for (const h of ruta.querySelectorAll("h2,h3,h4")) if (h.compareDocumentPosition(s.anchorNode) & Node.DOCUMENT_POSITION_FOLLOWING) avsnitt = [...h.childNodes].filter(n => !n.classList?.contains("ref") && !n.classList?.contains("utankalla")).map(n => n.textContent).join("").trim();
-  return {text: t.slice(0, 1000), avsnitt, iKortet: ruta.id === "kortet", rect: s.getRangeAt(0).getBoundingClientRect()};
+  return {text: t.slice(0, 1000), avsnitt, post: nod.closest("details.beslut")?.dataset.post, iKortet: ruta.id === "kortet", rect: s.getRangeAt(0).getBoundingClientRect()};
 };
 document.addEventListener("selectionchange", () => {
   const knapp = $("#om-markering"), m = !$("#forslag").open && markeringen();
@@ -1320,7 +1373,7 @@ const NY_PERSON = "Berätta om en person som saknas";
 function visaOm() {
   const ny = $("#f-typ").value === NY_PERSON;
   const vad = ny ? `Skriv vem som saknas och hur personen hör ihop med ${om.person ? om.personnamn : "släkten"}.` :
-    "Gäller " + [om.person ? om.personnamn : om.artikel ? (om.artikel.startsWith("arende-") ? "" : "artikeln ") + om.artikelnamn : "sidan " + VYER.find(x => x[0] === om.vy)[1].replace(/ \(.*/, ""), om.avsnitt && om.avsnitt !== om.personnamn ? "avsnittet " + om.avsnitt : ""].filter(Boolean).join(", ");
+    "Gäller " + [om.person ? om.personnamn : om.artikel ? (/^(arende|beslut)-/.test(om.artikel) ? "" : "artikeln ") + om.artikelnamn : "sidan " + VYER.find(x => x[0] === om.vy)[1].replace(/ \(.*/, ""), om.avsnitt && om.avsnitt !== om.personnamn ? "avsnittet " + om.avsnitt : ""].filter(Boolean).join(", ");
   $("#forslag-om").innerHTML = esc(vad) + (om.markerat ? `<blockquote>${esc(om.markerat)}</blockquote>` : "");
   $("#f-falt-rad").hidden = ny || !om.person;
 }
@@ -1329,10 +1382,12 @@ function oppnaForslag(typ, nr) {
   const m = typ === "markering" ? markering : null;
   const person = typ === "person" || m?.iKortet ? vald : "";
   const arende = typ === "arende" && arenden?.find(a => a.nr === +nr);
-  const artikel = arende ? `arende-${arende.nr}` : !person && vy === "fordjupning" ? amne : "";
+  // posten som markeringen står i, på sidan Beslut
+  const post = !person && vy === "beslut" && DATA.beslut.find(b => b.id === (m?.post || beslutMal));
+  const artikel = arende ? `arende-${arende.nr}` : post ? `beslut-${post.id}` : !person && vy === "fordjupning" ? amne : "";
   const nytt = {vy, person, artikel, avsnitt: m?.avsnitt || "", markerat: m?.text || "",
     personnamn: person ? [P[person].namn, ar(P[person])].filter(Boolean).join(", ") : "",
-    artikelnamn: arende ? `Ärende #${arende.nr}: ${arende.titel}`.slice(0, 150) : artikel ? DATA.amnen.find(a => a.id === artikel)?.titel || "" : ""};
+    artikelnamn: arende ? `Ärende #${arende.nr}: ${arende.titel}`.slice(0, 150) : post ? `Beslut: ${post.titel}`.slice(0, 150) : artikel ? DATA.amnen.find(a => a.id === artikel)?.titel || "" : ""};
   // en påbörjad text hör till det den skrevs om
   if (om && JSON.stringify(om) !== JSON.stringify(nytt)) $("#f-text").value = $("#f-kalla").value = "";
   om = nytt;
@@ -1363,7 +1418,9 @@ function visaKopia(text) {
   navigator.clipboard?.writeText(text).catch(() => {});
 }
 // mottagaren hos Cloudflare känner inte till fliken Ärenden: den räknas dit från Att granska
-const tillTjansten = () => om.vy !== "arenden" && !om.artikel.startsWith("arende-") ? {} : {vy: "granska", avsnitt: om.avsnitt || "Ärenden"};
+// den känner inte heller till Beslut: det räknas till Loggen, och länken #logg/beslut-<post> leder ändå rätt
+const tillTjansten = () => om.vy === "beslut" || om.artikel.startsWith("beslut-") ? {vy: "logg", avsnitt: om.avsnitt || "Beslut"}
+  : om.vy !== "arenden" && !om.artikel.startsWith("arende-") ? {} : {vy: "granska", avsnitt: om.avsnitt || "Ärenden"};
 async function skicka(d) {
   const status = $("#f-status"), knapp = $("#f-skicka"), token = window.turnstile?.getResponse(kollId);
   if (!token) return void (status.textContent = "Vänta tills kontrollen ovanför är klar och försök igen.");
@@ -1428,16 +1485,19 @@ document.addEventListener("click", e => {
     // på små skärmar ligger kortet över listan
     if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
   }
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!t) return;
   const d = t.dataset;
   if (t.tagName === "A") e.preventDefault();
   if (t.id === "stang") return panel(false);
   if (d.amne !== undefined) { amne = d.amne; if (vy !== "fordjupning") return visa("fordjupning"); ritaVy(); return void ($("#vy").scrollTop = 0); }
+  if (d.beslut !== undefined) return visaBeslut(d.beslut);
+  if (d.bniva !== undefined) { beslutNiva = d.bniva; beslutMal = ""; return ritaVy(); }
+  if (d.bperson !== undefined) { beslutPerson = d.bperson; beslutMal = ""; return ritaVy(); }
   if (d.ref !== undefined) {
     // hoppa till källan i samma ruta som siffran står i
-    const li = t.closest("#kortet,#vy").querySelector(`[data-not="${d.ref}"]`);
+    const li = t.closest("details.beslut,#kortet,#vy").querySelector(`[data-not="${d.ref}"]`);
     if (li) { li.scrollIntoView({block: "center"}); li.classList.add("hit"); setTimeout(() => li.classList.remove("hit"), 1800); }
     return;
   }
@@ -1476,6 +1536,10 @@ document.addEventListener("click", e => {
     const forsta = ALLA.filter(p => gren[p.id] === d.gren && tradbarn[p.id]).sort((a, b) => antalAttlingar(b.id) - antalAttlingar(a.id))[0];
     if (forsta) { tradlage.visaVald = true; linjeRot = null; linjelage.lada = null; linjelage.visaVald = true; mitt = d.gren === "stam" ? urfader : forsta.id; valj(mitt, {fran: "fjader", oppna: false}); }
   }
+});
+document.addEventListener("change", e => {
+  if (e.target.id !== "beslut-person") return;
+  beslutPerson = ALLA.find(x => valnamn(x) === e.target.value)?.id || ""; beslutMal = ""; ritaVy();
 });
 document.addEventListener("change", e => { if (e.target.id === "slakt") { jamfor = e.target.value; const y = $("#kortet").scrollTop; ritaKort(); $("#kortet").scrollTop = y; } });
 document.addEventListener("pointermove", e => {
@@ -1531,6 +1595,9 @@ function fraAdress() {
     return v;
   }
   const finns = VYER.some(x => x[0] === v);
+  // #beslut/beslut-<post> öppnar en post; så ser länkarna från förslagsformuläret ut
+  const post = id?.match(/^beslut-(.+)$/)?.[1] || (v === "beslut" && id);
+  if (post && DATA.beslut.some(b => b.id === post)) { beslutMal = post; beslutNiva = beslutPerson = ""; return "beslut"; }
   const nr = id && (v === "arenden" ? /^\d+$/.test(id) && id : id.match(/^arende-(\d+)$/)?.[1]);
   if (nr) { arendeMal = nr; arendeStatus = arendeSlag = ""; return "arenden"; }
   if (id && v === "fordjupning" && DATA.amnen.some(a => a.id === id)) amne = id;

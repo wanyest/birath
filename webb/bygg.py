@@ -55,6 +55,9 @@ AMNESMAPP = "fordjupning"
 BILD = re.compile(r"!\[((?:[^\[\]]|\[[^\]]*\])*)\]\(((?:[^()]|\([^)]*\))+)\)")
 # bildfiler som bäddas in i sidan, så att de syns var HTML-filen än öppnas
 BILDTYPER = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
+# beslutsloggen, en fil per beslut, se underhall/okf.md
+BESLUTSMAPP = "beslut"
+BESLUTSNIVAER = ("bekräftat", "troligt", "obelagt", "avfärdat")
 # källhänvisning som fotnot, [^id], och raden som förklarar den, [^id]: text
 NOT = re.compile(r"\[\^([A-Za-z0-9_.-]+)\](?![(:])")
 NOTRAD = re.compile(r"^\[\^([A-Za-z0-9_.-]+)\]:[ \t]*(.*?)[ \t\r]*$\n?", re.M)
@@ -107,6 +110,11 @@ def slug(namn, tagna):
     return s
 
 
+def stamlista(v):
+    """Filnamnen i ett fält som skrivs [ett, två]."""
+    return [x.strip().strip('"\'') for x in (v or "").strip().strip("[]").split(",") if x.strip()]
+
+
 def sektioner(body):
     delar = re.split(r"^## +(.+?)\s*$", body.replace("\r", ""), flags=re.M)
     return {delar[i]: delar[i + 1].strip() for i in range(1, len(delar), 2)}
@@ -154,6 +162,8 @@ class Valv:
         # sökväg -> nyckel för varje ämnesfil, så att länkar dit kan följas
         self.amnen = {f.relative_to(rot).as_posix(): f.stem for f in sorted((rot / AMNESMAPP).glob("*.md"))
                       if f.name != "index.md"}
+        self.beslutsfiler = {f.relative_to(rot).as_posix(): f.stem for f in sorted((rot / BESLUTSMAPP).glob("*.md"))
+                             if f.name != "index.md"}
 
     def pa_github(self, mal):
         """Adressen där en annan fil i repot kan läsas, eller tom sträng."""
@@ -171,6 +181,52 @@ class Valv:
             ut.append({"id": nyckel, "titel": meta.get("title") or (rubrik.group(1).strip() if rubrik else nyckel),
                        "kort": meta.get("description", ""), "html": self.logg(rel, body, anteckningar=False)})
         return sorted(ut, key=lambda a: a["titel"].lower())
+
+    def beslut(self, personer):
+        """Posterna i beslutsloggen, de nyaste först."""
+        ut = []
+        for rel, nyckel in self.beslutsfiler.items():
+            meta, body, sources = frontmatter((self.rot / rel).read_text(encoding="utf-8-sig"))
+            idn = [k.get("id") for k in sources]
+            self.nummer = lambda ident: idn.index(ident) + 1 if ident in idn else None
+            text = self.block(rel, body)
+            self.nummer = lambda ident: None
+            namnda = [self.id.get(f"personer/{s}.md") for s in stamlista(meta.get("personer"))]
+            nr = meta.get("arende", "").strip()
+            ut.append({"id": nyckel, "titel": meta.get("title", nyckel), "svar": self.inline(rel, meta.get("description", "")),
+                       "niva": meta.get("beslut", ""), "datum": meta.get("datum", ""), "av": meta.get("av", ""),
+                       "personer": [i for i in namnda if i in personer], "arende": nr if nr.isdigit() else "",
+                       "ersatter": stamlista(meta.get("ersatter")), "ersatt": [],
+                       "efterhand": meta.get("efterhand") == "ja", "html": text,
+                       "kallor": self.kallista(rel, sources)})
+        finns = {b["id"]: b for b in ut}
+        for b in ut:
+            for gammal in b["ersatter"]:
+                if gammal in finns:
+                    finns[gammal]["ersatt"].append(b["id"])
+        return sorted(ut, key=lambda b: (b["datum"], b["id"]), reverse=True)
+
+    def kallista(self, rel, sources):
+        """Källorna i en fils frontmatter, med det som behövs för att länka dem."""
+        kallor = []
+        for s in sources:
+            res = s.get("resource", "")
+            lokal = not re.match(r"https?://", res) and re.search(r"\.(pdf|md)(#.*)?$", res, re.I)
+            mal = malet(rel, res) if lokal else ""
+            k = {"t": s.get("title") or res}
+            if re.match(r"https?://", res):
+                k["u"] = res
+            if mal.lower().endswith(".pdf") and (self.rot / mal).is_file():
+                self.filer.add(mal)
+                k["f"] = quote(mal) + sida(res)
+            elif mal and (adress := self.pa_github(mal)):
+                k["u"] = adress
+            if res and Path(res).suffix.lower() in BILDTYPER and not re.match(r"https?://", res):
+                nyckel = self.bild(rel, res)
+                if nyckel:
+                    k["b"] = nyckel
+            kallor.append(k)
+        return kallor
 
     def bild(self, fran, url):
         """Nyckeln för en bildfil i valvet, eller None om den inte går att visa."""
@@ -223,6 +279,8 @@ class Valv:
                 mal = malet(fran, url)
                 if mal in self.id:
                     ut = f'<a href="#" data-p="{self.id[mal]}">{etikett}</a>'
+                elif mal in self.beslutsfiler:
+                    ut = f'<a href="#" data-beslut="{html.escape(self.beslutsfiler[mal])}">{etikett}</a>'
                 elif mal in self.amnen:
                     ut = f'<a href="#" data-amne="{html.escape(self.amnen[mal])}">{etikett}</a>'
                 elif mal.lower().endswith(".pdf") and (self.rot / mal).is_file():
@@ -457,24 +515,7 @@ class Valv:
                 extra = LANK.sub("", NOT.sub("", inneh))
                 if len(re.sub(r"[\s\d.\-—–*]|f\.|d\.", "", extra)) > 25:
                     texter.append([rubrik, self.block(rel, inneh)])
-            kallor = []
-            for s in sources:
-                res = s.get("resource", "")
-                lokal = not re.match(r"https?://", res) and re.search(r"\.(pdf|md)(#.*)?$", res, re.I)
-                mal = malet(rel, res) if lokal else ""
-                k = {"t": s.get("title") or res}
-                if re.match(r"https?://", res):
-                    k["u"] = res
-                if mal.lower().endswith(".pdf") and (self.rot / mal).is_file():
-                    self.filer.add(mal)
-                    k["f"] = quote(mal) + sida(res)
-                elif mal and (adress := self.pa_github(mal)):
-                    k["u"] = adress
-                if res and Path(res).suffix.lower() in BILDTYPER and not re.match(r"https?://", res):
-                    nyckel = self.bild(rel, res)
-                    if nyckel:
-                        k["b"] = nyckel
-                kallor.append(k)
+            kallor = self.kallista(rel, sources)
             kallor += [{"t": "", "h": self.inline(rel, noter[i])} for i in idn[len(sources):]]
             romersk = (meta.get("generation") or "").strip()
             ut[pid] = {
@@ -603,6 +644,7 @@ def main():
         logg = valv.logg(LOGGFIL, text)
     # fri text som kan nämna levande, precis som loggen
     amnen = [] if args.utan_levande else valv.fordjupningar()
+    beslut = [] if args.utan_levande else valv.beslut(personer)
     bilder = {} if args.utan_levande else valv.bilder
     if args.utan_levande:
         for p in personer.values():
@@ -611,6 +653,7 @@ def main():
         "personer": personer,
         "logg": logg,
         "amnen": amnen,
+        "beslut": beslut,
         "bilder": bilder,
         "publik": args.publik,
         "dolda": dolda,

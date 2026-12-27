@@ -16,6 +16,7 @@ This repository is an [Open Knowledge Format](https://github.com/open-knowledge-
 - `underhall/` has these instructions.
 - `fordjupning/` has one page per research topic, written in Swedish, with footnotes and a final `Källor` heading.
 - `bilder/` has pictures used on person and topic pages.
+- `beslut/` has one file per decision about a link or a fact, see below.
 - `.github/README.md` is the repo's front page on GitHub. It is outside the bundle and has no frontmatter.
 - `webb/` has the website built from the person files. Run `python webb/bygg.py` after changing them, and `python webb/bygg.py --publik --ut docs/index.html` for the public copy in `docs/`, which GitHub Pages shows. The page names living people.
 - `CLAUDE.md` and `.claude/` have the instructions and roles for the Claude Code research team, started with `/slaktteam`. They are outside the bundle.
@@ -67,6 +68,45 @@ A finding from a church book or a state register ends with how it was checked, i
 - `(Sveriges dödbok via Släktdata)`: the state death index, 1947–2006.
 
 A finding without any of these rests on what others say.
+
+## Decision log
+
+Anders asked (2026-12-27) for a log of every decision: links between persons that are found or rejected, and other facts that are confirmed or rejected. `beslut/` has one file per decision, written in Swedish, and the website shows them under `Beslut` and on each person card.
+
+A file is named `YYYY-MM-DD-short-name.md` and has this frontmatter:
+
+```yaml
+type: Decision
+title: "Är Jean Pira far till Johan Byraat?"   # the question
+description: "Troligen. Publicerad forskning säger det, men ingen handling som jag har sett."   # the answer
+beslut: "troligt"          # bekräftat, troligt, obelagt or avfärdat
+datum: "2026-12-25"        # when the decision was taken
+av: "Claude"               # Claude, Anders or "Claude och Anders"
+personer: [johan-byraat-1620-1690, jean-pira-1593-1679]   # file names without .md
+samband: "förälder"        # optional: förälder (child listed first), make or "samma person"
+arende: "17"               # optional: the GitHub issue
+ersatter: [2026-12-25-...] # optional: the older decisions this one replaces
+borttagna: [...]           # optional: persons in personer whose page has been removed
+sources:                   # as in person files
+```
+
+The body starts with the answer and has the headings `Skäl för`, `Skäl emot` and `Vad som skulle ändra beslutet`. Cite with `[^id]` and say when a source was read in original.
+
+The four levels:
+
+- `bekräftat`: an original page, a state register or word from the family, and nothing speaks against it.
+- `troligt`: good reasons but not checked, for example a transcription, the census, cashol.se or an identification by name, year and parish.
+- `obelagt`: possible, but nothing settles it. A link may still be in the tree, marked with `granskning`.
+- `avfärdat`: wrong or not holding together. The link is not in the tree.
+
+Rules:
+
+- Write the decision in the same change as the person files. Also write one when you reject something, so that nobody investigates it twice.
+- Never change or delete an old decision. Write a new one with `ersatter`.
+- An open question stays in its GitHub issue. When it is settled, the outcome goes into the log too.
+- Entries written after the fact have `efterhand: "ja"`. Do not add reasons that were not recorded.
+- When you finish a task, tell Anders which decisions you took.
+- Run `python underhall/kontrollera_beslut.py` before every pull request. It fails when a parent or spouse link, a birth or death date or a `granskning` marking has changed, or a person has been added or removed, without a new decision naming those persons. It also fails when an old decision has been edited or a rejected link is still in the tree. It runs on every pull request in GitHub Actions too.
 
 ## Research log
 
