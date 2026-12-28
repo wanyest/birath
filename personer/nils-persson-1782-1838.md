@@ -6,11 +6,12 @@ sources:
   - id: cashol-2005
     resource: "https://www.cashol.se/tng/getperson.php?personID=I2005&tree=3"
     title: "cashol.se (Stefan Holmström): Nils Persson, med hänvisning till kyrkböcker"
+  - id: amneharad-c4-bild-111
+    resource: "https://sok.riksarkivet.se/bildvisning/C0049527_00111"
+    title: "Riksarkivet: Amnehärad födelse- och dopbok C:4 (SE/GLA/13009/C/4, 1748–1821), bild 111 (1782)"
 generation: "V"
 fodd: "1782-07-14"
 dod: "1838-11-05"
-granskning: "webb"
-arende: "26"
 ---
 
 ## Grunddata
@@ -35,6 +36,11 @@ Son till Per Larsson och Kerstin Nilsdotter. Gift med Stina Larsdotter. Ett kän
 
 1. [Johannes Nilsson (1809 - 1890)](johannes-nilsson-1809-1890.md)[^cashol-2005]
 
+## Bilder
+
+- ![Födelse- och dopboken 1782: Nils, född den 14:e och döpt den 16:e juli 1782, son till Per Larsson och Kerstin Nilsdotter, Delbeck (svårläst). Amnehärad C:4, bild 111.](../bilder/amneharad-1782-nils-persson.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0049527_00111)
+
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2005&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2005]
+- Bekräftar: Nils, född den 14:e och döpt den 16:e juli 1782, son till Per Larsson och Kerstin Nilsdotter, Delbeck (svårläst) (original: [Amnehärad C:4, bild 111](https://sok.riksarkivet.se/bildvisning/C0049527_00111), 1782). Dödsdatumet 5/11 1838 är inte kontrollerat. [^amneharad-c4-bild-111]

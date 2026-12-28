@@ -12,6 +12,12 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Amnehärad C:4: Nils Persson 1782 bekräftad, Johannes Nilsson 1809 saknas
+
+- **Nils Persson**, född 14/7 och döpt 16/7 1782, son till Per Larsson och Kerstin Nilsdotter (C:4 bild 111, 1782 står på högersidan; Nils är sista raden på sidan). Bekräftat, och därmed namnges föräldrarna i originalet. [Beslut](../beslut/2026-12-28-amneharad-nils-1782.md).
+- **Johannes Nilsson**, född 12/8 1809 enligt cashol.se: finns *inte* i Amnehärads bok. Den 12/8 är en Isac (Anders Philipsson och Stina Jönsdotter, Elfstorp) och den 13/8 en Johannes med föräldrarna Jan Larsson och Anna Gabrielsdotter. Obelagt, eventuellt född i en annan socken. [Beslut](../beslut/2026-12-28-amneharad-johannes-1809.md).
+- **Per Larsson** (f. 29/9 1745) ligger i C:3 (C0049526, 189 bilder). Den volymen saknar årsindex och bild 100 är ett sockenstämmoprotokoll, så den är inte genomsökt. Årsbilder i C:4: 1749 på bild 14, 1782 på 111 och 1811 på 171.
+
 ### Amnehärad födelsebok: sex födslar till i original, en saknas
 
 Amnehärads födelse- och dopböcker ligger som bildserie C0049527 (C:4, 1748–1821, 352 bilder) och C0049528 (C:5, 1822–1860). Ett år upptar ungefär två bilder i C:4. Lästa sidor: 1807 på bild 163–164, 1808 (andra halvåret) på 166, 1809 (andra halvåret) på 168, 1813 (andra halvåret) på 177 och 1814 från 178. Trädet till vänster har två årsindex, ett för döda och ett för födda. Det andra gäller födda.

@@ -6,6 +6,9 @@ sources:
   - id: cashol-2064
     resource: "https://www.cashol.se/tng/getperson.php?personID=I2064&tree=3"
     title: "cashol.se (Stefan Holmström): Per Larsson, med hänvisning till kyrkböcker"
+  - id: amneharad-c4-bild-111
+    resource: "https://sok.riksarkivet.se/bildvisning/C0049527_00111"
+    title: "Riksarkivet: Amnehärad födelse- och dopbok C:4 (SE/GLA/13009/C/4, 1748–1821), bild 111 (1782)"
 generation: "IV"
 fodd: "1745-09-29"
 dod: "1826-10-28"
@@ -38,3 +41,4 @@ Son till Lars Larsson och Lena Andersdotter. Gift med Kerstin Nilsdotter. Ett k�
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2064&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2064]
+- Bekräftar: namnges som förälder (Per Larsson) till Nils, född 14/7 1782 (original: [Amnehärad C:4, bild 111](https://sok.riksarkivet.se/bildvisning/C0049527_00111)). Egen födelse är inte läst i original. [^amneharad-c4-bild-111]
