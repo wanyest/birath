@@ -12,6 +12,12 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kvistbro, sex barn i Svartå (ärende 30)
+
+Sex av de barn som Geneanet kopplar till Justus Birath och Cathrina Jansdotter är lästa i Kvistbros födelseböcker. I C:7 (scan C0000827) står [Eric Johan](../personer/eric-johan-birath-1839-1893.md) på bild 109 (13 augusti 1839) och [Carl Fredrik](../personer/carl-fredrik-birath-1841-1863.md) på bild 124 (24 oktober 1841). I C:8 (scan C0001550, årsregister i vänsterspalten) står [Justus Alfred](../personer/justus-alfred-birath-1843.md) på bild 19 (3 december 1843) och [Adolph](../personer/adolph-birath-1848-1855.md) på bild 53 (1848, månaden är inte säker). Alla fyra har föräldrarna mästaren Justus Birath och Cathrina Jansdotter.
+
+Två av barnen hör till en annan far. [Johanna Sofia](../personer/johanna-sofia-birath-1853-1881.md) (bild 83, född 30 mars 1853) och [Manfrid Leonard](../personer/manfrid-leonard-birath-1857-1858.md) (bild 120, 1857) är barn till smeden [Conrad Birath](../personer/conrad-birath-1817-1902.md) och Johanna Lovisa Andersdotter. Registret hade redan Conrad som far, men Geneanets mor för Manfrid, Anna Katarina Eriksson, stämmer inte med födelseboken. Släktboken nämner Conrads hustrur som Johanna Blom och Anna Katarina Eriksson. Om Johanna Blom är Johanna Lovisa Andersdotter är inte undersökt. Dödsdatumen är inte kontrollerade. Sex beslut finns i [beslut/](../beslut/).
+
 ### Kvistbros födelsebok, 1908 och 1909
 
 [Karl Tomas Birath](../personer/karl-tomas-birath-1908-1960.md) står i Kvistbros födelsebok för 1908 (C:14, originalskanningen 00166659, bild 64, nr 80): född 7 september, son till smältaren [Karl Hjalmar Birath](../personer/karl-hjalmar-birath-1881-1945.md) vid Svartå bruk och Johanna Sofia Adolfsson. Volymen finns i två skanningar, 00166659 (original, 133 bilder) och F0002122 (mikrofilm, 153 bilder). Systern [Anna-Britta](../personer/anna-britta-birath-1909-1957.md), enligt Geneanet född 27/7 1909, finns inte bland juli-posterna 1909 (nr 49–59, bild 74–75); resten av 1909 är inte genomsökt. Beslut finns i [beslut/](../beslut/2026-12-28-kvistbro-karl-tomas.md).
