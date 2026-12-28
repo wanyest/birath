@@ -6,6 +6,9 @@ sources:
   - id: cashol-2062
     resource: "https://www.cashol.se/tng/getperson.php?personID=I2062&tree=3"
     title: "cashol.se (Stefan Holmström): Lars Jönsson, med hänvisning till kyrkböcker"
+  - id: kvistbroc3-bild-125
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000823_00125"
+    title: "Riksarkivet: Kvistbro C:3 (SE/ULA/10675/C/3), bild 125"
 generation: "IV"
 fodd: ""
 dod: ""
@@ -38,3 +41,4 @@ Gift med Ellika Jönsdotter. Ett känt barn.[^cashol-2062]
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2062&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2062]
+- Bekräftar: namnen som föräldrar till Catharina, född 22/3 1770 i Hiboda (original: Kvistbro C:3, [bild 125]). Deras egna uppgifter är inte kontrollerade.[^kvistbroc3-bild-125]

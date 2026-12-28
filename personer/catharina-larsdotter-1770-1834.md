@@ -12,11 +12,12 @@ sources:
   - id: cashol-1979
     resource: "https://www.cashol.se/tng/getperson.php?personID=I1979&tree=3"
     title: "cashol.se (Stefan Holmström): Ola Andersson, med hänvisning till kyrkböcker"
+  - id: kvistbroc3-bild-125
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000823_00125"
+    title: "Riksarkivet: Kvistbro C:3 (SE/ULA/10675/C/3), bild 125"
 generation: "V"
 fodd: "1770-03-22"
 dod: "1834-11-12"
-granskning: "webb"
-arende: "27"
 ---
 
 ## Grunddata
@@ -45,8 +46,10 @@ Dotter till Lars Jönsson och Ellika Jönsdotter. Gift med Ola Andersson. Ett k�
 ## Bilder
 
 - ![Lysning och vigsel 1828–1829: drängen Erik Birat och pigan Maria Olsdotter i Högstena. Kvistbro C:7, bild 159.](../bilder/kvistbro-1828-erik-maria-lysning.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000827_00159)
+- ![Födelseboken 1770: Catrina i Hiboda, född 22/3, dotter till Lars Jönsson och Ellika Jönsdotter. Kvistbro C:3, bild 125.](../bilder/kvistbro-1770-catharina-larsdotter.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0000823_00125)
 
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1988&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1988]
 - Bekräftar: hon är mor till Maria Olsdotter. Vigselboken 1829 kallar henne änkan Carin Larsdotter och nämner sonen Anders Olsson i Kolaretorp (original: Kvistbro C:7, [bild 159](https://sok.riksarkivet.se/bildvisning/C0000827_00159)).[^kvistbroc7-bild-159]
+- Bekräftar: född 22/3 1770 i Hiboda, dotter till Lars Jönsson och Ellika Jönsdotter (original: Kvistbro C:3, [bild 125]). Hennes egna dödsdatum är inte kontrollerat.[^kvistbroc3-bild-125]
