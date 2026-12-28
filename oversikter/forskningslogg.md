@@ -12,6 +12,14 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Klara, Lenas dotter
+
+Anders uppger att [Klara Birath](../personer/klara-lenas-dotter.md), dotter till Lena och Daniel, är född 2007. Ett beslut finns i [beslut/](../beslut/2026-12-28-klara-2007.md).
+
+### Johan Sundström, Ingrids son
+
+Anders uppger att Johan Birath, som numera heter Sundström, är son till Ingrid Birath, född 1929. Registret har två Ingrid Birath födda 1929, och Anders pekade ut [Ingrid, Erik Ivars dotter](../personer/ingrid-birath.md) (Mariestad), inte [Ingrid, Svens dotter](../personer/ingrid-birath-svens-dotter-1929.md). [Johan](../personer/johan-birath-ingrids-son.md) är ny i registret och skild från de andra Johan Birath. Födelseår och den andra föräldern är okända. Ett beslut finns i [beslut/](../beslut/2026-12-28-johan-sundstrom.md).
+
 ### Anna, Maries dotter
 
 Anders uppger att [Marie Birath](../personer/marie-birath.md) (f. 1933) har en dotter, [Anna Birath](../personer/anna-birath-1964.md), född 1964. Hon är ny i registret och är inte samma person som [Anna Birath](../personer/anna-birath-1966.md), född 1966, dotter till Lars-Olof Birath. Annas andra förälder och födelsedag är inte kända. Ett beslut finns i [beslut/](../beslut/2026-12-28-anna-1964.md).
@@ -72,7 +80,7 @@ För [Karl Henning](../personer/karl-henning-birath-1872-1951.md), [Oskar Herman
 
 ### Familjerna kring Lena, Anna-Karin och Olof
 
-Enligt Anders, delvis med skärmbilder från en personsöktjänst: [Lena](../personer/lena-birath-kents-dotter.md), född 1977, är gift med [Daniel](../personer/daniel-lenas-make.md) och har döttrarna [Klara](../personer/klara-lenas-dotter.md) och [Märta](../personer/marta-lenas-dotter.md). [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md), född 1981, har barnen [Nils](../personer/nils-anna-karins-son.md) och [Selma](../personer/selma-anna-karins-dotter.md) från ett tidigare förhållande och [Ester](../personer/ester-anna-karins-dotter.md) tillsammans med [Jonas](../personer/jonas-esters-far.md). Båda systrarna bor i Skövde. [Olof](../personer/olof-westman-1987.md) har barnen [Lovisa](../personer/lovisa-olofs-dotter.md) och [Hjalmar](../personer/hjalmar-olofs-son.md). Lovisas födelseår 2013 är inte säkert.
+Enligt Anders, delvis med skärmbilder från en personsöktjänst: [Lena](../personer/lena-birath-kents-dotter.md), född 1977, är gift med [Daniel](../personer/daniel-lenas-make.md) och har döttrarna [Klara Birath (2007 - )](../personer/klara-lenas-dotter.md) och [Märta](../personer/marta-lenas-dotter.md). [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md), född 1981, har barnen [Nils](../personer/nils-anna-karins-son.md) och [Selma](../personer/selma-anna-karins-dotter.md) från ett tidigare förhållande och [Ester](../personer/ester-anna-karins-dotter.md) tillsammans med [Jonas](../personer/jonas-esters-far.md). Båda systrarna bor i Skövde. [Olof](../personer/olof-westman-1987.md) har barnen [Lovisa](../personer/lovisa-olofs-dotter.md) och [Hjalmar](../personer/hjalmar-olofs-son.md). Lovisas födelseår 2013 är inte säkert.
 
 ### Karl Gustafs och Johannas barn kontrollerade, och det saknade syskonet hittat
 
