@@ -6,6 +6,9 @@ sources:
   - id: slaktdata
     resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
+  - id: kvistbro-c5-bild-39
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000825_00039"
+    title: "Riksarkivet: Kvistbro födelse- och dopböcker C:5 (SE/ULA/10675/C/5), bild 39"
 generation: "V"
 fodd: ""
 dod: ""
@@ -44,4 +47,9 @@ Yrke: Mästersven (hammarsmed).[^slaktdata]
 
 ## Uppgifter från nätet
 
-- Tillägg: vigsel 5/10 1788 och barnens dop finns i Kvistbro C:5 (avskrift: Släktdata). Originalet är inte läst av oss.[^slaktdata]
+- Tillägg: vigsel 5/10 1788 och barnens dop finns i Kvistbro C:5 (avskrift: Släktdata). Vigseln är inte läst i original.[^slaktdata]
+- Bekräftar: de sex barnens dop 1789–1799 är lästa i original och nämner Forsberg som far och Beata Maria Birat som mor (Kvistbro C:5, bilderna 39, 42, 48, 54, 65 och 79). Förnamnet Per (Pehr, Pär, Peter) syns i fyra av dem, hos Jan Ulrik och Carl Petter är bara efternamnet läsbart.[^kvistbro-c5-bild-39]
+
+## Att granska
+
+- Barnens dop är lästa i original. Vigseln 5/10 1788 i Kvistbro, lysnings- och vigselboken, är inte läst, och Per Forsbergs egen födelse och föräldrar är okända.[^kvistbro-c5-bild-39]

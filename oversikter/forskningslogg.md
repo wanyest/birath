@@ -12,6 +12,20 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Forsbergbarnen lästa i Kvistbro dopbok
+
+Riksarkivets bildserver var tillbaka, och jag läste de sex dopen 1789–1799 i Kvistbro födelse- och dopbok C:5 (SE/ULA/10675/C/5, skanning C0000825) i original: [Carolina Beata](../personer/carolina-beata-forsberg-1789.md) (bild 39), [Jan Ulrik](../personer/jan-ulrik-forsberg-1791.md) (42), [Lovisa](../personer/lovisa-forsberg-1792.md) (48), [Carl Petter](../personer/carl-peter-forsberg-1794.md) (54), [Erik Gustaf](../personer/erik-gustaf-forsberg-1796.md) (65) och [Erland](../personer/erland-forsberg-1799.md) (79). Datum, namn och modern [Beata Maria Birat](../personer/beata-maria-birat.md) stämmer med Släktdata. Faderns förnamn är svårläst hos Jan Ulrik och Carl Petter. Bilder av raderna ligger på personerna. Vigseln 1788 är fortfarande inte läst.
+
+Två lösa trådar från faddrarna, som inte är bevisade: 1791 verkar en Ulrica Birat i Svartån stå som gudmor, och 1794 står en Eric Birath bland faddrarna. De kan vara släkt med Beata Maria, men inget säger hur. Ett beslut finns i [beslut/](../beslut/2026-12-28-forsberg-dop-original.md).
+
+### Ester, Anna-Karins dotter
+
+Anders uppger att [Ester Birath](../personer/ester-anna-karins-dotter.md) fyllde 5 år under 2026. Hon är alltså född 2021, ett år som jag har räknat ut och som Anders inte har uppgett. Ett beslut finns i [beslut/](../beslut/2026-12-28-ester-2021.md).
+
+### Selma och Nils, Anna-Karins barn
+
+Anders uppger att [Selma Birath](../personer/selma-anna-karins-dotter.md) är född 2009 och att [Nils Birath](../personer/nils-anna-karins-son.md) är 15 år den 28/12 2026. Nils är därför troligen född 2011, men det är beräknat ur åldern och inte uppgivet. Ett beslut finns i [beslut/](../beslut/2026-12-28-nils-selma-fodda.md).
+
 ### Märta, Lenas dotter
 
 Anders uppger att [Märta Birath](../personer/marta-lenas-dotter.md), dotter till Lena och Daniel och syster till [Klara](../personer/klara-lenas-dotter.md), är född 2010. Ett beslut finns i [beslut/](../beslut/2026-12-28-marta-2010.md).
@@ -84,7 +98,7 @@ För [Karl Henning](../personer/karl-henning-birath-1872-1951.md), [Oskar Herman
 
 ### Familjerna kring Lena, Anna-Karin och Olof
 
-Enligt Anders, delvis med skärmbilder från en personsöktjänst: [Lena](../personer/lena-birath-kents-dotter.md), född 1977, är gift med [Daniel](../personer/daniel-lenas-make.md) och har döttrarna [Klara Birath (2007 - )](../personer/klara-lenas-dotter.md) och [Märta Birath (2010 - )](../personer/marta-lenas-dotter.md). [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md), född 1981, har barnen [Nils](../personer/nils-anna-karins-son.md) och [Selma](../personer/selma-anna-karins-dotter.md) från ett tidigare förhållande och [Ester](../personer/ester-anna-karins-dotter.md) tillsammans med [Jonas](../personer/jonas-esters-far.md). Båda systrarna bor i Skövde. [Olof](../personer/olof-westman-1987.md) har barnen [Lovisa](../personer/lovisa-olofs-dotter.md) och [Hjalmar](../personer/hjalmar-olofs-son.md). Lovisas födelseår 2013 är inte säkert.
+Enligt Anders, delvis med skärmbilder från en personsöktjänst: [Lena](../personer/lena-birath-kents-dotter.md), född 1977, är gift med [Daniel](../personer/daniel-lenas-make.md) och har döttrarna [Klara Birath (2007 - )](../personer/klara-lenas-dotter.md) och [Märta Birath (2010 - )](../personer/marta-lenas-dotter.md). [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md), född 1981, har barnen [Nils Birath (2011 - )](../personer/nils-anna-karins-son.md) och [Selma Birath (2009 - )](../personer/selma-anna-karins-dotter.md) från ett tidigare förhållande och [Ester Birath (2021 - )](../personer/ester-anna-karins-dotter.md) tillsammans med [Jonas](../personer/jonas-esters-far.md). Båda systrarna bor i Skövde. [Olof](../personer/olof-westman-1987.md) har barnen [Lovisa](../personer/lovisa-olofs-dotter.md) och [Hjalmar](../personer/hjalmar-olofs-son.md). Lovisas födelseår 2013 är inte säkert.
 
 ### Karl Gustafs och Johannas barn kontrollerade, och det saknade syskonet hittat
 
