@@ -561,7 +561,11 @@ function knapparIYtan(el, yta, extra = "") {
   const text = omslag.querySelector(".lyser");
   if (text) omslag.append(text);
   // solfjäderns underkant ska synas också när raderna ovanför tar mer plats, annars hamnar texten utanför fönstret
-  if (yta.id === "fjader") yta.style.height = `calc(100vh - ${Math.round(yta.getBoundingClientRect().top + scrollY + $("#vy").scrollTop) + 31}px)`;
+  if (yta.id === "fjader") {
+    yta.style.height = `calc(100vh - ${Math.round(yta.getBoundingClientRect().top + scrollY + $("#vy").scrollTop) + 31}px)`;
+    // i ett lågt fönster får rutan inte bli högre än att den kan rullas fram hel
+    yta.style.minHeight = Math.min(420, $("#vy").clientHeight - 24) + "px";
+  }
 }
 // dokumenten: från filerna bredvid när sidan öppnas därifrån, annars från webben
 const filUrl = f => DATA.rot && location.protocol === "file:" ? DATA.rot + "/" + f : DATA.dokbas + f;
@@ -569,6 +573,11 @@ const lankaDokument = el => el.querySelectorAll("a[data-fil]").forEach(a => { a.
 const svg = (tag, attr = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attr) e.setAttribute(k, attr[k]); if (text != null) e.textContent = text; return e; };
 
 /* ---------- solfjädern ---------- */
+// rullar vyn så att hela rutan syns, om nederkanten har hamnat utanför
+function visaHelaRutan(ruta) {
+  const v = $("#vy"), r = ruta.getBoundingClientRect(), y = v.getBoundingClientRect();
+  if (r.bottom > y.bottom) v.scrollTop += Math.max(0, Math.min(r.bottom - y.bottom + 8, r.top - y.top - 8));
+}
 const nedstigande = (rot, id) => { let x = id; const s = new Set(); while (x && !s.has(x)) { if (x === rot) return true; s.add(x); x = huvud[x]; } return false; };
 const iFjadern = id => nedstigande(mitt, id);
 function ritaFjader(el) {
@@ -699,11 +708,6 @@ function ritaFjader(el) {
   };
   // ingifta går till den de hör ihop med, som vid sökning
   tillVald = vald === mitt || bagar.some(x => x.p.id === vald || partners(vald).includes(x.p.id)) ? () => hittare(vald, true) : null;
-  const andra = rotter.filter(r => r !== harstamning(mitt)[0]);
-  const utan = ALLA.filter(p => !p.foraldrar.length && !p.barn.length && !p.make.length);
-  el.insertAdjacentHTML("beforeend",
-    (andra.length ? `<p class="hjalp">Andra träd i materialet, till exempel ingiftas förfäder och grenar utan känd koppling:</p><div class="lista">${andra.map(r => `<button class="bricka" data-mitt="${r}" style="--c:${farg(r)}">${esc(P[r].namn)} med ${antalAttlingar(r)} ättlingar</button>`).join("")}</div>` : "") +
-    (utan.length ? `<p class="hjalp">Personer utan kända släktband:</p><div class="lista">${utan.map(p => bricka(p.id)).join("")}</div>` : ""));
 }
 
 /* hjul, drag och nyp, gemensamt för solfjädern och tidslinjen.
@@ -780,8 +784,10 @@ function zoombar(s, el, etiketter) {
     }
   });
   el.querySelectorAll("[data-fz]").forEach(b => b.onclick = () => {
-    if (b.dataset.fz === "hela") fjaderLada = [...HELA], visaLada();
-    else zooma(b.dataset.fz === "in" ? .65 : 1 / .65);
+    if (b.dataset.fz !== "hela") return zooma(b.dataset.fz === "in" ? .65 : 1 / .65);
+    if (mitt !== urfader) mitt = urfader, ritaVy();
+    else fjaderLada = [...HELA], visaLada();
+    visaHelaRutan($("#fjader"));
   });
   ritaOm = etiketter;
   etiketter();
@@ -1640,7 +1646,7 @@ document.addEventListener("click", e => {
     // på små skärmar ligger kortet över listan
     if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
   }
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],[data-hitta],[data-hittatrad],#gavald,#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],[data-hitta],[data-hittatrad],#gavald,#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!e.target.closest(".hitta")) hittaLista.innerHTML = "", hittaSvar.hidden = true;
   if (!t) return;
@@ -1679,7 +1685,6 @@ document.addEventListener("click", e => {
   if (d.hitta) return hitta(d.hitta);
   if (d.hittatrad) { familjLage = "hela"; visa("familj"); return hitta(d.hittatrad); }
   if (d.v) return visa(d.v);
-  if (d.mitt) { mitt = d.mitt; return valj(d.mitt, {fran: "fjader", oppna: false}); }
   if (d.upp !== undefined) { if (d.upp) mitt = d.upp; return valj(d.upp || d.id, {fran: "fjader", oppna: !d.upp}); }
   if (d.id) { if (d.id === vald && tradbarn[d.id]) mitt = d.id; return valj(d.id, {fran: "fjader"}); }
   if (d.p) {
