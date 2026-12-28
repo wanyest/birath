@@ -12,6 +12,20 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Amnehärad födelsebok: sex födslar till i original, en saknas
+
+Amnehärads födelse- och dopböcker ligger som bildserie C0049527 (C:4, 1748–1821, 352 bilder) och C0049528 (C:5, 1822–1860). Ett år upptar ungefär två bilder i C:4. Lästa sidor: 1807 på bild 163–164, 1808 (andra halvåret) på 166, 1809 (andra halvåret) på 168, 1813 (andra halvåret) på 177 och 1814 från 178. Trädet till vänster har två årsindex, ett för döda och ett för födda. Det andra gäller födda.
+
+- **Charlotta Olofsdotter**, född 4/10 och döpt 5/10 1834, dotter till Olle Johansson och Stina Johansdotter (C:5 bild 40). Bekräftat. [Beslut](../beslut/2026-12-28-amneharad-charlotta-1834.md).
+- **Anna Stina Svensdotter**, döpt 16/9 1842, dotter till Sven Isaksson och Eva Stina Nilsdotter (C:5 bild 59). Födelsedagens siffra är otydlig, 15 eller 19. Bekräftat. [Beslut](../beslut/2026-12-28-amneharad-anna-stina-1842.md).
+- **Olof Johansson**, född 27/2 och döpt 1/3 1807, son till Johan Jansson och Stina Olsdotter (C:4 bild 163). Troligt. [Beslut](../beslut/2026-12-28-amneharad-olof-1807.md).
+- **Stina Johansdotter**, född 2/10 och döpt 4/10 1807, dotter till Joh. Jonsson (förkortat) och en Svensdotter (C:4 bild 164). Troligt. [Beslut](../beslut/2026-12-28-amneharad-stina-1807.md).
+- **Lars Andersson**, född och döpt 14/9 1808, son till Anders Larsson och Lisa Olofsdotter (C:4 bild 166). Troligt. [Beslut](../beslut/2026-12-28-amneharad-lars-1808.md).
+- **Sven Isacsson**, född 17/4 och döpt 19/4 1814, son till Isac Jansson och Anna Philipsdotter, Gallernäs (C:4 bild 178). Troligt. [Beslut](../beslut/2026-12-28-amneharad-sven-1814.md).
+- **Maria Johansdotter**, född 19/9 1809 enligt cashol.se: *finns inte* bland septemberposterna 1809 (6, 7, 12, 14, 16 och 25 september, C:4 bild 168). Obelagt, och ärende 25 står kvar för henne. [Beslut](../beslut/2026-12-28-amneharad-maria-1809.md).
+
+Föräldrarna till Olof, Stina, Lars och Sven är möjliga nya personer, men är inte inlagda som egna filer: de står bara med namn i beslutsposterna. Kvar i ärende 25: Johannes Nilsson (född på Torsö, annan sockens bok), Eva Stina Nilsdotter (född i Hova), Nils Nilsson och Stina Andersdotter (Torsö) och Märta Eugenia 1893.
+
 ### Amnehärad födelse- och dopbok C:5 (1822–1860), två födslar lästa
 
 Boken ligger som bildserie C0049528 hos Riksarkivet (113 bilder, årsindex i trädet till vänster). 1834 börjar mitt på vänstersidan av bild 38, och maj 1834 ligger på bild 39. 1859 ligger på bild 100.

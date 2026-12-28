@@ -6,6 +6,9 @@ sources:
   - id: cashol-2055
     resource: "https://www.cashol.se/tng/getperson.php?personID=I2055&tree=3"
     title: "cashol.se (Stefan Holmström): Eva Stina Nilsdotter, med hänvisning till kyrkböcker"
+  - id: amneharad-c5-bild-59
+    resource: "https://sok.riksarkivet.se/bildvisning/C0049528_00059"
+    title: "Riksarkivet: Amnehärad födelse- och dopbok C:5 (SE/GLA/13009/C/5, 1822–1860), bild 59 (1842)"
 generation: "V"
 fodd: "1817-09-09"
 dod: "1886-12-25"
@@ -38,3 +41,4 @@ Gift med Sven Isacsson. Ett känt barn.[^cashol-2055]
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2055&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2055]
+- Bekräftar: namnges som föräldrar (Sven Isaksson, Eva Stina Nilsdotter) till Anna Stina, född 15/9 1842 (original: [Amnehärad C:5, bild 59](https://sok.riksarkivet.se/bildvisning/C0049528_00059)). Egna datum är inte lästa i original. [^amneharad-c5-bild-59]

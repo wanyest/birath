@@ -9,11 +9,12 @@ sources:
   - id: amneharad-c5-bild-100
     resource: "https://sok.riksarkivet.se/bildvisning/C0049528_00100"
     title: "Riksarkivet: Amnehärad födelse- och dopbok C:5 (SE/GLA/13009/C/5, 1822–1860), bild 100 (1859)"
+  - id: amneharad-c5-bild-40
+    resource: "https://sok.riksarkivet.se/bildvisning/C0049528_00040"
+    title: "Riksarkivet: Amnehärad födelse- och dopbok C:5 (SE/GLA/13009/C/5, 1822–1860), bild 40 (1834)"
 generation: "VI"
 fodd: "1834-10-04"
 dod: "1907-04-29"
-granskning: "webb"
-arende: "25"
 ---
 
 ## Grunddata
@@ -38,7 +39,12 @@ Dotter till Olof Johansson och Stina Johansdotter. Gift med Johannes Nilsson. Et
 
 1. [Johan August Johansson (1859 - 1896)](johan-august-johansson-1859-1896.md)[^cashol-2019]
 
+## Bilder
+
+- ![Födelse- och dopboken 1834: Charlotta, född 4/10, döpt 5/10, dotter till Olle Johansson och Stina Johansdotter. Amnehärad C:5, bild 40.](../bilder/amneharad-1834-charlotta-olofsdotter.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0049528_00040)
+
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2019&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2019]
 - Bekräftar: står som mor, Lotta Olofsdotter, till Johan August (född 25/6 1859, Storön), med maken Johannes Nilsson. Hennes egen födelse 1834 är inte läst (original: Amnehärad C:5, bild 100).[^amneharad-c5-bild-100]
+- Bekräftar: Charlotta, född den 4:e och döpt den 5:e oktober 1834, dotter till Olle Johansson och Stina Johansdotter (original: [Amnehärad C:5, bild 40](https://sok.riksarkivet.se/bildvisning/C0049528_00040), oktober 1834). Dödsdatumet 29/4 1907 är inte kontrollerat. [^amneharad-c5-bild-40]
