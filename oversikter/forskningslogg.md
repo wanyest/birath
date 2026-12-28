@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Märta, Lenas dotter
+
+Anders uppger att [Märta Birath](../personer/marta-lenas-dotter.md), dotter till Lena och Daniel och syster till [Klara](../personer/klara-lenas-dotter.md), är född 2010. Ett beslut finns i [beslut/](../beslut/2026-12-28-marta-2010.md).
+
 ### Klara, Lenas dotter
 
 Anders uppger att [Klara Birath](../personer/klara-lenas-dotter.md), dotter till Lena och Daniel, är född 2007. Ett beslut finns i [beslut/](../beslut/2026-12-28-klara-2007.md).
@@ -80,7 +84,7 @@ För [Karl Henning](../personer/karl-henning-birath-1872-1951.md), [Oskar Herman
 
 ### Familjerna kring Lena, Anna-Karin och Olof
 
-Enligt Anders, delvis med skärmbilder från en personsöktjänst: [Lena](../personer/lena-birath-kents-dotter.md), född 1977, är gift med [Daniel](../personer/daniel-lenas-make.md) och har döttrarna [Klara Birath (2007 - )](../personer/klara-lenas-dotter.md) och [Märta](../personer/marta-lenas-dotter.md). [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md), född 1981, har barnen [Nils](../personer/nils-anna-karins-son.md) och [Selma](../personer/selma-anna-karins-dotter.md) från ett tidigare förhållande och [Ester](../personer/ester-anna-karins-dotter.md) tillsammans med [Jonas](../personer/jonas-esters-far.md). Båda systrarna bor i Skövde. [Olof](../personer/olof-westman-1987.md) har barnen [Lovisa](../personer/lovisa-olofs-dotter.md) och [Hjalmar](../personer/hjalmar-olofs-son.md). Lovisas födelseår 2013 är inte säkert.
+Enligt Anders, delvis med skärmbilder från en personsöktjänst: [Lena](../personer/lena-birath-kents-dotter.md), född 1977, är gift med [Daniel](../personer/daniel-lenas-make.md) och har döttrarna [Klara Birath (2007 - )](../personer/klara-lenas-dotter.md) och [Märta Birath (2010 - )](../personer/marta-lenas-dotter.md). [Anna-Karin](../personer/anna-karin-birath-kents-dotter.md), född 1981, har barnen [Nils](../personer/nils-anna-karins-son.md) och [Selma](../personer/selma-anna-karins-dotter.md) från ett tidigare förhållande och [Ester](../personer/ester-anna-karins-dotter.md) tillsammans med [Jonas](../personer/jonas-esters-far.md). Båda systrarna bor i Skövde. [Olof](../personer/olof-westman-1987.md) har barnen [Lovisa](../personer/lovisa-olofs-dotter.md) och [Hjalmar](../personer/hjalmar-olofs-son.md). Lovisas födelseår 2013 är inte säkert.
 
 ### Karl Gustafs och Johannas barn kontrollerade, och det saknade syskonet hittat
 

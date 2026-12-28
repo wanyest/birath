@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Lena Alvarsson Birath (1977 - )](lena-birath-kents-dotter.md)[^anders]
-- **Barn:** [Klara Birath (2007 - )](klara-lenas-dotter.md)[^anders], [Märta](marta-lenas-dotter.md)[^anders]
+- **Barn:** [Klara Birath (2007 - )](klara-lenas-dotter.md)[^anders], [Märta Birath (2010 - )](marta-lenas-dotter.md)[^anders]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -32,4 +32,4 @@ Gift med [Lena Alvarsson Birath (1977 - )](lena-birath-kents-dotter.md). 2 känd
 ## Barn
 
 1. [Klara Birath (2007 - )](klara-lenas-dotter.md)[^anders]
-2. [Märta](marta-lenas-dotter.md)[^anders]
+2. [Märta Birath (2010 - )](marta-lenas-dotter.md)[^anders]

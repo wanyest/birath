@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Kent Birath (1945 - )](kent-birath.md)[^anders]
 - **Make/Maka:** [Daniel (Lenas make)](daniel-lenas-make.md)[^anders]
-- **Barn:** [Klara Birath (2007 - )](klara-lenas-dotter.md)[^anders], [Märta](marta-lenas-dotter.md)[^anders]
+- **Barn:** [Klara Birath (2007 - )](klara-lenas-dotter.md)[^anders], [Märta Birath (2010 - )](marta-lenas-dotter.md)[^anders]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -32,7 +32,7 @@ Dotter till Kent Birath, född Birath. Gift med [Daniel (Lenas make)](daniel-len
 ## Barn
 
 1. [Klara Birath (2007 - )](klara-lenas-dotter.md)[^anders]
-2. [Märta](marta-lenas-dotter.md)[^anders]
+2. [Märta Birath (2010 - )](marta-lenas-dotter.md)[^anders]
 
 ## Platser
 

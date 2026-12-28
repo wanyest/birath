@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000066 Märta**: [Märta Birath](personer/marta-lenas-dotter.md), dotter till Lena och Daniel och syster till Klara, är född 2010 enligt Anders. Ett nytt beslut i beslut/.
 * **000065 Klara**: [Klara Birath](personer/klara-lenas-dotter.md), dotter till Lena och Daniel, är född 2007 enligt Anders. Ett nytt beslut i beslut/.
 * **000064 Johan Sundström**: [Johan Sundström](personer/johan-birath-ingrids-son.md), född Birath, är son till [Ingrid Birath](personer/ingrid-birath.md), Erik Ivars dotter, enligt Anders. Ett nytt beslut i beslut/.
 * **000063 Anna, Maries dotter**: [Anna Birath](personer/anna-birath-1964.md), född 1964, är dotter till [Marie Birath](personer/marie-birath.md) enligt Anders. Hon är inte Anna Birath född 1966. Ett nytt beslut i beslut/.
