@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Jan Westman](jan-westman.md)[^anders], [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^anders]
 - **Make/Maka:** —
-- **Barn:** [Philip Westman](philip-westman.md)[^anders]
+- **Barn:** [Philip Westman (2015 - )](philip-westman.md)[^anders]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -29,7 +29,7 @@ Har koppling till Mariestad och Göteborg.[^anders]
 
 ## Barn
 
-1. [Philip Westman](philip-westman.md)[^anders]
+1. [Philip Westman (2015 - )](philip-westman.md)[^anders]
 
 ## Platser
 

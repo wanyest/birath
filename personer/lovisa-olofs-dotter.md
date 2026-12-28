@@ -1,22 +1,20 @@
 ---
 type: Person
-title: "Lovisa (2013 - )"
+title: "Lovisa Westman (2013 - )"
 description: "Barn till Olof Westman."
 sources:
   - id: anders
     resource: "Uppgift från Anders Westman"
     title: "Uppgift från Anders Westman"
 generation: "XII"
-fodd: "2013"
+fodd: "2013-01-01"
 dod: ""
-granskning: "osaker"
-arende: "37"
 ---
 
 ## Grunddata
 
 - **Generation:** XII
-- **Född:** 2013[^anders]
+- **Född:** 2013-01-01[^anders]
 - **Död:** —
 - **Föräldrar:** [Olof Westman (1987 - )](olof-westman-1987.md)[^anders]
 - **Make/Maka:** —
@@ -25,8 +23,4 @@ arende: "37"
 
 ## Beskrivning
 
-Barn till [Olof Westman (1987 - )](olof-westman-1987.md). Födelseåret är inte säkert.[^anders]
-
-## Att granska
-
-- Födelseåret 2013 är inte säkert. Anders tror att det stämmer.
+Barn till [Olof Westman (1987 - )](olof-westman-1987.md).[^anders]

@@ -10,6 +10,12 @@ Här skriver jag vad jag undersöker, vad jag hittar och vad jag ändrar om pers
 
 När jag säger att något är läst **i original** har jag själv läst sidan i kyrkboken. En **avskrift** är någon annans avskrivna version av kyrkboken. **Dödboken** är Sveriges dödbok, ett register över avlidna 1947–2006.
 
+## 2026-12-28
+
+### Nya uppgifter från Anders
+
+Anders gav datum och namn som ändrar flera personer. [Lovisa Westman](../personer/lovisa-olofs-dotter.md) är född 2013-01-01 och [Philip Westman](../personer/philip-westman.md) 2015-07-02, och [Hjalmar Westman](../personer/hjalmar-olofs-son.md) är född 2016. [Ingegerd Violet](../personer/inga-birath-erik-ivars-dotter.md), som kallas Inga, och [Marie](../personer/marie-birath.md), född 1933, är bekräftade av honom. Han uppger också att [Erik Ivar](../personer/erik-ivar-birath-1887.md) hade ett nionde barn, Aina, född före äktenskapet och död vid ungefär fem års ålder. Hon är [Rut Aina Eugenia Johansson](../personer/rut-aina-eugenia-johansson-1913-1918.md), vars födelseår i cashol.se (1913) skiljer sig från Anders minne (1914 eller 1915). Datumen är inte kontrollerade mot original. Fyra beslut är skrivna i [beslutsloggen](../beslut/index.md), och frågorna i ärende #37 om Inga, Marie och Lovisa är avbockade.
+
 ## 2026-12-27
 
 ### Anna Lovisas barn
