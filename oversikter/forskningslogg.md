@@ -12,6 +12,12 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Asker C:9 och C:12: Hanna Sofia 1882 och Herman 1910 lästa i original
+
+- **Hanna Sofia Birath**, född den 29 december 1882, dotter till hammarsmeden Anders Peter Birath och Johanna Sofia Olofsdotter (Asker C:9, bild 34, rad 138, sista födelsen för 1882). Bekräftat, se [beslutet](../beslut/2026-12-28-asker-hanna-sofia-1882.md). Släktboken och registret har 28/12.
+- **Erik Herman Birath**, född den 24 juli 1910, son till Erik Zackeus Birath (f. 1879) och Ester Cecilia Eriksson (f. 1882), Askers bruk (Asker C:12, bild 32, rad 68). Bekräftat, se [beslutet](../beslut/2026-12-28-asker-herman-1910.md). Släktboken och registret har 26/7.
+- Askers födelseböcker ligger i skanningarna F0001034 (C:9, 1881–1891, 1882 börjar på bild 19) och 00163336 (C:12, 1908–1927, 1910 börjar på bild 24). C:12 finns också som mikrofilm, F0015713.
+
 ### Kvistbro C:11: Carl Gustaf Birath är född 7/10 1879
 
 - **Carl Gustaf Birath**, född den 7 oktober 1879, son till torparen Karl Gust. Birath och hustrun Johanna Olsdotter i Högaberg, Kvistbro (Kvistbro C:11, bild 31, rad 105, nederst på vänstersidan). Bekräftat, se [beslutet](../beslut/2026-12-28-kvistbro-carl-gustaf-1879.md). Släktboken och registret har 2/10, Sveriges dödbok har 7/10.

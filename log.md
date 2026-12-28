@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000093 Asker C:9 och C:12: Hanna Sofia 1882 och Herman 1910 lästa i original**: Hanna Sofia är född 29/12 1882 (C:9, bild 34, rad 138) och Erik Herman 24/7 1910 (C:12, bild 32, rad 68). Släktbokens och registrets 28/12 och 26/7 är fel, Sveriges dödbok har rätt. Två nya beslut. Ärende 49: två punkter avbockade.
 * **000092 Kvistbro C:11: Carl Gustaf Birath född 7/10 1879**: raden för Karl Gustaf (bild 31, rad 105) har den 7 oktober, son till torparen Karl Gust. Birath och Johanna Olsdotter i Högaberg. Släktbokens och registrets 2/10 är fel. Ett nytt beslut. Ärende 49: en punkt avbockad.
 * **000091 Torsö C:3: Johannes Nilsson 1823, Nils Nilsson 1787 och Stina Andersdotter 1789 lästa i original**: Johannes (f. 17/6 1823, bild 138), Nils (f. 7/5 1787, bild 59) och Stina (f. 8/11 1789, bild 66) bekräftade. Johannes föräldrar stämmer. Nils och Stinas föräldrar står med förkortade namn och är inte säkert lästa. Tre nya beslut. Ärende 25: tre punkter avbockade.
 * **000090 Hova C:6: Eva Stina Nilsdotter 1817 bekräftad**: född 9/9 och döpt 11/9 1817 i Kullen, dotter till Nils Andersson och Brita Svensdotter (bild 26). Föräldrarna är nya personer. Ett nytt beslut. Ärende 25: en punkt avbockad, två nya.

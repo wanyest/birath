@@ -9,15 +9,18 @@ sources:
   - id: slaktdata
     resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Släktdata: avskrivna kyrkböcker och Sveriges dödbok, sökning Birath"
+  - id: asker-c12-bild-32
+    resource: "https://sok.riksarkivet.se/bildvisning/00163336_00032"
+    title: "Riksarkivet: Askers födelse- och dopbok C:12 (SE/ULA/10025/C/12, 1908–1927), bild 32 (1910)"
 generation: ""
-fodd: "1910-07-26"
+fodd: "1910-07-24"
 dod: ""
 ---
 
 ## Grunddata
 
 - **Generation:** —
-- **Född:** 1910-07-26[^blad-49]
+- **Född:** 1910-07-24[^asker-c12-bild-32]
 - **Död:** —
 - **Föräldrar:** [Erik Sakeus Birath (1879 - )](erik-sakeus-birath-1879.md)[^blad-49], [Ester Eriksson (1882 - )](ester-eriksson-1882.md)[^blad-49]
 - **Make/Maka:** —
@@ -30,6 +33,10 @@ Son till Erik Sakeus Birath och Ester Eriksson. Hör till Upplandsgrenen.[^blad-
 
 Söderfors.[^blad-49]
 
+## Bilder
+
+- ![Födelseboken 1910: Erik Herman, född 24/7, son till Erik Zackeus Birath och Ester Cecilia Eriksson, Askers bruk. Asker C:12, bild 32, rad 68.](../bilder/asker-1910-herman-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00163336_00032)
+
 ## Uppgifter från nätet
 
-- Obekräftat: Sveriges dödbok har Erik Herman Birath, född 24/7 1910 i Asker, vilket skiljer sig från datumet ovan (Sveriges dödbok via Släktdata).[^slaktdata]
+- Bekräftar: född 24/7 1910, son till Erik Zackeus (släktboken: Sakeus) Birath, född 1879, och Ester Cecilia Eriksson, född 1882, Askers bruk (original: Asker C:12, [bild 32], rad 68). Sveriges dödbok har samma datum (Sveriges dödbok via Släktdata). Släktboken och registret har 26/7.[^asker-c12-bild-32][^slaktdata]
