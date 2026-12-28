@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000089 Hova C:3: Maria Jansdotter 1789 och Maria Stina 1811 lästa i original**: Maria Jansdotter (f. 11/3 1789, bild 128) och Maria Stina Andersdotter (f. 16/9 1811, bild 216) bekräftade. Marias föräldrar Jan Jacobsson och Ingrid Andersdotter i Björtorp är nya personer. Att Maria är mor till Maria Stina är troligt, inte bevisat. Tre nya beslut. Ärende 26: en punkt avbockad, två nya.
 * **000088 Amnehärad C:3: Per Larsson 1745 troligen funnen**: raden för den 29:e 1745 (bild 55) nämner Lars Larsson, modern Lena Andersdotter och namnet Petter. Månaden syns inte på raden, så det är troligt, inte bekräftat. Ett nytt beslut. Ärende 26: en punkt uppdaterad.
 * **000087 Kvistbro C:3: fyra födslar lästa i original**: Catharina Larsdotter (f. 22/3 1770, bild 125) bekräftad med föräldrarna Lars Jönsson och Ellika Jönsdotter. Lars Persson (1747, bild 10) och Catharina Gustafsdotter (1749, bild 24) är troliga, med föräldrar som inte går att läsa fullt ut. Ola Andersson 4/12 1777 finns inte i december 1777 (bild 132). Fyra nya beslut i beslut/. Ärende 27: en punkt avbockad, tre markerade.
 * **000086 Amnehärad: Nils Persson 1782 bekräftad, Johannes Nilsson 1809 saknas**: Nils Persson (f. 14/7 1782, C:4 bild 111) är son till Per Larsson och Kerstin Nilsdotter, bekräftat. Johannes Nilssons födelse 12/8 1809 finns inte i Amnehärads bok (bild 168). Två nya beslut. Ärende 26: en punkt avbockad, en markerad som obekräftad.

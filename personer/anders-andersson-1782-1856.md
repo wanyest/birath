@@ -6,6 +6,9 @@ sources:
   - id: cashol-1998
     resource: "https://www.cashol.se/tng/getperson.php?personID=I1998&tree=3"
     title: "cashol.se (Stefan Holmström): Anders Andersson, med hänvisning till kyrkböcker"
+  - id: hova-c3-bild-216
+    resource: "https://sok.riksarkivet.se/bildvisning/C0050762_00216"
+    title: "Riksarkivet: Hova födelse- och dopbok C:3 (SE/GLA/13222/C/3, 1747–1814), bild 216 (1811)"
 generation: "V"
 fodd: "1782-01-16"
 dod: "1856-05-31"
@@ -38,3 +41,4 @@ Son till Anders Andersson och Margareta. Gift med Maria Jansdotter. Ett känt ba
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1998&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1998]
+- Bekräftar: namnet som far till Maria Stina, född 16/9 1811 i Björtorp (original: Hova C:3, [bild 216]). Hans egen födelse i Undenäs 16/1 1782 är inte läst.[^hova-c3-bild-216]
