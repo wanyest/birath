@@ -70,6 +70,8 @@
 * [Per Larsson (1745 - 1826)](per-larsson-1745-1826.md) - Son till Lars Larsson och Lena Andersdotter. Gift med Kerstin Nilsdotter. Ett känt barn.
 * [Stina Jansdotter (1734 - )](stina-jansdotter-1734.md) - Gift med Erik Birat. 7 kända barn.
 * [Sven Birat (1717 - )](sven-birat-1717.md) - Son till Johan Ersson Birat och Britta Nilsdotter.
+* [Jan Jacobsson (Björtorp)](jan-jacobsson-bjortorp.md) - Far till Maria Jansdotter, Björtorp i Hova. Gift med Ingrid Andersdotter.
+* [Ingrid Andersdotter (Björtorp)](ingrid-andersdotter-bjortorp.md) - Mor till Maria Jansdotter, Björtorp i Hova. Gift med Jan Jacobsson.
 
 # Generation V
 

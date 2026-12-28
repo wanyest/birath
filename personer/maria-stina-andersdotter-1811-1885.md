@@ -6,11 +6,12 @@ sources:
   - id: cashol-1995
     resource: "https://www.cashol.se/tng/getperson.php?personID=I1995&tree=3"
     title: "cashol.se (Stefan Holmström): Maria Stina Andersdotter, med hänvisning till kyrkböcker"
+  - id: hova-c3-bild-216
+    resource: "https://sok.riksarkivet.se/bildvisning/C0050762_00216"
+    title: "Riksarkivet: Hova födelse- och dopbok C:3 (SE/GLA/13222/C/3, 1747–1814), bild 216 (1811)"
 generation: "VI"
 fodd: "1811-09-16"
 dod: "1885-04-25"
-granskning: "webb"
-arende: "26"
 ---
 
 ## Grunddata
@@ -35,6 +36,11 @@ Dotter till Anders Andersson och Maria Jansdotter. Gift med Johannes Nilsson. Et
 
 1. [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)[^cashol-1995]
 
+## Bilder
+
+- ![Födelseboken 1811: Maria Stina, född 16/9 och döpt 18/9, dotter till Anders Andersson och Maria Jansdotter i Björtorp. Hova C:3, bild 216.](../bilder/hova-1811-maria-stina-andersdotter.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050762_00216)
+
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1995&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1995]
+- Bekräftar: född 16/9 1811, döpt 18/9, dotter till Anders Andersson och Maria Jansdotter i Björtorp (original: Hova C:3, [bild 216], högersidan). Hennes dödsdatum är inte kontrollerat.[^hova-c3-bild-216]

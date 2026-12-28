@@ -12,6 +12,13 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Hova C:3: Maria Jansdotter 1789 och Maria Stina 1811 lästa i original
+
+- **Maria Jansdotter**, född 11/3 och döpt 15/3 1789, dotter till Jan Jacobsson och Ingrid Andersdotter, 28 år, i Björtorp (Hova C:3, bild 128, högersidan; mars är ditto från raden ovanför). Bekräftat. De två föräldrarna är nya personer: [Jan Jacobsson](../personer/jan-jacobsson-bjortorp.md) och [Ingrid Andersdotter](../personer/ingrid-andersdotter-bjortorp.md). [Beslut](../beslut/2026-12-28-hova-maria-jansdotter-1789.md).
+- **Maria Stina Andersdotter**, född 16/9 och döpt 18/9 1811, dotter till Anders Andersson och Maria Jansdotter i Björtorp (bild 216, högersidan). Bekräftat. [Beslut](../beslut/2026-12-28-hova-maria-stina-1811.md).
+- **Är det samma Maria?** Troligt, inte bevisat. Björtorp finns i båda raderna, och Jan Jansson i Björtorp är fadder i båda. Vigseln är inte läst. [Beslut](../beslut/2026-12-28-hova-maria-1789-ar-mor-till-maria-stina.md).
+- Hova C:3 (1747–1814) har två skanningar. Den som används här är C0050762, med årsindex: 1789 börjar på bild 127 (januari), mars på bild 128, och 1811 börjar på bild 214. September 1811 står på bild 216.
+
 ### Amnehärad C:3: Per Larsson 1745 troligen funnen
 
 - **Per Larsson**, född 29/9 1745 enligt cashol.se. Boken för 1745 (C:3, bild 55, högersidan, första raden) har dag 29, Lars Larssons barn, modern Lena Andersdotter och marginalnamnet Petter. Månaden står inte på raden, men sidan följer efter augusti (bild 54). Troligt. [Beslut](../beslut/2026-12-28-amneharad-per-larsson-1745.md).
