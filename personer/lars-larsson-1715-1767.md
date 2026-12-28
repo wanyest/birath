@@ -6,6 +6,9 @@ sources:
   - id: cashol-2068
     resource: "https://www.cashol.se/tng/getperson.php?personID=I2068&tree=3"
     title: "cashol.se (Stefan Holmström): Lars Larsson, med hänvisning till kyrkböcker"
+  - id: amneharad-c3-bild-55
+    resource: "https://sok.riksarkivet.se/bildvisning/C0049526_00055"
+    title: "Riksarkivet: Amnehärad födelse- och dopbok C:3 (1726–1747), bild 55"
 generation: "III"
 fodd: "1715"
 dod: "1767-09-08"
@@ -38,3 +41,4 @@ Gift med Lena Andersdotter. Ett känt barn.[^cashol-2068]
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2068&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2068]
+- Troligt: namnet stämmer som far till barnet i Amnehärads födelsebok 1745, den 29:e (original: Amnehärad C:3, [bild 55]). Deras egna uppgifter är inte kontrollerade.[^amneharad-c3-bild-55]

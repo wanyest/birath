@@ -12,6 +12,12 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Amnehärad C:3: Per Larsson 1745 troligen funnen
+
+- **Per Larsson**, född 29/9 1745 enligt cashol.se. Boken för 1745 (C:3, bild 55, högersidan, första raden) har dag 29, Lars Larssons barn, modern Lena Andersdotter och marginalnamnet Petter. Månaden står inte på raden, men sidan följer efter augusti (bild 54). Troligt. [Beslut](../beslut/2026-12-28-amneharad-per-larsson-1745.md).
+- Årsindex finns i Amnehärad C:3 (batch C0049526), vilket tidigare anteckning saknade: 1745 börjar på bild 51 och 1746 på bild 57.
+- Kerstin Nilsdotter (f. 1749) har bara födelseår, så hon går inte att söka ut ur C:4 utan att läsa hela året.
+
 ### Kvistbro C:3: fyra födslar lästa i original
 
 - **Catharina Larsdotter**, född 22/3 1770 i Hiboda, dotter till Lars Jönsson och Ellika Jönsdotter (bild 125, vänstra sidan, rad 10). Bekräftat. [Beslut](../beslut/2026-12-28-kvistbro-catharina-larsdotter-1770.md).
