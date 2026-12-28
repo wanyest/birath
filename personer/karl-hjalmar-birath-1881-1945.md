@@ -12,6 +12,9 @@ sources:
   - id: kvistbro-c11-bild-49
     resource: "https://sok.riksarkivet.se/bildvisning/F0002119_00049"
     title: "Riksarkivet: Kvistbro födelse- och dopbok C:11 (SE/ULA/10675/C/11, 1878–1887), bild 49 (1881)"
+  - id: kvistbro-c14-bild-64
+    resource: "https://sok.riksarkivet.se/bildvisning/00166659_00064"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:14 (SE/ULA/10675/C/14, 1904–1913), bild 64 (1908)"
 generation: "IX"
 fodd: "1881-04-30"
 dod: "1945-10-08"
@@ -47,3 +50,4 @@ Gift med Johanna Sofia Adolfsson (gifta 1907) enligt samma träd.[^geneanet-svar
 - Obekräftat: [Geneanet, trädet janned2](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50).[^geneanet-svarta-1]
 - Bekräftar: står som barn i Gustaf Wilhelm Biraths hushåll i folkräkningen 1890 (avskrift: Folkräkningen, Riksarkivet).[^folk-1890-103767520]
 - Bekräftar: född 30/4 1881 vid Svartå bruk, Kvistbro, son till smältaren Gust. Wilh. Birath och Johanna Lov. Karlsd. Dagen 30 är läst i raden, månaden April går ut från en ditto-markering under raden för 29 april (original: Kvistbro C:11, bild 49, nr 18).[^kvistbro-c11-bild-49]
+- Bekräftar: står som smältaren Karl Hjalmar Birath, Svartå bruk, far till Karl Tomas (f. 7/9 1908), med hustrun Johanna Sofia Adolfsson (original: Kvistbro C:14, bild 64).[^kvistbro-c14-bild-64]
