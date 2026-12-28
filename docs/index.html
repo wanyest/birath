@@ -38,12 +38,12 @@ nav button{border:0;background:none;border-radius:0;border-bottom:3px solid tran
 nav button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--accent)}
 .sok{position:relative;flex:1 1 170px;max-width:340px;margin-left:auto}
 .sok input{width:100%;padding:8px 12px;border:1px solid var(--linje);border-radius:6px;background:var(--yta)}
-#traffar{position:absolute;z-index:30;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--yta);border:1px solid var(--linje);border-radius:8px;box-shadow:var(--skugga);max-height:60vh;overflow:auto}
-#traffar:empty{display:none}
-#traffar button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;text-align:left}
-#traffar button.vald,#traffar button:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
-#traffar span{color:var(--svag);white-space:nowrap}
-#traffar small{display:block;color:var(--svag);font-size:.82em}
+.traffar{position:absolute;z-index:30;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--yta);border:1px solid var(--linje);border-radius:8px;box-shadow:var(--skugga);max-height:60vh;overflow:auto}
+.traffar:empty{display:none}
+.traffar button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;text-align:left}
+.traffar button.vald,.traffar button:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.traffar span{color:var(--svag);white-space:nowrap}
+.traffar small{display:block;color:var(--svag);font-size:.82em}
 .kropp{position:relative;flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 7px var(--panel,380px)}
 .kropp.utan-panel{grid-template-columns:minmax(0,1fr)}
 .kropp.utan-panel aside,.kropp.utan-panel #dela{display:none}
@@ -74,6 +74,29 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 /* knapparna ligger inne i den zoombara ytan, uppe till höger */
 .zoomyta{position:relative}
 .val+.zoomyta{margin-top:8px}
+/* sök i den vy man står i */
+.hitta{position:relative;flex:0 1 210px}
+.hitta.fri{display:inline-block;vertical-align:top;margin-left:12px;width:210px}
+.hitta input{width:100%;min-height:32px;padding:3px 10px;border:1px solid var(--linje);border-radius:6px;background:var(--yta);font-size:14px}
+.zoomyta .hitta input{box-shadow:var(--skugga)}
+.hitta .traffar{right:auto;width:max(100%,270px);max-height:min(320px,45vh);font-size:14px;text-align:left;line-height:1.3}
+.zoomyta>.rad.zoom .traffar button{background:transparent;box-shadow:none;min-height:0;padding:5px 8px}
+.zoomyta>.rad.zoom .traffar button.vald,.zoomyta>.rad.zoom .traffar button:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.hitta .svar{position:absolute;z-index:30;left:0;top:100%;width:max(100%,270px);margin:4px 0 0;padding:8px 10px;background:var(--yta);border:1px solid var(--linje);border-radius:8px;box-shadow:var(--skugga);font-size:14px;text-align:left;line-height:1.35}
+.hitta .svar button{display:block;margin-top:6px}
+/* den sökta personen */
+#fjader path.hittad,#fjader circle.hittad{fill:color-mix(in srgb,var(--accent) 28%,transparent);stroke:var(--accent);stroke-width:5;vector-effect:non-scaling-stroke;pointer-events:none}
+.kort.hittad,.bricka.hittad{outline:4px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 10px color-mix(in srgb,var(--accent) 22%,transparent)}
+#trad .kort.hittad{outline:4px solid var(--accent);outline-offset:2px;opacity:1}
+#tid rect.hittad{fill:color-mix(in srgb,var(--accent) 22%,transparent);stroke:var(--accent);stroke-width:2}
+#tid g.liv.hittad{opacity:1}
+#tid g.liv.hittad text{font-weight:700;fill:var(--accent)}
+/* markeringen blinkar till tre gånger; bara ringen, så att namnet går att läsa hela tiden */
+.kort.hittad,.bricka.hittad,#trad .kort.hittad{animation:ring .7s ease-in-out 3}
+#fjader .hittad,#tid rect.hittad{animation:kant .7s ease-in-out 3}
+@keyframes ring{50%{box-shadow:0 0 0 18px transparent;outline-color:transparent}}
+@keyframes kant{50%{stroke-opacity:.15}}
+@media (prefers-reduced-motion:reduce){.kort.hittad,.bricka.hittad,#trad .kort.hittad,#fjader .hittad,#tid rect.hittad{animation:none}}
 .zoomyta>.kalla{position:absolute;right:10px;bottom:8px;font-size:11px;color:var(--svag);background:color-mix(in srgb,var(--yta) 85%,transparent);padding:1px 6px;border-radius:4px;pointer-events:none}
 .zoomyta>.rad.zoom{position:absolute;z-index:3;top:10px;right:10px;max-width:calc(100% - 20px);justify-content:flex-end;gap:6px;pointer-events:none}
 .zoomyta>.rad.zoom>*{pointer-events:auto}
@@ -298,6 +321,9 @@ dialog [hidden]{display:none}
   .kommentera{float:none;display:flex;margin:0 0 8px auto}
   .kommentera+.arendelista{margin-top:-40px}
   .val button{padding:5px 9px}
+  .hitta{flex:1 1 120px}
+  .hitta.fri{display:block;margin:6px 0 0}
+  .hitta input{font-size:16px}
 }
 </style>
 </head>
@@ -436,6 +462,10 @@ if (DATA.logg) VYER.push(["logg", "Loggen"]);
 if (DATA.beslut.length) VYER.push(["beslut", "Beslut"]);
 VYER.push(["arenden", "Ärenden"]);
 let vy = "solfjadern", vald = stamfar, mitt = urfader, ort = null, jamfor = "";
+let funnen = null, hittare = null;
+const hittaNod = document.createElement("div");
+hittaNod.className = "hitta";
+hittaNod.innerHTML = '<input type="search" placeholder="Hitta i vyn" autocomplete="off" aria-label="Hitta en person i den här vyn"><ul class="traffar"></ul><div class="svar" role="status" hidden></div>';
 const dolda = new Set();
 
 function valj(id, {fran, oppna = true} = {}) {
@@ -452,6 +482,7 @@ function visaDirekta() {
 }
 function visa(v) {
   vy = v;
+  funnen = null; hittaNod.querySelector("input").value = ""; hittaNod.querySelector("ul").innerHTML = ""; hittaNod.querySelector(".svar").hidden = true;
   if (v === "solfjadern" && lys) visaDirekta();
   if (v === "tidslinje" && lys) tidlage.visaVald = true;
   if (v === "familj") tradlage.visaVald = true, linjeRot = vald, linjelage.lada = null, linjelage.visaVald = true;
@@ -461,7 +492,12 @@ function visa(v) {
 }
 function ritaVy() {
   $("#tips").hidden = true;
+  const skrev = document.activeElement === hittaNod.querySelector("input");
+  hittare = null;
   ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, arenden: ritaArenden, beslut: ritaBeslut, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
+  placeraHitta();
+  if (skrev) hittaNod.querySelector("input").focus();
+  if (funnen) hittare?.(funnen, false);
 }
 // vad färgerna och kantlinjerna betyder; i tidslinjen filtrerar grenarna, annars hoppar de till grenen
 function forklaring(filter, extra = "") {
@@ -602,6 +638,31 @@ function ritaFjader(el) {
     }
   };
   zoombar(s, el, ritaEtiketter);
+  hittare = (id, zooma) => {
+    for (const x of s.querySelectorAll(".hittad")) x.remove();
+    let b = bagar.find(x => x.p.id === id), svar = "";
+    if (!b && id !== mitt) {
+      // ingifta står inte i solfjädern: visa den de hör ihop med
+      b = bagar.find(x => partners(id).includes(x.p.id));
+      if (!b) return `${P[id].namn} finns inte i den här solfjädern.`;
+      svar = `${P[id].namn} har ingen egen plats i solfjädern. ${b.p.namn}, som hör ihop med personen, är markerad.`;
+    }
+    s.insertBefore(b ? svg("path", {class: "hittad", d: bage(b.r1, b.r2, b.a1, b.a2)}) : svg("circle", {class: "hittad", r: r0 - 4}), etiketter);
+    if (zooma) {
+      const ruta = s.getBoundingClientRect(), sida = Math.min(ruta.width, ruta.height);
+      let cx = 0, cy = 0, bredd = r0 * 4;
+      if (b) {
+        [cx, cy] = pt((b.r1 + b.r2) / 2, (b.a1 + b.a2) / 2).map(Number);
+        // bildpunkter per enhet: så att namnet ryms i bågen, men ringen inte fyller hela rutan
+        const k = Math.min(Math.max(44 / ((b.a2 - b.a1) * b.r1), 170 / w), sida * .7 / w);
+        bredd = Math.min(HELA[2], Math.max(30, sida / k));
+      }
+      fjaderLada = [cx - bredd / 2, cy - bredd / 2, bredd, bredd];
+      s.setAttribute("viewBox", fjaderLada.join(" "));
+      ritaEtiketter();
+    }
+    return svar;
+  };
   const andra = rotter.filter(r => r !== harstamning(mitt)[0]);
   const utan = ALLA.filter(p => !p.foraldrar.length && !p.barn.length && !p.make.length);
   el.insertAdjacentHTML("beforeend",
@@ -721,6 +782,13 @@ function ritaFamilj(el) {
     ${barnled(p)}
   </div>`;
   dragLinjer();
+  hittare = (id, zooma) => {
+    for (const x of el.querySelectorAll(".hittad")) x.classList.remove("hittad");
+    const traffar = [...el.querySelectorAll(`#familj [data-p="${id}"]`)];
+    if (!traffar.length) return `${P[id].namn} finns inte bland de närmaste till ${p.namn}.`;
+    for (const x of traffar) x.classList.add("hittad");
+    if (zooma) traffar[0].scrollIntoView({block: "center", inline: "nearest"});
+  };
 }
 /* strecket mellan förälder och barn, med mjuka hörn: ner från förälderns ruta, längs raden my och ner till barnet */
 const HORN = 18;
@@ -983,6 +1051,17 @@ function ritaTrad(el) {
   else if (!lage.lada) visaAllt();
   else satt();
   lage.visaVald = false;
+  hittare = (id, zooma) => {
+    for (const x of duk.querySelectorAll(".hittad")) x.classList.remove("hittad");
+    const traffar = [...duk.querySelectorAll(`.kort[data-p="${id}"]`)];
+    if (!traffar.length) return `${P[id].namn} finns inte i den här släktlinjen.`;
+    for (const x of traffar) x.classList.add("hittad");
+    if (zooma) {
+      const ruta = traffar.find(x => !x.classList.contains("gift")) || traffar[0], [b, h] = matt(), [x, y] = plats(ruta);
+      lage.lada = [x + RUTB / 2 - b / 2, y + ruta.offsetHeight / 2 - h / 2, b, h];
+      satt();
+    }
+  };
 
   const punkt = (cx, cy) => {
     const r = s.getBoundingClientRect(), [x, y, b] = lage.lada, k = b / matt()[0];
@@ -1050,8 +1129,9 @@ function ritaTid(el) {
     const rad = (p, i) => {
       const slut = p.dy || Math.min(NU, p.fy + 55), y = i * h + 3;
       const ljus = direkt && direkt.has(p.id);
-      const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : "") + (!direkt ? "" : ljus ? " ljus" : " dov"), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
+      const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : "") + (p.id === funnen ? " hittad" : "") + (!direkt ? "" : ljus ? " ljus" : " dov"), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
       g.append(svg("rect", {x: x(p.fy), y, width: B - x(p.fy), height: h, fill: "transparent"}));
+      if (p.id === funnen) g.append(svg("rect", {class: "hittad", x: x(p.fy) - 4, y: y - 1, width: Math.max(12, x(slut) - x(p.fy)) + 8, height: h + 2, rx: 5}));
       const tjock = ljus ? Math.max(3, stapel) : stapel;
       g.append(svg("rect", {x: x(p.fy), y: y + (h - tjock) / 2, width: Math.max(2, x(slut) - x(p.fy)), height: tjock, rx: Math.min(4, tjock / 2), class: p.gransk && namnges ? "flaggad " + p.gransk : "", style: p.dy ? `fill:${farg(p.id)}` : `fill:url(#ton-${gren[p.id]})`}));
       if (namnges) {
@@ -1109,6 +1189,17 @@ function ritaTid(el) {
     // rullningslisten ska gå att dra i som vanligt
     ejHar: e => { const [x, y] = i(e.clientX, e.clientY); return x > ruta.clientWidth || y > ruta.clientHeight; }
   });
+  hittare = (id, zooma) => {
+    const rad = folk.findIndex(p => p.id === id);
+    if (rad < 0) return P[id].fy ? `${P[id].namn} är dold av filtret. Slå på ${GRENAR[gren[id]][0]} ovanför för att se personen.` : `${P[id].namn} saknar födelseår och finns därför inte i tidslinjen.`;
+    if (zooma) {
+      tidlage.z = Math.max(1.2, tidlage.z); rita();
+      ruta.scrollTop = rad * h + AXEL - ruta.clientHeight / 2;
+      ruta.scrollLeft = (P[id].fy - min) / (max - min) * B - ruta.clientWidth / 3;
+      tidlage.x = ruta.scrollLeft; tidlage.y = ruta.scrollTop;
+    }
+    fyll(true);
+  };
   el.querySelectorAll("[data-tz]").forEach(b => b.onclick = () => {
     if (b.dataset.tz === "hela" || b.dataset.tz === "start") tidlage.z = b.dataset.tz === "hela" ? zmin : 1, rita(), ruta.scrollTo(0, 0), fyll(true);
     else zooma(b.dataset.tz === "in" ? 1 / .65 : .65);
@@ -1455,29 +1546,56 @@ $("#forslag-form").addEventListener("submit", e => {
 const tvetydig = p => ALLA.some(x => x !== p && x.namn === p.namn && (!ar(x) || !ar(p) || ar(x) === ar(p)));
 const foralder = p => tvetydig(p) && P[huvud[p.id] || p.foraldrar[0]]?.namn || "";
 const valnamn = p => p.titel + (foralder(p) ? " · förälder: " + foralder(p) : "");
-let markerad = 0;
-function sok() {
-  const q = norm($("#sok").value.trim()), ul = $("#traffar");
-  if (!q) { ul.innerHTML = ""; return; }
-  const ord = q.split(/\s+/);
-  const t = ALLA.filter(p => ord.every(o => norm(p.titel + " " + p.orter.join(" ") + " " + (p.fy || "")).includes(o)))
-    .sort((a, b) => norm(b.titel).startsWith(q) - norm(a.titel).startsWith(q) || (a.fy || 9999) - (b.fy || 9999)).slice(0, 20);
-  markerad = 0;
-  ul.innerHTML = t.map((p, i) => `<li><button data-sok="${p.id}" class="${i ? "" : "vald"}"><b style="font-weight:inherit">${esc(p.namn)}${foralder(p) ? `<small>Förälder: ${esc(foralder(p))}</small>` : ""}</b><span>${ar(p)}</span></button></li>`).join("") || `<li class="hjalp">Ingen träff. Prova en del av namnet.</li>`;
+function sokfalt(input, ul, attr, valt) {
+  let markerad = 0;
+  const sok = () => {
+    const q = norm(input.value.trim());
+    if (!q) { ul.innerHTML = ""; return; }
+    const ord = q.split(/\s+/);
+    const t = ALLA.filter(p => ord.every(o => norm(p.titel + " " + p.orter.join(" ") + " " + (p.fy || "")).includes(o)))
+      .sort((a, b) => norm(b.titel).startsWith(q) - norm(a.titel).startsWith(q) || (a.fy || 9999) - (b.fy || 9999)).slice(0, 20);
+    markerad = 0;
+    ul.innerHTML = t.map((p, i) => `<li><button type="button" data-${attr}="${p.id}" class="${i ? "" : "vald"}"><b style="font-weight:inherit">${esc(p.namn)}${foralder(p) ? `<small>Förälder: ${esc(foralder(p))}</small>` : ""}</b><span>${ar(p)}</span></button></li>`).join("") || `<li class="hjalp">Ingen träff. Prova en del av namnet.</li>`;
+  };
+  input.addEventListener("input", sok);
+  input.addEventListener("keydown", e => {
+    const b = [...ul.querySelectorAll("button")];
+    if (e.key === "Escape") { input.value = ""; input.dispatchEvent(new Event("input")); }
+    if (!b.length) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault(); b[markerad].classList.remove("vald");
+      markerad = (markerad + (e.key === "ArrowDown" ? 1 : b.length - 1)) % b.length;
+      b[markerad].classList.add("vald"); b[markerad].scrollIntoView({block: "nearest"});
+    }
+    if (e.key === "Enter") valt(b[markerad].dataset[attr]);
+  });
 }
 function valjTraff(id) { $("#sok").value = ""; $("#traffar").innerHTML = ""; tidlage.visaVald = tradlage.visaVald = true; linjeRot = id; linjelage.lada = null; linjelage.visaVald = true; if (vy === "kartan") vy = "familj", visa("familj"); valj(id); }
-$("#sok").addEventListener("input", sok);
-$("#sok").addEventListener("keydown", e => {
-  const b = [...document.querySelectorAll("#traffar button")];
-  if (e.key === "Escape") { $("#sok").value = ""; sok(); }
-  if (!b.length) return;
-  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-    e.preventDefault(); b[markerad].classList.remove("vald");
-    markerad = (markerad + (e.key === "ArrowDown" ? 1 : b.length - 1)) % b.length;
-    b[markerad].classList.add("vald"); b[markerad].scrollIntoView({block: "nearest"});
-  }
-  if (e.key === "Enter") valjTraff(b[markerad].dataset.sok);
+sokfalt($("#sok"), $("#traffar"), "sok", valjTraff);
+
+/* sökningen i vyn: zoomar till personen och markerar den, utan att ändra vem som är vald,
+   solfjäderns mitt, släktlinjen eller filtren. Varje vy sätter hittare när den ritas. */
+const hittaFalt = hittaNod.querySelector("input"), hittaLista = hittaNod.querySelector("ul"), hittaSvar = hittaNod.querySelector(".svar");
+function hitta(id) {
+  funnen = id; hittaFalt.value = P[id].namn; hittaLista.innerHTML = "";
+  const svar = hittare?.(id, true) || "";
+  hittaSvar.hidden = !svar;
+  // erbjud hela trädet, där alla finns, men byt inte vy av sig självt
+  hittaSvar.innerHTML = svar && esc(svar) + (vy === "familj" && familjLage === "hela" ? "" : ` <button type="button" data-hittatrad="${id}">Visa i Hela trädet</button>`);
+  hittaFalt.blur();
+}
+sokfalt(hittaFalt, hittaLista, "hitta", hitta);
+// tömt fält tar bort markeringen
+hittaFalt.addEventListener("input", () => {
+  hittaSvar.hidden = true;
+  if (!hittaFalt.value && funnen) { funnen = null; const y = $("#vy").scrollTop; ritaVy(); $("#vy").scrollTop = y; hittaFalt.focus(); }
 });
+function placeraHitta() {
+  if (!["solfjadern", "familj", "tidslinje"].includes(vy)) return;
+  const rad = $("#vy .zoomyta > .rad.zoom");
+  hittaNod.classList.toggle("fri", !rad);
+  if (rad) rad.prepend(hittaNod); else $("#vy .val")?.after(hittaNod);
+}
 
 /* ---------- klick ---------- */
 document.addEventListener("click", e => {
@@ -1486,8 +1604,9 @@ document.addEventListener("click", e => {
     // på små skärmar ligger kortet över listan
     if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
   }
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],[data-hitta],[data-hittatrad],#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
+  if (!e.target.closest(".hitta")) hittaLista.innerHTML = "", hittaSvar.hidden = true;
   if (!t) return;
   const d = t.dataset;
   if (t.tagName === "A") e.preventDefault();
@@ -1517,6 +1636,8 @@ document.addEventListener("click", e => {
     const y = $("#vy").scrollTop; ritaVy(); return void ($("#vy").scrollTop = y);
   }
   if (d.sok) return valjTraff(d.sok);
+  if (d.hitta) return hitta(d.hitta);
+  if (d.hittatrad) { familjLage = "hela"; visa("familj"); return hitta(d.hittatrad); }
   if (d.v) return visa(d.v);
   if (d.mitt) { mitt = d.mitt; return valj(d.mitt, {fran: "fjader", oppna: false}); }
   if (d.upp !== undefined) { if (d.upp) mitt = d.upp; return valj(d.upp || d.id, {fran: "fjader", oppna: !d.upp}); }
