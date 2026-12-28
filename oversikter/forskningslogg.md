@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Hovas församlingsbok, sida 580
+
+På sida 580 i Hova A II a:12 (bild 132) står [Per Adolf Birath](../personer/per-adolf-birath-1878-1956.md) (f. 19/10 1878), hustrun [Elin Maria Karlsson](../personer/elin-maria-karlsson-1879.md) (f. 18/9 1879) och barnen Gustaf Evert, Gunhild Linnea, [Erik Ivar](../personer/erik-ivar-birath-1911.md) (f. 6/11 1911), Valborg Viktoria och Karl Sixten Göte. Alla födelsedatum är nu fullständiga. Erik Ivar född 1911 är en annan än Erik Ivar född 1887. Raden för Mary Sofia Persson är överstruken och oklar och är inte inlagd. Ett beslut finns i [beslut/](../beslut/2026-12-28-hova-sida-580.md).
+
 ### Hovas församlingsbok, sida 705
 
 På sida 705 i Hova A II a:12 (bild 250) står [Per Johan Augustsson](../personer/per-johan-augustsson-1882.md) med hustrun [Elin Maria Birath](../personer/elin-maria-birath-1891.md) och barnen. Här är hennes födelsedag tydlig, 19/9 1891, medan dagen var överstruken på sida 617. Alice Matildas födelsemånad går inte att avgöra här, så 2/8 1914 står kvar som möjlig. Ett beslut finns i [beslut/](../beslut/2026-12-28-hova-sida-705.md).

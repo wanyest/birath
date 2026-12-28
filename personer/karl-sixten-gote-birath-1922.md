@@ -6,17 +6,18 @@ sources:
   - id: folk-1930-130707808
     resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130707808&tab=post#tab"
     title: "Folkräkningen 1930, Karl Sixten Göte Birath"
+  - id: hova-aiia12-bild-132
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00132"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 132 (sida 580)"
 generation: "IX"
-fodd: "1922"
+fodd: "1922-05-19"
 dod: ""
-granskning: "webb"
-arende: "65"
 ---
 
 ## Grunddata
 
 - **Generation:** IX
-- **Född:** 1922[^folk-1930-130707808]
+- **Född:** 1922-05-19[^hova-aiia12-bild-132]
 - **Död:** —
 - **Föräldrar:** [Per Adolf Birath (1878 - 1956)](per-adolf-birath-1878-1956.md)[^folk-1930-130707808], [Elin Maria Karlsson (1879 - )](elin-maria-karlsson-1879.md)[^folk-1930-130707808]
 - **Make/Maka:** —
@@ -29,10 +30,11 @@ Barn till Per Adolf Birath och Elin Maria Karlsson.[^folk-1930-130707808]
 
 Folkräkningen anger bara förnamnen. Efternamnet följer faderns.[^folk-1930-130707808]
 
+## Bilder
+
+- ![Församlingsboken: Per Adolf Birath, hustrun Elin Maria född Karlsson och barnen. Hova A II a:12, sida 580.](../bilder/hova-1926-sida-580-per-adolf-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00132)
+
 ## Uppgifter från nätet
 
 - Obekräftat: folkräkningen anger födelseåret 1922 och Hova som födelseförsamling (avskrift: Folkräkningen, Riksarkivet).[^folk-1930-130707808]
-
-## Att granska
-
-- Uppgifterna kommer från folkräkningen och är inte kontrollerade mot kyrkboken.[^folk-1930-130707808]
+- Bekräftar: Karl Sixten Göte, son i hushållet, född 19/5 1922 i Hova (original: Hova A II a:12, sida 580).[^hova-aiia12-bild-132]
