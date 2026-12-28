@@ -12,6 +12,14 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Torsö C:3: Johannes Nilsson 1823, Nils Nilsson 1787 och Stina Andersdotter 1789 lästa i original
+
+- **Johannes Nilsson**, född 17/6 och döpt 18/6 1823, son till Nils Nilsson och Stina Andersdotter, mamman 34 år (Torsö C:3, bild 138). Bekräftat, se [beslutet](../beslut/2026-12-28-torso-johannes-nilsson-1823.md).
+- **Nils Nilsson**, född 7/5 och döpt 9/5 1787, son till Nils Andersson och Ingrid, mamman 36 år (bild 59). Bekräftat, se [beslutet](../beslut/2026-12-28-torso-nils-nilsson-1787.md). Moderns efternamn är förkortat.
+- **Stina Andersdotter**, född och döpt 8/11 1789 i Nolby, föräldrarna förkortade som "And. Sv." och "Maria Er.", 43 år (bild 66). Bekräftat för datum och ort, se [beslutet](../beslut/2026-12-28-torso-stina-andersdotter-1789.md). Föräldrarna är inte säkert lästa.
+- Åldrarna stämmer: Nils 36 år och Stina 34 år vid sonens dop 1823 passar med deras födelseår 1787 och 1789.
+- Torsö C:3 (1762–1828) ligger i skanningen C0052940, med årsindex: 1787 börjar på bild 58, 1789 på bild 63 och 1823 på bild 137.
+
 ### Hova C:6: Eva Stina Nilsdotter 1817 bekräftad
 
 - **Eva Stina Nilsdotter**, född 9/9 och döpt 11/9 1817, dotter till Nils Andersson och Brita Svensdotter, 37 år, i Kullen (Hova C:6, bild 26, högersidan, sista raden). Bekräftat. Föräldrarna är nya personer: [Nils Andersson](../personer/nils-andersson-kullen.md) och [Brita Svensdotter](../personer/brita-svensdotter-kullen.md). [Beslut](../beslut/2026-12-28-hova-eva-stina-1817.md).
