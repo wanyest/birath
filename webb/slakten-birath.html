@@ -699,11 +699,6 @@ function ritaFjader(el) {
   };
   // ingifta går till den de hör ihop med, som vid sökning
   tillVald = vald === mitt || bagar.some(x => x.p.id === vald || partners(vald).includes(x.p.id)) ? () => hittare(vald, true) : null;
-  const andra = rotter.filter(r => r !== harstamning(mitt)[0]);
-  const utan = ALLA.filter(p => !p.foraldrar.length && !p.barn.length && !p.make.length);
-  el.insertAdjacentHTML("beforeend",
-    (andra.length ? `<p class="hjalp">Andra träd i materialet, till exempel ingiftas förfäder och grenar utan känd koppling:</p><div class="lista">${andra.map(r => `<button class="bricka" data-mitt="${r}" style="--c:${farg(r)}">${esc(P[r].namn)} med ${antalAttlingar(r)} ättlingar</button>`).join("")}</div>` : "") +
-    (utan.length ? `<p class="hjalp">Personer utan kända släktband:</p><div class="lista">${utan.map(p => bricka(p.id)).join("")}</div>` : ""));
 }
 
 /* hjul, drag och nyp, gemensamt för solfjädern och tidslinjen.
@@ -780,7 +775,8 @@ function zoombar(s, el, etiketter) {
     }
   });
   el.querySelectorAll("[data-fz]").forEach(b => b.onclick = () => {
-    if (b.dataset.fz === "hela") fjaderLada = [...HELA], visaLada();
+    if (b.dataset.fz === "hela" && mitt !== urfader) mitt = urfader, ritaVy();
+    else if (b.dataset.fz === "hela") fjaderLada = [...HELA], visaLada();
     else zooma(b.dataset.fz === "in" ? .65 : 1 / .65);
   });
   ritaOm = etiketter;
@@ -1640,7 +1636,7 @@ document.addEventListener("click", e => {
     // på små skärmar ligger kortet över listan
     if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
   }
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],[data-hitta],[data-hittatrad],#gavald,#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],[data-hitta],[data-hittatrad],#gavald,#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!e.target.closest(".hitta")) hittaLista.innerHTML = "", hittaSvar.hidden = true;
   if (!t) return;
@@ -1679,7 +1675,6 @@ document.addEventListener("click", e => {
   if (d.hitta) return hitta(d.hitta);
   if (d.hittatrad) { familjLage = "hela"; visa("familj"); return hitta(d.hittatrad); }
   if (d.v) return visa(d.v);
-  if (d.mitt) { mitt = d.mitt; return valj(d.mitt, {fran: "fjader", oppna: false}); }
   if (d.upp !== undefined) { if (d.upp) mitt = d.upp; return valj(d.upp || d.id, {fran: "fjader", oppna: !d.upp}); }
   if (d.id) { if (d.id === vald && tradbarn[d.id]) mitt = d.id; return valj(d.id, {fran: "fjader"}); }
   if (d.p) {
