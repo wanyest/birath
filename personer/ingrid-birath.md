@@ -9,6 +9,9 @@ sources:
   - id: mariestadaiia12-bild-194
     resource: "https://sok.riksarkivet.se/bildvisning/00074680_00194"
     title: "Riksarkivet: Mariestad A II a:12 (SE/GLA/13361/A II a/12), bild 194 (sida 822a)"
+  - id: anders
+    resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman"
 generation: "IX"
 fodd: "1929-07-05"
 dod: ""
