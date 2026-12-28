@@ -30,17 +30,18 @@ sources:
   - id: folk-1930-130707808
     resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130707808&tab=post#tab"
     title: "Folkräkningen 1930, Karl Sixten Göte Birath"
+  - id: hova-aiia12-bild-132
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00132"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 132 (sida 580)"
 generation: "VIII"
-fodd: "1879"
+fodd: "1879-09-18"
 dod: ""
-granskning: "webb"
-arende: "65"
 ---
 
 ## Grunddata
 
 - **Generation:** VIII
-- **Född:** 1879[^folk-1930-130707804][^folk-1910-126588064]
+- **Född:** 1879-09-18[^hova-aiia12-bild-132]
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** [Per Adolf Birath (1878 - 1956)](per-adolf-birath-1878-1956.md)[^folk-1930-130707804][^folk-1910-126588064]
@@ -64,10 +65,11 @@ Gift 1902 med Per Adolf Birath.[^folk-1930-130707804][^folk-1910-126588064]
 5. [Valborg Viktoria Birath (1915 - )](valborg-viktoria-birath-1915.md)[^folk-1930-130707807]
 6. [Karl Sixten Göte Birath (1922 - )](karl-sixten-gote-birath-1922.md)[^folk-1930-130707808]
 
+## Bilder
+
+- ![Församlingsboken: Per Adolf Birath, hustrun Elin Maria född Karlsson och barnen. Hova A II a:12, sida 580.](../bilder/hova-1926-sida-580-per-adolf-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00132)
+
 ## Uppgifter från nätet
 
 - Obekräftat: folkräkningen anger födelseåret 1879 och Hova som födelseförsamling (avskrift: Folkräkningen, Riksarkivet).[^folk-1930-130707804][^folk-1910-126588064]
-
-## Att granska
-
-- Uppgifterna kommer från folkräkningen och är inte kontrollerade mot kyrkboken.[^folk-1930-130707804][^folk-1910-126588064]
+- Bekräftar: Elin Maria Birath född Karlsson, född 18/9 1879 i Hova, hustru till Per Adolf Birath (original: Hova A II a:12, sida 580).[^hova-aiia12-bild-132]

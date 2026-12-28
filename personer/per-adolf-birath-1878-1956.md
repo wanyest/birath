@@ -39,6 +39,9 @@ sources:
   - id: folk-1930-130707808
     resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130707808&tab=post#tab"
     title: "Folkräkningen 1930, Karl Sixten Göte Birath"
+  - id: hova-aiia12-bild-132
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00132"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 132 (sida 580)"
 generation: "VIII"
 fodd: "1878-10-19"
 dod: "1956-07-28"
@@ -75,6 +78,7 @@ Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac8-bild-13][^hovaai8-
 
 - ![Födelseboken 1878: Pehr Adolf, son till smeden Karl Gustaf Birath och Johanna Johansdotter. Hova C:8, bild 13.](../bilder/hova-1878-per-adolf-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017851_00013)
 - ![Husförhörslängden 1870–1884: smeden Karl Gustaf Birath, Johanna Johansdotter och de sju första barnen i Västerhemtorp. Hilma Kristina är struken, död 30/4 1882. Hova A I/8, bild 50.](../bilder/hova-1870-familjen-birath-husforhor.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050754_00050)
+- ![Församlingsboken: Per Adolf Birath, hustrun Elin Maria född Karlsson och barnen. Hova A II a:12, sida 580.](../bilder/hova-1926-sida-580-per-adolf-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00132)
 
 ## Uppgifter från nätet
 
@@ -83,3 +87,4 @@ Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac8-bild-13][^hovaai8-
 - Bekräftar: husförhörslängden har samma födelsedatum, i Hova (original: Hova A I/8, [bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050)).[^hovaai8-bild-50]
 - Obekräftat: dödsdatumet kommer enligt [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1817&tree=3) från Sveriges dödbok. Vi har inte sett det själva.[^cashol-1817]
 - Tillägg: gift 1902 med [Elin Maria Karlsson (1879 - )](elin-maria-karlsson-1879.md). Barnen i folkräkningen är inte kontrollerade mot kyrkboken. Församlingsbokens sida 580 (avskrift: Folkräkningen 1930, Riksarkivet).[^folk-1930-130707803]
+- Bekräftar: Per Adolf Birath, född 19/10 1878 i Hova, yrkesbeteckning smed (ordet efter är svårläst), flyttade enligt anteckningen till sida 723. Familjen på sidan är hustrun Elin Maria och sex barn. En rad för en Mary Sofia Persson (f. 12/4 1926) är överstruken och hennes släktskap är oklar, så hon är inte inlagd (original: Hova A II a:12, sida 580).[^hova-aiia12-bild-132]

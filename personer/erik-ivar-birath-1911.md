@@ -9,11 +9,12 @@ sources:
   - id: dodbok
     resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Sveriges dödbok 1947–2006 via Släktdata"
+  - id: hova-aiia12-bild-132
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00132"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 132 (sida 580)"
 generation: "IX"
 fodd: "1911-11-06"
 dod: ""
-granskning: "webb"
-arende: "65"
 ---
 
 ## Grunddata
@@ -30,11 +31,12 @@ arende: "65"
 
 Barn till Per Adolf Birath och Elin Maria Karlsson.[^folk-1930-130707806]
 
+## Bilder
+
+- ![Församlingsboken: Per Adolf Birath, hustrun Elin Maria född Karlsson och barnen. Hova A II a:12, sida 580.](../bilder/hova-1926-sida-580-per-adolf-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00132)
+
 ## Uppgifter från nätet
 
 - Obekräftat: folkräkningen anger födelseåret 1911 och Hova som födelseförsamling (avskrift: Folkräkningen, Riksarkivet).[^folk-1930-130707806]
 - Tillägg: född 6/11 1911 (Sveriges dödbok via Släktdata).[^dodbok]
-
-## Att granska
-
-- Uppgifterna kommer från folkräkningen och är inte kontrollerade mot kyrkboken.[^folk-1930-130707806]
+- Bekräftar: Erik Ivar, son i hushållet, född 6/11 1911 i Hova. Han är inte densamma som Erik Ivar född 1887 (original: Hova A II a:12, sida 580).[^hova-aiia12-bild-132]
