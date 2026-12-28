@@ -12,6 +12,14 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kvistbro C:3: fyra födslar lästa i original
+
+- **Catharina Larsdotter**, född 22/3 1770 i Hiboda, dotter till Lars Jönsson och Ellika Jönsdotter (bild 125, vänstra sidan, rad 10). Bekräftat. [Beslut](../beslut/2026-12-28-kvistbro-catharina-larsdotter-1770.md).
+- **Lars Persson**, född 20/2 och döpt 22/2 1747 (bild 10). Troligt: datum och förnamn stämmer, men föräldrarna går inte att läsa. [Beslut](../beslut/2026-12-28-kvistbro-lars-persson-1747.md).
+- **Catharina Gustafsdotter**, född 7/6 och döpt 11/6 1749, hemmanet Gulberg (bild 24). Troligt: faderns förnamn ser ut att vara Gustaf, resten är svårläst. [Beslut](../beslut/2026-12-28-kvistbro-catharina-gustafsdotter-1749.md).
+- **Ola Andersson**, född 4/12 1777 enligt cashol.se. Obelagt: december 1777 har fyra rader (bild 132) och ingen är Ola eller född den 4:e. Resten av 1777 är inte genomläst. [Beslut](../beslut/2026-12-28-kvistbro-ola-andersson-1777.md).
+- Årsindex i Kvistbro C:3 (batch C0000823): 1770–1771 börjar på bild 125, 1777–1778 på bild 131. Bild 132 har hela slutet av 1777.
+
 ### Amnehärad C:4: Nils Persson 1782 bekräftad, Johannes Nilsson 1809 saknas
 
 - **Nils Persson**, född 14/7 och döpt 16/7 1782, son till Per Larsson och Kerstin Nilsdotter (C:4 bild 111, 1782 står på högersidan; Nils är sista raden på sidan). Bekräftat, och därmed namnges föräldrarna i originalet. [Beslut](../beslut/2026-12-28-amneharad-nils-1782.md).
