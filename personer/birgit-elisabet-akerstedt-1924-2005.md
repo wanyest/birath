@@ -20,7 +20,7 @@ arende: "37"
 - **Död:** 2005-07-08[^cashol-1810]
 - **Föräldrar:** —
 - **Make/Maka:** [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^cashol-1810]
-- **Barn:** [Håkan Birath (1951 - 1996)](hakan-birath.md)[^cashol-1810], [Kristina Birath](kristina-birath-herberts-dotter.md)[^cashol-1810]
+- **Barn:** [Håkan Birath (1951 - 1996)](hakan-birath.md)[^cashol-1810], [Kristina Birath (1948 - )](kristina-birath-herberts-dotter.md)[^cashol-1810]
 - **Födelseort:** Göteborg[^cashol-1810]
 
 ## Beskrivning
@@ -34,7 +34,7 @@ Gift med Herbert Birath. 2 kända barn.[^cashol-1810]
 ## Barn
 
 1. [Håkan Birath (1951 - 1996)](hakan-birath.md)[^cashol-1810]
-2. [Kristina Birath](kristina-birath-herberts-dotter.md)[^cashol-1810]
+2. [Kristina Birath (1948 - )](kristina-birath-herberts-dotter.md)[^cashol-1810]
 
 ## Uppgifter från nätet
 

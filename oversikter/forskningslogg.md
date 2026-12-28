@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kristina, Herberts dotter
+
+Anders uppger att [Kristina Birath](../personer/kristina-birath-herberts-dotter.md), dotter till Herbert (f. 1921), är född 1948. Hon är inte den [Christina Birath](../personer/christina-birath-1961.md) som står som osäker i ärende #37: Christina är dotter till Gert i Carl Ludwig-grenen och står med födelseår 1961. Två beslut är skrivna i [beslutsloggen](../beslut/index.md). Frågan om Christina 1961 är fortfarande öppen.
+
 ### Nya uppgifter från Anders
 
 Anders gav datum och namn som ändrar flera personer. [Lovisa Westman](../personer/lovisa-olofs-dotter.md) är född 2013-01-01 och [Philip Westman](../personer/philip-westman.md) 2015-07-02, och [Hjalmar Westman](../personer/hjalmar-olofs-son.md) är född 2016. [Ingegerd Violet](../personer/inga-birath-erik-ivars-dotter.md), som kallas Inga, och [Marie](../personer/marie-birath.md), född 1933, är bekräftade av honom. Han uppger också att [Erik Ivar](../personer/erik-ivar-birath-1887.md) hade ett nionde barn, Aina, född före äktenskapet och död vid ungefär fem års ålder. Hon är [Rut Aina Eugenia Johansson](../personer/rut-aina-eugenia-johansson-1913-1918.md), vars födelseår i cashol.se (1913) skiljer sig från Anders minne (1914 eller 1915). Datumen är inte kontrollerade mot original. Fyra beslut är skrivna i [beslutsloggen](../beslut/index.md), och frågorna i ärende #37 om Inga, Marie och Lovisa är avbockade.
