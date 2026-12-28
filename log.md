@@ -1,5 +1,8 @@
 # Aktivitetslogg
 
+## 2026-12-28
+* **000061 Uppgifter från Anders**: Lovisa (2013-01-01), Hjalmar och Philip (2015-07-02) heter Westman. [Ingegerd Violet](personer/inga-birath-erik-ivars-dotter.md) och [Marie](personer/marie-birath.md) bekräftade, och [Aina](personer/rut-aina-eugenia-johansson-1913-1918.md) är Erik Ivars dotter. Fyra beslut i [beslut](beslut/index.md) (ärende #37).
+
 ## 2026-12-27
 * **000060 Beslutsloggen**: ny mapp [beslut](beslut/index.md) med en post per beslut, 107 poster skrivna i efterhand. Webbsidan har fliken Beslut och visar besluten på varje person. `underhall/kontrollera_beslut.py` varnar för ändringar som saknar beslut. Inga släktuppgifter har ändrats.
 * **000059 Lundins barn**: sex barn till [Anna Lovisa Birath](personer/anna-lovisa-birath-1869.md) ur folkräkningen 1890–1910 (ärende #36).
