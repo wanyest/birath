@@ -461,7 +461,7 @@ VYER.push(["arenden", "Ärenden"]);
 let vy = "solfjadern", vald = stamfar, mitt = urfader, ort = null, jamfor = "";
 let funnen = null, hittare = null;
 // sätts av den vy som kan visa den valda personen; knappen i personkortet använder den
-let tillVald = null;
+let tillVald = null, varforInte = "";
 const hittaNod = document.createElement("div");
 hittaNod.className = "hitta";
 hittaNod.innerHTML = '<input type="search" placeholder="Hitta i vyn" autocomplete="off" aria-label="Hitta en person i den här vyn"><ul class="traffar"></ul><div class="svar" role="status" hidden></div>';
@@ -491,7 +491,7 @@ function visa(v) {
 function ritaVy() {
   $("#tips").hidden = true;
   const skrev = document.activeElement === hittaNod.querySelector("input");
-  hittare = null; tillVald = null;
+  hittare = null; tillVald = null; varforInte = "";
   ({solfjadern: ritaFjader, familj: ritaTrad, tidslinje: ritaTid, kartan: ritaKarta, arenden: ritaArenden, beslut: ritaBeslut, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
   placeraHitta();
   if (skrev) hittaNod.querySelector("input").focus();
@@ -502,9 +502,11 @@ function ritaVy() {
 function visaTillVald() {
   const k = $("#gavald");
   if (k) {
-    const galler = vy === "solfjadern" || vy === "familj";
+    const galler = ["solfjadern", "familj", "tidslinje"].includes(vy);
     k.hidden = !galler; k.disabled = !tillVald;
-    k.title = tillVald ? "Visa personen i vyn till vänster" : "Personen finns inte i den här vyn";
+    const varfor = varforInte || "Personen finns inte i den här vyn.";
+    k.title = tillVald ? "Visa personen i vyn till vänster" : varfor;
+    $("#gavald-inte").textContent = varfor;
     $("#gavald-inte").hidden = !galler || !!tillVald;
   }
   ritaLinaSnart();
@@ -1233,6 +1235,8 @@ function ritaTid(el) {
     }
     fyll(true);
   };
+  if (folk.some(p => p.id === vald)) tillVald = () => hittare(vald, true);
+  else varforInte = P[vald].fy ? `Personen är dold av filtret. Slå på ${GRENAR[gren[vald]][0]} ovanför tidslinjen.` : "Personen saknar födelseår och finns inte i tidslinjen.";
   el.querySelectorAll("[data-tz]").forEach(b => b.onclick = () => {
     if (b.dataset.tz === "hela" || b.dataset.tz === "start") tidlage.z = b.dataset.tz === "hela" ? zmin : 1, rita(), ruta.scrollTo(0, 0), fyll(true);
     else zooma(b.dataset.tz === "in" ? 1 / .65 : .65);
