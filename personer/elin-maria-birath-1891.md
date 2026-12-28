@@ -33,15 +33,18 @@ sources:
   - id: hova-aiia12-bild-167
     resource: "https://sok.riksarkivet.se/bildvisning/00101955_00167"
     title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 167 (sida 617)"
+  - id: hova-aiia12-bild-250
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00250"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 250 (sida 705)"
 generation: "IX"
-fodd: "1891"
+fodd: "1891-09-19"
 dod: ""
 ---
 
 ## Grunddata
 
 - **Generation:** IX
-- **Född:** 1891[^folk-1900-110754378][^folk-1910-126587769][^folk-1930-130708196]
+- **Född:** 1891-09-19[^hova-aiia12-bild-250]
 - **Död:** —
 - **Föräldrar:** [Lars Johan Birath (1866 - 1934)](lars-johan-birath-1866-1934.md)[^folk-1900-110754378], [Maria Olivia Gustafsdotter (1871 - )](maria-olivia-gustafsdotter-1871.md)[^folk-1900-110754378]
 - **Make/Maka:** [Per Johan Augustsson (1882 - )](per-johan-augustsson-1882.md)[^folk-1910-126587769][^folk-1930-130708196]
@@ -70,8 +73,10 @@ Gift 1910 med Per Johan Augustsson.[^folk-1910-126587769][^folk-1930-130708196]
 ## Bilder
 
 - ![Församlingsboken: Lars Johan Birath och familj, Per Johan Augustsson och familj. Hova A II a:12, sida 617.](../bilder/hova-1926-sida-617-lars-johan-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00167)
+- ![Församlingsboken: Per Johan Augustsson, hustrun Elin Maria född Birath och barnen. Hova A II a:12, sida 705.](../bilder/hova-1926-sida-705-per-johan-augustsson.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00250)
 
 ## Uppgifter från nätet
 
 - Obekräftat: folkräkningen anger födelseåret 1891 och Hova som födelseförsamling (avskrift: Folkräkningen, Riksarkivet).[^folk-1900-110754378][^folk-1910-126587769][^folk-1930-130708196]
 - Bekräftar: Elin Maria född Birath, hustru till Per Johan Augustsson, född i september 1891 (dagen är överstruken och svårläst, 17 eller 19) och förmodligen i Hova. Boken anger inte hennes föräldrar (original: Hova A II a:12, sida 617).[^hova-aiia12-bild-167]
+- Bekräftar: på sida 705 står Elin Maria, f. Birath, född 19/9 1891, hustru till Per Johan Augustsson. Här är dagen tydlig, till skillnad från sida 617 (original: Hova A II a:12, sida 705).[^hova-aiia12-bild-250]

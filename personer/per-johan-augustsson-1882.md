@@ -36,6 +36,9 @@ sources:
   - id: hova-aiia12-bild-167
     resource: "https://sok.riksarkivet.se/bildvisning/00101955_00167"
     title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 167 (sida 617)"
+  - id: hova-aiia12-bild-250
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00250"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 250 (sida 705)"
 generation: "IX"
 fodd: "1882"
 dod: ""
@@ -71,8 +74,10 @@ Gift 1910 med Elin Maria Birath.[^folk-1910-126587769][^folk-1930-130708196]
 ## Bilder
 
 - ![Församlingsboken: Lars Johan Birath och familj, Per Johan Augustsson och familj. Hova A II a:12, sida 617.](../bilder/hova-1926-sida-617-lars-johan-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00167)
+- ![Församlingsboken: Per Johan Augustsson, hustrun Elin Maria född Birath och barnen. Hova A II a:12, sida 705.](../bilder/hova-1926-sida-705-per-johan-augustsson.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00250)
 
 ## Uppgifter från nätet
 
 - Obekräftat: folkräkningen anger födelseåret 1882 och Hova som födelseförsamling (avskrift: Folkräkningen, Riksarkivet).[^folk-1930-130708195][^folk-1910-126587768]
 - Bekräftar: Per Johan Augustsson, född 13/5 1882 i Hova, med hustrun Elin Maria född Birath och sex barn, flyttade till sida 705. I församlingsboken skrivs barnen Persson, folkräkningen har Augustsson (original: Hova A II a:12, sida 617).[^hova-aiia12-bild-167]
+- Bekräftar: på sida 705 står Per Johan Augustsson, född 13/5 1882 i Hova, med hustrun Elin Maria och barnen Johan Elon (5/3 1913), Alice Matilda (1914), Nils Evert (18/12 1918), Lars Erik (10/2 1926) och Bernt Olov (19/5 1930). Familjen flyttade till sida 716 (original: Hova A II a:12, sida 705).[^hova-aiia12-bild-250]

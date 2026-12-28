@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Hovas församlingsbok, sida 705
+
+På sida 705 i Hova A II a:12 (bild 250) står [Per Johan Augustsson](../personer/per-johan-augustsson-1882.md) med hustrun [Elin Maria Birath](../personer/elin-maria-birath-1891.md) och barnen. Här är hennes födelsedag tydlig, 19/9 1891, medan dagen var överstruken på sida 617. Alice Matildas födelsemånad går inte att avgöra här, så 2/8 1914 står kvar som möjlig. Ett beslut finns i [beslut/](../beslut/2026-12-28-hova-sida-705.md).
+
 ### Hovas församlingsbok, sida 653
 
 På sida 653 i Hova A II a:12 (bild 202) står [Karl Henning Birath](../personer/karl-henning-birath-1872-1951.md) (f. 22/12 1872), hustrun [Anna Lovisa Augustsson](../personer/anna-lovisa-augustsson-1873.md) (f. 24/8 1873 i Lugnås) och barnen [Karl Vilhelm](../personer/karl-vilhelm-birath-1898.md), [Ester Maria](../personer/ester-maria-birath-1905.md), [Karin Linnea](../personer/karin-linnea-birath-1908.md) och [Nils Artur](../personer/nils-artur-birath-1918.md). Alla datum stämmer med folkräkningen. Flyttanteckningarna är för svårlästa och är inte inlagda. Ett beslut finns i [beslut/](../beslut/2026-12-28-hova-sida-653.md).
