@@ -12,6 +12,11 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Hova C:6: Eva Stina Nilsdotter 1817 bekräftad
+
+- **Eva Stina Nilsdotter**, född 9/9 och döpt 11/9 1817, dotter till Nils Andersson och Brita Svensdotter, 37 år, i Kullen (Hova C:6, bild 26, högersidan, sista raden). Bekräftat. Föräldrarna är nya personer: [Nils Andersson](../personer/nils-andersson-kullen.md) och [Brita Svensdotter](../personer/brita-svensdotter-kullen.md). [Beslut](../beslut/2026-12-28-hova-eva-stina-1817.md).
+- Hova C:6 (1815–1866) ligger i skanningen C0050763, med årsindex: 1817 börjar på bild 23 och 1818 på bild 29.
+
 ### Hova C:3: Maria Jansdotter 1789 och Maria Stina 1811 lästa i original
 
 - **Maria Jansdotter**, född 11/3 och döpt 15/3 1789, dotter till Jan Jacobsson och Ingrid Andersdotter, 28 år, i Björtorp (Hova C:3, bild 128, högersidan; mars är ditto från raden ovanför). Bekräftat. De två föräldrarna är nya personer: [Jan Jacobsson](../personer/jan-jacobsson-bjortorp.md) och [Ingrid Andersdotter](../personer/ingrid-andersdotter-bjortorp.md). [Beslut](../beslut/2026-12-28-hova-maria-jansdotter-1789.md).

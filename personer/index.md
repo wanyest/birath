@@ -72,6 +72,8 @@
 * [Sven Birat (1717 - )](sven-birat-1717.md) - Son till Johan Ersson Birat och Britta Nilsdotter.
 * [Jan Jacobsson (Björtorp)](jan-jacobsson-bjortorp.md) - Far till Maria Jansdotter, Björtorp i Hova. Gift med Ingrid Andersdotter.
 * [Ingrid Andersdotter (Björtorp)](ingrid-andersdotter-bjortorp.md) - Mor till Maria Jansdotter, Björtorp i Hova. Gift med Jan Jacobsson.
+* [Nils Andersson (Kullen)](nils-andersson-kullen.md) - Far till Eva Stina Nilsdotter, Kullen i Hova. Gift med Brita Svensdotter.
+* [Brita Svensdotter (Kullen)](brita-svensdotter-kullen.md) - Mor till Eva Stina Nilsdotter, Kullen i Hova. Gift med Nils Andersson.
 
 # Generation V
 
