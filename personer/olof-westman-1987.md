@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Jan Westman](jan-westman.md)[^anders], [Maria Birath Westman (1956 - )](maria-birath-westman.md)[^anders]
 - **Make/Maka:** —
-- **Barn:** [Lovisa (2013 - )](lovisa-olofs-dotter.md)[^anders], [Hjalmar (2016 - )](hjalmar-olofs-son.md)[^anders]
+- **Barn:** [Lovisa Westman (2013 - )](lovisa-olofs-dotter.md)[^anders], [Hjalmar Westman (2016 - )](hjalmar-olofs-son.md)[^anders]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -27,5 +27,5 @@ Son till Jan Westman och Maria Birath Westman. 2 kända barn.[^anders]
 
 ## Barn
 
-1. [Lovisa (2013 - )](lovisa-olofs-dotter.md)[^anders]
-2. [Hjalmar (2016 - )](hjalmar-olofs-son.md)[^anders]
+1. [Lovisa Westman (2013 - )](lovisa-olofs-dotter.md)[^anders]
+2. [Hjalmar Westman (2016 - )](hjalmar-olofs-son.md)[^anders]

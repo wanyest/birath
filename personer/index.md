@@ -495,7 +495,7 @@
 * [Hildur Eriksson (1897 - 1978)](hildur-eriksson-1897-1978.md) - Gift med Sven Birath. 2 kända barn.
 * [Hugo Birath (1893 - )](hugo-birath-1893.md) - Son till Johan Henrik Leander Birath och Johanna Kristina Johansson.
 * [Inga Birath](inga-birath.md) - Dotter till Albert Karl Erik Birath och Anna (från Rättvik).
-* [Inga Birath (1918 - )](inga-birath-erik-ivars-dotter.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
+* [Ingegerd Violet Birath (1918 - )](inga-birath-erik-ivars-dotter.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Inga Wallin](inga-wallin.md) - Gift med Bror Birath. 2 kända barn.
 * [Ingrid Birath (1929 - )](ingrid-birath.md) - Dotter till Erik Ivar Birath och Märta Eugenia Johansson.
 * [Ingrid Johanna Birath (1912 - )](ingrid-johanna-birath-1912.md) - Dotter till Frans Oskar Birath och Johanna Espman.
@@ -698,14 +698,14 @@
 * [Maria Birath (1975 - )](maria-birath-christers-dotter-1975.md) - Dotter till Christer Birath.
 * [Pernilla Birath (1970 - )](pernilla-birath-1970.md) - Dotter till Göran Birath och Christina Hallmans.
 * [Peter Birath (1973 - )](peter-birath-1973.md) - Son till Göran Birath och Christina Hallmans.
-* [Philip Westman](philip-westman.md) - Son till Anders Westman.
+* [Philip Westman (2015 - )](philip-westman.md) - Son till Anders Westman.
 * [Klara](klara-lenas-dotter.md) - Dotter till Lena Alvarsson Birath och Daniel.
 * [Märta](marta-lenas-dotter.md) - Dotter till Lena Alvarsson Birath och Daniel.
 * [Nils](nils-anna-karins-son.md) - Barn till Anna-Karin Birath från ett tidigare förhållande.
 * [Selma](selma-anna-karins-dotter.md) - Barn till Anna-Karin Birath från ett tidigare förhållande.
 * [Ester](ester-anna-karins-dotter.md) - Dotter till Anna-Karin Birath och Jonas.
-* [Hjalmar (2016 - )](hjalmar-olofs-son.md) - Barn till Olof Westman.
-* [Lovisa (2013 - )](lovisa-olofs-dotter.md) - Barn till Olof Westman.
+* [Hjalmar Westman (2016 - )](hjalmar-olofs-son.md) - Barn till Olof Westman.
+* [Lovisa Westman (2013 - )](lovisa-olofs-dotter.md) - Barn till Olof Westman.
 
 # Utan angiven generation
 

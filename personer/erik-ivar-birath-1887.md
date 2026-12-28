@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Erik Ivar Birath (1887 - 1965)"
-description: "Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Johansson. 8 kända barn."
+description: "Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Johansson. 9 kända barn."
 sources:
   - id: blad-29
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=32"
@@ -27,6 +27,9 @@ sources:
   - id: mariestadaiia12-bild-194
     resource: "https://sok.riksarkivet.se/bildvisning/00074680_00194"
     title: "Riksarkivet: Mariestad A II a:12 (SE/GLA/13361/A II a/12), bild 194 (sida 822a)"
+  - id: anders
+    resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman"
 generation: "VIII"
 fodd: "1887-07-31"
 dod: "1965-11-29"
@@ -39,12 +42,12 @@ dod: "1965-11-29"
 - **Död:** 1965-11-29[^cashol-1805]
 - **Föräldrar:** [Karl Gustaf Birath (1842 - 1924)](karl-gustaf-birath-1842.md)[^blad-29][^brev][^hovac8-bild-110][^mariestadaiia12-bild-194], [Johanna Johansdotter (1843 - 1920)](johanna-johansdotter-1843.md)[^blad-29][^brev][^hovac8-bild-110]
 - **Make/Maka:** [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^cashol-1805][^hovaei6-bild-63]
-- **Barn:** [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)[^blad-29][^hovaei6-bild-63][^mariestadaiia12-bild-194], [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^blad-29][^mariestadaiia12-bild-194], [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^blad-29][^mariestadaiia12-bild-194], [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29], [Arne Birath (1930 - )](arne-birath.md)[^blad-29][^mariestadaiia12-bild-194], [Inga Birath (1918 - )](inga-birath-erik-ivars-dotter.md)[^blad-29], [Ingrid Birath (1929 - )](ingrid-birath.md)[^blad-29][^mariestadaiia12-bild-194], [Marie Birath (1933 - )](marie-birath.md)[^blad-29][^cashol-1805][^mariestadaiia12-bild-194]
+- **Barn:** [Erik Gilbert Birath (1916 - 1993)](erik-gilbert-birath.md)[^blad-29][^hovaei6-bild-63][^mariestadaiia12-bild-194], [Herbert Birath (1921 - 1953)](herbert-birath-erik-ivars-son.md)[^blad-29][^mariestadaiia12-bild-194], [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^blad-29][^mariestadaiia12-bild-194], [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29], [Arne Birath (1930 - )](arne-birath.md)[^blad-29][^mariestadaiia12-bild-194], [Ingegerd Violet Birath (1918 - )](inga-birath-erik-ivars-dotter.md)[^blad-29], [Ingrid Birath (1929 - )](ingrid-birath.md)[^blad-29][^mariestadaiia12-bild-194], [Marie Birath (1933 - )](marie-birath.md)[^blad-29][^cashol-1805][^mariestadaiia12-bild-194], [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md)[^anders]
 - **Födelseort:** Hova[^cashol-1805][^hovac8-bild-110][^slaktdata][^blad-29]
 
 ## Beskrivning
 
-Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Johansson. 8 kända barn.[^blad-29][^brev][^hovac8-bild-110][^mariestadaiia12-bild-194][^cashol-1805][^hovaei6-bild-63]
+Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Johansson. 9 kända barn.[^blad-29][^brev][^hovac8-bild-110][^mariestadaiia12-bild-194][^cashol-1805][^hovaei6-bild-63]
 
 ## Maka/Make
 
@@ -57,9 +60,10 @@ Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Jo
 3. [Anders Birath (1922 - 1975)](anders-birath-1922.md)[^blad-29][^mariestadaiia12-bild-194]
 4. [Sven-Erik Birath (1924 - )](sven-erik-birath.md)[^blad-29]
 5. [Arne Birath (1930 - )](arne-birath.md)[^blad-29][^mariestadaiia12-bild-194]
-6. [Inga Birath (1918 - )](inga-birath-erik-ivars-dotter.md)[^blad-29]
+6. [Ingegerd Violet Birath (1918 - )](inga-birath-erik-ivars-dotter.md)[^blad-29]
 7. [Ingrid Birath (1929 - )](ingrid-birath.md)[^blad-29][^mariestadaiia12-bild-194]
 8. [Marie Birath (1933 - )](marie-birath.md)[^blad-29][^cashol-1805][^mariestadaiia12-bild-194]
+9. [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md)[^anders]
 
 ## Platser
 
@@ -76,6 +80,7 @@ Son till Karl Gustaf Birath och Johanna Johansdotter. Gift med Märta Eugenia Jo
 
 ## Uppgifter från nätet
 
+- Tillägg: Anders uppger (28/12 2026) att han hade ytterligare ett barn, Aina, som föddes före äktenskapet och dog vid ungefär fem års ålder. Hon är [Rut Aina Eugenia Johansson (1913 - 1918)](rut-aina-eugenia-johansson-1913-1918.md).[^anders]
 - Bekräftar: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1805&tree=3) anger född 31/7 1887, död 29/11 1965, med hänvisning till kyrkböcker. Han döptes inte, eftersom föräldrarna var baptistiskt sinnade. Han dog i Mariestad och gifte sig 22/8 1915 i Hova med Märta Eugenia Johansson.[^cashol-1805]
 - Bekräftar: född 31/7 1887 i Västerhemtorp, Hova, son till smeden Karl Gustaf Birath och Johanna Johansdotter. Han var deras åttonde barn. Dopboken noterar ”Odöpt” och att föräldrarna var baptister och vägrade dopet (original: Hova C:8, [bild 110](https://sok.riksarkivet.se/bildvisning/A0017851_00110)).[^hovac8-bild-110]
 - Bekräftar: Sveriges dödbok har födelsedatum 31/7 1887 och födelseförsamling Hova (Sveriges dödbok via Släktdata).[^slaktdata]

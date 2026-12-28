@@ -1,7 +1,7 @@
 ---
 type: Person
-title: "Inga Birath (1918 - )"
-description: "Dotter till Erik Ivar Birath och Märta Eugenia Johansson."
+title: "Ingegerd Violet Birath (1918 - )"
+description: "Dotter till Erik Ivar Birath och Märta Eugenia Johansson. Kallas Inga."
 sources:
   - id: blad-29
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=32"
@@ -48,3 +48,4 @@ Sjuksköterska enligt brevet 1987.[^brev]
 
 - Tillägg: [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1809&tree=3) anger namnet Ingegerd Violet och död 29/4 1991 i Borås. Dödsdatumet är inte kontrollerat mot original.[^cashol-1809]
 - Tillägg: dottern Ingegerd Vaielit, född 27/5 1918 i Hova. Hon är troligen bokens Inga. Familjen har ingen annan dotter som passar, och Anders tror att Inga var syster till Sven-Erik. Ingen källa säger det uttryckligen (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).[^mariestadaiia12-bild-194][^anders]
+- Bekräftar: Anders uppger (28/12 2026) att hon heter Ingegerd Violet Birath och kallas Inga. Därmed är bokens Inga samma person som Ingegerd, född 27/5 1918 i Hova.[^anders]
