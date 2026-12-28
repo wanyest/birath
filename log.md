@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000092 Kvistbro C:11: Carl Gustaf Birath född 7/10 1879**: raden för Karl Gustaf (bild 31, rad 105) har den 7 oktober, son till torparen Karl Gust. Birath och Johanna Olsdotter i Högaberg. Släktbokens och registrets 2/10 är fel. Ett nytt beslut. Ärende 49: en punkt avbockad.
 * **000091 Torsö C:3: Johannes Nilsson 1823, Nils Nilsson 1787 och Stina Andersdotter 1789 lästa i original**: Johannes (f. 17/6 1823, bild 138), Nils (f. 7/5 1787, bild 59) och Stina (f. 8/11 1789, bild 66) bekräftade. Johannes föräldrar stämmer. Nils och Stinas föräldrar står med förkortade namn och är inte säkert lästa. Tre nya beslut. Ärende 25: tre punkter avbockade.
 * **000090 Hova C:6: Eva Stina Nilsdotter 1817 bekräftad**: född 9/9 och döpt 11/9 1817 i Kullen, dotter till Nils Andersson och Brita Svensdotter (bild 26). Föräldrarna är nya personer. Ett nytt beslut. Ärende 25: en punkt avbockad, två nya.
 * **000089 Hova C:3: Maria Jansdotter 1789 och Maria Stina 1811 lästa i original**: Maria Jansdotter (f. 11/3 1789, bild 128) och Maria Stina Andersdotter (f. 16/9 1811, bild 216) bekräftade. Marias föräldrar Jan Jacobsson och Ingrid Andersdotter i Björtorp är nya personer. Att Maria är mor till Maria Stina är troligt, inte bevisat. Tre nya beslut. Ärende 26: en punkt avbockad, två nya.

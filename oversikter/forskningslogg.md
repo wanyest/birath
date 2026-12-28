@@ -12,6 +12,11 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kvistbro C:11: Carl Gustaf Birath är född 7/10 1879
+
+- **Carl Gustaf Birath**, född den 7 oktober 1879, son till torparen Karl Gust. Birath och hustrun Johanna Olsdotter i Högaberg, Kvistbro (Kvistbro C:11, bild 31, rad 105, nederst på vänstersidan). Bekräftat, se [beslutet](../beslut/2026-12-28-kvistbro-carl-gustaf-1879.md). Släktboken och registret har 2/10, Sveriges dödbok har 7/10.
+- Kvistbro C:11 (1878–1887) ligger i skanningen F0002119, med årsindex: 1879 börjar på bild 19 och 1880 på bild 36.
+
 ### Torsö C:3: Johannes Nilsson 1823, Nils Nilsson 1787 och Stina Andersdotter 1789 lästa i original
 
 - **Johannes Nilsson**, född 17/6 och döpt 18/6 1823, son till Nils Nilsson och Stina Andersdotter, mamman 34 år (Torsö C:3, bild 138). Bekräftat, se [beslutet](../beslut/2026-12-28-torso-johannes-nilsson-1823.md).

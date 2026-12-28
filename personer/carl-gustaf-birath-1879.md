@@ -12,15 +12,18 @@ sources:
   - id: blad-41
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=44"
     title: "Släkten Birath (1988), blad 41 (PDF-sida 44)"
+  - id: kvistbro-c11-bild-31
+    resource: "https://sok.riksarkivet.se/bildvisning/F0002119_00031"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:11 (SE/ULA/10675/C/11, 1878–1887), bild 31 (1879)"
 generation: "VIII"
-fodd: "1879-10-02"
+fodd: "1879-10-07"
 dod: ""
 ---
 
 ## Grunddata
 
 - **Generation:** VIII
-- **Född:** 1879-10-02[^blad-31]
+- **Född:** 1879-10-07[^kvistbro-c11-bild-31]
 - **Död:** —
 - **Föräldrar:** [Carl Gustaf Birath (1846 - 1926)](carl-gustaf-birath-1846-1926.md)[^blad-31], [Johanna Olsdotter (1846 - 1923)](johanna-olsdotter-1846-1923.md)[^blad-31]
 - **Make/Maka:** [Agneta Lovisa Hårdh (1890 - )](agneta-lovisa-hardh-1890.md)[^blad-41]
@@ -48,6 +51,10 @@ Högaberg, Kvistbro.[^slaktdata]
 
 - Kvistbro *(källa saknas)*
 
+## Bilder
+
+- ![Födelseboken 1879: Karl Gustaf, född 7/10, son till torparen Karl Gust. Birath och Johanna Olsdotter i Högaberg. Kvistbro C:11, bild 31, rad 105.](../bilder/kvistbro-1879-carl-gustaf-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/F0002119_00031)
+
 ## Uppgifter från nätet
 
-- Obekräftat: Sveriges dödbok har Karl Gustav Birath, född 7/10 1879 i Kvistbro, vilket skiljer sig från datumet ovan (Sveriges dödbok via Släktdata).[^slaktdata]
+- Bekräftar: född 7/10 1879, son till torparen Karl Gust. Birath och hustrun Johanna Olsdotter i Högaberg, Kvistbro (original: Kvistbro C:11, [bild 31], rad 105). Sveriges dödbok har samma datum (Sveriges dödbok via Släktdata). Släktboken och registret har 2/10.[^kvistbro-c11-bild-31][^slaktdata]
