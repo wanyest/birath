@@ -27,6 +27,12 @@ sources:
   - id: kvistbro-c11-bild-129
     resource: "https://sok.riksarkivet.se/bildvisning/F0002119_00129"
     title: "Riksarkivet: Kvistbro födelse- och dopbok C:11 (SE/ULA/10675/C/11, 1878–1887), bild 129 (1886)"
+  - id: kvistbro-c10-bild-152
+    resource: "https://sok.riksarkivet.se/bildvisning/F0002118_00152"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:10 (SE/ULA/10675/C/10, 1867–1877), bild 152 (1874)"
+  - id: kvistbro-c12-bild-33
+    resource: "https://sok.riksarkivet.se/bildvisning/F0002120_00033"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:12 (SE/ULA/10675/C/12, 1888–1894), bild 33 (1889)"
 generation: "VIII"
 fodd: "1846-05-04"
 dod: "1921-03-25"
@@ -69,3 +75,5 @@ Yrke: Smed vid Svartå bruk.[^blad-27]
 - Bekräftar: står som smältare Gust. Wilh. Birath, far till Karl Hjalmar (f. 30/4 1881), med hustrun Johanna Lov. Karlsd. vid Svartå bruk, Kvistbro (original: Kvistbro C:11, bild 49).[^kvistbro-c11-bild-49]
 - Bekräftar: står som smältare Gustaf Wilhelm Birath, far till Anna Hildegard (f. 26/12 1883), med hustrun Johanna Lovisa vid Svartå bruk, Kvistbro, husförhörsbok sida 606 (original: Kvistbro C:11, bild 87).[^kvistbro-c11-bild-87]
 - Bekräftar: står som smältare Gustaf Wilh. Birath, far till Hilda Charlotta (f. 28/11 1886), med hustrun Johanna Lovisa Carlsd. vid Svartå bruk, Kvistbro, gifta sedan 16 år (original: Kvistbro C:11, bild 129).[^kvistbro-c11-bild-129]
+- Bekräftar: står som smed Gust. Wilh. Birath, far till Gustaf Wilhelm (f. 25/11 1874), med hustrun Johanna Carlsd. vid Svartå, Kvistbro (original: Kvistbro C:10, bild 152).[^kvistbro-c10-bild-152]
+- Bekräftar: står som Gustaf Wilhelm Birath, f.d. smältare, far till Wilhelm Gideon (f. 19/11 1889), med hustrun Johanna Lovisa Karlsdotter vid Svartå bruk, Kvistbro, husförhörsbok sida 606 (original: Kvistbro C:12, bild 33).[^kvistbro-c12-bild-33]
