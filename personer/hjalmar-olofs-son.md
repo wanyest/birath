@@ -1,6 +1,6 @@
 ---
 type: Person
-title: "Hjalmar (2016 - )"
+title: "Hjalmar Westman (2016 - )"
 description: "Barn till Olof Westman."
 sources:
   - id: anders

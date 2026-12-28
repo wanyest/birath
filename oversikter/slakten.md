@@ -31,7 +31,7 @@ Stamfader är [Johan Byraat (1620 - 1690)](../personer/johan-byraat-1620-1690.md
 | IX | [Sven-Erik Birath (1924 - )](../personer/sven-erik-birath.md) | [Irene Birath](../personer/irene-birath.md) |
 | X | [Maria Birath Westman (1956 - )](../personer/maria-birath-westman.md) | [Jan Westman](../personer/jan-westman.md) |
 | XI | [Anders Westman (1984 - )](../personer/anders-westman-1984.md) | — |
-| XII | [Philip Westman](../personer/philip-westman.md) | — |
+| XII | [Philip Westman (2015 - )](../personer/philip-westman.md) | — |
 
 Kopplingen mellan generation VIII och IX vilar på bokens blad 29 och behöver bekräftas, se [Sven-Erik Birath (1924 - )](../personer/sven-erik-birath.md).
 

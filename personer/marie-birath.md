@@ -12,11 +12,12 @@ sources:
   - id: mariestadc14-bild-247
     resource: "https://sok.riksarkivet.se/bildvisning/00074719_00247"
     title: "Riksarkivet: Mariestad C:14 (SE/GLA/13361/C/14), bild 247"
+  - id: anders
+    resource: "Uppgift från Anders Westman"
+    title: "Uppgift från Anders Westman"
 generation: "IX"
 fodd: "1933-08-15"
 dod: ""
-granskning: "osaker"
-arende: "37"
 ---
 
 ## Grunddata
@@ -41,7 +42,4 @@ Dotter till Erik Ivar Birath och Märta Eugenia Johansson.[^blad-29][^mariestada
 
 - Tillägg: Märta Maria, dotter till Erik Ivar och Märta, född 15/8 1933 i Mariestad. Att hon är bokens Marie är en slutsats (original: Mariestad A II a:12, [bild 194](https://sok.riksarkivet.se/bildvisning/00074680_00194)).[^mariestadaiia12-bild-194]
 - Bekräftar: Märta Maria finns också i födelseboken 1933, nr 52, född 15/8 (original: Mariestad C:14, [bild 247](https://sok.riksarkivet.se/bildvisning/00074719_00247)).[^mariestadc14-bild-247]
-
-## Att granska
-
-- Att bokens Marie är Märta Maria (född 15/8 1933) är en slutsats. Stämmer det?[^blad-29]
+- Bekräftar: Anders bekräftar (28/12 2026) att Marie Birath, född 1933, är dotter till Erik Ivar och Märta och därmed Märta Maria.[^anders]
