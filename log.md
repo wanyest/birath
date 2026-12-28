@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000081 Kvistbro C:14, Karl Tomas**: [Karl Tomas Birath](personer/karl-tomas-birath-1908-1960.md) är läst i Kvistbros födelsebok C:14, bild 64 (original): född 7/9 1908 vid Svartå bruk, son till smältaren Karl Hjalmar Birath. Ett nytt beslut i beslut/. Anna-Britta (27/7 1909) står inte bland juli-posterna 1909 (bild 74–75) och är kvar i ärende 31.
 * **000080 Kvistbro C:10 och C:12, två syskon**: [Gustaf Wilhelm](personer/gustaf-wilhelm-birath-1874-1875.md) (25/11 1874, C:10 bild 152) och [Wilhelm Gideon](personer/wilhelm-gideon-birath-1889-1904.md) (19/11 1889, C:12 bild 33) är lästa i Kvistbros födelse- och dopböcker (original), barn till Gustaf Wilhelm Birath vid Svartå. Två nya beslut i beslut/. Alla sex barnen i ärende 31 som föddes 1874–1889 är därmed lästa.
 * **000079 Kvistbro C:11, tre syskon**: [Karl Hjalmar](personer/karl-hjalmar-birath-1881-1945.md) (30/4 1881, bild 49), [Anna Hildegard](personer/anna-hildegard-birath-1883.md) (26/12 1883, bild 87) och [Hilda Charlotta](personer/hilda-charlotta-birath-1886.md) (28/11 1886, bild 129) är lästa i Kvistbros födelse- och dopbok C:11 (original), alla barn till smältaren Gustaf Wilhelm Birath vid Svartå bruk. Tre nya beslut i beslut/.
 * **000078 Kvistbro C:11**: [Johanna Emilia Birath](personer/johanna-emilia-birath-1879-1919.md) är läst i Kvistbros födelse- och dopbok C:11, bild 22 (original): född 31/3 1879 vid Svartå bruk, dotter till smältaren Gust. Wilh. Birath. Ett nytt beslut i beslut/.
