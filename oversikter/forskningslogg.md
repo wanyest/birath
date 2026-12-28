@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kvistbro C:6, Johan August och tvillingarna 1811–1812 (ärende 30)
+
+I födelseboken C:6 (scan C0000826, 1801–1815) står [Johan August](../personer/johan-august-birath-1811-1811.md) på bild 69: född 26 augusti och döpt 27 augusti 1811, son till hammarsmedsgesällen Carl Birath och Maria Högberg vid Svartå Bruk. På bild 75 står tvillingarna [Carl Wilhelm](../personer/carl-wilhelm-birath-1812.md) och [Maria Sophia](../personer/maria-sophia-birath-1812-1812.md), födda 9 augusti 1812 med samma föräldrar. Carl Wilhelms födelsedatum i släktboken stämmer därmed. De tre är barn till [Carl Birath](../personer/carl-birath-1782-1830.md), alltså syskon till Justus. Moderns namn står som Maria i födelseboken och som Inga Maja Högberg i släktboken, troligen samma person. Dödsdatumen i november 1811 och augusti 1812 kommer från en avskrift av dödboken och är inte lästa i original. Två beslut finns i [beslut/](../beslut/).
+
 ### Kvistbro, sex barn i Svartå (ärende 30)
 
 Sex av de barn som Geneanet kopplar till Justus Birath och Cathrina Jansdotter är lästa i Kvistbros födelseböcker. I C:7 (scan C0000827) står [Eric Johan](../personer/eric-johan-birath-1839-1893.md) på bild 109 (13 augusti 1839) och [Carl Fredrik](../personer/carl-fredrik-birath-1841-1863.md) på bild 124 (24 oktober 1841). I C:8 (scan C0001550, årsregister i vänsterspalten) står [Justus Alfred](../personer/justus-alfred-birath-1843.md) på bild 19 (3 december 1843) och [Adolph](../personer/adolph-birath-1848-1855.md) på bild 53 (1848, månaden är inte säker). Alla fyra har föräldrarna mästaren Justus Birath och Cathrina Jansdotter.
