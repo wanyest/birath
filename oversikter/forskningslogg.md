@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Amnehärads födelse- och dopbok, 1863
+
+I Amnehärad C:7 (bild 27) står [Selma Maria Gustafsdotter](../personer/selma-maria-gustafsdotter-1863-1938.md), född 22/8 1863, dotter till hemmansägaren [Anders Gustaf Larsson](../personer/anders-gustaf-larsson-1834-1907.md) och [Anna Stina Svensdotter](../personer/anna-stina-svensdotter-1842-1919.md). Det bekräftar cashol.se för henne. Föräldrarnas egna födelser är inte lästa än. Volymerna: C:7 täcker 1861–1877 och C:8 1877–1894. Ett beslut finns i [beslut/](../beslut/2026-12-28-amneharad-selma-maria.md).
+
 ### Hovas församlingsbok, sida 580
 
 På sida 580 i Hova A II a:12 (bild 132) står [Per Adolf Birath](../personer/per-adolf-birath-1878-1956.md) (f. 19/10 1878), hustrun [Elin Maria Karlsson](../personer/elin-maria-karlsson-1879.md) (f. 18/9 1879) och barnen Gustaf Evert, Gunhild Linnea, [Erik Ivar](../personer/erik-ivar-birath-1911.md) (f. 6/11 1911), Valborg Viktoria och Karl Sixten Göte. Alla födelsedatum är nu fullständiga. Erik Ivar född 1911 är en annan än Erik Ivar född 1887. Raden för Mary Sofia Persson är överstruken och oklar och är inte inlagd. Ett beslut finns i [beslut/](../beslut/2026-12-28-hova-sida-580.md).

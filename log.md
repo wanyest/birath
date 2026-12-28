@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000077 Amnehärad C:7**: [Selma Maria Gustafsdotter](personer/selma-maria-gustafsdotter-1863-1938.md) är läst i Amnehärads födelse- och dopbok C:7, bild 27 (original): född 22/8 1863, föräldrarna stämmer. Ett nytt beslut i beslut/.
 * **000076 Hova sida 580**: [Per Adolf Birath](personer/per-adolf-birath-1878-1956.md), hustrun [Elin Maria Karlsson](personer/elin-maria-karlsson-1879.md) och fem barn är lästa i Hova församlingsbok A II a:12, sida 580 (original), med fullständiga födelsedatum. Ett nytt beslut i beslut/.
 * **000075 Hova sida 705**: [Elin Maria Birath](personer/elin-maria-birath-1891.md) är född 19/9 1891 enligt Hova A II a:12, sida 705 (original), där dagen är tydlig. Ett nytt beslut i beslut/.
 * **000074 Hova sida 653**: [Karl Henning Birath](personer/karl-henning-birath-1872-1951.md), hustrun och fyra barn är lästa i Hova församlingsbok A II a:12, sida 653 (original). Ester Maria och Karin Linnea har fått fullständiga födelsedatum. Ett nytt beslut i beslut/.
