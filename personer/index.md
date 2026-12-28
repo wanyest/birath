@@ -653,6 +653,7 @@
 * [Asta Linnea Erika Birath (1925 - )](asta-linnea-erika-birath-1925.md) - Barn till Erik Gustaf Birath och Annie Linnea Andersson.
 * [Anna Lisa Birath (1930 - )](anna-lisa-birath-1930.md) - Barn till Erik Gustaf Birath och Annie Linnea Andersson.
 * [Brita Ingeborg Birath (1924 - )](brita-ingeborg-birath-1924.md) - Barn till Bertil Birath.
+* [Anna Birath (1964 - )](anna-birath-1964.md) - Dotter till Marie Birath.
 
 # Generation XI
 

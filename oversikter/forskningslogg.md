@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Anna, Maries dotter
+
+Anders uppger att [Marie Birath](../personer/marie-birath.md) (f. 1933) har en dotter, [Anna Birath](../personer/anna-birath-1964.md), född 1964. Hon är ny i registret och är inte samma person som [Anna Birath](../personer/anna-birath-1966.md), född 1966, dotter till Lars-Olof Birath. Annas andra förälder och födelsedag är inte kända. Ett beslut finns i [beslut/](../beslut/2026-12-28-anna-1964.md).
+
 ### Kristina, Herberts dotter
 
 Anders uppger att [Kristina Birath](../personer/kristina-birath-herberts-dotter.md), dotter till Herbert (f. 1921), är född 1948. Hon är inte den [Christina Birath](../personer/christina-birath-1961.md) som står som osäker i ärende #37: Christina är dotter till Gert i Carl Ludwig-grenen och står med födelseår 1961. Två beslut är skrivna i [beslutsloggen](../beslut/index.md). Frågan om Christina 1961 är fortfarande öppen.
