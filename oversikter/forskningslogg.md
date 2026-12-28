@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kvistbros födelsebok, 1879
+
+I Kvistbro C:11 (bild 22) står [Johanna Emilia Birath](../personer/johanna-emilia-birath-1879-1919.md), född 31/3 1879 vid Svartå bruk, dotter till smältaren Gust. Wilh. Birath ([Gustaf Wilhelm](../personer/gustaf-wilhelm-birath-1846-1921.md)). Moderns namn är svårläst. Volymerna: Kvistbro C:10 (1867–1877), C:11 (1878–1887, F0002119) och C:12 (1888–1894). Ett beslut finns i [beslut/](../beslut/2026-12-28-kvistbro-johanna-emilia.md).
+
 ### Amnehärads födelse- och dopbok, 1863
 
 I Amnehärad C:7 (bild 27) står [Selma Maria Gustafsdotter](../personer/selma-maria-gustafsdotter-1863-1938.md), född 22/8 1863, dotter till hemmansägaren [Anders Gustaf Larsson](../personer/anders-gustaf-larsson-1834-1907.md) och [Anna Stina Svensdotter](../personer/anna-stina-svensdotter-1842-1919.md). Det bekräftar cashol.se för henne. Föräldrarnas egna födelser är inte lästa än. Volymerna: C:7 täcker 1861–1877 och C:8 1877–1894. Ett beslut finns i [beslut/](../beslut/2026-12-28-amneharad-selma-maria.md).

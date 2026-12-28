@@ -15,6 +15,9 @@ sources:
   - id: geneanet-svarta-3
     resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
     title: "Geneanet, sökning BIRATH i Svartå, sida 3"
+  - id: kvistbro-c11-bild-22
+    resource: "https://sok.riksarkivet.se/bildvisning/F0002119_00022"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:11 (SE/ULA/10675/C/11, 1878–1887), bild 22 (1879)"
 generation: "VIII"
 fodd: "1846-05-04"
 dod: "1921-03-25"
@@ -53,3 +56,4 @@ Yrke: Smed vid Svartå bruk.[^blad-27]
 ## Uppgifter från nätet
 
 - Bekräftar: [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 4/5 1846).[^geneanet-svarta-2]
+- Bekräftar: står som smältare Gust. Wilh. Birath, far till Johanna Emilia (f. 31/3 1879), med hustrun Joh. Lov. vid Svartå bruk, Kvistbro (original: Kvistbro C:11, bild 22).[^kvistbro-c11-bild-22]

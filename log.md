@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000078 Kvistbro C:11**: [Johanna Emilia Birath](personer/johanna-emilia-birath-1879-1919.md) är läst i Kvistbros födelse- och dopbok C:11, bild 22 (original): född 31/3 1879 vid Svartå bruk, dotter till smältaren Gust. Wilh. Birath. Ett nytt beslut i beslut/.
 * **000077 Amnehärad C:7**: [Selma Maria Gustafsdotter](personer/selma-maria-gustafsdotter-1863-1938.md) är läst i Amnehärads födelse- och dopbok C:7, bild 27 (original): född 22/8 1863, föräldrarna stämmer. Ett nytt beslut i beslut/.
 * **000076 Hova sida 580**: [Per Adolf Birath](personer/per-adolf-birath-1878-1956.md), hustrun [Elin Maria Karlsson](personer/elin-maria-karlsson-1879.md) och fem barn är lästa i Hova församlingsbok A II a:12, sida 580 (original), med fullständiga födelsedatum. Ett nytt beslut i beslut/.
 * **000075 Hova sida 705**: [Elin Maria Birath](personer/elin-maria-birath-1891.md) är född 19/9 1891 enligt Hova A II a:12, sida 705 (original), där dagen är tydlig. Ett nytt beslut i beslut/.
