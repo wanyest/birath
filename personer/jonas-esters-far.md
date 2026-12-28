@@ -18,13 +18,13 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** —
 - **Make/Maka:** —
-- **Barn:** [Ester](ester-anna-karins-dotter.md)[^anders]
+- **Barn:** [Ester Birath (2021 - )](ester-anna-karins-dotter.md)[^anders]
 - **Födelseort:** —
 
 ## Beskrivning
 
-Far till [Ester](ester-anna-karins-dotter.md). Bor tillsammans med [Anna-Karin Birgitta Birath (1981 - )](anna-karin-birath-kents-dotter.md).[^anders]
+Far till [Ester Birath (2021 - )](ester-anna-karins-dotter.md). Bor tillsammans med [Anna-Karin Birgitta Birath (1981 - )](anna-karin-birath-kents-dotter.md).[^anders]
 
 ## Barn
 
-1. [Ester](ester-anna-karins-dotter.md)[^anders]
+1. [Ester Birath (2021 - )](ester-anna-karins-dotter.md)[^anders]

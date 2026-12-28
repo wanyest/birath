@@ -1,6 +1,9 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000069 Forsbergbarnen i Kvistbro**: de sex barnen till [Per Forsberg](personer/per-forsberg.md) och [Beata Maria Birat](personer/beata-maria-birat.md) är lästa i Kvistbro dopbok C:5 (original, bilderna 39–79). Namn, datum och föräldrar stämmer. Bilder av raderna är sparade. Ett nytt beslut i beslut/.
+* **000068 Ester**: [Ester Birath](personer/ester-anna-karins-dotter.md) fyllde 5 år under 2026, alltså född 2021 (beräknat ur Anders uppgift). Ett nytt beslut i beslut/.
+* **000067 Selma och Nils**: [Selma Birath](personer/selma-anna-karins-dotter.md) är född 2009 enligt Anders. [Nils Birath](personer/nils-anna-karins-son.md) är 15 år, så troligen född 2011 (beräknat, inte uppgivet). Ett nytt beslut i beslut/.
 * **000066 Märta**: [Märta Birath](personer/marta-lenas-dotter.md), dotter till Lena och Daniel och syster till Klara, är född 2010 enligt Anders. Ett nytt beslut i beslut/.
 * **000065 Klara**: [Klara Birath](personer/klara-lenas-dotter.md), dotter till Lena och Daniel, är född 2007 enligt Anders. Ett nytt beslut i beslut/.
 * **000064 Johan Sundström**: [Johan Sundström](personer/johan-birath-ingrids-son.md), född Birath, är son till [Ingrid Birath](personer/ingrid-birath.md), Erik Ivars dotter, enligt Anders. Ett nytt beslut i beslut/.

@@ -18,7 +18,7 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Kent Birath (1945 - )](kent-birath.md)[^anders]
 - **Make/Maka:** —
-- **Barn:** [Nils](nils-anna-karins-son.md)[^anders], [Selma](selma-anna-karins-dotter.md)[^anders], [Ester](ester-anna-karins-dotter.md)[^anders]
+- **Barn:** [Nils Birath (2011 - )](nils-anna-karins-son.md)[^anders], [Selma Birath (2009 - )](selma-anna-karins-dotter.md)[^anders], [Ester Birath (2021 - )](ester-anna-karins-dotter.md)[^anders]
 - **Födelseort:** —
 
 ## Beskrivning
@@ -27,9 +27,9 @@ Dotter till Kent Birath. 3 kända barn: Nils och Selma från ett tidigare förh�
 
 ## Barn
 
-1. [Nils](nils-anna-karins-son.md)[^anders]
-2. [Selma](selma-anna-karins-dotter.md)[^anders]
-3. [Ester](ester-anna-karins-dotter.md)[^anders]
+1. [Nils Birath (2011 - )](nils-anna-karins-son.md)[^anders]
+2. [Selma Birath (2009 - )](selma-anna-karins-dotter.md)[^anders]
+3. [Ester Birath (2021 - )](ester-anna-karins-dotter.md)[^anders]
 
 ## Platser
 
