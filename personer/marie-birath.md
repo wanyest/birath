@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Marie Birath (1933 - )"
-description: "Dotter till Erik Ivar Birath och Märta Eugenia Johansson."
+description: "Dotter till Erik Ivar Birath och Märta Eugenia Johansson. 1 känt barn."
 sources:
   - id: blad-29
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=32"
@@ -27,12 +27,16 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^blad-29][^mariestadaiia12-bild-194], [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^mariestadaiia12-bild-194][^mariestadc14-bild-247]
 - **Make/Maka:** —
-- **Barn:** —
+- **Barn:** [Anna Birath (1964 - )](anna-birath-1964.md)[^anders]
 - **Födelseort:** Mariestad[^mariestadaiia12-bild-194][^mariestadc14-bild-247]
 
 ## Beskrivning
 
 Dotter till Erik Ivar Birath och Märta Eugenia Johansson.[^blad-29][^mariestadaiia12-bild-194][^mariestadc14-bild-247]
+
+## Barn
+
+1. [Anna Birath (1964 - )](anna-birath-1964.md)[^anders]
 
 ## Bilder
 

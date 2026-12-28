@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000063 Anna, Maries dotter**: [Anna Birath](personer/anna-birath-1964.md), född 1964, är dotter till [Marie Birath](personer/marie-birath.md) enligt Anders. Hon är inte Anna Birath född 1966. Ett nytt beslut i beslut/.
 * **000062 Kristina**: [Kristina Birath](personer/kristina-birath-herberts-dotter.md), dotter till Herbert, är född 1948 enligt Anders. Hon är inte Christina (f. 1961) i Carl Ludwig-grenen. Två beslut (ärende #37).
 * **000061 Uppgifter från Anders**: Lovisa (2013-01-01), Hjalmar och Philip (2015-07-02) heter Westman. [Ingegerd Violet](personer/inga-birath-erik-ivars-dotter.md) och [Marie](personer/marie-birath.md) bekräftade, och [Aina](personer/rut-aina-eugenia-johansson-1913-1918.md) är Erik Ivars dotter. Fyra beslut i [beslut](beslut/index.md) (ärende #37).
 
