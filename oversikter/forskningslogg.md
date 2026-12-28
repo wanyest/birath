@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kvistbros födelseböcker, 1874 och 1889
+
+Två barn till [Gustaf Wilhelm Birath](../personer/gustaf-wilhelm-birath-1846-1921.md) till är lästa: [Gustaf Wilhelm](../personer/gustaf-wilhelm-birath-1874-1875.md) född 25/11 1874 (C:10, F0002118, bild 152, nr 118, där fadern står som smed) och [Wilhelm Gideon](../personer/wilhelm-gideon-birath-1889-1904.md) född 19/11 1889 (C:12, F0002120, bild 33, nr 70, fadern som f.d. smältare). Från 1888 har böckerna ett nytt, tabellformat uppslag med både födelse- och dopdag. Volymerna: C:10 har 212 bilder, där bild 149 är ett filmningsmål och bild 151 upprepar sidan från bild 148, och C:12 har 116 bilder. Dödsdatumen 3/1 1875 och 27/1 1904 är inte kontrollerade. Beslut finns i [beslut/](../beslut/2026-12-28-kvistbro-wilhelm-gideon.md).
+
 ### Kvistbros födelsebok, 1881, 1883 och 1886
 
 Ytterligare tre barn till smältaren [Gustaf Wilhelm Birath](../personer/gustaf-wilhelm-birath-1846-1921.md) är lästa i Kvistbro C:11 (F0002119): [Karl Hjalmar](../personer/karl-hjalmar-birath-1881-1945.md) född 30/4 1881 (bild 49, nr 18), [Anna Hildegard](../personer/anna-hildegard-birath-1883.md) född 26/12 1883 (bild 87, nr 90, husförhörsbok sida 606) och [Hilda Charlotta](../personer/hilda-charlotta-birath-1886.md) född 28/11 1886 (bild 129, nr 97). Månaden står som ditto-markering för de två första, årtalet följer av ordningen i volymen. Modern är Johanna Lovisa, efternamnet förkortat. Bilderna finns på personerna. Beslut finns i [beslut/](../beslut/2026-12-28-kvistbro-karl-hjalmar.md). Kvar i #31: Gustaf Wilhelm (1874, C:10) och Wilhelm Gideon (1889, C:12).
