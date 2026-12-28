@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Hovas församlingsbok, sida 617
+
+I Hova församlingsbok A II a:12 (1926–1943, SE/GLA/13222/A II a/12, skanning 00101955) står sida 617 på bild 167. Där finns [Lars Johan Birath](../personer/lars-johan-birath-1866-1934.md) (hemmansägare, f. 9/8 1866 i Hova) med hustrun [Maria Olivia](../personer/maria-olivia-gustafsdotter-1871.md) (f. 25/12 1871 i Amnehärad) och två överstrukna fosterdöttrar, Ring. Under dem står [Per Johan Augustsson](../personer/per-johan-augustsson-1882.md) (f. 13/5 1882) med hustrun [Elin Maria född Birath](../personer/elin-maria-birath-1891.md) (f. 1891) och barnen. Datum och äktenskap stämmer med folkräkningen. Barnen skrivs Persson i boken. Boken säger inte att Elin Maria är Lars Johans dotter, så den länken är fortfarande obelagd. Raden Ing-Britt Alice, född 1940, under Alice är svårläst. Ett beslut finns i [beslut/](../beslut/2026-12-28-hova-sida-617.md).
+
 ### Kristinas bostadsort
 
 Anders uppger att [Kristina Birath](../personer/kristina-birath-herberts-dotter.md) bor i Gråbo utanför Göteborg. Jag hade först utelämnat orten eftersom repot är publikt. Anders har beslutat att allt ska visas, även för levande, så den är nu inlagd som plats.
