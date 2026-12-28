@@ -561,7 +561,11 @@ function knapparIYtan(el, yta, extra = "") {
   const text = omslag.querySelector(".lyser");
   if (text) omslag.append(text);
   // solfjäderns underkant ska synas också när raderna ovanför tar mer plats, annars hamnar texten utanför fönstret
-  if (yta.id === "fjader") yta.style.height = `calc(100vh - ${Math.round(yta.getBoundingClientRect().top + scrollY + $("#vy").scrollTop) + 31}px)`;
+  if (yta.id === "fjader") {
+    yta.style.height = `calc(100vh - ${Math.round(yta.getBoundingClientRect().top + scrollY + $("#vy").scrollTop) + 31}px)`;
+    // i ett lågt fönster får rutan inte bli högre än att den kan rullas fram hel
+    yta.style.minHeight = Math.min(420, $("#vy").clientHeight - 24) + "px";
+  }
 }
 // dokumenten: från filerna bredvid när sidan öppnas därifrån, annars från webben
 const filUrl = f => DATA.rot && location.protocol === "file:" ? DATA.rot + "/" + f : DATA.dokbas + f;
@@ -569,6 +573,11 @@ const lankaDokument = el => el.querySelectorAll("a[data-fil]").forEach(a => { a.
 const svg = (tag, attr = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attr) e.setAttribute(k, attr[k]); if (text != null) e.textContent = text; return e; };
 
 /* ---------- solfjädern ---------- */
+// rullar vyn så att hela rutan syns, om nederkanten har hamnat utanför
+function visaHelaRutan(ruta) {
+  const v = $("#vy"), r = ruta.getBoundingClientRect(), y = v.getBoundingClientRect();
+  if (r.bottom > y.bottom) v.scrollTop += Math.max(0, Math.min(r.bottom - y.bottom + 8, r.top - y.top - 8));
+}
 const nedstigande = (rot, id) => { let x = id; const s = new Set(); while (x && !s.has(x)) { if (x === rot) return true; s.add(x); x = huvud[x]; } return false; };
 const iFjadern = id => nedstigande(mitt, id);
 function ritaFjader(el) {
@@ -775,9 +784,10 @@ function zoombar(s, el, etiketter) {
     }
   });
   el.querySelectorAll("[data-fz]").forEach(b => b.onclick = () => {
-    if (b.dataset.fz === "hela" && mitt !== urfader) mitt = urfader, ritaVy();
-    else if (b.dataset.fz === "hela") fjaderLada = [...HELA], visaLada();
-    else zooma(b.dataset.fz === "in" ? .65 : 1 / .65);
+    if (b.dataset.fz !== "hela") return zooma(b.dataset.fz === "in" ? .65 : 1 / .65);
+    if (mitt !== urfader) mitt = urfader, ritaVy();
+    else fjaderLada = [...HELA], visaLada();
+    visaHelaRutan($("#fjader"));
   });
   ritaOm = etiketter;
   etiketter();
