@@ -12,6 +12,15 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Amnehärad födelse- och dopbok C:5 (1822–1860), två födslar lästa
+
+Boken ligger som bildserie C0049528 hos Riksarkivet (113 bilder, årsindex i trädet till vänster). 1834 börjar mitt på vänstersidan av bild 38, och maj 1834 ligger på bild 39. 1859 ligger på bild 100.
+
+- **Johan August Johansson**, född 25/6 och döpt 26/6 1859, son till Johannes Nilsson och Lotta Olofsdotter på Storön (bild 100). Fars yrke är svårläst. [Beslut](../beslut/2026-12-28-amneharad-johan-august-1859.md).
+- **Anders Gustaf Larsson**, född 20/5 och döpt 22/5 1834, son till Lars Andersson och Maria Johansdotter (bild 39). Samma vår finns tre andra Anders Gustaf i boken, med andra föräldrar. [Beslut](../beslut/2026-12-28-amneharad-anders-gustaf-1834.md).
+
+Dödsdatumen (1896 och 1907) är inte kontrollerade. Kvar i ärende 25 är föräldrarnas egna födslar och de äldre leden.
+
 ### Kvistbro C:6, Johan August och tvillingarna 1811–1812 (ärende 30)
 
 I födelseboken C:6 (scan C0000826, 1801–1815) står [Johan August](../personer/johan-august-birath-1811-1811.md) på bild 69: född 26 augusti och döpt 27 augusti 1811, son till hammarsmedsgesällen Carl Birath och Maria Högberg vid Svartå Bruk. På bild 75 står tvillingarna [Carl Wilhelm](../personer/carl-wilhelm-birath-1812.md) och [Maria Sophia](../personer/maria-sophia-birath-1812-1812.md), födda 9 augusti 1812 med samma föräldrar. Carl Wilhelms födelsedatum i släktboken stämmer därmed. De tre är barn till [Carl Birath](../personer/carl-birath-1782-1830.md), alltså syskon till Justus. Moderns namn står som Maria i födelseboken och som Inga Maja Högberg i släktboken, troligen samma person. Dödsdatumen i november 1811 och augusti 1812 kommer från en avskrift av dödboken och är inte lästa i original. Två beslut finns i [beslut/](../beslut/).
