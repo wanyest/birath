@@ -1,6 +1,8 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000065 Klara**: [Klara Birath](personer/klara-lenas-dotter.md), dotter till Lena och Daniel, är född 2007 enligt Anders. Ett nytt beslut i beslut/.
+* **000064 Johan Sundström**: [Johan Sundström](personer/johan-birath-ingrids-son.md), född Birath, är son till [Ingrid Birath](personer/ingrid-birath.md), Erik Ivars dotter, enligt Anders. Ett nytt beslut i beslut/.
 * **000063 Anna, Maries dotter**: [Anna Birath](personer/anna-birath-1964.md), född 1964, är dotter till [Marie Birath](personer/marie-birath.md) enligt Anders. Hon är inte Anna Birath född 1966. Ett nytt beslut i beslut/.
 * **000062 Kristina**: [Kristina Birath](personer/kristina-birath-herberts-dotter.md), dotter till Herbert, är född 1948 enligt Anders. Hon är inte Christina (f. 1961) i Carl Ludwig-grenen. Två beslut (ärende #37).
 * **000061 Uppgifter från Anders**: Lovisa (2013-01-01), Hjalmar och Philip (2015-07-02) heter Westman. [Ingegerd Violet](personer/inga-birath-erik-ivars-dotter.md) och [Marie](personer/marie-birath.md) bekräftade, och [Aina](personer/rut-aina-eugenia-johansson-1913-1918.md) är Erik Ivars dotter. Fyra beslut i [beslut](beslut/index.md) (ärende #37).

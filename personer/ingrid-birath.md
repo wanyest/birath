@@ -1,7 +1,7 @@
 ---
 type: Person
 title: "Ingrid Birath (1929 - )"
-description: "Dotter till Erik Ivar Birath och Märta Eugenia Johansson."
+description: "Dotter till Erik Ivar Birath och Märta Eugenia Johansson. 1 känt barn."
 sources:
   - id: blad-29
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=32"
@@ -21,12 +21,16 @@ dod: ""
 - **Död:** —
 - **Föräldrar:** [Erik Ivar Birath (1887 - 1965)](erik-ivar-birath-1887.md)[^blad-29][^mariestadaiia12-bild-194], [Märta Eugenia Johansson (1893 - 1973)](marta-eugenia-johansson-1893-1973.md)[^mariestadaiia12-bild-194]
 - **Make/Maka:** —
-- **Barn:** —
+- **Barn:** [Johan Sundström (född Birath)](johan-birath-ingrids-son.md)[^anders]
 - **Födelseort:** Mariestad[^mariestadaiia12-bild-194]
 
 ## Beskrivning
 
 Dotter till Erik Ivar Birath och Märta Eugenia Johansson.[^blad-29][^mariestadaiia12-bild-194]
+
+## Barn
+
+1. [Johan Sundström (född Birath)](johan-birath-ingrids-son.md)[^anders]
 
 ## Bilder
 

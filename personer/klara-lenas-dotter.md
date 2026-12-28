@@ -1,20 +1,20 @@
 ---
 type: Person
-title: "Klara"
-description: "Dotter till Lena Alvarsson Birath och Daniel."
+title: "Klara Birath (2007 - )"
+description: "Dotter till Lena Alvarsson Birath och Daniel. Född 2007."
 sources:
   - id: anders
     resource: "Uppgift från Anders Westman"
     title: "Uppgift från Anders Westman"
 generation: "XII"
-fodd: ""
+fodd: "2007"
 dod: ""
 ---
 
 ## Grunddata
 
 - **Generation:** XII
-- **Född:** —
+- **Född:** 2007[^anders]
 - **Död:** —
 - **Föräldrar:** [Lena Alvarsson Birath (1977 - )](lena-birath-kents-dotter.md)[^anders], [Daniel (Lenas make)](daniel-lenas-make.md)[^anders]
 - **Make/Maka:** —

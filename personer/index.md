@@ -654,6 +654,7 @@
 * [Anna Lisa Birath (1930 - )](anna-lisa-birath-1930.md) - Barn till Erik Gustaf Birath och Annie Linnea Andersson.
 * [Brita Ingeborg Birath (1924 - )](brita-ingeborg-birath-1924.md) - Barn till Bertil Birath.
 * [Anna Birath (1964 - )](anna-birath-1964.md) - Dotter till Marie Birath.
+* [Johan Sundström (född Birath)](johan-birath-ingrids-son.md) - Son till Ingrid Birath. Född Birath, heter numera Sundström.
 
 # Generation XI
 
@@ -700,7 +701,7 @@
 * [Pernilla Birath (1970 - )](pernilla-birath-1970.md) - Dotter till Göran Birath och Christina Hallmans.
 * [Peter Birath (1973 - )](peter-birath-1973.md) - Son till Göran Birath och Christina Hallmans.
 * [Philip Westman (2015 - )](philip-westman.md) - Son till Anders Westman.
-* [Klara](klara-lenas-dotter.md) - Dotter till Lena Alvarsson Birath och Daniel.
+* [Klara Birath (2007 - )](klara-lenas-dotter.md) - Dotter till Lena Alvarsson Birath och Daniel. Född 2007.
 * [Märta](marta-lenas-dotter.md) - Dotter till Lena Alvarsson Birath och Daniel.
 * [Nils](nils-anna-karins-son.md) - Barn till Anna-Karin Birath från ett tidigare förhållande.
 * [Selma](selma-anna-karins-dotter.md) - Barn till Anna-Karin Birath från ett tidigare förhållande.
