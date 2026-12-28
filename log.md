@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000079 Kvistbro C:11, tre syskon**: [Karl Hjalmar](personer/karl-hjalmar-birath-1881-1945.md) (30/4 1881, bild 49), [Anna Hildegard](personer/anna-hildegard-birath-1883.md) (26/12 1883, bild 87) och [Hilda Charlotta](personer/hilda-charlotta-birath-1886.md) (28/11 1886, bild 129) är lästa i Kvistbros födelse- och dopbok C:11 (original), alla barn till smältaren Gustaf Wilhelm Birath vid Svartå bruk. Tre nya beslut i beslut/.
 * **000078 Kvistbro C:11**: [Johanna Emilia Birath](personer/johanna-emilia-birath-1879-1919.md) är läst i Kvistbros födelse- och dopbok C:11, bild 22 (original): född 31/3 1879 vid Svartå bruk, dotter till smältaren Gust. Wilh. Birath. Ett nytt beslut i beslut/.
 * **000077 Amnehärad C:7**: [Selma Maria Gustafsdotter](personer/selma-maria-gustafsdotter-1863-1938.md) är läst i Amnehärads födelse- och dopbok C:7, bild 27 (original): född 22/8 1863, föräldrarna stämmer. Ett nytt beslut i beslut/.
 * **000076 Hova sida 580**: [Per Adolf Birath](personer/per-adolf-birath-1878-1956.md), hustrun [Elin Maria Karlsson](personer/elin-maria-karlsson-1879.md) och fem barn är lästa i Hova församlingsbok A II a:12, sida 580 (original), med fullständiga födelsedatum. Ett nytt beslut i beslut/.

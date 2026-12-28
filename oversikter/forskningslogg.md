@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kvistbros födelsebok, 1881, 1883 och 1886
+
+Ytterligare tre barn till smältaren [Gustaf Wilhelm Birath](../personer/gustaf-wilhelm-birath-1846-1921.md) är lästa i Kvistbro C:11 (F0002119): [Karl Hjalmar](../personer/karl-hjalmar-birath-1881-1945.md) född 30/4 1881 (bild 49, nr 18), [Anna Hildegard](../personer/anna-hildegard-birath-1883.md) född 26/12 1883 (bild 87, nr 90, husförhörsbok sida 606) och [Hilda Charlotta](../personer/hilda-charlotta-birath-1886.md) född 28/11 1886 (bild 129, nr 97). Månaden står som ditto-markering för de två första, årtalet följer av ordningen i volymen. Modern är Johanna Lovisa, efternamnet förkortat. Bilderna finns på personerna. Beslut finns i [beslut/](../beslut/2026-12-28-kvistbro-karl-hjalmar.md). Kvar i #31: Gustaf Wilhelm (1874, C:10) och Wilhelm Gideon (1889, C:12).
+
 ### Kvistbros födelsebok, 1879
 
 I Kvistbro C:11 (bild 22) står [Johanna Emilia Birath](../personer/johanna-emilia-birath-1879-1919.md), född 31/3 1879 vid Svartå bruk, dotter till smältaren Gust. Wilh. Birath ([Gustaf Wilhelm](../personer/gustaf-wilhelm-birath-1846-1921.md)). Moderns namn är svårläst. Volymerna: Kvistbro C:10 (1867–1877), C:11 (1878–1887, F0002119) och C:12 (1888–1894). Ett beslut finns i [beslut/](../beslut/2026-12-28-kvistbro-johanna-emilia.md).

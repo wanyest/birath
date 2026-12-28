@@ -18,6 +18,15 @@ sources:
   - id: kvistbro-c11-bild-22
     resource: "https://sok.riksarkivet.se/bildvisning/F0002119_00022"
     title: "Riksarkivet: Kvistbro födelse- och dopbok C:11 (SE/ULA/10675/C/11, 1878–1887), bild 22 (1879)"
+  - id: kvistbro-c11-bild-49
+    resource: "https://sok.riksarkivet.se/bildvisning/F0002119_00049"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:11 (SE/ULA/10675/C/11, 1878–1887), bild 49 (1881)"
+  - id: kvistbro-c11-bild-87
+    resource: "https://sok.riksarkivet.se/bildvisning/F0002119_00087"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:11 (SE/ULA/10675/C/11, 1878–1887), bild 87 (1883)"
+  - id: kvistbro-c11-bild-129
+    resource: "https://sok.riksarkivet.se/bildvisning/F0002119_00129"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:11 (SE/ULA/10675/C/11, 1878–1887), bild 129 (1886)"
 generation: "VIII"
 fodd: "1846-05-04"
 dod: "1921-03-25"
@@ -57,3 +66,6 @@ Yrke: Smed vid Svartå bruk.[^blad-27]
 
 - Bekräftar: [Geneanet, trädet ediegortzak](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 4/5 1846).[^geneanet-svarta-2]
 - Bekräftar: står som smältare Gust. Wilh. Birath, far till Johanna Emilia (f. 31/3 1879), med hustrun Joh. Lov. vid Svartå bruk, Kvistbro (original: Kvistbro C:11, bild 22).[^kvistbro-c11-bild-22]
+- Bekräftar: står som smältare Gust. Wilh. Birath, far till Karl Hjalmar (f. 30/4 1881), med hustrun Johanna Lov. Karlsd. vid Svartå bruk, Kvistbro (original: Kvistbro C:11, bild 49).[^kvistbro-c11-bild-49]
+- Bekräftar: står som smältare Gustaf Wilhelm Birath, far till Anna Hildegard (f. 26/12 1883), med hustrun Johanna Lovisa vid Svartå bruk, Kvistbro, husförhörsbok sida 606 (original: Kvistbro C:11, bild 87).[^kvistbro-c11-bild-87]
+- Bekräftar: står som smältare Gustaf Wilh. Birath, far till Hilda Charlotta (f. 28/11 1886), med hustrun Johanna Lovisa Carlsd. vid Svartå bruk, Kvistbro, gifta sedan 16 år (original: Kvistbro C:11, bild 129).[^kvistbro-c11-bild-129]
