@@ -75,8 +75,9 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 .val+.zoomyta{margin-top:8px}
 /* sök i den vy man står i */
 .hitta{position:relative;flex:0 1 210px}
-.hitta.fri{display:inline-block;vertical-align:top;margin-left:12px;width:210px}
 .hitta input{width:100%;min-height:32px;padding:3px 10px;border:1px solid var(--linje);border-radius:6px;background:var(--yta);font-size:14px}
+/* bredden sätts, annars räknar webbläsaren raden för smal och sista knappen hamnar under */
+.zoomyta .hitta{width:210px}
 .zoomyta .hitta input{box-shadow:var(--skugga)}
 .hitta .traffar{right:auto;width:max(100%,270px);max-height:min(320px,45vh);font-size:14px;text-align:left;line-height:1.3}
 .zoomyta>.rad.zoom .traffar button{background:transparent;box-shadow:none;min-height:0;padding:5px 8px}
@@ -103,14 +104,10 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 .zoomyta>.rad.zoom button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
 /* texten om direkt släkt ligger nere till höger, så bred som ytan medger och utan ensamma ord på sista raden */
 .zoomyta>.lyser{position:absolute;z-index:3;right:10px;bottom:10px;width:max-content;max-width:calc(100% - 20px);text-wrap:balance;text-align:right;font-size:14px;color:var(--svag);background:color-mix(in srgb,var(--yta) 92%,transparent);border-radius:6px;padding:3px 8px;pointer-events:none}
-.tidyta>.lyser{right:24px;bottom:16px;max-width:calc(100% - 34px)}
 .tidyta>.rad.zoom{top:32px;right:24px;max-width:calc(100% - 34px)}
 #fjader path.ljus{fill:color-mix(in srgb,var(--c) 72%,var(--yta))}
 #fjader .dov{opacity:.13}
 #fjader path.dov:hover{opacity:.5}
-#tid g.liv.dov{opacity:.13}
-#tid g.liv.dov:hover{opacity:.6}
-#tid g.liv.ljus text{font-weight:700}
 #fjader path{fill:color-mix(in srgb,var(--c) 34%,var(--yta));stroke:var(--ruta);stroke-width:1.5;cursor:pointer}
 #fjader path:hover{fill:color-mix(in srgb,var(--c) 70%,var(--yta))}
 #fjader path.linjen{fill:color-mix(in srgb,var(--c) 66%,var(--yta))}
@@ -122,22 +119,12 @@ aside{overflow:auto;min-height:0;background:var(--yta);padding:18px 20px 40px 13
 #fjader .mitt circle.flaggad{stroke:var(--varning);stroke-width:2.5;stroke-dasharray:7 4}
 #fjader .mitt circle.mojlig{stroke-dasharray:2 4;stroke-linecap:round}
 #fjader .mitt circle.webb{stroke:var(--webb);stroke-dasharray:11 3 2 3}
-/* familjen */
-#familj{position:relative;display:flex;flex-direction:column;gap:44px;align-items:center;padding:8px 0}
-#familj svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#familj svg path{fill:none;stroke:color-mix(in srgb,var(--svag) 60%,var(--bg));stroke-width:1.6;stroke-linecap:round}
-.led{position:relative;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%}
-.led h3 span{background:var(--bg);padding:0 8px}
-.led h3{position:relative;z-index:1;pointer-events:none;flex-basis:100%;margin:0;text-align:center;font:600 13px var(--bread);color:var(--svag)}
+/* personrutor */
 .kort{position:relative;z-index:1;width:166px;text-align:left;padding:8px 10px 8px 13px;border-radius:8px;border-left:5px solid var(--c);line-height:1.3;background:var(--yta)}
 .kort b{display:block;font:700 15px var(--namn)}
 .kort span{display:block;font-size:13px;color:var(--svag)}
-.kort.fokus{width:230px;padding:14px 16px;box-shadow:var(--skugga);border-color:var(--c)}
-.kort.fokus b{font-size:21px}
 .kort.gift{border-left-style:double;border-left-width:6px}
 .kort.tom{border-style:dashed;border-width:1px;color:var(--svag);font-size:13px;background:var(--bg)}
-.par{display:flex;gap:6px;align-items:center}
-.syskon{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-size:14px;align-items:center;color:var(--svag)}
 .bricka{display:inline-block;border:1px solid var(--linje);border-left:4px solid var(--c);border-radius:5px;padding:2px 9px;background:var(--yta);font-size:14px;color:var(--text);text-align:left}
 span.bricka{border-style:dashed}
 /* forskningsloggen */
@@ -172,7 +159,7 @@ span.bricka{border-style:dashed}
 .amnen span{display:block;color:var(--svag);font-size:14px}
 .logg h2+h3{margin-top:12px}
 .logg h3{margin:22px 0 6px;font:700 19px var(--namn)}
-/* hela trädet */
+/* familjen: de tre träden */
 .val button[aria-pressed="true"]{border-color:var(--text);font-weight:700}
 .val{gap:6px;margin-bottom:4px}
 #trad{position:relative;overflow:hidden;overflow:clip;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;background:var(--ruta);border:1px solid var(--linje);border-radius:12px}
@@ -183,6 +170,8 @@ span.bricka{border-style:dashed}
 #trad .enhet{position:absolute;width:166px;display:flex;flex-direction:column;gap:4px}
 #trad .kort.vald{outline:3px solid var(--text);outline-offset:1px}
 #trad h3{position:absolute;left:0;margin:0;font:600 22px var(--bread);color:var(--svag);white-space:nowrap}
+#trad h3.grupp{font:600 13px/1.3 var(--bread);white-space:normal;text-align:center;text-wrap:balance}
+#trad h3.grupp span{background:var(--ruta);padding:0 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 #trad .dov{opacity:.13}
 #trad g.dov{opacity:.25}
 #trad button.kort.dov:hover{opacity:.6}
@@ -239,11 +228,19 @@ dialog#visare{width:min(1200px,calc(100vw - 16px));max-width:none;padding:12px}
 .kedja{list-style:none;padding:0!important}
 .kedja li{display:flex;gap:8px;align-items:baseline;margin:3px 0}
 .kedja em{color:var(--svag);font-size:13px;min-width:64px;text-align:right}
-.kortknappar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:8px}
+.kortknappar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-bottom:8px}
+#gavald{margin-right:auto;border-color:var(--accent);color:var(--accent);font-weight:700}
+#gavald:disabled{border-color:var(--linje);border-style:dashed;color:var(--svag);font-weight:400;cursor:default}
+#gavald[hidden],#gavald-inte[hidden]{display:none}
+#lina{position:fixed;inset:0;width:100vw;height:100vh;z-index:14;pointer-events:none;overflow:visible}
+#lina path{fill:none;stroke:var(--accent);stroke-width:2}
+#lina circle{fill:var(--accent)}
+#lina.av path{stroke:var(--svag);stroke-dasharray:4 5;opacity:.6}
+#lina.av circle{fill:var(--bg);stroke:var(--svag);stroke-width:1.5}
 .kommentera{float:right;margin:0 0 8px 12px}
 .bubbla{display:inline-flex;align-items:center;justify-content:center;width:40px;height:36px;padding:0;color:var(--accent)}
 .bubbla svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.zoomyta,#familj{clear:right}
+.zoomyta{clear:right}
 /* granskning: streckad = osäker, prickad = möjlig, dubbel linje = från nätkälla */
 .kort.osaker,.bricka.osaker,.kort.mojlig,.bricka.mojlig{border-top:2px dashed var(--varning);border-right:2px dashed var(--varning);border-bottom:2px dashed var(--varning)}
 .kort.mojlig,.bricka.mojlig{border-top-style:dotted;border-right-style:dotted;border-bottom-style:dotted;background:repeating-linear-gradient(135deg,var(--yta) 0 6px,color-mix(in srgb,var(--varning) 10%,var(--yta)) 6px 12px)}
@@ -321,7 +318,6 @@ dialog [hidden]{display:none}
   .kommentera+.arendelista{margin-top:-40px}
   .val button{padding:5px 9px}
   .hitta{flex:1 1 120px}
-  .hitta.fri{display:block;margin:6px 0 0}
   .hitta input{font-size:16px}
 }
 </style>
@@ -335,6 +331,7 @@ dialog [hidden]{display:none}
     <ul id="traffar"></ul>
   </div>
 </header>
+<svg id="lina" aria-hidden="true"></svg>
 <div class="kropp">
   <main id="vy"></main>
   <div id="dela" role="separator" aria-orientation="vertical" aria-label="Ändra personkortets bredd" tabindex="0" title="Dra för att ändra bredden. Dubbelklicka för att återställa."></div>
@@ -449,8 +446,8 @@ const direkta = () => lys ? new Set([vald, ...led(vald, "foraldrar"), ...led(val
 function lysKnapp() {
   const anor = led(vald, "foraldrar"), att = led(vald, "barn"), alla = [vald, ...anor, ...att];
   // säg till när inte alla går att visa i den här vyn
-  const syns = alla.filter(i => vy === "solfjadern" ? iFjadern(i) : vy !== "tidslinje" || (P[i].fy && !dolda.has(gren[i]))).length;
-  const rest = syns === alla.length ? "" : vy === "solfjadern" ? `. ${syns} av ${alla.length} finns i den här solfjädern, inklusive personen` : `. ${syns} av ${alla.length} visas här, inklusive personen`;
+  const syns = alla.filter(i => vy !== "solfjadern" || iFjadern(i)).length;
+  const rest = syns === alla.length ? "" : vy === "solfjadern" ? `. ${syns} av ${alla.length} finns i den här solfjädern, inklusive personen` : "";
   return `<button data-lys aria-pressed="${lys}">Bara direkt släkt</button>${lys ? `<span class="lyser">${esc(P[vald].namn)}: ${anor.size} ${anor.size === 1 ? "ana" : "anor"} och ${att.size} ${att.size === 1 ? "ättling" : "ättlingar"}${rest}</span>` : ""}`;
 }
 
@@ -462,6 +459,8 @@ if (DATA.beslut.length) VYER.push(["beslut", "Beslut"]);
 VYER.push(["arenden", "Ärenden"]);
 let vy = "solfjadern", vald = stamfar, mitt = urfader, ort = null, jamfor = "";
 let funnen = null, hittare = null;
+// sätts av den vy som kan visa den valda personen; knappen i personkortet använder den
+let tillVald = null;
 const hittaNod = document.createElement("div");
 hittaNod.className = "hitta";
 hittaNod.innerHTML = '<input type="search" placeholder="Hitta i vyn" autocomplete="off" aria-label="Hitta en person i den här vyn"><ul class="traffar"></ul><div class="svar" role="status" hidden></div>';
@@ -483,7 +482,6 @@ function visa(v) {
   vy = v;
   funnen = null; hittaNod.querySelector("input").value = ""; hittaNod.querySelector("ul").innerHTML = ""; hittaNod.querySelector(".svar").hidden = true;
   if (v === "solfjadern" && lys) visaDirekta();
-  if (v === "tidslinje" && lys) tidlage.visaVald = true;
   if (v === "familj") tradlage.visaVald = true, linjeRot = vald, linjelage.lada = null, linjelage.visaVald = true;
   if (location.hash.slice(1) !== v) try { history.replaceState(null, "", "#" + v); } catch {}
   document.querySelectorAll("#flikar button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
@@ -492,12 +490,47 @@ function visa(v) {
 function ritaVy() {
   $("#tips").hidden = true;
   const skrev = document.activeElement === hittaNod.querySelector("input");
-  hittare = null;
-  ({solfjadern: ritaFjader, familj: ritaFamilj, tidslinje: ritaTid, kartan: ritaKarta, arenden: ritaArenden, beslut: ritaBeslut, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
+  hittare = null; tillVald = null;
+  ({solfjadern: ritaFjader, familj: ritaTrad, tidslinje: ritaTid, kartan: ritaKarta, arenden: ritaArenden, beslut: ritaBeslut, logg: ritaLogg, fordjupning: ritaFordjupning})[vy]($("#vy"));
   placeraHitta();
   if (skrev) hittaNod.querySelector("input").focus();
   if (funnen) hittare?.(funnen, false);
+  visaTillVald();
 }
+/* knappen i personkortets hörn och linjen därifrån till vyn den styr */
+function visaTillVald() {
+  const k = $("#gavald");
+  if (k) {
+    const galler = vy === "solfjadern" || vy === "familj";
+    k.hidden = !galler; k.disabled = !tillVald;
+    k.title = tillVald ? "Visa personen i vyn till vänster" : "Personen finns inte i den här vyn";
+    $("#gavald-inte").hidden = !galler || !!tillVald;
+  }
+  ritaLinaSnart();
+}
+let linaVantar = 0;
+const ritaLinaSnart = () => { linaVantar ||= requestAnimationFrame(ritaLina); };
+function ritaLina() {
+  linaVantar = 0;
+  const lina = $("#lina"), k = $("#gavald"), yta = $("#vy .zoomyta");
+  lina.replaceChildren();
+  if (!k || k.hidden || !yta || matchMedia("(max-width:900px)").matches || $(".kropp").classList.contains("utan-panel")) return;
+  const b = k.getBoundingClientRect(), y = yta.getBoundingClientRect(), kort = $("#kortet").getBoundingClientRect(), v = $("#vy").getBoundingClientRect();
+  const by = b.top + b.height / 2, topp = Math.max(y.top, v.top), botten = Math.min(y.bottom, v.bottom);
+  // inget streck när knappen eller vyn har rullats ur bild
+  if (by < kort.top || by > kort.bottom || botten - topp < 60) return;
+  const ey = Math.min(botten - 14, Math.max(topp + 26, by));
+  let d = `M${b.left} ${by}`;
+  if (Math.abs(ey - by) < 1) d += `H${y.right}`;
+  else {
+    const gx = y.right + 10, r = Math.min(9, Math.abs(ey - by) / 2), ned = Math.sign(ey - by);
+    d += `H${gx + r}Q${gx} ${by} ${gx} ${by + ned * r}V${ey - ned * r}Q${gx} ${ey} ${gx - r} ${ey}H${y.right}`;
+  }
+  lina.append(svg("path", {d}), svg("circle", {cx: y.right, cy: ey, r: 4.5}));
+  lina.classList.toggle("av", k.disabled);
+}
+addEventListener("scroll", ritaLinaSnart, true);
+addEventListener("resize", ritaLinaSnart);
 // vad färgerna och kantlinjerna betyder; i tidslinjen filtrerar grenarna, annars hoppar de till grenen
 function forklaring(filter, extra = "") {
   return `<ul class="forklaring">` + Object.entries(GRENAR).filter(([g]) => ALLA.some(p => gren[p.id] === g)).map(([g, [n, c]]) =>
@@ -662,6 +695,8 @@ function ritaFjader(el) {
     }
     return svar;
   };
+  // ingifta går till den de hör ihop med, som vid sökning
+  tillVald = vald === mitt || bagar.some(x => x.p.id === vald || partners(vald).includes(x.p.id)) ? () => hittare(vald, true) : null;
   const andra = rotter.filter(r => r !== harstamning(mitt)[0]);
   const utan = ALLA.filter(p => !p.foraldrar.length && !p.barn.length && !p.make.length);
   el.insertAdjacentHTML("beforeend",
@@ -754,69 +789,16 @@ function zoombar(s, el, etiketter) {
 const bricka = id => `<button class="bricka ${P[id].gransk}" data-p="${id}" style="--c:${farg(id)}"${P[id].gransk ? ` title="${MARKNING[P[id].gransk][1]}"` : ""}>${forst(P[id])}${esc(P[id].namn)}${ar(P[id]) ? " · " + ar(P[id]) : ""}</button>`;
 function kort(id, extra = "") {
   const p = P[id], n = p.barn.length;
-  return `<button class="kort ${extra} ${p.gransk}" data-p="${id}" data-k="${id}" style="--c:${farg(id)}"><b>${esc(p.namn)}</b><span>${ar(p) || "årtal saknas"}</span>${n && !extra.includes("fokus") ? `<span>${n} barn</span>` : p.fort && extra.includes("fokus") ? `<span>född i ${esc(p.fort)}</span>` : ""}${flagga(p)}</button>`;
-}
-function barnled(p) {
-  const grupper = new Map();
-  for (const b of p.barn) {
-    const andra = P[b].foraldrar.filter(f => f !== p.id).map(f => P[f].namn).join(" och ");
-    grupper.set(andra, [...(grupper.get(andra) || []), b]);
-  }
-  const rubrik = andra => grupper.size > 1 || andra ? (andra ? "Barn med " + andra : "Barn, andra föräldern okänd") : "Barn";
-  let ut = [...grupper].map(([andra, ids]) => `<div class="led barn"><h3>${esc(rubrik(andra))}</h3>${ids.map(i => kort(i)).join("")}</div>`).join("");
-  if (p.barnFri.length) ut += `<div class="led barn"><h3>${ut ? "Fler barn utan egen sida" : "Barn"}</h3>${p.barnFri.map(n => `<div class="kort tom">${esc(n)}</div>`).join("")}</div>`;
-  return ut || `<div class="led"><h3>Inga kända barn</h3></div>`;
+  return `<button class="kort ${extra} ${p.gransk}" data-p="${id}" data-k="${id}" style="--c:${farg(id)}"><b>${esc(p.namn)}</b><span>${ar(p) || "årtal saknas"}</span>${n ? `<span>${n} barn</span>` : ""}${flagga(p)}</button>`;
 }
 let familjLage = "nara";
 const familjVal = () => `<div class="rad val">${[["nara", "Närmaste familjen"], ["linje", "Hela släktlinjen"], ["hela", "Hela trädet"]].map(([v, n]) => `<button data-fl="${v}" aria-pressed="${familjLage === v}">${n}</button>`).join("")}</div>`;
-function ritaFamilj(el) {
-  if (familjLage !== "nara") return ritaTrad(el);
-  const p = P[vald], far = p.foraldrar, ff = [...new Set(far.flatMap(f => P[f].foraldrar))], gifta = partners(vald), sys = syskon(vald);
-  const led = (rubrik, inneh) => `<div class="led"><h3><span>${rubrik}</span></h3>${inneh}</div>`;
-  el.innerHTML = `${KNAPP}${familjVal()}<div id="familj">
-    ${ff.length ? led("Far- och morföräldrar", ff.map(i => kort(i)).join("")) : ""}
-    ${led("Föräldrar", far.length ? far.map(i => kort(i)).join("") : `<div class="kort tom">Inga föräldrar är kända. Det är så långt materialet når.</div>`)}
-    <div class="led"><div class="par">${kort(vald, "fokus")}</div>${gifta.map(i => kort(i, "gift")).join("")}</div>
-    ${sys.length ? `<div class="syskon">Syskon: ${sys.map(bricka).join("")}</div>` : ""}
-    ${barnled(p)}
-  </div>`;
-  dragLinjer();
-  hittare = (id, zooma) => {
-    for (const x of el.querySelectorAll(".hittad")) x.classList.remove("hittad");
-    const traffar = [...el.querySelectorAll(`#familj [data-p="${id}"]`)];
-    if (!traffar.length) return `${P[id].namn} finns inte bland de närmaste till ${p.namn}.`;
-    for (const x of traffar) x.classList.add("hittad");
-    if (zooma) traffar[0].scrollIntoView({block: "center", inline: "nearest"});
-  };
-}
 /* strecket mellan förälder och barn, med mjuka hörn: ner från förälderns ruta, längs raden my och ner till barnet */
 const HORN = 18;
 function bojd(x1, y1, x2, y2, my) {
   const s = Math.sign(x2 - x1), rx = Math.min(HORN, Math.abs(x2 - x1) / 2), a = Math.min(HORN, Math.max(0, my - y1)), b = Math.min(HORN, y2 - my);
   return `M${x1} ${y1}V${my - a}Q${x1} ${my} ${x1 + s * rx} ${my}H${x2 - s * rx}Q${x2} ${my} ${x2} ${my + b}V${y2}`;
 }
-function dragLinjer() {
-  const f = $("#familj"); if (!f) return;
-  f.querySelector("svg")?.remove();
-  const s = svg("svg"), bas = f.getBoundingClientRect(), k = id => f.querySelector(`[data-k="${id}"]`);
-  const barnkort = [...f.querySelectorAll("[data-k]")];
-  const fokus = f.querySelector(".fokus"), forsta = f.querySelector(".led.barn h3");
-  if (fokus && forsta) {
-    const r1 = fokus.getBoundingClientRect(), r2 = forsta.getBoundingClientRect(), x1 = r1.left + r1.width / 2 - bas.left;
-    const y2 = r2.top - bas.top - 2;
-    s.append(svg("path", {d: bojd(x1, r1.bottom - bas.top, bas.width / 2, y2, y2 - 20)}));
-  }
-  for (const b of barnkort) for (const fid of P[b.dataset.k].foraldrar) {
-    const a = k(fid); if (!a || b.closest(".barn")) continue;
-    const r1 = a.getBoundingClientRect(), r2 = b.getBoundingClientRect();
-    if (r2.top <= r1.bottom) continue;
-    const x1 = r1.left + r1.width / 2 - bas.left, x2 = r2.left + r2.width / 2 - bas.left, y2 = r2.top - bas.top;
-    const rubrik = b.closest(".led")?.querySelector("h3");
-    s.append(svg("path", {d: bojd(x1, r1.bottom - bas.top, x2, y2, rubrik ? rubrik.getBoundingClientRect().top - bas.top - 6 : y2 - 22)}));
-  }
-  f.prepend(s);
-}
-
 /* ---------- fördjupningar ---------- */
 let amne = "";
 function ritaFordjupning(el) {
@@ -889,7 +871,7 @@ function stapla(n) {
     stapla(b);
     const forra = n.grupp.at(-1);
     if (b.barn.length) n.grupp.push(b);
-    else if (forra?.spalt && forra.h + SYSKONGAP + b.h <= SPALT) b.dy = forra.h + SYSKONGAP, forra.spalt.push(b), forra.h = b.dy + b.h;
+    else if (forra?.spalt && forra.spalt[0].rubrik === b.rubrik && forra.h + SYSKONGAP + b.h <= SPALT) b.dy = forra.h + SYSKONGAP, forra.spalt.push(b), forra.h = b.dy + b.h;
     else b.dy = 0, n.grupp.push({spalt: [b], grupp: [], h: b.h});
   }
 }
@@ -934,22 +916,54 @@ function planeraLinje(rot) {
   const upp = anor(rot, 0), ned = attling(rot, 0);
   return {rotnoder: [ned], mitten: ned, upp};
 }
+const naralage = {lada: null, visaVald: true, rot: null};
+const tomNod = (text, extra = {}) => ({id: null, text, gifta: [], barn: [], ...extra});
+/* närmaste familjen: far- och morföräldrar, föräldrar, syskon, partner och barn */
+function planeraNara(rot) {
+  const p = P[rot];
+  const anor = (id, d) => nod(id, false, d < 2 ? P[id].foraldrar.map(f => anor(f, d + 1)) : []);
+  const upp = anor(rot, 0);
+  if (!upp.barn.length) upp.barn = [tomNod("Inga föräldrar är kända. Det är så långt materialet når.", {utanStreck: true})];
+  const grupper = new Map();
+  for (const b of p.barn) {
+    const andra = P[b].foraldrar.filter(f => f !== rot).map(f => P[f].namn).join(" och ");
+    grupper.set(andra, [...(grupper.get(andra) || []), b]);
+  }
+  const rubrik = andra => andra ? "Barn med " + andra : grupper.size > 1 ? "Barn, andra föräldern okänd" : "Barn";
+  const barn = [...grupper].flatMap(([andra, ids]) => ids.map(b => ({...nod(b, false, []), rubrik: rubrik(andra)})));
+  barn.push(...p.barnFri.map(n => tomNod(n, {rubrik: grupper.size ? "Fler barn utan egen sida" : "Barn"})));
+  if (!barn.length) barn.push(tomNod("Inga kända barn", {utanStreck: true}));
+  // äldre syskon till vänster, övriga till höger
+  const sys = syskon(rot).sort((a, b) => (P[a].fy || 9999) - (P[b].fy || 9999));
+  const aldre = sys.filter(i => P[i].fy && p.fy && P[i].fy < p.fy), yngre = sys.filter(i => !aldre.includes(i));
+  const mitten = nod(rot, true, barn);
+  return {rotnoder: [mitten], mitten, upp, sidor: [aldre, yngre].map(ids => ids.map(i => nod(i, false, [])))};
+}
 const allaNoder = n => [n, ...n.barn.flatMap(allaNoder)];
 /* sätter rutorna på sina platser. Höjderna måste vara mätta. */
-function placera({rotnoder, mitten, upp}) {
+function placera({rotnoder, mitten, upp, sidor}, rubrikH = 0) {
   let trad;
   if (mitten) {
     // anorna växer uppåt och staplas inte: far och mor ska stå bredvid varandra
     for (const n of allaNoder(upp)) n.grupp = n.barn;
     stapla(mitten);
     const [, ...ovanfor] = utspridda(upp, -1);
-    trad = [[...utspridda(mitten), ...ovanfor]];
+    const noder = [...utspridda(mitten), ...ovanfor];
+    // syskonen står i samma rad som den valda, i spalter på var sida
+    (sidor || []).forEach((sida, hoger) => {
+      const rad = {barn: sida};
+      stapla(rad);
+      (hoger ? rad.grupp : rad.grupp.toReversed()).forEach((g, i) => {
+        for (const m of g.spalt || [g]) m.x = (hoger ? 1 : -1) * (i + 1) * (RUTB + SIDOGAP), m.rad = 0, m.dy ||= 0, noder.push(m);
+      });
+    });
+    trad = [noder];
   } else trad = rotnoder.map(r => (stapla(r), utspridda(r)));
   const matt = noder => {
     const x0 = Math.min(...noder.map(n => n.x)), forsta = Math.min(...noder.map(n => n.rad)), hojd = [], topp = [];
     for (const n of noder) n.x -= x0, n.rad -= forsta, hojd[n.rad] = Math.max(hojd[n.rad] || 0, n.dy + n.h);
     let y = 0;
-    for (let d = 0; d < hojd.length; d++) topp[d] = y, y += hojd[d] + RADGAP;
+    for (let d = 0; d < hojd.length; d++) topp[d] = y, y += hojd[d] + RADGAP + (rubrikH && d === mitten.rad ? rubrikH : 0);
     for (const n of noder) n.y = topp[n.rad] + n.dy;
     return {noder, bredd: Math.max(...noder.map(n => n.x)) + RUTB, hojd: y - RADGAP};
   };
@@ -966,17 +980,20 @@ function placera({rotnoder, mitten, upp}) {
   return {noder, rubrikY, bredd, hojd: y + radH};
 }
 function ritaTrad(el) {
-  const linje = familjLage === "linje";
+  const linje = familjLage === "linje", nara = familjLage === "nara";
   if (linje) linjeRot ||= vald;
-  const plan = linje ? planeraLinje(linjeRot) : planeraTrad();
-  const lage = linje ? linjelage : tradlage, direkt = linje ? null : direkta();
+  if (nara && naralage.rot !== vald) naralage.rot = vald, naralage.lada = null;
+  const plan = nara ? planeraNara(vald) : linje ? planeraLinje(linjeRot) : planeraTrad();
+  const lage = nara ? naralage : linje ? linjelage : tradlage, direkt = familjLage === "hela" ? direkta() : null;
   const antal = hall => led(linjeRot, hall).size;
-  const info = linje
+  const info = nara
+    ? `<li class="info">Närmaste familjen för ${esc(P[vald].namn)}. Klicka på en person för att se den personens närmaste.</li>`
+    : linje
     ? `<li class="info">Linjen för ${esc(P[linjeRot].namn)}: ${antal("foraldrar")} ${antal("foraldrar") === 1 ? "ana" : "anor"} och ${antal("barn")} ${antal("barn") === 1 ? "ättling" : "ättlingar"}. Klicka två gånger på en person för att följa den personens linje.</li>`
     : `<li class="info">Varje person är ritad under en förälder. ”Hela släktlinjen” visar båda föräldrarnas led.</li>`;
   el.innerHTML = `${KNAPP}${familjVal()}${forklaring(false, info)}
-    <div class="rad zoom"><button data-hz="in" aria-label="Zooma in">+</button><button data-hz="ut" aria-label="Zooma ut">−</button><button data-hz="hela">Visa hela</button><button data-hz="vald">Gå till vald person</button>${linje ? "" : lysKnapp()}</div>
-    <div id="trad" role="group" aria-label="${linje ? "Hela släktlinjen" : "Hela släktträdet"}"><div class="duk"></div></div>`;
+    <div class="rad zoom"><button data-hz="in" aria-label="Zooma in">+</button><button data-hz="ut" aria-label="Zooma ut">−</button><button data-hz="hela">Visa hela</button>${familjLage === "hela" ? lysKnapp() : ""}</div>
+    <div id="trad" role="group" aria-label="${nara ? "Närmaste familjen" : linje ? "Hela släktlinjen" : "Hela släktträdet"}"><div class="duk"></div></div>`;
   const s = el.querySelector("#trad"), duk = s.firstElementChild;
   knapparIYtan(el, s);
   const ovanfor = s.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
@@ -984,11 +1001,23 @@ function ritaTrad(el) {
 
   // rutorna läggs ut först, så att höjderna kan mätas innan de placeras
   // roten i släktlinjen finns både bland anorna och ättlingarna, men ritas en gång
-  const alla = [...plan.rotnoder.flatMap(allaNoder), ...(plan.upp ? plan.upp.barn.flatMap(allaNoder) : [])];
-  duk.innerHTML = alla.map(n => `<div class="enhet">${kort(n.id)}${n.gifta.map(g => g.id ? kort(g.id, "gift") : `<div class="kort tom">g.m. ${esc(g.namn)}</div>`).join("")}</div>`).join("");
+  const alla = [...plan.rotnoder.flatMap(allaNoder), ...(plan.upp ? plan.upp.barn.flatMap(allaNoder) : []), ...(plan.sidor || []).flat()];
+  duk.innerHTML = alla.map(n => `<div class="enhet">${n.id ? kort(n.id) : `<div class="kort tom">${esc(n.text)}</div>`}${n.gifta.map(g => g.id ? kort(g.id, "gift") : `<div class="kort tom">g.m. ${esc(g.namn)}</div>`).join("")}</div>`).join("");
   alla.forEach((n, i) => n.el = duk.children[i]);
   for (const n of alla) n.h = n.el.offsetHeight;
-  const {noder, bredd, hojd, rubrikY} = placera(plan);
+  // vid närmaste familjen står det över barnen vem som är deras andra förälder
+  const grupper = [...new Set(alla.map(n => n.rubrik).filter(Boolean))].map(r => {
+    const h = document.createElement("h3");
+    h.className = "grupp";
+    h.innerHTML = `<span>${esc(r)}</span>`;
+    duk.append(h);
+    return {h, noder: alla.filter(n => n.rubrik === r)};
+  });
+  // bredden beror bara på hur syskonen delar spalt, så den kan räknas ut före placeringen
+  if (grupper.length) placera(plan);
+  for (const g of grupper) g.h.style.width = Math.max(...g.noder.map(n => n.x)) - Math.min(...g.noder.map(n => n.x)) + RUTB + "px";
+  const rubrikH = Math.max(0, ...grupper.map(g => g.h.offsetHeight));
+  const {noder, bredd, hojd, rubrikY, x0 = 0} = placera(plan, rubrikH);
   for (const k of duk.querySelectorAll(".kort")) {
     const p = P[k.dataset.p];
     if (p) k.dataset.tips = p.titel + (ar(p) ? " · " + ar(p) : "");
@@ -996,6 +1025,10 @@ function ritaTrad(el) {
     if (direkt && !(p && direkt.has(p.id))) k.classList.add("dov");
   }
   for (const n of noder) n.el.style.cssText = `left:${n.x}px;top:${n.y}px`;
+  for (const g of grupper) {
+    g.h.style.left = Math.min(...g.noder.map(n => n.x)) + "px";
+    g.h.style.top = g.noder[0].y - g.noder[0].dy - g.h.offsetHeight - 6 + "px";
+  }
 
   // strecken går från förälderns ruta ner till barnets
   const linjer = svg("svg", {width: bredd, height: hojd, "aria-hidden": "true"});
@@ -1004,7 +1037,7 @@ function ritaTrad(el) {
   linjer.append(dampade, tydliga);
   const streck = (ovre, undre, ispalt) => {
     const lyser = !direkt || direkt.has(undre.id) && [ovre, ...ovre.gifta].some(m => direkt.has(m.id));
-    const x1 = ovre.x + RUTB / 2, y1 = ovre.y + ovre.h, my = undre.y - undre.dy - RADGAP / 2;
+    const x1 = ovre.x + RUTB / 2, y1 = ovre.y + ovre.h, my = undre.y - undre.dy - RADGAP / 2 - (undre.rubrik ? rubrikH : 0);
     let d;
     if (ispalt) {
       // stammen går ner till vänster om spalten och viker in till varje syskon
@@ -1016,14 +1049,17 @@ function ritaTrad(el) {
   // i en spalt med bara ett barn går strecket rakt in ovanifrån
   const spalter = new Set(noder.filter(n => n.dy).map(n => `${n.x} ${n.rad}`));
   const nedat = (n, b) => streck(n, b, !b.barn.length && spalter.has(`${b.x} ${b.rad}`));
-  if (linje) {
-    const ner = n => n.barn.forEach(b => { nedat(n, b); ner(b); });
+  if (linje || nara) {
+    const ner = n => n.barn.forEach(b => { if (!b.utanStreck) nedat(n, b); ner(b); });
     ner(plan.mitten);
-    const uppat = (n, undre) => n.barn.forEach(f => { streck(f, undre); uppat(f, f); });
+    const uppat = (n, undre) => n.barn.forEach(f => { if (!f.utanStreck) streck(f, undre), uppat(f, f); });
     uppat(plan.upp, plan.mitten);
+    // halvsyskon får bara streck från den förälder de har gemensam
+    for (const sys of (plan.sidor || []).flat()) for (const f of plan.upp.barn)
+      if (P[sys.id].foraldrar.includes(f.id)) streck(f, sys, spalter.has(`${sys.x} ${sys.rad}`));
   } else for (const n of noder) n.barn.forEach(b => nedat(n, b));
   duk.prepend(linjer);
-  if (!linje) duk.insertAdjacentHTML("beforeend", `<h3 style="top:${rubrikY}px">Ingiftas släkter och personer utan känd koppling</h3>`);
+  if (familjLage === "hela") duk.insertAdjacentHTML("beforeend", `<h3 style="top:${rubrikY}px">Ingiftas släkter och personer utan känd koppling</h3>`);
   duk.style.width = bredd + "px"; duk.style.height = hojd + "px";
 
   // den valdas egen ruta, annars rutan där personen står som make eller maka
@@ -1045,15 +1081,15 @@ function ritaTrad(el) {
   }
   lage.matt = [mb, mh];
   // en liten släktlinje syns hel, annars börjar man vid personen
-  if (linje && lage.visaVald && allt() <= 1.6) visaAllt();
-  else if (lage.visaVald && valdKort) centrera(valdKort, linje ? 1.35 : lage.lada ? Math.min(1.3, lage.lada[2] / mb) : 1);
+  if ((linje || nara) && lage.visaVald && allt() <= 1.6) visaAllt();
+  else if (lage.visaVald && valdKort) centrera(valdKort, linje || nara ? 1.35 : lage.lada ? Math.min(1.3, lage.lada[2] / mb) : 1);
   else if (!lage.lada) visaAllt();
   else satt();
   lage.visaVald = false;
   hittare = (id, zooma) => {
     for (const x of duk.querySelectorAll(".hittad")) x.classList.remove("hittad");
     const traffar = [...duk.querySelectorAll(`.kort[data-p="${id}"]`)];
-    if (!traffar.length) return `${P[id].namn} finns inte i den här släktlinjen.`;
+    if (!traffar.length) return nara ? `${P[id].namn} finns inte bland de närmaste till ${P[vald].namn}.` : `${P[id].namn} finns inte i den här släktlinjen.`;
     for (const x of traffar) x.classList.add("hittad");
     if (zooma) {
       const ruta = traffar.find(x => !x.classList.contains("gift")) || traffar[0], [b, h] = matt(), [x, y] = plats(ruta);
@@ -1084,10 +1120,10 @@ function ritaTrad(el) {
     const r = e.target.getBoundingClientRect(), y = s.getBoundingClientRect();
     if (r.left < y.left || r.right > y.right || r.top < y.top || r.bottom > y.bottom) centrera(e.target, lage.lada[2] / matt()[0]);
   });
+  tillVald = valdKort ? () => centrera(valdKort, linje || nara ? 1.35 : 1) : null;
   el.querySelectorAll("[data-hz]").forEach(knapp => knapp.onclick = () => {
     const v = knapp.dataset.hz;
     if (v === "hela") visaAllt();
-    else if (v === "vald") { if (valdKort) centrera(valdKort, linje ? 1.35 : 1); }
     else zooma(v === "in" ? .65 : 1 / .65);
   });
 }
@@ -1097,14 +1133,13 @@ const tidlage = {z: 1, x: 0, y: 0};
 function ritaTid(el) {
   const folk = ALLA.filter(p => p.fy && !dolda.has(gren[p.id])).sort((a, b) => a.fy - b.fy || a.namn.localeCompare(b.namn, "sv"));
   const min = Math.floor(Math.min(1600, ...folk.map(p => p.fy)) / 50) * 50, max = 2050, AXEL = 24;
-  el.innerHTML = `${KNAPP}${forklaring(true, '<li class="info"><i class="tonar"></i>Tonar bort: dödsåret saknas</li>')}<div class="rad zoom"><button data-tz="in" aria-label="Zooma in">+</button><button data-tz="ut" aria-label="Zooma ut">−</button><button data-tz="hela">Visa hela</button><button data-tz="start">Startläge</button>${lysKnapp()}</div>
+  el.innerHTML = `${KNAPP}${forklaring(true, '<li class="info"><i class="tonar"></i>Tonar bort: dödsåret saknas</li>')}<div class="rad zoom"><button data-tz="in" aria-label="Zooma in">+</button><button data-tz="ut" aria-label="Zooma ut">−</button><button data-tz="hela">Visa hela</button><button data-tz="start">Startläge</button></div>
     <div class="tidruta" id="tidruta"></div>`;
   const ruta = el.querySelector("#tidruta");
   knapparIYtan(el, ruta, "tidyta");
   const ovanfor = ruta.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop;
   ruta.style.height = Math.max(320, el.clientHeight - ovanfor - 26) + "px";
   const n = folk.length || 1, W = ruta.clientWidth, minH = Math.min(19, (ruta.clientHeight - AXEL - 6) / n), zmin = minH / 19, zmax = 6;
-  const direkt = direkta();
   let B = W, h = 19, fyll = () => {};
   const rita = () => {
     tidlage.z = Math.min(zmax, Math.max(zmin, tidlage.z));
@@ -1127,12 +1162,10 @@ function ritaTid(el) {
     const stapel = Math.max(1, Math.min(h * .55, 16)), fs = Math.max(9, Math.min(14, h * .7));
     const rad = (p, i) => {
       const slut = p.dy || Math.min(NU, p.fy + 55), y = i * h + 3;
-      const ljus = direkt && direkt.has(p.id);
-      const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : "") + (p.id === funnen ? " hittad" : "") + (!direkt ? "" : ljus ? " ljus" : " dov"), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
+      const g = svg("g", {class: "liv" + (p.id === vald ? " vald" : "") + (p.id === funnen ? " hittad" : ""), "data-p": p.id, "data-tips": `${p.titel}${p.dy ? "" : ", dödsår okänt"}`});
       g.append(svg("rect", {x: x(p.fy), y, width: B - x(p.fy), height: h, fill: "transparent"}));
       if (p.id === funnen) g.append(svg("rect", {class: "hittad", x: x(p.fy) - 4, y: y - 1, width: Math.max(12, x(slut) - x(p.fy)) + 8, height: h + 2, rx: 5}));
-      const tjock = ljus ? Math.max(3, stapel) : stapel;
-      g.append(svg("rect", {x: x(p.fy), y: y + (h - tjock) / 2, width: Math.max(2, x(slut) - x(p.fy)), height: tjock, rx: Math.min(4, tjock / 2), class: p.gransk && namnges ? "flaggad " + p.gransk : "", style: p.dy ? `fill:${farg(p.id)}` : `fill:url(#ton-${gren[p.id]})`}));
+      g.append(svg("rect", {x: x(p.fy), y: y + (h - stapel) / 2, width: Math.max(2, x(slut) - x(p.fy)), height: stapel, rx: Math.min(4, stapel / 2), class: p.gransk && namnges ? "flaggad " + p.gransk : "", style: p.dy ? `fill:${farg(p.id)}` : `fill:url(#ton-${gren[p.id]})`}));
       if (namnges) {
         const langst = x(slut) + 190 > B;
         g.append(svg("text", {x: langst ? x(p.fy) - 6 : x(slut) + 6, y: y + h / 2, "dominant-baseline": "central", "text-anchor": langst ? "end" : "start", style: `font-size:${fs}px`}, forst(p) + p.namn + (h >= 26 ? " · " + ar(p) : "")));
@@ -1392,7 +1425,8 @@ function ritaKort() {
   let slaktskap = "";
   const mal = ALLA.find(x => valnamn(x) === jamfor);
   if (mal && mal.id !== vald) { const v = vagMellan(vald, mal.id); slaktskap = v ? kedja(v) : "<p>Materialet visar ingen koppling mellan de två.</p>"; }
-  $("#kortet").innerHTML = `<div class="kortknappar">${bubbelknapp("person")}<button id="stang" aria-label="Stäng personkortet">Stäng</button></div>
+  $("#kortet").innerHTML = `<div class="kortknappar"><button id="gavald" hidden><span aria-hidden="true">◎</span> Gå till vald person</button>${bubbelknapp("person")}<button id="stang" aria-label="Stäng personkortet">Stäng</button></div>
+    <p class="hjalp" id="gavald-inte" hidden>Personen finns inte i den här vyn.</p>
     <span class="marke" style="--c:var(--${g[1]})"><i class="prick"></i>${g[0]}</span> ${p.gen ? `<span class="marke">Generation ${ROM[p.gen - 1]}</span>` : ""}
     <h2>${esc(p.namn)}</h2><div class="ar">${ar(p) || "Årtal saknas"}</div>
     ${p.gransk || p.granska.length ? `<div class="varsel ${p.gransk}">${flagga(p)}${p.gransk ? `<p>${MARKNING[p.gransk][1]}</p>` : ""}${p.granska.length ? `<ul>${p.granska.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}${arendelank(p)}</div>` : ""}
@@ -1414,6 +1448,7 @@ function ritaKort() {
     ${p.kallor.length ? `<ol class="kallor">${p.kallor.map(kallpost).join("")}</ol>` : `<p class="kallor">Inga källor är registrerade.</p>`}`;
   fyllBilder($("#kortet"));
   lankaDokument($("#kortet"));
+  visaTillVald();
   if (p.arende) hamtaArenden();
 }
 
@@ -1591,9 +1626,7 @@ hittaFalt.addEventListener("input", () => {
 });
 function placeraHitta() {
   if (!["solfjadern", "familj", "tidslinje"].includes(vy)) return;
-  const rad = $("#vy .zoomyta > .rad.zoom");
-  hittaNod.classList.toggle("fri", !rad);
-  if (rad) rad.prepend(hittaNod); else $("#vy .val")?.after(hittaNod);
+  $("#vy .zoomyta > .rad.zoom")?.prepend(hittaNod);
 }
 
 /* ---------- klick ---------- */
@@ -1603,7 +1636,7 @@ document.addEventListener("click", e => {
     // på små skärmar ligger kortet över listan
     if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
   }
-  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],[data-hitta],[data-hittatrad],#stang,#oppna-kort");
+  const t = e.target.closest("[data-sok],[data-v],[data-mitt],[data-upp],[data-p],[data-ga],[data-ort],[data-filter],[data-gren],[data-forslag],[data-lys],[data-fl],[data-id],[data-bild],[data-amne],[data-beslut],[data-bniva],[data-bperson],[data-ref],[data-arfilter],[data-artyp],[data-aruppdatera],[data-hitta],[data-hittatrad],#gavald,#stang,#oppna-kort");
   if (!e.target.closest(".sok")) $("#traffar").innerHTML = "";
   if (!e.target.closest(".hitta")) hittaLista.innerHTML = "", hittaSvar.hidden = true;
   if (!t) return;
@@ -1631,8 +1664,12 @@ document.addEventListener("click", e => {
     lys = !lys;
     // se till att något av det upplysta syns i den vy man står i
     if (lys && vy === "solfjadern") visaDirekta();
-    if (lys) tidlage.visaVald = true;
     const y = $("#vy").scrollTop; ritaVy(); return void ($("#vy").scrollTop = y);
+  }
+  if (t.id === "gavald") {
+    // på små skärmar ligger kortet över vyn
+    if (matchMedia("(max-width:900px)").matches) $("#kortet").classList.remove("oppen");
+    return void tillVald?.();
   }
   if (d.sok) return valjTraff(d.sok);
   if (d.hitta) return hitta(d.hitta);
@@ -1672,12 +1709,12 @@ document.addEventListener("pointermove", e => {
   tips.style.left = Math.min(e.clientX + 12, innerWidth - tips.offsetWidth - 8) + "px";
   tips.style.top = e.clientY + 16 + "px";
 });
-const panel = oppen => { $("#kortet").classList.toggle("oppen", oppen); $(".kropp").classList.toggle("utan-panel", !oppen); };
+const panel = oppen => { $("#kortet").classList.toggle("oppen", oppen); $(".kropp").classList.toggle("utan-panel", !oppen); ritaLinaSnart(); };
 {
   const dela = $("#dela"), kropp = $(".kropp"), STD = 380;
   const sattBredd = (b, spara = true) => {
     b = Math.round(Math.max(260, Math.min(b, kropp.clientWidth - 380)));
-    kropp.style.setProperty("--panel", b + "px"); dela.setAttribute("aria-valuenow", b);
+    kropp.style.setProperty("--panel", b + "px"); dela.setAttribute("aria-valuenow", b); ritaLinaSnart();
     if (spara) try { localStorage.setItem("birath-panel", b); } catch {}
   };
   try { const b = +localStorage.getItem("birath-panel"); if (b) sattBredd(b, false); } catch {}
@@ -1700,8 +1737,7 @@ new ResizeObserver(() => {
   cancelAnimationFrame(omritning);
   omritning = requestAnimationFrame(() => {
     if (vy === "solfjadern") ritaOm();
-    else if (vy === "tidslinje" || (vy === "familj" && familjLage !== "nara")) ritaVy();
-    else dragLinjer();
+    else if (vy === "tidslinje" || vy === "familj") ritaVy();
   });
 }).observe($("#vy"));
 // adresser av formen #vy/id öppnar en viss person eller artikel
@@ -1727,7 +1763,7 @@ function fraAdress() {
 }
 addEventListener("hashchange", () => { const annan = location.hash.includes("/"), v = fraAdress(); if (v && (v !== vy || annan)) visa(v); });
 // rutornas höjder ändras när typsnitten har laddats
-document.fonts?.ready.then(() => vy === "familj" && familjLage !== "nara" ? ritaVy() : dragLinjer());
+document.fonts?.ready.then(() => vy === "familj" && ritaVy());
 
 $("#flikar").innerHTML = VYER.map(([v, n]) => `<button role="tab" data-v="${v}">${n}</button>`).join("");
 const forstaAr = Math.min(...ALLA.filter(p => p.fy).map(p => p.fy));
