@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Hovas församlingsbok, sida 653
+
+På sida 653 i Hova A II a:12 (bild 202) står [Karl Henning Birath](../personer/karl-henning-birath-1872-1951.md) (f. 22/12 1872), hustrun [Anna Lovisa Augustsson](../personer/anna-lovisa-augustsson-1873.md) (f. 24/8 1873 i Lugnås) och barnen [Karl Vilhelm](../personer/karl-vilhelm-birath-1898.md), [Ester Maria](../personer/ester-maria-birath-1905.md), [Karin Linnea](../personer/karin-linnea-birath-1908.md) och [Nils Artur](../personer/nils-artur-birath-1918.md). Alla datum stämmer med folkräkningen. Flyttanteckningarna är för svårlästa och är inte inlagda. Ett beslut finns i [beslut/](../beslut/2026-12-28-hova-sida-653.md).
+
 ### Hovas församlingsbok, sida 667
 
 På sida 667 i Hova A II a:12 (bild 216) står [Anders Gustaf Birath](../personer/anders-gustaf-birath-1869-1938.md) (f. 30/11 1869) och [Hilda Josefina Bjur](../personer/hilda-josefina-bjur-1880.md) (f. 9/9 1880 i Viby, änka). Fanny Amborg Johansson (f. 8/12 1915) är fosterdotter, det som frågan i ärende 65 gällde. Hushållet har också en adoptivson Gustav Bertil Gustavsson (f. 1917) och två yngre, Gustav Herbert (f. 1937) och Bo Harry Bertil (f. 1942). De är inte inlagda som personer eftersom raderna är svårlästa och släktskapet inte är utrett. Ett beslut finns i [beslut/](../beslut/2026-12-28-hova-sida-667.md).

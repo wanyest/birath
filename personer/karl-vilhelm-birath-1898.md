@@ -15,11 +15,12 @@ sources:
   - id: dodbok
     resource: "https://slaktdata.org/sokfri.php?term=Birath&rtypff=1&rtypfv=1&rtypfd=1&rtypfh=1&rtypfiu=1&rtypfb=1&rtypfm=1&rtypfj=1"
     title: "Sveriges dödbok 1947–2006 via Släktdata"
+  - id: hova-aiia12-bild-202
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00202"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 202 (sida 653)"
 generation: "IX"
 fodd: "1898-03-23"
 dod: ""
-granskning: "webb"
-arende: "65"
 ---
 
 ## Grunddata
@@ -46,11 +47,12 @@ Gift 1926 med Klara Maria Andersson.[^folk-1930-130704395]
 
 1. [Karl Erik Sigvard Birath (1928 - 1999)](karl-erik-sigvard-birath-1928.md)[^folk-1930-130704397]
 
+## Bilder
+
+- ![Församlingsboken: familjen Karl Henning Birath, torpare, med hustru och barn. Hova A II a:12, sida 653.](../bilder/hova-1926-sida-653-karl-henning-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00202)
+
 ## Uppgifter från nätet
 
 - Obekräftat: folkräkningen anger födelseåret 1898 och Hova som födelseförsamling (avskrift: Folkräkningen, Riksarkivet).[^folk-1910-126587847][^folk-1930-130704395]
 - Tillägg: född 23/3 1898 (Sveriges dödbok via Släktdata).[^dodbok]
-
-## Att granska
-
-- Uppgifterna kommer från folkräkningen och är inte kontrollerade mot kyrkboken.[^folk-1910-126587847][^folk-1930-130704395]
+- Bekräftar: Karl Vilhelm, son i hushållet, född 23/3 1898 i Hova (original: Hova A II a:12, sida 653).[^hova-aiia12-bild-202]

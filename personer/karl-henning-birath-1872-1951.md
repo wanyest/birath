@@ -36,6 +36,9 @@ sources:
   - id: folk-1930-130708042
     resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130708042&tab=post#tab"
     title: "Folkräkningen 1930, Nils Artur Birath"
+  - id: hova-aiia12-bild-202
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00202"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 202 (sida 653)"
 generation: "VIII"
 fodd: "1872-12-22"
 dod: "1951-01-12"
@@ -72,6 +75,7 @@ Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-89][^hovaai8-
 
 - ![Födelseboken 1872: Karl Henning, son till smeden Karl Gustaf Birath och Johanna Johansdotter. Hova C:7, bild 89.](../bilder/hova-1872-karl-henning-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0017850_00089)
 - ![Husförhörslängden 1870–1884: smeden Karl Gustaf Birath, Johanna Johansdotter och de sju första barnen i Västerhemtorp. Hilma Kristina är struken, död 30/4 1882. Hova A I/8, bild 50.](../bilder/hova-1870-familjen-birath-husforhor.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0050754_00050)
+- ![Församlingsboken: familjen Karl Henning Birath, torpare, med hustru och barn. Hova A II a:12, sida 653.](../bilder/hova-1926-sida-653-karl-henning-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00202)
 
 ## Uppgifter från nätet
 
@@ -80,3 +84,4 @@ Son till Karl Gustaf Birath och Johanna Johansdotter.[^hovac7-bild-89][^hovaai8-
 - Bekräftar: husförhörslängden har samma födelsedatum, i Hova (original: Hova A I/8, [bild 50](https://sok.riksarkivet.se/bildvisning/C0050754_00050)).[^hovaai8-bild-50]
 - Obekräftat: dödsdatumet kommer enligt [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1815&tree=3) från Sveriges dödbok. Vi har inte sett det själva.[^cashol-1815]
 - Tillägg: gift 1896 med [Anna Lovisa Augustsson (1873 - )](anna-lovisa-augustsson-1873.md). Barnen i folkräkningen är inte kontrollerade mot kyrkboken. Församlingsbokens sida 653 (avskrift: Folkräkningen 1930, Riksarkivet).[^folk-1930-130708040]
+- Bekräftar: Karl Henning Birath, torpare, född 22/12 1872 i Hova. Namnet är överstruket på sidan, vilket visar att familjen flyttat, men anteckningarna i högerkanten är för svårlästa för att ange vart (original: Hova A II a:12, sida 653).[^hova-aiia12-bild-202]
