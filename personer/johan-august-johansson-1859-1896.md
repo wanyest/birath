@@ -9,11 +9,12 @@ sources:
   - id: amneharadc8-bild-98
     resource: "https://sok.riksarkivet.se/bildvisning/A0019856_00098"
     title: "Riksarkivet: Amnehärad C:8 (SE/GLA/13009/C/8), bild 98"
+  - id: amneharad-c5-bild-100
+    resource: "https://sok.riksarkivet.se/bildvisning/C0049528_00100"
+    title: "Riksarkivet: Amnehärad födelse- och dopbok C:5 (SE/GLA/13009/C/5, 1822–1860), bild 100 (1859)"
 generation: "VII"
 fodd: "1859-06-25"
 dod: "1896-08-04"
-granskning: "webb"
-arende: "25"
 ---
 
 ## Grunddata
@@ -41,8 +42,10 @@ Son till Johannes Nilsson och Charlotta Olofsdotter. Gift med Selma Maria Gustaf
 ## Bilder
 
 - ![Födelseboken 1893: Märta Eugenia, dotter till Johan August Johansson och Selma Maria Gustafsdotter. Amnehärad C:8, bild 98.](../bilder/amnehared-1893-marta-fodelse.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/A0019856_00098)
+- ![Födelse- och dopboken 1859: Johan August född 25/6, döpt 26/6, son till Johannes Nilsson och Lotta Olofsdotter, Storön. Amnehärad C:5, bild 100.](../bilder/amneharad-1859-johan-august-johansson.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/C0049528_00100)
 
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I2013&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-2013]
 - Bekräftar: förälder till Märta Eugenia, född 26/7 1893 i Gatternäset, Amnehärad (original: Amnehärad C:8, [bild 98](https://sok.riksarkivet.se/bildvisning/A0019856_00098)). Egna datum är inte kontrollerade mot original.[^amneharadc8-bild-98]
+- Bekräftar: Johan August, född den 25:e och döpt den 26:e juni 1859, son till Johannes Nilsson och Lotta (Charlotta) Olofsdotter, Storön (original: Amnehärad C:5, bild 100, 1859).[^amneharad-c5-bild-100]
