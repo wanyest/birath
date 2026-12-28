@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000073 Hova sida 667**: [Hilda Josefina Bjur](personer/hilda-josefina-bjur-1880.md) och [Anders Gustaf Birath](personer/anders-gustaf-birath-1869-1938.md) är lästa i Hova församlingsbok A II a:12, sida 667 (original). Fanny Amborg Johansson är fosterdotter. Ett nytt beslut i beslut/.
 * **000072 Hova sida 617**: [Lars Johan Biraths](personer/lars-johan-birath-1866-1934.md) och [Per Johan Augustssons](personer/per-johan-augustsson-1882.md) familjer är lästa i Hova församlingsbok A II a:12, sida 617 (original). Namn, datum och äktenskap stämmer med folkräkningen. Bild av sidan är sparad. Ett nytt beslut i beslut/.
 * **000071 Kristinas bostadsort**: [Kristina Birath](personer/kristina-birath-herberts-dotter.md) bor i Gråbo utanför Göteborg enligt Anders. Uppgiften är inlagd som plats.
 * **000070 Ainas födelseår**: [Aina](personer/rut-aina-eugenia-johansson-1913-1918.md) är troligen född 1913, som cashol.se anger. Anders säger att 1913 kan stämma. Ett nytt beslut i beslut/.
