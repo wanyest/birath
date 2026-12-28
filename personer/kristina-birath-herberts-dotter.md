@@ -28,6 +28,10 @@ dod: ""
 
 Dotter till Herbert Birath och Birgit Elisabet Åkerstedt.[^blad-29]
 
+## Platser
+
+- Gråbo, utanför Göteborg (bor där, enligt Anders 28/12 2026)[^anders]
+
 ## Uppgifter från nätet
 
 - Tillägg: Anders uppger (28/12 2026) att hon är född 1948. Hon är inte den Christina Birath (f. 1961) som står som osäker i ärende 37, för den Christina är dotter till Gert.[^anders]
