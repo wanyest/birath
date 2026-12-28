@@ -15,6 +15,12 @@ sources:
   - id: geneanet-svarta-4
     resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=4&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
     title: "Geneanet, sökning BIRATH i Svartå, sida 4"
+  - id: kvistbro-c8-bild-83
+    resource: "https://sok.riksarkivet.se/bildvisning/C0001550_00083"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:8 (SE/ULA/10675/C/8, 1842–1861), bild 83 (1853)"
+  - id: kvistbro-c8-bild-120
+    resource: "https://sok.riksarkivet.se/bildvisning/C0001550_00120"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:8 (SE/ULA/10675/C/8, 1842–1861), bild 120 (1857)"
 generation: "VII"
 fodd: "1817-01-30"
 dod: "1902-01-30"
@@ -67,3 +73,6 @@ Smed, död i Eskilstuna. Boken anger inte vilken hustru som är mor till vart oc
 ## Uppgifter från nätet
 
 - Bekräftar: [Geneanet, trädet susannesohlber](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) har samma datum (född 30/1 1817).[^geneanet-svarta-1]
+- Bekräftar: står som hammarsmedsgesällen Conrad Birath, hans hustru Johanna Lovisa Andersdotter, föräldrar till Johanna Sofia (född 30/3 1853 vid Svartå Bruk) (original: Kvistbro C:8, bild 83).[^kvistbro-c8-bild-83]
+- Möjligt: födelseboken 1853 och 1857 anger hustrun Johanna Lovisa Andersdotter (förkortat "Joh. Lov. And." 1857), men släktboken nämner Johanna Blom och Anna Katarina Eriksson. Om Johanna Blom och Johanna Lovisa Andersdotter är samma person är inte undersökt (original: Kvistbro C:8, bild 83 och 120).[^kvistbro-c8-bild-120]
+- Bekräftar: står som smeden Conrad Birath, hans hustru Joh. Lov. And., föräldrar till Manfrid Leonard (född 5:e, döpt 10:e 1857) (original: Kvistbro C:8, bild 120).[^kvistbro-c8-bild-120]

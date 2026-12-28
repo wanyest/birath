@@ -12,6 +12,18 @@ sources:
   - id: geneanet-svarta-3
     resource: "https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=3&place__0__=Svart%C3%A5%2C+Kvistbro&size=50"
     title: "Geneanet, sökning BIRATH i Svartå, sida 3"
+  - id: kvistbro-c7-bild-109
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00109"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:7 (SE/ULA/10675/C/7, 1816–1841), bild 109 (1839)"
+  - id: kvistbro-c7-bild-124
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000827_00124"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:7 (SE/ULA/10675/C/7, 1816–1841), bild 124 (1841)"
+  - id: kvistbro-c8-bild-19
+    resource: "https://sok.riksarkivet.se/bildvisning/C0001550_00019"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:8 (SE/ULA/10675/C/8, 1842–1861), bild 19 (1843)"
+  - id: kvistbro-c8-bild-53
+    resource: "https://sok.riksarkivet.se/bildvisning/C0001550_00053"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:8 (SE/ULA/10675/C/8, 1842–1861), bild 53 (1848)"
 generation: "VII"
 fodd: "1814-10-10"
 dod: ""
@@ -46,3 +58,7 @@ Död på Örebro lasarett.[^blad-16]
 ## Uppgifter från nätet
 
 - Obekräftat: [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger död 4/1 1869, gift med Cathrina Jansdotter.[^geneanet-svarta-2]
+- Bekräftar: står som Justus Birath, hans hustru Cathrina Jansdotter, föräldrar till Eric Johan (f. 13/8 1839 vid Svartå) (original: Kvistbro C:7, bild 109).[^kvistbro-c7-bild-109]
+- Bekräftar: står som mästare Justus Birath, hans hustru Catharina Jansdotter, föräldrar till Carl Fredric (f. 24/10 1841 vid Svartå) (original: Kvistbro C:7, bild 124).[^kvistbro-c7-bild-124]
+- Bekräftar: står som hammarsmedsmästaren Justus Birat, med hustrun Cathrina Jansdotter, föräldrar till Justus Alfred (f. 3/12 1843 vid Svartå) (original: Kvistbro C:8, bild 19).[^kvistbro-c8-bild-19]
+- Bekräftar: står som mästaren Justus Birath, hans hustru Cathrine Jansdotter, föräldrar till Adolph (född den 3:e, döpt den 5:e 1848, månad oklar) (original: Kvistbro C:8, bild 53).[^kvistbro-c8-bild-53]
