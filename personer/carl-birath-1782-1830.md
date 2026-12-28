@@ -18,6 +18,12 @@ sources:
   - id: blad-16
     resource: "../dokument/slakten-birath-boken-1988.pdf#page=19"
     title: "Släkten Birath (1988), blad 16 (PDF-sida 19)"
+  - id: kvistbro-c6-bild-69
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000826_00069"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:6 (SE/ULA/10675/C/6, 1801–1815), bild 69 (1811)"
+  - id: kvistbro-c6-bild-75
+    resource: "https://sok.riksarkivet.se/bildvisning/C0000826_00075"
+    title: "Riksarkivet: Kvistbro födelse- och dopbok C:6 (SE/ULA/10675/C/6, 1801–1815), bild 75 (1812)"
 generation: "VI"
 fodd: "1782-03-19"
 dod: "1830-11-12"
@@ -63,6 +69,7 @@ Dog i hetsig feber.[^kvistbroc7-bild-136]
 
 - Bekräftar: död 12/11 1830, gift hammarsmedsmästare vid Svartå bruk, av hetsig feber (original: Kvistbro C:7, [bild 136](https://sok.riksarkivet.se/bildvisning/C0000827_00136)). Boken var svårläst (12 eller 22/11).[^kvistbroc7-bild-136]
 - Bekräftar: [Geneanet, trädet karingehlin](https://sv.geneanet.org/fonds/individus/?go=1&nom=BIRATH&page=2&place__0__=Svart%C3%A5%2C+Kvistbro&size=50) anger samma dag.[^geneanet-svarta-2]
+- Bekräftar: födelseboken har Johan August (född 26/8 1811) och tvillingarna Carl Wilhelm och Maria Sophia (födda 9/8 1812) som barn till hammarsmedsgesällen Carl Birath och Maria Högberg vid Svartå Bruk. Hustruns namn står som Maria, medan släktboken har Inga Maja Högberg (original: Kvistbro C:6, bild 69 och 75).[^kvistbro-c6-bild-69][^kvistbro-c6-bild-75]
 
 ## Att granska
 
