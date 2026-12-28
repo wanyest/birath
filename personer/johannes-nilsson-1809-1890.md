@@ -12,6 +12,9 @@ sources:
   - id: cashol-1995
     resource: "https://www.cashol.se/tng/getperson.php?personID=I1995&tree=3"
     title: "cashol.se (Stefan Holmström): Maria Stina Andersdotter, med hänvisning till kyrkböcker"
+  - id: amneharad-c4-bild-168
+    resource: "https://sok.riksarkivet.se/bildvisning/C0049527_00168"
+    title: "Riksarkivet: Amnehärad födelse- och dopbok C:4 (SE/GLA/13009/C/4, 1748–1821), bild 168 (1809)"
 generation: "VI"
 fodd: "1809-08-12"
 dod: "1890-08-30"
@@ -50,3 +53,4 @@ Son till Nils Persson och Stina Larsdotter. Gift med Maria Stina Andersdotter. E
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1994&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1994]
 - Bekräftar: Johannes Nilsson i Västerhemtorp var Johannas far och gav sitt muntliga samtycke till vigseln 1865 (original: Hova E I:4, [bild 75](https://sok.riksarkivet.se/bildvisning/C0050766_00075)).[^hovaei4-bild-75]
+- Obekräftat: en födelse den 12/8 1809 med föräldrarna Nils Persson och Stina Larsdotter hittas inte i Amnehärads födelsebok (original: [Amnehärad C:4, bild 168](https://sok.riksarkivet.se/bildvisning/C0049527_00168)). Raden 12/8 är Isac, och 13/8 är en Johannes med andra föräldrar. [^amneharad-c4-bild-168]
