@@ -12,6 +12,11 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Söderfors C:11: Uno Birath är född 21/4 1919
+
+- **Uno Emanuel Birath**, född den 21 april 1919, son till kranföraren Erik Zackeus Birath (f. 1879) och Ester Cecilia Eriksson (f. 1882, gifta 1906), Söderfors bruk (Söderfors C:11, bild 61, rad 15). Bekräftat, se [beslutet](../beslut/2026-12-28-soderfors-uno-1919.md). Släktboken och registret har 22/4. Samma föräldrar som [Herman Birath](../personer/herman-birath-1910.md), född 1910 i Asker.
+- Söderfors C:11 (1913–1943) ligger i skanningen 00149941 utan årsindex. 1916 ligger på bild 34, 1918 på bild 52–58 och 1919 börjar på bild 60. C:11 finns också som mikrofilm, A0062699.
+
 ### Asker C:9 och C:12: Hanna Sofia 1882 och Herman 1910 lästa i original
 
 - **Hanna Sofia Birath**, född den 29 december 1882, dotter till hammarsmeden Anders Peter Birath och Johanna Sofia Olofsdotter (Asker C:9, bild 34, rad 138, sista födelsen för 1882). Bekräftat, se [beslutet](../beslut/2026-12-28-asker-hanna-sofia-1882.md). Släktboken och registret har 28/12.
