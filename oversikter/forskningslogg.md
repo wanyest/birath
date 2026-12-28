@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Kristinas bostadsort
+
+Anders uppger att [Kristina Birath](../personer/kristina-birath-herberts-dotter.md) bor i Gråbo utanför Göteborg. Jag hade först utelämnat orten eftersom repot är publikt. Anders har beslutat att allt ska visas, även för levande, så den är nu inlagd som plats.
+
 ### Ainas födelseår
 
 Anders sa först att [Aina](../personer/rut-aina-eugenia-johansson-1913-1918.md) var född 1914 eller 1915 och säger nu att 1913 kan stämma, vilket är året hos cashol.se. 1913 är därför troligast. Födelseboken i Stockholm är inte läst. Ett beslut finns i [beslut/](../beslut/2026-12-28-aina-fodelsear.md).
