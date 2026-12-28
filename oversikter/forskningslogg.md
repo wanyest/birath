@@ -12,6 +12,10 @@ När jag säger att något är läst **i original** har jag själv läst sidan i
 
 ## 2026-12-28
 
+### Ainas födelseår
+
+Anders sa först att [Aina](../personer/rut-aina-eugenia-johansson-1913-1918.md) var född 1914 eller 1915 och säger nu att 1913 kan stämma, vilket är året hos cashol.se. 1913 är därför troligast. Födelseboken i Stockholm är inte läst. Ett beslut finns i [beslut/](../beslut/2026-12-28-aina-fodelsear.md).
+
 ### Forsbergbarnen lästa i Kvistbro dopbok
 
 Riksarkivets bildserver var tillbaka, och jag läste de sex dopen 1789–1799 i Kvistbro födelse- och dopbok C:5 (SE/ULA/10675/C/5, skanning C0000825) i original: [Carolina Beata](../personer/carolina-beata-forsberg-1789.md) (bild 39), [Jan Ulrik](../personer/jan-ulrik-forsberg-1791.md) (42), [Lovisa](../personer/lovisa-forsberg-1792.md) (48), [Carl Petter](../personer/carl-peter-forsberg-1794.md) (54), [Erik Gustaf](../personer/erik-gustaf-forsberg-1796.md) (65) och [Erland](../personer/erland-forsberg-1799.md) (79). Datum, namn och modern [Beata Maria Birat](../personer/beata-maria-birat.md) stämmer med Släktdata. Faderns förnamn är svårläst hos Jan Ulrik och Carl Petter. Bilder av raderna ligger på personerna. Vigseln 1788 är fortfarande inte läst.
