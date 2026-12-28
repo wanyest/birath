@@ -9,11 +9,12 @@ sources:
   - id: folk-1930-130708196
     resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130708196&tab=post#tab"
     title: "Folkräkningen 1930, Elin Maria Birath"
+  - id: hova-aiia12-bild-167
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00167"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 167 (sida 617)"
 generation: "X"
 fodd: "1910"
 dod: ""
-granskning: "webb"
-arende: "65"
 ---
 
 ## Grunddata
@@ -34,10 +35,11 @@ Folkräkningen anger bara förnamnen. Efternamnet följer faderns.[^folk-1910-12
 
 Född samma år som föräldrarna gifte sig.[^folk-1910-126587770][^folk-1930-130708196]
 
+## Bilder
+
+- ![Församlingsboken: Lars Johan Birath och familj, Per Johan Augustsson och familj. Hova A II a:12, sida 617.](../bilder/hova-1926-sida-617-lars-johan-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00167)
+
 ## Uppgifter från nätet
 
 - Obekräftat: folkräkningen anger födelseåret 1910 och Hova som födelseförsamling (avskrift: Folkräkningen, Riksarkivet).[^folk-1910-126587770]
-
-## Att granska
-
-- Uppgifterna kommer från folkräkningen och är inte kontrollerade mot kyrkboken.[^folk-1910-126587770]
+- Bekräftar: Astrid Maria, dotter i familjen Per Johan Augustsson, född 27/12 1910 i Hova (skrivs Persson i boken). Hon flyttade till sida 727 (original: Hova A II a:12, sida 617).[^hova-aiia12-bild-167]

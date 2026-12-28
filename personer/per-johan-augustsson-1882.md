@@ -33,11 +33,12 @@ sources:
   - id: folk-1930-130708201
     resource: "https://sok.riksarkivet.se/folkrakningar/?Efternamn=Birath&Folk1930=true&AvanceradSok=False&postid=Folk_130708201&tab=post#tab"
     title: "Folkräkningen 1930, Bernt Olof Augustsson"
+  - id: hova-aiia12-bild-167
+    resource: "https://sok.riksarkivet.se/bildvisning/00101955_00167"
+    title: "Riksarkivet: Hova församlingsbok A II a:12 (SE/GLA/13222/A II a/12, 1926–1943), bild 167 (sida 617)"
 generation: "IX"
 fodd: "1882"
 dod: ""
-granskning: "webb"
-arende: "65"
 ---
 
 ## Grunddata
@@ -67,10 +68,11 @@ Gift 1910 med Elin Maria Birath.[^folk-1910-126587769][^folk-1930-130708196]
 5. [Lars Erik Augustsson (1926 - )](lars-erik-augustsson-1926.md)[^folk-1930-130708200]
 6. [Bernt Olof Augustsson (1930 - )](bernt-olof-augustsson-1930.md)[^folk-1930-130708201]
 
+## Bilder
+
+- ![Församlingsboken: Lars Johan Birath och familj, Per Johan Augustsson och familj. Hova A II a:12, sida 617.](../bilder/hova-1926-sida-617-lars-johan-birath.jpg) [Originalet](https://sok.riksarkivet.se/bildvisning/00101955_00167)
+
 ## Uppgifter från nätet
 
 - Obekräftat: folkräkningen anger födelseåret 1882 och Hova som födelseförsamling (avskrift: Folkräkningen, Riksarkivet).[^folk-1930-130708195][^folk-1910-126587768]
-
-## Att granska
-
-- Uppgifterna kommer från folkräkningen och är inte kontrollerade mot kyrkboken.[^folk-1930-130708195][^folk-1910-126587768]
+- Bekräftar: Per Johan Augustsson, född 13/5 1882 i Hova, med hustrun Elin Maria född Birath och sex barn, flyttade till sida 705. I församlingsboken skrivs barnen Persson, folkräkningen har Augustsson (original: Hova A II a:12, sida 617).[^hova-aiia12-bild-167]
