@@ -1,6 +1,7 @@
 # Aktivitetslogg
 
 ## 2026-12-28
+* **000070 Ainas födelseår**: [Aina](personer/rut-aina-eugenia-johansson-1913-1918.md) är troligen född 1913, som cashol.se anger. Anders säger att 1913 kan stämma. Ett nytt beslut i beslut/.
 * **000069 Forsbergbarnen i Kvistbro**: de sex barnen till [Per Forsberg](personer/per-forsberg.md) och [Beata Maria Birat](personer/beata-maria-birat.md) är lästa i Kvistbro dopbok C:5 (original, bilderna 39–79). Namn, datum och föräldrar stämmer. Bilder av raderna är sparade. Ett nytt beslut i beslut/.
 * **000068 Ester**: [Ester Birath](personer/ester-anna-karins-dotter.md) fyllde 5 år under 2026, alltså född 2021 (beräknat ur Anders uppgift). Ett nytt beslut i beslut/.
 * **000067 Selma och Nils**: [Selma Birath](personer/selma-anna-karins-dotter.md) är född 2009 enligt Anders. [Nils Birath](personer/nils-anna-karins-son.md) är 15 år, så troligen född 2011 (beräknat, inte uppgivet). Ett nytt beslut i beslut/.

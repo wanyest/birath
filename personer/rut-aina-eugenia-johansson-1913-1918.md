@@ -33,8 +33,8 @@ Dotter till Märta Eugenia Johansson och Erik Ivar Birath. Född före föräldr
 ## Uppgifter från nätet
 
 - Tillägg: Personen kommer från [cashol.se](https://www.cashol.se/tng/getperson.php?personID=I1807&tree=3), som hänvisar till kyrkböcker. Originalen är inte kontrollerade av oss.[^cashol-1807]
-- Bekräftar: Anders uppger (28/12 2026) att Erik Ivar hade ett barn Aina som dog vid ungefär fem års ålder, och att hon föddes före äktenskapet. Det är hon, och Erik Ivar är därmed hennes far. Anders minns födelseåret som 1914 eller 1915, cashol.se anger 30/10 1913.[^anders]
+- Bekräftar: Anders uppger (28/12 2026) att Erik Ivar hade ett barn Aina som dog vid ungefär fem års ålder, och att hon föddes före äktenskapet. Det är hon, och Erik Ivar är därmed hennes far. Anders minns först födelseåret som 1914 eller 1915, men säger sedan att 1913, som cashol.se anger (30/10 1913), kan stämma.[^anders]
 
 ## Att granska
 
-- Födelse- och dödsdatum kommer från cashol.se, som hänvisar till kyrkböcker, och är inte kontrollerade mot original. Anders minns födelseåret som 1914 eller 1915, cashol.se anger 1913.[^cashol-1807]
+- Födelse- och dödsdatum kommer från cashol.se, som hänvisar till kyrkböcker, och är inte kontrollerade mot original. Anders säger att 1913, som cashol.se anger, kan stämma.[^cashol-1807]
