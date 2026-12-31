@@ -1,5 +1,8 @@
 # Aktivitetslogg
 
+## 2026-12-31
+* **000095 AGENTS.md är basfilen**: Instruktionerna för AI-agenter ligger nu i `AGENTS.md`, med oförändrat innehåll. `CLAUDE.md` läser bara in den med `@AGENTS.md`. [Formatreglerna](underhall/okf.md) är uppdaterade. Inga släktuppgifter har ändrats.
+
 ## 2026-12-28
 * **000094 Söderfors C:11: Uno Birath född 21/4 1919**: raden för Uno Emanuel (bild 61, rad 15) har den 21 april, son till kranföraren Erik Zackeus Birath och Ester Cecilia Eriksson. Släktbokens och registrets 22/4 är fel. Ett nytt beslut. Ärende 49: en punkt avbockad.
 * **000093 Asker C:9 och C:12: Hanna Sofia 1882 och Herman 1910 lästa i original**: Hanna Sofia är född 29/12 1882 (C:9, bild 34, rad 138) och Erik Herman 24/7 1910 (C:12, bild 32, rad 68). Släktbokens och registrets 28/12 och 26/7 är fel, Sveriges dödbok har rätt. Två nya beslut. Ärende 49: två punkter avbockade.
