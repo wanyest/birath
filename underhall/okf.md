@@ -19,7 +19,7 @@ This repository is an [Open Knowledge Format](https://github.com/open-knowledge-
 - `beslut/` has one file per decision about a link or a fact, see below.
 - `.github/README.md` is the repo's front page on GitHub. It is outside the bundle and has no frontmatter.
 - `webb/` has the website built from the person files. Run `python webb/bygg.py` after changing them, and `python webb/bygg.py --publik --ut docs/index.html` for the public copy in `docs/`, which GitHub Pages shows. The page names living people.
-- `CLAUDE.md` and `.claude/` have the instructions and roles for the Claude Code research team, started with `/slaktteam`. They are outside the bundle.
+- `AGENTS.md` has the instructions for every AI agent. `CLAUDE.md` only imports it, so change `AGENTS.md`. `.claude/` has the roles for the Claude Code research team, started with `/slaktteam`. They are outside the bundle.
 
 ## File names
 
